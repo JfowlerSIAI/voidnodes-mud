@@ -84,6 +84,7 @@ COMMANDS = {
     "scavenge":  {"args": "none"},
     "fish":      {"args": "optional"},
     "stock":     {"args": "optional"},
+    "graft":     {"args": "optional"},
     "probe":     {"args": "required"},
     "feed":      {"args": "required"},
     "keep":      {"args": "required"},

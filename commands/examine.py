@@ -740,7 +740,7 @@ class ExamineMixin:
             room = self.current_room()
             beacons = self.state.get("beacons", {})
             in_junkyard = room and room.id == "skerry_junkyard"
-            in_beaconed = room and room.zone in beacons
+            in_beaconed = room and (room.zone in beacons or room.zone in self.state.get("grafted_zones", {}))
             if not in_junkyard and not in_beaconed:
                 self._wrong_phase_narrate("explorer", "scavenge")
                 return
@@ -858,6 +858,10 @@ class ExamineMixin:
                 self.state.get("zones", {}), self.rooms, current_id)
             for line in lines:
                 print(line)
+            for key, link in self.state.get("grafted_zones", {}).items():
+                name = self.state["zones"][key]["name"]
+                anchor = self.rooms[link["anchor"]].name
+                print(f"  {name}: inside the bubble, {link['direction']} of {anchor}.")
             return
 
         if args:

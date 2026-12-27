@@ -2,7 +2,7 @@
 
 import random
 
-from engine import display, dice
+from engine import display, dice, grafting
 from engine.aspects import normalize_aspect
 
 
@@ -63,12 +63,14 @@ class MovementMixin:
         crossings = {}
         for direction, target_id in room.exits.items():
             target = self.rooms.get(target_id)
-            if target and target.zone != room.zone:
+            if (target and target.zone != room.zone
+                    and not grafting.is_joined_crossing(self.state, room.id, target.id)):
                 crossings[direction] = target
         # SEEK can reach a drifting zone without taking a compass exit.
         if include_drifters and room.id == "skerry_landing":
             for key, zone in self.state["zones"].items():
-                if zone.get("landing_clue") and zone["entry_room"] in self.rooms:
+                if (zone.get("landing_clue") and zone["entry_room"] in self.rooms
+                        and key not in self.state.get("grafted_zones", {})):
                     crossings["seek:" + key] = self.rooms[zone["entry_room"]]
         return crossings
 
@@ -226,7 +228,7 @@ class MovementMixin:
 
         # A steward out on a beacon trip still needs a mote to get back.
         steward = self.rooms.get(self.state.get("steward_location"))
-        away = steward and steward.zone != "skerry"
+        away = steward and steward.zone != "skerry" and steward.zone not in self.state.get("grafted_zones", {})
         if self.seed.motes < (3 if away else 2):
             if away:
                 display.seed_speak(f"Save a mote for {self.steward_name} to get home.")
@@ -240,6 +242,14 @@ class MovementMixin:
             display.seed_speak("The thread holds you here.")
             return
         """Handle SEEK <aspect keywords> [IN VOID] — cross to a void node by its aspect."""
+        room = self.current_room()
+        link = self.state.get("grafted_zones", {}).get(room.zone) if room else None
+        if link:
+            if " ".join(args).lower() in ("home", "skerry", "back") and room.id == link["entry"]:
+                self.cmd_go([link["back"]])
+            else:
+                display.info("You are inside the bubble. Walk back by the path home.")
+            return
         if self.state["current_phase"] == "steward":
             self._steward_seek(args)
             return
@@ -511,7 +521,7 @@ class MovementMixin:
             return
 
         # Cross-zone movement — requires SEEK
-        if room.zone != target_room.zone:
+        if room.zone != target_room.zone and not grafting.is_joined_crossing(self.state, room.id, target_room.id):
             if self.state["current_phase"] != "explorer":
                 display.seed_speak(f"The void crossing is too dangerous. {self.explorer_name} can handle it.")
                 return
@@ -527,7 +537,9 @@ class MovementMixin:
                     display.seed_speak(f"I sense it — {display.aspect_text(aspect)}")
             return
 
-        if self.state["current_phase"] == "explorer" and self._is_zone_depleted(room.zone) and room.id == self.state["zones"][room.zone]["entry_room"]:
+        if (self.state["current_phase"] == "explorer" and self._is_zone_depleted(room.zone)
+                and room.zone not in self.state.get("grafted_zones", {})
+                and room.id == self.state["zones"][room.zone]["entry_room"]):
             display.info("Only the steward can go on.")
             return
 

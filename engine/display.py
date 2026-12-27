@@ -140,9 +140,17 @@ def display_room(room, game_state):
             narrate("A torn net hangs on the rocks. The pool is still.")
         else:
             narrate("A basket bobs in the pool. A loop sticks up from the lid.")
+    for key, link in game_state.get("grafted_zones", {}).items():
+        if room.id == link["anchor"]:
+            name = game_state["zones"][key]["name"]
+            narrate(f"{name} lies {link['direction']}, inside the bubble.")
+        elif room.id == link["entry"]:
+            narrate(f"Home lies {link['back']}. The path is joined.")
     if room.id == "skerry_landing":
         groups = {}
-        for zone in game_state.get("zones", {}).values():
+        for key, zone in game_state.get("zones", {}).items():
+            if key in game_state.get("grafted_zones", {}):
+                continue
             if zone.get("trail"):
                 groups.setdefault(zone["trail"], []).append(zone["name"])
             elif zone.get("landing_clue"):
@@ -503,6 +511,7 @@ def display_help(phase, seed_name="Tuft"):
     ]
     settlement = [
         ("BUILD <structure>", "Build a skerry structure"),
+        ("GRAFT [land]", "See found lands and the motes needed to join them."),
         ("SETTLE <name> [IN room]", "Stay on the skerry. Add a room for a bed and a job."),
         ("ASSIGN <npc> <task>", "Assign an NPC to a task"),
         ("ORGANIZE", "See who does each job"),

@@ -1015,6 +1015,9 @@ class ItemsMixin:
             display.narrate("This zone hasn't been cleared yet.")
             return
 
+        if zone_id in self.state.get("grafted_zones", {}):
+            display.info("This land is joined to home. It needs no beacon.")
+            return
         if zone_id in self.state.get("beacons", {}):
             display.narrate("There's already a beacon here.")
             return

@@ -373,8 +373,9 @@ def _migrate_state(state):
         defaults = _room_defaults.get(rid, {})
         for key, val in defaults.items():
             tmpl.setdefault(key, val)
-    # Beacons
+    # Beacons and any permanent habitat joins survive the old-save migration.
     state.setdefault("beacons", {})
+    state.setdefault("grafted_zones", {})
     # Workshop queue
     state.setdefault("workshop_queue", [])
     # Pending steward reports from day transitions triggered outside steward phase
