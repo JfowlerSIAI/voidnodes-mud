@@ -9,6 +9,9 @@ def validate(zone, items):
     rooms = {r["id"]: r for r in zone["rooms"]}
     from engine import mysteries
     mysteries.validate(zone, rooms)
+    from engine import grafting
+    if zone["entry_room"] in rooms:
+        grafting.validate_graft(zone, rooms)
     art = zone["artifact"]
     enemies = {e["id"] for e in zone.get("enemies_data", [])}
     if len(enemies) != len(zone.get("enemies_data", [])):

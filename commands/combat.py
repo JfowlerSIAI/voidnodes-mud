@@ -501,8 +501,12 @@ class CombatMixin:
             display.warning(f"Emergency retreat! {self.seed_name} pulls you back to safety.")
             self._seed_extraction()
         else:
-            # FWOOM back to skerry
+            # A joined habitat is a walk, not a void crossing.
             from_room = self.current_room()
+            if from_room and from_room.zone in self.state.get("grafted_zones", {}):
+                display.info("You are inside the bubble. Walk back home.")
+                return
+            # FWOOM back to skerry
             to_room = self.rooms.get("skerry_landing")
             self.state["explorer_location"] = "skerry_landing"
             self._move_followers("skerry_landing")
