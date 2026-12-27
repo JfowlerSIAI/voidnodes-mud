@@ -568,6 +568,9 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
     def handle_command(self, cmd, args):
         """Route a parsed command to its handler."""
+        from engine import mysteries
+        if self.state.get("current_phase") in ("explorer", "steward") and mysteries.interact(self, cmd, args):
+            return
         if cmd == "unknown":
             detail = f": {args[0]}" if args else ""
             display.error(f"Unknown command{detail}. Type HELP for commands.")

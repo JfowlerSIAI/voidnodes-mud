@@ -54,6 +54,8 @@ CONDITION_MAP = {
 def check_lock_condition(condition, game_state, rooms=None):
     """Resolve a locked_exit condition string against game state."""
     event, _, source = condition.partition(":")
+    if event == "solved":
+        return game_state.get("quests", {}).get("zone:" + source, {}).get("status") == "complete"
     if event == "carry":
         from engine.masterwork import base_id
         return any(base_id(item) == source for item in game_state.get("pack", ()))

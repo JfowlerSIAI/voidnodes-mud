@@ -902,12 +902,9 @@ class ExamineMixin:
 
     def cmd_quests(self, args):
         from engine.quest import get_quest_display
+        from engine import mysteries
         quests = self.state.get("quests", {})
-        if not quests:
-            display.info("  You haven't learned of any quests yet.")
-            return
-
-        shown = False
+        shown = mysteries.journal(self)
         for quest_id, quest_state in quests.items():
             info = get_quest_display(quest_id, quest_state)
             if not info:

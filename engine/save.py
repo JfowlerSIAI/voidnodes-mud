@@ -444,6 +444,10 @@ def _load_zones():
 def _add_zones(state):
     from engine.zones import install
     install(state, DATA_DIR / "zones" / "added")
+    for key, story in load_data_file("old_zone_stories.json").items():
+        zone = state["zones"].get(key)
+        if zone and all(step["room"] in {r["id"] for r in zone["rooms"]} for step in story["steps"]):
+            zone.setdefault("mystery", story)
 
 
 def _spawn_zone_npcs(zones, npcs, all_rooms):

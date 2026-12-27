@@ -7,6 +7,8 @@ def validate(zone, items):
     """Validate links before a new zone can touch a world."""
     key = zone["id"]
     rooms = {r["id"]: r for r in zone["rooms"]}
+    from engine import mysteries
+    mysteries.validate(zone, rooms)
     art = zone["artifact"]
     enemies = {e["id"] for e in zone.get("enemies_data", [])}
     if len(enemies) != len(zone.get("enemies_data", [])):
@@ -29,7 +31,9 @@ def validate(zone, items):
             raise ValueError(f"{rid}: exit outside zone")
         for direction, lock in room.get("locked_exits", {}).items():
             event, _, source = lock["condition"].partition(":")
-            if event == "carry":
+            if event == "solved":
+                valid = source == key and zone.get("mystery")
+            elif event == "carry":
                 valid = source in items and source in zone.get("scavenge_pool", [])
             else:
                 valid = event in ("visited", "cleared") and source in rooms
@@ -45,7 +49,9 @@ def validate(zone, items):
             reached.update(dest for dest in room["exits"].values() if dest in rooms)
             for lock in room.get("locked_exits", {}).values():
                 event, _, source = lock["condition"].partition(":")
-                if event == "carry":
+                if event == "solved":
+                    ready = all(step["room"] in reached for step in zone["mystery"]["steps"])
+                elif event == "carry":
                     ready = any(source in rooms[r].get("items", []) for r in reached)
                 else:
                     ready = source in reached

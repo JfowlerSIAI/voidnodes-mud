@@ -11,7 +11,7 @@
         {
             "id": "ferry_dock",
             "name": "The Split Dock",
-            "description": "The river ends in a sheet of drops. Each drop hangs still. A rope runs east to a boat. A small boot sits by the steps to the north.",
+            "description": "The river ends in a sheet of drops. Each drop hangs still. A rope runs east to a boat. Steps lead north to a booth.",
             "exits": {"west": "skerry_landing", "east": "ferry_boat", "north": "ferry_booth"}
         },
         {
@@ -24,7 +24,7 @@
         {
             "id": "ferry_boat",
             "name": "The Empty Boat",
-            "description": "One last fare waits on the seat. A small boot. Its laces are tied in a neat bow. The bell rope dips below the deck. The dock lies west.",
+            "description": "A blue lace lies on the seat. It has half a knot. The bell rope dips below the deck. The dock lies west.",
             "exits": {"west": "ferry_dock", "down": "ferry_hold"}
         },
         {

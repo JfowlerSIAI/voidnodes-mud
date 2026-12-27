@@ -52,3 +52,11 @@ Use temporary slots. Test the clue, detour, map, retrieval, return, both choices
 ### Open a path with a find
 
 Use a condition like `"carry:wire"` in a locked exit. Put the item in a reachable room and in the zone's scavenge pool so a lost item can be replaced. Hint at what it does. The first crossing opens the way for everyone. The item stays in the pack. An optional `open_text` plays once on crossing. Test LOOK, a blocked attempt, the right item, a reload, then a trip back without the item. See Storm Crag.
+
+## Give a zone a mystery
+
+See Apple Slope and test_mysteries.py. Put a mystery in the zone file with a title, ordered steps and an after line. Each step has a room, a prompt for LOOK, a question for QUESTS, an optional hint shown by HINT, details keyed by things to inspect, answers, misses, miss_text and success. Use a visible clue, a fair wrong guess and a result the player can see. Keep the clue in a room the player can reach before solving the step.
+
+The game compares lowercase phrases without articles. USE and SAY accept the answer itself. Include natural phrases such as “point at gold apple” when the prompt asks players to point. Existing commands keep their meanings. Test every phrase through the actual parser. Only step numbers and status go into the quest journal. Solving is shared by everyone in the world.
+
+A locked exit with condition `solved:your_zone_id` opens on completion. Leave a route home open throughout. For optional stories, leave all routes open. Test saving mid-mystery, the wrong answer, help on request, revisits and both artifact choices. Set trail to a short group name when adding related zones. SEEK still takes the zone name.

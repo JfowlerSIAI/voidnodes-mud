@@ -125,6 +125,8 @@ def display_room(room, game_state):
     """Display a full room description with contents."""
     room_name(room.name)
     room_desc(room.description)
+    from engine import mysteries
+    mysteries.describe(room, game_state)
     if room.eliok_house:
         narrate(room.house_text())
     elif room.id == "skerry_shelter" and game_state.get("house_waits"):
@@ -135,9 +137,14 @@ def display_room(room, game_state):
         else:
             narrate("A basket bobs in the pool. A loop sticks up from the lid.")
     if room.id == "skerry_landing":
+        groups = {}
         for zone in game_state.get("zones", {}).values():
-            if zone.get("landing_clue"):
+            if zone.get("trail"):
+                groups.setdefault(zone["trail"], []).append(zone["name"])
+            elif zone.get("landing_clue"):
                 narrate(zone["landing_clue"])
+        for trail, names in groups.items():
+            narrate(trail + " — " + ", ".join(sorted(names)))
         feather = game_state.get("artifacts_status", {}).get("wax_feather")
         if feather == "kept":
             narrate("A white feather hangs by the fire. A bead of wax shines on its tip.")
