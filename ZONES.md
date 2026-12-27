@@ -25,7 +25,7 @@ Use `"keep_items": ["rope", "rope"]` for a one-time delivery to the landing pad.
 "daily_bonus": {"action": "upgrade", "text": "The old brace holds the beam firm."}
 ```
 
-Use `craft` or `upgrade` (including gardens). The first eligible roll at home gets +1. A failed roll counts. Missing materials cost nothing. Each find works once a day across the whole world. Only one find helps per roll. Further finds wait for the next roll. Describe the choice in the artifact description and the result in `keep_effect`.
+Use `craft` or `upgrade` (including gardens), or `fish` for a fishing line artifact. Fish spots declare `"resources": {"fish_water": "wild"}` in a room; a cast gives food or a live pair to stock the home fish pond. A fishing bonus is shared once a day on the first valid cast. The first eligible roll at home gets +1. A failed roll counts. Missing materials cost nothing. Each find works once a day across the whole world. Only one find helps per roll. Further finds wait for the next roll. Describe the choice in the artifact description and the result in `keep_effect`.
 
 ## Block a path until something changes
 

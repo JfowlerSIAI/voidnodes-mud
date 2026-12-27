@@ -21,10 +21,13 @@ def validate(zone, items):
             or any(item not in items for item in supplies)):
         raise ValueError(f"{key}: choose one KEEP reward")
     if bonus is not None and (not isinstance(bonus, dict)
-                              or bonus.get("action") not in ("craft", "upgrade")
+                              or bonus.get("action") not in ("craft", "upgrade", "fish")
                               or not isinstance(bonus.get("text"), str) or not bonus["text"].strip()):
         raise ValueError(f"{key}: invalid daily bonus")
     for rid, room in rooms.items():
+        resources = room.get("resources", {})
+        if "fish_water" in resources and resources["fish_water"] != "wild":
+            raise ValueError(f"{rid}: zone fish water must be wild")
         if not set(room.get("enemies", [])) <= enemies:
             raise ValueError(f"{rid}: unknown enemy")
         if not set(room["exits"].values()) <= rooms.keys() | {"skerry_landing"}:

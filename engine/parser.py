@@ -82,6 +82,8 @@ COMMANDS = {
     "exploit":   {"args": "required"},
     "concede":   {"args": "none"},
     "scavenge":  {"args": "none"},
+    "fish":      {"args": "optional"},
+    "stock":     {"args": "optional"},
     "probe":     {"args": "required"},
     "feed":      {"args": "required"},
     "keep":      {"args": "required"},

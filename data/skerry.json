@@ -160,6 +160,39 @@
             "max_workers": 2
         },
         {
+            "id": "skerry_pond",
+            "name": "Fish Pond",
+            "description": "A low bank holds clear water. A rod and a small net hang by the bank.",
+            "zone": "skerry",
+            "exits": {
+                "south": "skerry_water"
+            },
+            "connect_to": {
+                "skerry_water": "north"
+            },
+            "aspects": [
+                "A Little Place for Life"
+            ],
+            "requires": {
+                "materials": {
+                    "basic_tools": 1,
+                    "frozen_water": 1
+                },
+                "seed_stage": 1,
+                "structure": "water_collection"
+            },
+            "structures": [
+                "fish_pond"
+            ],
+            "assigned_npcs": [],
+            "resources": {
+                "fish_water": "pond",
+                "fish_stock": 0
+            },
+            "role": null,
+            "max_workers": 0
+        },
+        {
             "id": "skerry_apothecary",
             "name": "Apothecary",
             "description": "A sheltered alcove walled with salvaged plating, its floor swept clean and covered with woven fabric mats. Bundles of dried moss and rolled bandages hang from hooks along one wall. A low cot sits against the back, its frame lashed together from bent metal. The air smells faintly of resin and something medicinal.",

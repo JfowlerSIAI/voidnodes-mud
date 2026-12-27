@@ -24,6 +24,7 @@ from commands.building import BuildingMixin
 from commands.skerry_mgmt import SkerryMgmtMixin
 from commands.farming import FarmingMixin
 from commands.story import StoryMixin
+from commands.fishing import FishingMixin
 
 
 SKIP_WORDS = {"a", "an", "the", "of", "in", "is", "it", "that", "and", "but", "with", "for", "from", "to", "by"}
@@ -57,7 +58,7 @@ def _aspect_hint_words(aspect, count=2):
 
 
 class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
-           ExamineMixin, BuildingMixin, SkerryMgmtMixin, FarmingMixin, StoryMixin):
+           ExamineMixin, BuildingMixin, SkerryMgmtMixin, FarmingMixin, FishingMixin, StoryMixin):
     """Main game controller."""
 
     def __init__(self):
@@ -621,6 +622,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
     def game_context(self):
         return {
             "live_rooms": self.rooms,
+            "day": self.state["day"],
             "pack": self.current_character().inventory,
             "house_waits": self._house_waits(),
             "basket_raised": self.state.get("basket_raised", False),
