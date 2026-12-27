@@ -608,7 +608,9 @@ class ItemsMixin:
     def _give_to_seed(self, char, item_part):
         """Feed an item to the world seed for motes."""
         # Artifacts first — they have special feed effects
-        art_id, art = self._find_in_db(item_part, self.artifacts_db)
+        art_id, art, ambiguous = self._choose_artifact(item_part, char)
+        if ambiguous:
+            return
         if art and art_id in char.inventory:
             if self.current_room().zone != "skerry":
                 display.info("Bring it home first.")
