@@ -24,7 +24,7 @@ def validate(zone, items):
             or any(item not in items for item in supplies)):
         raise ValueError(f"{key}: choose one KEEP reward")
     if bonus is not None and (not isinstance(bonus, dict)
-                              or bonus.get("action") not in ("craft", "upgrade", "fish")
+                              or bonus.get("action") not in ("craft", "upgrade", "fish", "heal")
                               or not isinstance(bonus.get("text"), str) or not bonus["text"].strip()):
         raise ValueError(f"{key}: invalid daily bonus")
     for rid, room in rooms.items():
