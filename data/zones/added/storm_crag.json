@@ -2,6 +2,7 @@
   "id": "storm_crag",
   "name": "Storm Crag",
   "biome": "alpine",
+  "graft": {"cost": 40, "habitat": "alpine"},
   "aspect": {
     "text": "Storm Crag",
     "affinity": [

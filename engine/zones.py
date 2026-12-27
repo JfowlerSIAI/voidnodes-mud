@@ -77,6 +77,20 @@ def install(state, directory):
     occupied = {r["id"] for z in [state["skerry"], *zones.values()] for r in z["rooms"]}
     for path in sorted(directory.glob("*.json")):
         if path.stem in zones:
+            # Graft eligibility is new static metadata, not a reset of an old land.
+            # Keep a custom/changed saved layout if it cannot safely accept it.
+            saved = zones[path.stem]
+            if "graft" not in saved:
+                incoming = json.loads(path.read_text(encoding="utf-8"))
+                if incoming.get("id") == path.stem and incoming.get("graft"):
+                    from engine import grafting
+                    candidate = dict(saved, graft=incoming["graft"])
+                    try:
+                        grafting.validate_graft(candidate, {r["id"]: r for r in saved["rooms"]})
+                    except (KeyError, ValueError, TypeError):
+                        pass
+                    else:
+                        saved["graft"] = incoming["graft"]
             continue
         zone = json.loads(path.read_text(encoding="utf-8"))
         key = zone["id"]

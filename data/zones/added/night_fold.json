@@ -2,6 +2,7 @@
   "id": "night_fold",
   "name": "Night Fold",
   "biome": "grassland",
+  "graft": {"cost": 40, "habitat": "grassland"},
   "aspect": {
     "text": "Night Fold",
     "affinity": [
