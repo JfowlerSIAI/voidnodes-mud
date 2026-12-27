@@ -135,6 +135,9 @@ def display_room(room, game_state):
         else:
             narrate("A basket bobs in the pool. A loop sticks up from the lid.")
     if room.id == "skerry_landing":
+        for zone in game_state.get("zones", {}).values():
+            if zone.get("landing_clue"):
+                narrate(zone["landing_clue"])
         feather = game_state.get("artifacts_status", {}).get("wax_feather")
         if feather == "kept":
             narrate("A white feather hangs by the fire. A bead of wax shines on its tip.")
