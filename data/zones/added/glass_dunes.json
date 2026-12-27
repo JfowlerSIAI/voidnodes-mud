@@ -2,6 +2,7 @@
   "id": "glass_dunes",
   "name": "Glass Dunes",
   "biome": "desert",
+  "graft": {"cost": 40, "habitat": "desert"},
   "aspect": {
     "text": "Glass Dunes",
     "affinity": [

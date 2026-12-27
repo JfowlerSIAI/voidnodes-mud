@@ -2,6 +2,7 @@
   "id": "ink_fen",
   "name": "Ink Fen",
   "biome": "wetland",
+  "graft": {"cost": 40, "habitat": "wetland"},
   "aspect": {
     "text": "Ink Fen",
     "affinity": [

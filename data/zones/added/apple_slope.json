@@ -3,6 +3,7 @@
   "name": "Apple Slope",
   "trail": "Wild paths",
   "biome": "montane fruit forest",
+  "graft": {"cost": 40, "habitat": "montane fruit forest"},
   "landing_clue": "A whole apple slope hangs by one root.",
   "aspect": {"text": "Apple Slope", "affinity": ["Notice"]},
   "entry_room": "apple_ledge",

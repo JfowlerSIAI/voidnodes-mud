@@ -2,6 +2,7 @@
   "id": "ash_grove",
   "name": "Ash Grove",
   "biome": "temperate forest",
+  "graft": {"cost": 40, "habitat": "temperate forest"},
   "aspect": {
     "text": "Ash Grove",
     "affinity": [
