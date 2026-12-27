@@ -49,6 +49,11 @@ class Skerry:
         """Check if an expandable room can be built."""
         requires = room_template.get("requires", {})
 
+        # A pond needs a source of water before the seed can hold it.
+        structure = requires.get("structure")
+        if structure and not self.has_structure(structure):
+            return False, f"Build {structure.replace('_', ' ')} first"
+
         # Check materials
         for mat, needed in requires.get("materials", {}).items():
             if inventory_counts.get(mat, 0) < needed:

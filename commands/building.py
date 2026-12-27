@@ -112,6 +112,8 @@ class BuildingMixin:
                         mat_parts.append(f"{display.BRIGHT_WHITE}{label}{display.RESET}")
                     else:
                         mat_parts.append(label)
+                if reqs.get("structure"):
+                    mat_parts.append(reqs["structure"].replace("_", " "))
                 mats = ", ".join(mat_parts)
                 can, _ = self.skerry.can_build(tmpl, inv_counts, npc_count, self.seed.growth_stage)
                 if can:

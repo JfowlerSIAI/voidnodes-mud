@@ -127,6 +127,10 @@ def display_room(room, game_state):
     room_desc(room.description)
     from engine import mysteries
     mysteries.describe(room, game_state)
+    if room.resources.get("fish_water") == "pond":
+        from engine.fisheries import population
+        count = population(room.resources, game_state.get("day", 1))
+        narrate(f"Fish in the pond: {count}. Leave two to breed.")
     if room.eliok_house:
         narrate(room.house_text())
     elif room.id == "skerry_shelter" and game_state.get("house_waits"):
@@ -462,6 +466,8 @@ def display_help(phase, seed_name="Tuft"):
 
     exploration = [
         ("SCAVENGE", "Look for things you can use"),
+        ("FISH [STOCK]", "Fish for food, or catch a live pair in wild water."),
+        ("STOCK POND", "Let a live pair go in your fish pond."),
         ("PROBE <thing>", "Examine a discovered artifact or item"),
         ("SEEK [aspect]", "A beacon trip costs 1 mote each way." if phase == "steward"
          else "It costs 1 mote to go. Home is free."),

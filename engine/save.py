@@ -298,6 +298,17 @@ def _migrate_state(state):
     for recipe_id in ("basic_tools", "bandages", "vine_rope"):
         if recipe_id not in state.get("discovered_recipes", []):
             state.setdefault("discovered_recipes", []).append(recipe_id)
+    # Add the fishing basics without replacing old fish stocks or room links.
+    stock_items = load_data_file("items.json")
+    for item_id in ("live_fish_pair", "fresh_fish", "fish_meal"):
+        state.setdefault("items_db", {}).setdefault(item_id, stock_items[item_id])
+    state["recipes"].setdefault("fish_meal", load_data_file("recipes.json")["fish_meal"])
+    if "fish_meal" not in state.setdefault("discovered_recipes", []):
+        state["discovered_recipes"].append("fish_meal")
+    skerry = state["skerry"]
+    if not any(r["id"] == "skerry_pond" for r in skerry.get("rooms", []) + skerry.get("expandable_rooms", [])):
+        pond = next(r for r in load_data_file("skerry.json")["expandable_rooms"] if r["id"] == "skerry_pond")
+        skerry.setdefault("expandable_rooms", []).append(pond)
     # Farming system fields
     skerry_state = state.get("skerry", {})
     skerry_state.setdefault("food_stores", [])
@@ -570,7 +581,7 @@ def new_game_state():
         "steward_name": "Miria",
         "world_seed_name": seed_name,
         "recruited_npcs": [],
-        "discovered_recipes": ["rope", "torch", "basic_tools", "bandages", "vine_rope"],  # Start knowing basic recipes
+        "discovered_recipes": ["rope", "torch", "basic_tools", "bandages", "vine_rope", "fish_meal"],  # Start knowing basic recipes
         "zones_cleared": 0,
         "consequence_meta": {},  # {char_sev_idx: {taken_at: N, cure: item_id}}
         "beacons": {},  # {zone_id: entry_room_id}
