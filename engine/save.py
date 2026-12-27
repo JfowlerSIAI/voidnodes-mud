@@ -548,7 +548,7 @@ def new_game_state():
         "artifacts_status": {},  # tracks discovered/kept/fed
         "event_log": [{"day": 1, "phase": "prologue", "type": "game_start", "actor": "miria",
                        "location": "skerry_central", "comic_weight": 5,
-                       "details": "Arrived at the skerry, a tiny island of solid ground in the endless void."}],
+                       "details": "Arrived at the skerry, a patch of solid ground in the endless void."}],
         "extractions": 0,
         "explorer_location": "skerry_shelter",
         "steward_location": "skerry_junkyard",
