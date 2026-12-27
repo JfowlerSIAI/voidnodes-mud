@@ -48,3 +48,7 @@ For a fight, put enemy definitions in the zone's `enemies_data` array. See the r
 ## Prove it works
 
 Use temporary slots. Test the clue, detour, map, retrieval, return, both choices in separate worlds, reload while carrying and reload after the choice. Try taking both rewards. Verify a world from before your zone was added. Run `python3 -m unittest discover`. Record test results and any blind human feedback separately. Never attach saves. Keep solutions in tests, out of the player guide.
+
+### Open a path with a find
+
+Use a condition like `"carry:wire"` in a locked exit. Put the item in a reachable room and in the zone's scavenge pool so a lost item can be replaced. Hint at what it does. The first crossing opens the way for everyone. The item stays in the pack. An optional `open_text` plays once on crossing. Test LOOK, a blocked attempt, the right item, a reload, then a trip back without the item. See Storm Crag.

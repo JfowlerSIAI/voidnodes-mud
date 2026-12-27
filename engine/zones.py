@@ -29,8 +29,11 @@ def validate(zone, items):
             raise ValueError(f"{rid}: exit outside zone")
         for direction, lock in room.get("locked_exits", {}).items():
             event, _, source = lock["condition"].partition(":")
-            if (direction in room["exits"] or lock["target"] not in rooms
-                    or event not in ("visited", "cleared") or source not in rooms
+            if event == "carry":
+                valid = source in items and source in zone.get("scavenge_pool", [])
+            else:
+                valid = event in ("visited", "cleared") and source in rooms
+            if (direction in room["exits"] or lock["target"] not in rooms or not valid
                     or not lock.get("locked_desc")):
                 raise ValueError(f"{rid}: invalid gate")
     # A gate cannot be its own prerequisite. Assume reachable fights can be won.
@@ -41,7 +44,12 @@ def validate(zone, items):
             room = rooms[rid]
             reached.update(dest for dest in room["exits"].values() if dest in rooms)
             for lock in room.get("locked_exits", {}).values():
-                if lock["condition"].partition(":")[2] in reached:
+                event, _, source = lock["condition"].partition(":")
+                if event == "carry":
+                    ready = any(source in rooms[r].get("items", []) for r in reached)
+                else:
+                    ready = source in reached
+                if ready:
                     reached.add(lock["target"])
         if len(reached) == before:
             break
