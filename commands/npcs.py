@@ -883,6 +883,8 @@ class NpcsMixin:
         print()
         invoke_bonus = self._consume_invoke_bonus(skill="Lore")
         effective_lore = treater_lore + invoke_bonus
+        # A kept medicine find only helps a real treatment at home.
+        effective_lore += self._home_bonus("heal")
 
         # Apothecary room bonus
         room = self.current_room()
