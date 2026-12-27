@@ -230,7 +230,7 @@ def display_room(room, game_state):
             exit_parts.append(f"{BOLD}{e.upper()}{RESET}")
         for e, lock in locked.items():
             if e not in exits:
-                if not check_lock_condition(lock["condition"], game_state):
+                if not check_lock_condition(lock["condition"], game_state, game_state.get("live_rooms")):
                     exit_parts.append(f"{DIM}{e.upper()} (blocked){RESET}")
                 else:
                     exit_parts.append(f"{BOLD}{e.upper()}{RESET}")

@@ -442,30 +442,8 @@ def _load_zones():
 
 
 def _add_zones(state):
-    """Install new self-contained zones once. Saved rooms and finds win on reload."""
-    zones = state["zones"]
-    occupied = {r["id"] for z in [state["skerry"], *zones.values()] for r in z["rooms"]}
-    for path in sorted((DATA_DIR / "zones" / "added").glob("*.json")):
-        if path.stem in zones:
-            continue
-        zone = json.loads(path.read_text(encoding="utf-8"))
-        key = zone["id"]
-        art = zone.pop("artifact")
-        rooms = {r["id"]: r for r in zone["rooms"]}
-        if (key != path.stem or len(rooms) != len(zone["rooms"]) or occupied.intersection(rooms)
-                or art["id"] in state["artifacts"] or art["id"] in state["items_db"]):
-            raise ValueError(f"Check zone and item IDs in {path.name}")
-        zone["artifact_pool"] = [art["id"]]
-        art["originZone"] = key
-        for room in rooms.values():
-            room["zone"] = key
-            for field in ("npcs", "enemies", "items", "aspects"):
-                room.setdefault(field, [])
-        zones[key] = zone
-        occupied.update(rooms)
-        state["rooms"].update(rooms)
-        state["artifacts"][art["id"]] = art
-        state["zone_artifacts"][key] = art["id"]
+    from engine.zones import install
+    install(state, DATA_DIR / "zones" / "added")
 
 
 def _spawn_zone_npcs(zones, npcs, all_rooms):

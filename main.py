@@ -617,6 +617,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
     def game_context(self):
         return {
+            "live_rooms": self.rooms,
             "pack": self.current_character().inventory,
             "house_waits": self._house_waits(),
             "basket_raised": self.state.get("basket_raised", False),

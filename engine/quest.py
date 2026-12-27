@@ -51,8 +51,12 @@ CONDITION_MAP = {
 }
 
 
-def check_lock_condition(condition, game_state):
+def check_lock_condition(condition, game_state, rooms=None):
     """Resolve a locked_exit condition string against game state."""
+    event, _, source = condition.partition(":")
+    if event in ("visited", "cleared"):
+        room = (rooms or {}).get(source)
+        return bool(room and room.discovered and (event == "visited" or not room.enemies))
     resolver = CONDITION_MAP.get(condition)
     return resolver(game_state) if resolver else False
 

@@ -66,7 +66,7 @@ class ArtifactsMixin:
                 self.state.setdefault("artifacts_status", {})[art_id] = "kept"
                 self._on_artifact_resolved(art_id)
 
-                if art_id in ("wax_feather", "eliok_house") or art.get("keep_items"):
+                if art_id in ("wax_feather", "eliok_house") or art.get("keep_items") or art.get("daily_bonus"):
                     for item in art.get("keep_items", []):
                         self.rooms["skerry_landing"].add_item(item)
                     # These finds stay at home for both roles.

@@ -486,7 +486,7 @@ class MovementMixin:
             from engine.quest import check_lock_condition
             lock = room.locked_exits.get(direction) if hasattr(room, 'locked_exits') else None
             if lock:
-                if not check_lock_condition(lock["condition"], self.state):
+                if not check_lock_condition(lock["condition"], self.state, self.rooms):
                     display.narrate(lock["locked_desc"])
                     return
                 else:

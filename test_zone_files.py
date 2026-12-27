@@ -27,14 +27,15 @@ class ZoneFiles(unittest.TestCase):
                             continue
                         seen.add(key)
                         todo.extend(rooms[key]["exits"].values())
+                        todo.extend(lock["target"] for lock in rooms[key].get("locked_exits", {}).values())
                     self.assertEqual(seen, set(rooms), start)
                 art = z["artifact"]
                 self.assertEqual(art["location"]["type"], "room")
                 self.assertIn(art["location"]["id"], rooms)
                 self.assertIs(type(art["mote_value"]), int)
                 self.assertGreater(art["mote_value"], 0)
-                self.assertTrue(art["keep_items"])
-                for item in art["keep_items"] + z["scavenge_pool"]:
+                self.assertTrue(art.get("keep_items") or art.get("daily_bonus"))
+                for item in art.get("keep_items", []) + z["scavenge_pool"]:
                     self.assertIn(item, items)
                 for room in rooms.values():
                     for item in room.get("items", []):

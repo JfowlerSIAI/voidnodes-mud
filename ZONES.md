@@ -14,8 +14,36 @@ Copy [the ferry](data/zones/added/last_ferry.json) and [its test](test_zone_ferr
 - Write a short landing clue. Put a distinct phrase from it in the aspect text. SEEK matches those words. Test that the clue reaches only your zone. Avoid a new light with the same name as an old one.
 - Give the entry room an exit to `skerry_landing` for SEEK HOME. Link the other rooms both ways. Make every room reachable and give it a way back. List each room once in the map grid as [row, column, room ID]. Use existing item IDs for scavenging and loose items.
 - Give the player a reason to look closer. Use short words and vivid clues. Let each discovery raise a question. Avoid directions that reveal the answer.
-- Put the artifact in one room via its location. It does not go in the room's items list. Use a clear name that works with LOOK, TAKE, KEEP and FEED. Describe both outcomes on inspection. FEED gives mote_value once. KEEP installs the find and puts the nonempty keep_items list on the landing pad once. For a different mechanic, scope the engine work separately.
+- Put the artifact in one room via its location. It does not go in the room's items list. Use a clear name that works with LOOK, TAKE, KEEP and FEED. Describe both outcomes on inspection. FEED gives mote_value once. KEEP installs the find. Pick one reward below. For a different mechanic, scope the engine work separately.
 - In the PR report the growth offered and what a steward gains by keeping the find. Check the campaign budget in #165. Do not assume every find will be fed.
+
+## Give a kept find a job
+
+Use `"keep_items": ["rope", "rope"]` for a one-time delivery to the landing pad. For a lasting benefit, omit that field and put this in the artifact instead.
+
+```json
+"daily_bonus": {"action": "upgrade", "text": "The old brace holds the beam firm."}
+```
+
+Use `craft` or `upgrade` (including gardens). The first eligible roll at home gets +1. A failed roll counts. Missing materials cost nothing. Each find works once a day across the whole world. Only one find helps per roll. Further finds wait for the next roll. Describe the choice in the artifact description and the result in `keep_effect`.
+
+## Block a path until something changes
+
+Put the direction in the room's `locked_exits` only. Keep a way back open. Give the player a clue about the cause.
+
+```json
+"locked_exits": {
+  "east": {
+    "target": "mill_loft",
+    "condition": "cleared:mill_yard",
+    "locked_desc": "A rat in the yard grips the lift rope."
+  }
+}
+```
+
+Use `visited:mill_yard` to require a visit, or `cleared:mill_yard` to require a visit with no foes left. Both refer to rooms in this zone. The first trip through opens that exit for everyone. Check that the player can reach the yard first.
+
+For a fight, put enemy definitions in the zone's `enemies_data` array. See the rat in [the debris field](data/zones/debris_field.json) for the existing combat fields. Prefix each enemy ID with your zone ID. List that ID in the room's `enemies` array. Keep the entry safe. See [tests for both gates and rewards](test_zone_rules.py) for a complete example. Test the route with a fresh save when changing a zone.
 
 ## Prove it works
 
