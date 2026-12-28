@@ -437,7 +437,7 @@ def delete_save(slot_name):
 def load_data_file(filename):
     """Load a data file from the data/ directory."""
     filepath = DATA_DIR / filename
-    with open(filepath) as f:
+    with open(filepath, encoding="utf-8") as f:
         return json.load(f)
 
 
