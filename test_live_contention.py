@@ -101,6 +101,7 @@ class SameThingTests(ContentionBase):
             with self.subTest(size=size):
                 async with self.table(self.new_world(), size):
                     motes = self.game.seed.motes
+                    fiber = self.copies("plant_fiber")  # Far places may hold some too.
                     await self.everyone("steward")
                     await self.race("dig a garden north of junkyard", "Built")
                     self.assertEqual(self.game.skerry.gardens.keys(), {"skerry_garden"})
@@ -117,7 +118,7 @@ class SameThingTests(ContentionBase):
                     await self.race("tend 1 with mote", "That cost 1 mote")
                     self.assertEqual(self.game.seed.motes, motes - 1)
                     await self.race("harvest 1", "Harvested")
-                    self.assertEqual(self.copies("plant_fiber"), 2)
+                    self.assertEqual(self.copies("plant_fiber"), fiber + 2)
 
                 after = self.saved()
                 self.assertEqual(after.seed.motes, motes - 1)
@@ -125,27 +126,30 @@ class SameThingTests(ContentionBase):
                 self.assertEqual([food["quantity"] for food in after.skerry.food_stores], [2])
 
     async def test_one_trip_one_find_and_one_gift_to_the_seed(self):
+        # Friends want different things for the feather. Let each one ask first.
+        choices = ["feed feather", "keep feather", "drop feather", "give feather to tuft"]
         for size in (2, 3, 4):
-            with self.subTest(size=size):
-                async with self.table(self.new_world(), size):
-                    motes = self.game.seed.motes
-                    await self.say(1, "east", "south")
-                    await self.race("look", "Landing Pad", times=size)
-                    await self.race("seek white steps", "That trip cost 1 mote")
-                    await self.race("north", STALE, times=size - 1)
-                    await self.race("take feather", "You pick up")
-                    self.assertEqual(self.copies("wax_feather"), 1)
-                    await self.race("south", STALE, times=size - 1)
-                    await self.race("seek home", "It is day 2")
-                    self.assertEqual((self.game.state["day"], self.game.seed.motes), (2, motes - 1))
-                    # Friends want different things for it. It is never doubled or fed twice.
-                    choices = ["feed feather", "keep feather", "drop feather", "give feather to tuft"]
-                    await asyncio.gather(*(self.say(seat, choices[seat - 1]) for seat in self.seats))
-                    after = self.saved()
-                    fate = after.state["artifacts_status"]["wax_feather"]
-                    self.assertIn(fate, ("fed", "kept", "stored"))
-                    self.assertEqual(after.seed.motes, motes + (5 if fate == "fed" else -1))
-                    self.assertEqual(self.copies("wax_feather"), 0 if fate == "fed" else 1)
+            for first in range(1, size + 1):
+                with self.subTest(size=size, first=first):
+                    async with self.table(self.new_world(), size):
+                        motes = self.game.seed.motes
+                        await self.say(1, "east", "south")
+                        await self.race("look", "Landing Pad", times=size)
+                        await self.race("seek white steps", "That trip cost 1 mote")
+                        await self.race("north", STALE, times=size - 1)
+                        await self.race("take feather", "You pick up")
+                        self.assertEqual(self.copies("wax_feather"), 1)
+                        await self.race("south", STALE, times=size - 1)
+                        await self.race("seek home", "It is day 2")
+                        self.assertEqual((self.game.state["day"], self.game.seed.motes), (2, motes - 1))
+                        order = sorted(self.seats, key=lambda seat: seat != first)
+                        await asyncio.gather(*(self.say(seat, choices[seat - 1]) for seat in order))
+                        after = self.saved()
+                        fate = after.state["artifacts_status"]["wax_feather"]
+                        self.assertIn(fate, ("fed", "kept", "stored"))
+                        self.assertEqual(after.seed.motes, motes + (5 if fate == "fed" else -1))
+                        # FEED and KEEP both use it up. It is never doubled or fed twice.
+                        self.assertEqual(self.copies("wax_feather"), 1 if fate == "stored" else 0)
 
     async def test_one_talk_one_recruit_and_one_job(self):
         for size in (2, 3, 4):
