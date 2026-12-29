@@ -1,0 +1,615 @@
+{
+  "id": "bread_round",
+  "name": "Bread Round",
+  "trail": "On oath",
+  "biome": "rainy mill town",
+  "landing_clue": "On Bread Round a dog goes by with a whole loaf in his mouth.",
+  "aspect": {"text": "Bread Round", "affinity": ["Notice"]},
+  "entry_room": "bread_round_shop",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "bone_needles", "rope"],
+  "grid": [
+    [0, 0, "bread_round_bench"],
+    [0, 1, "bread_round_wash"],
+    [0, 2, "bread_round_drum"],
+    [1, 1, "bread_round_steps"],
+    [1, 2, "bread_round_line"],
+    [2, 1, "bread_round_shop"],
+    [2, 2, "bread_round_pay"]
+  ],
+  "rooms": [
+    {
+      "id": "bread_round_shop",
+      "name": "The End of the Counter",
+      "description": "Rain ticks on a tin pie safe. You can see the whole shop in its glass door. And where the back wall went, the soles of the houses overhead. A low grille opens at street level for the first hot rolls of the day. The last house on the round lies down the steps north. The pay window is east. South lies the landing.",
+      "exits": {
+        "north": "bread_round_steps",
+        "east": "bread_round_pay",
+        "south": "skerry_landing"
+      },
+      "features": [
+        {
+          "id": "bread_round_shop_glass_door",
+          "name": "Glass Door",
+          "keywords": [
+            "glass", "in glass", "in the glass", "door", "in glass door", "in the glass door",
+            "reflection", "pie safe", "safe", "nose prints", "nose print", "nose", "freckles",
+            "second print", "other print"
+          ],
+          "description": "Low down in the glass are two faint prints of a nose. One is wet and round. The other has freckles."
+        },
+        {
+          "id": "bread_round_shop_soles_of_houses",
+          "name": "Soles of Houses",
+          "keywords": [
+            "soles", "sole", "houses", "soles of the houses", "houses overhead", "overhead",
+            "gap", "back wall", "floor", "kitchen floor", "knothole", "knot hole", "through gap",
+            "through the gap"
+          ],
+          "description": "A child up there has found a knothole in the kitchen floor. Every few minutes she lets down a little more of her braid."
+        },
+        {
+          "id": "bread_round_shop_red_bow",
+          "name": "Red Bow",
+          "keywords": [
+            "braid", "bow", "child", "hair", "girl", "end of braid", "in knothole",
+            "in the knothole", "under floor", "under the floor"
+          ],
+          "description": "A red bow goes by. That's the end of her."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_pay",
+      "name": "The Pay Window",
+      "description": "A week's pay in seven little cups. A loaf costs just what a boy earns in a day. The rule is cut deep in the sill. Bread out, no word back, theft. Dock the clerk. On the word of the mouth it fed, a sale. Word must come back by the same hand that bore the bread. The shop is west. A clothesline runs north.",
+      "exits": {"west": "bread_round_shop", "north": "bread_round_line"},
+      "features": [
+        {
+          "id": "bread_round_pay_pay_cup",
+          "name": "Pay Cup",
+          "keywords": [
+            "cup", "cups", "pay cups", "seven cups", "little cups", "in cups", "in the cups",
+            "pay"
+          ],
+          "description": "Each cup has a little lip to pour the pay out by. On the last day of the week you get a handle too."
+        },
+        {
+          "id": "bread_round_pay_round_hole",
+          "name": "Round Hole",
+          "keywords": [
+            "window", "pay window", "glass", "in window", "in the window", "through window",
+            "through the window", "hole", "prints", "ears", "ear", "in hole", "in the hole",
+            "through hole", "through the hole", "round the hole"
+          ],
+          "description": "A small round hole to speak through. The glass all round it is thick with the prints of ears."
+        },
+        {
+          "id": "bread_round_pay_deep_cut",
+          "name": "Deep Cut",
+          "keywords": [
+            "sill", "rule", "words", "same hand", "on sill", "on the sill", "hand", "writing",
+            "key", "cut in sill"
+          ],
+          "description": "The words SAME HAND are twice as deep as the rest. Someone went over them with a key."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_steps",
+      "name": "The Long Way Down",
+      "description": "Each step has a deep dry bite out of its nose. In each bite lies a crumb. A trail of ants goes all the way up to the shop south. The wet prints of four feet go all the way down to the wash house north. A plank leads east to the clothesline.",
+      "exits": {
+        "south": "bread_round_shop",
+        "north": "bread_round_wash",
+        "east": "bread_round_line"
+      },
+      "features": [
+        {
+          "id": "bread_round_steps_ant_trail",
+          "name": "Ant Trail",
+          "keywords": ["ant", "ants", "trail", "trail of ants", "crumb", "crumbs"],
+          "description": "Six ants have got a crumb up on its end. A seventh is under it with all her elbows out."
+        },
+        {
+          "id": "bread_round_steps_wet_prints",
+          "name": "Wet Prints",
+          "keywords": [
+            "steps", "prints", "feet", "wet feet", "four feet", "wet prints of four feet",
+            "paw prints", "paw", "paws", "dog prints", "footprints", "wet footprints", "print",
+            "paw print", "wet print", "stairs", "step", "wet steps", "up steps", "up the steps",
+            "down steps", "down the steps", "tracks", "tracks in water", "toes", "stair",
+            "dog tracks", "between prints", "between the prints"
+          ],
+          "description": "In the wet prints going down, the toes are spread wide. Coming up he takes the steps two at a time."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_line",
+      "name": "The High Wire",
+      "description": "A line on two wheels runs from the wash house roof to the pay window. Clean cuffs go south in pairs. Back come the dirty ones with a slip pinned to each pair. One slip has come loose. In a big wet hand it says, I had both cuffs back, on my word. The steps lie west. The old drive drum stands north.",
+      "items": ["torn_fabric"],
+      "exits": {
+        "south": "bread_round_pay",
+        "west": "bread_round_steps",
+        "north": "bread_round_drum"
+      },
+      "features": [
+        {
+          "id": "bread_round_line_clean_cuff",
+          "name": "Clean Cuff",
+          "keywords": ["cuff", "cuffs", "clean cuffs", "pair", "pairs"],
+          "description": "On the inside of one cuff a small boy has done a long sum in ink. All that came out in the wash was the answer."
+        },
+        {
+          "id": "bread_round_line_loose_slip",
+          "name": "Loose Slip",
+          "keywords": [
+            "slip", "paper", "slips", "back", "back of slip", "on back", "on the back",
+            "one slip", "hand", "on slip", "on the slip", "other side", "dirty ones"
+          ],
+          "description": "On the back, in a much smaller hand, Please leave a little dirt on the left one. That's how I tell."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_drum",
+      "name": "The Drive Drum",
+      "description": "A leather belt as wide as a man's back once drove all the tubs. The drum has worn the middle of it thin enough to let the light through. Along each edge runs a good thick strip just wide enough for a shoe. One end trails west into the wash house. The line lies south.",
+      "items": ["bone_needles"],
+      "exits": {"west": "bread_round_wash", "south": "bread_round_line"},
+      "features": [
+        {
+          "id": "bread_round_drum_drive_drum",
+          "name": "Drive Drum",
+          "keywords": ["drum", "old drum", "old drive drum", "side", "rim"],
+          "description": "A thumb stuck in the wet paint on the rim and went all the way round once. You can see where the nail dug in."
+        },
+        {
+          "id": "bread_round_drum_belt_edge",
+          "name": "Belt Edge",
+          "keywords": [
+            "belt", "leather", "edge", "edge of belt", "drive belt", "along belt",
+            "along the belt", "along edge", "along the edge", "top of belt", "underside of belt",
+            "cut edge", "strip", "thick strip", "along strip", "along the strip", "back of belt",
+            "on belt", "on the belt", "side of belt", "belt leather"
+          ],
+          "description": "Along the edge of the belt someone has cut a flight of very small steps. An ant is coming down backward with a crumb."
+        },
+        {
+          "id": "bread_round_drum_trade",
+          "name": "Trade",
+          "keywords": [
+            "steps", "ant", "ants", "crumb", "second ant", "small steps", "on steps",
+            "on the steps", "foot of steps", "stairs", "first ant", "flight", "flight of steps",
+            "very small steps", "tiny steps", "on stairs", "on the stairs", "where ant goes"
+          ],
+          "description": "At the foot of the steps a second ant feels her all over with both hands. They trade places. Up goes the first one with a crumb just as big."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_wash",
+      "name": "The Last House on the Round",
+      "description": "A cobbler lies in a tub made up as a bed. His chest whistles on the way in. He has a little board across his knees for work. Half the wall is gone. Through it you can see the rain go on down past the last stone of the town. A few drops strike the bottoms of the tubs. The belt comes in from the drum east and runs under his bed to a low bench west. The steps climb south to the shop.",
+      "exits": {"east": "bread_round_drum", "south": "bread_round_steps"},
+      "locked_exits": {
+        "west": {
+          "target": "bread_round_bench",
+          "condition": "solved:bread_round",
+          "locked_desc": "The belt is drawn tight across the gap at the foot of the tub. A small sharp knife rests on it.",
+          "open_text": "The loose end of the belt flops over like a great black tongue."
+        }
+      },
+      "features": [
+        {
+          "id": "bread_round_wash_last_stone",
+          "name": "Last Stone",
+          "keywords": [
+            "stone", "wall", "gap", "through wall", "through the wall", "rain", "below",
+            "over edge", "over the edge", "last stone of town", "out wall", "cut", "last cut",
+            "past cut", "past the cut", "cut edge", "through cut", "through the cut", "half wall",
+            "in wall", "in the wall", "edge", "through cut edge", "through the cut edge",
+            "beyond wall", "hole", "through hole", "through the hole", "through gap",
+            "through the gap", "wall of house"
+          ],
+          "description": "On the last stone of the town a little brass plate faces out into the rain. You have to hang your head over the edge to read it."
+        },
+        {
+          "id": "bread_round_wash_brass_plate",
+          "name": "Brass Plate",
+          "keywords": [
+            "plate", "little brass plate", "writing", "sign", "letters", "on plate",
+            "on the plate", "back of plate"
+          ],
+          "description": "First house on the round."
+        }
+      ]
+    },
+    {
+      "id": "bread_round_bench",
+      "name": "Under the Bench",
+      "description": "Paper feet hang from pegs under the bench, the small ones inside the big ones. One has eleven toes. Five in pencil, five in ink and one in the pale brown juice of a pie. By the east end a pan of nails sits in reach of the bed. It stands in a pan of water to keep the ants out.",
+      "exits": {"east": "bread_round_wash"},
+      "features": [
+        {
+          "id": "bread_round_bench_paper_foot",
+          "name": "Paper Foot",
+          "keywords": [
+            "foot", "feet", "paper feet", "toes", "eleven toes", "pegs", "peg", "shoe",
+            "last peg", "on peg", "on the peg"
+          ],
+          "description": "The feet on the last peg are sewn up one side like a little book. A black thread marks a page."
+        },
+        {
+          "id": "bread_round_bench_black_thread",
+          "name": "Black Thread",
+          "keywords": [
+            "thread", "book", "little book", "page", "last page", "in book", "in the book",
+            "feet on page", "under thread", "under the thread"
+          ],
+          "description": "On the last page, four small feet on one sheet. Under each, in a child's hand, Front."
+        },
+        {
+          "id": "bread_round_bench_pan_of_water",
+          "name": "Pan of Water",
+          "keywords": [
+            "water", "pan", "pans", "pan of nails", "nail", "nails", "ants", "ant", "in water",
+            "in the water", "in pan", "in the pan", "in pan of water", "in the pan of water",
+            "round nails", "round the nails", "in nails", "in the nails", "in pan of nails",
+            "in the pan of nails", "under nails", "under the nails", "in second pan",
+            "in the second pan", "across water", "across the water", "little pan",
+            "bottom of pan"
+          ],
+          "description": "A dry ant sails from rim to rim on the last flat bit of a wooden shoe. She has a nail for an oar."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "One Loaf Short",
+    "steps": [
+      {
+        "room": "bread_round_shop",
+        "question": "How can you see what the dog does when no one is watching?",
+        "prompt": "One loaf goes each night. The boy at the till pays for it out of his wages. A dog sits with his back to the loaf. You turn your head a hair and he turns his. Where can you watch him without meeting his eye?",
+        "details": {
+          "dog": "His eyes go from your eyes to the boy's hand on the key. His nose never once goes up to the bread.",
+          "eyes": "In each brown eye sits a very small you.",
+          "eye": "In each brown eye sits a very small you.",
+          "boy": "He has his coat on. One finger holds the key still so it won't clink.",
+          "clerk": "He has his coat on. One finger holds the key still so it won't clink.",
+          "key": "The teeth are bright. The bow is wound in wool.",
+          "loaf": "A long loaf in a twist of paper. The two ends stick out like ears.",
+          "bread": "A long loaf in a twist of paper. The two ends stick out like ears.",
+          "paper": "A clean white sheet, big enough to wrap a boot.",
+          "till": "A row of small round dents in the wood where the boy taps his last coin on its edge.",
+          "wages": "A day's pay for a loaf. The pay window is just east.",
+          "safe": "Behind the glass, six cold pies. On this side of the glass, a dog as plain as day.",
+          "pie safe": "Behind the glass, six cold pies. On this side of the glass, a dog as plain as day.",
+          "in safe": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "in pie safe": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "pies": "Five have a cross cut in the crust. The sixth has a door.",
+          "pie": "The little door in the crust stands open a crack. A pea has rolled out.",
+          "pea": "A small wet track leads from the door to the pea. It has been a long trip for a pea.",
+          "glass": "The dog in the glass has his back to the dog on the floor.",
+          "glass door": "The dog in the glass has his back to the dog on the floor.",
+          "door": "The glass door of the safe throws back every move in the shop.",
+          "reflection": "You can count the hairs on his chin with your face turned to the pies.",
+          "grille": "Just high enough for a loaf on its side. Or a foot.",
+          "floor": "Four damp stars on the boards. The tips of the front two point at you.",
+          "counter": "The pie safe at one end faces the till at the other.",
+          "in glass": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "in door": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "in glass door": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "in reflection": "Seven coins white with flour. A little hand comes out from behind the till and wipes one clean. In the glass you can watch the dog watch the hand.",
+          "coins": "Six white moons and one small brown earth.",
+          "seven coins": "Six white moons and one small brown earth.",
+          "money": "Six white moons and one small brown earth.",
+          "hand": "The boy has wet the tip of one finger. He can turn a whole day's pay back into copper with it.",
+          "little hand": "The boy has wet the tip of one finger. He can turn a whole day's pay back into copper with it.",
+          "finger": "The boy has wet the tip of one finger. He can turn a whole day's pay back into copper with it.",
+          "head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "his head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "dog head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "dogs head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "dog's head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "my head": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "chin": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "shoulder": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "turn": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "tail": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "his tail": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "neck": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail.",
+          "eyes of dog": "You get your chin as far as your shoulder. He gets his as far as his tail. Then he moves his tail."
+        },
+        "answers": [
+          "safe", "pie safe", "tin safe", "tin pie safe", "glass", "door", "glass door",
+          "safe door", "pie safe door", "glass of pie safe", "reflection", "his reflection",
+          "dogs reflection", "dog in glass", "mirror", "pies", "at pies", "at safe",
+          "at pie safe", "in glass", "in door", "in glass door", "in safe", "in pie safe",
+          "in reflection", "in mirror", "through glass", "watch glass", "watch door",
+          "watch glass door", "watch safe", "watch pie safe", "watch pies", "watch reflection",
+          "watch his reflection", "watch dogs reflection", "watch in glass", "watch in mirror",
+          "watch in safe", "watch in pie safe", "watch dog in glass", "watch dog in safe",
+          "watch dog in pie safe", "watch him in glass", "watch him in pie safe",
+          "watch dog in reflection", "face pies", "face safe", "face pie safe", "turn to pies",
+          "turn to safe", "turn to pie safe", "turn toward pie safe", "stare at pies",
+          "stare at glass", "stare at pie safe", "watch in reflection", "watch through glass",
+          "watch hand", "watch hand in glass", "reflection in pie safe", "in glass of pie safe",
+          "watch through door", "watch in glass door", "reflection in door",
+          "watch reflection in glass", "in pie safe door", "watch in door"
+        ],
+        "misses": [
+          "dog", "watch", "watch dog", "watch him", "watch eyes", "eyes", "boy", "watch boy",
+          "loaf", "bread", "watch bread", "watch loaf", "hide", "hide behind counter",
+          "behind counter", "under counter", "counter", "grille", "close eyes", "shut eyes",
+          "turn around", "turn away", "wait", "blink", "catch dog", "catch thief", "stop dog",
+          "lock door", "key", "till", "watch for dog", "turn head", "turn my head",
+          "turn your head", "tilt head", "turn head again", "tilt my head", "tilt my head left",
+          "turn head left", "turn my head left", "turn my head right", "behind till",
+          "stand behind till", "hide behind till", "lean behind till", "duck behind till",
+          "hide under counter", "duck behind counter", "crawl under counter", "lie under counter",
+          "hide from dog", "hide under till", "duck under counter"
+        ],
+        "miss_text": "He waits you out. A hot drop of spit hits the floor. He puts a paw on it.",
+        "hint": "You want the dog who has no smell and stands on the wrong side of the pies.",
+        "success": "In the glass you catch him at it. The key turns. The boy lifts the grille a finger's width more. Out goes the dog with the loaf. 'I taught him to wait till I was off work,' says the boy. 'I thought that would count.' A dry cough comes up the steps north."
+      },
+      {
+        "room": "bread_round_wash",
+        "question": "At the last house, how can the cobbler's word get back to the pay window and count?",
+        "prompt": "The dog lays down the loaf without a tooth mark in it. The sick man eats the heel. He writes on the wrapper and folds it small. 'Who can carry this and have it count?' His hand holds a loop of string up to a hook on the line. A paw draws his wrist down to a long black ear.",
+        "details": {
+          "dog": "He lets a crumb sit on his lip till the man takes it off. Then he opens his mouth wide.",
+          "mouth": "A pink roof, a black spot and room for a small parcel.",
+          "lip": "A white crumb on a black lip. The tongue stays in.",
+          "crumb": "The old man saves it in a small blue dish.",
+          "crumbs": "The old man saves them in a small blue dish.",
+          "dish": "The crumbs are afloat in milk. Two thin furrows run down the skin on top.",
+          "blue dish": "The crumbs are afloat in milk. Two thin furrows run down the skin on top.",
+          "milk": "At the far rim two feelers come up for air.",
+          "feelers": "A snail the size of a shirt button has made it halfway round the dish. There is a faint blue house painted on its house.",
+          "snail": "On the door of the blue house someone has painted a still smaller blue dish.",
+          "note": "I had the loaf warm and whole, on my word. Below it the print of a thumb and a loose loop of string.",
+          "folded note": "I had the loaf warm and whole, on my word. Below it the print of a thumb and a loose loop of string.",
+          "wrapper": "I had the loaf warm and whole, on my word. Below it the print of a thumb and a loose loop of string.",
+          "paper": "I had the loaf warm and whole, on my word. Below it the print of a thumb and a loose loop of string.",
+          "word": "He has put his thumb to it. Who brought him the bread?",
+          "thumb": "A whorl in black wax. A bit of flour at its heart.",
+          "string": "A slip loop. It will go over the hook or the ear. One tug draws it snug.",
+          "line": "The cuffs on the line bear slips in the same hand. They came here on the line too.",
+          "clothesline": "The cuffs on the line bear slips in the same hand. They came here on the line too.",
+          "cuffs": "Each slip goes back the way its cuffs came.",
+          "man": "He can reach both the dog's head and the line. He can't get up the steps.",
+          "cobbler": "He can reach both the dog's head and the line. He can't get up the steps.",
+          "bread": "The heel is gone. The rest sits high and dry on the board.",
+          "loaf": "The heel is gone. The rest sits high and dry on the board.",
+          "steps": "A long climb to the shop. The rule is on the sill just east of the shop.",
+          "rule": "He knows the part about the mouth. The rest is cut in the sill at the pay window.",
+          "pay window": "Above the roof, at the far end of the line. You can reach it by way of the shop.",
+          "board": "A square of wood with a groove for a knife and a groove for a crust.",
+          "belt": "It runs in from the drum to the east. The man has his knife out for it.",
+          "loop": "A slip loop. It will go over the hook or the ear. One tug draws it snug.",
+          "loop of string": "A slip loop. It will go over the hook or the ear. One tug draws it snug.",
+          "hook": "A slip loop. It will go over the hook or the ear. One tug draws it snug.",
+          "paw": "The man lifts his hand. The dog brings it down. They have done this once or twice before.",
+          "wrist": "The man lifts his hand. The dog brings it down. They have done this once or twice before.",
+          "hand": "The man lifts his hand. The dog brings it down. They have done this once or twice before.",
+          "ear": "A little bald place at the root, just the width of the string.",
+          "black ear": "A little bald place at the root, just the width of the string.",
+          "ears": "A little bald place at the root, just the width of the string.",
+          "dogs ear": "A little bald place at the root, just the width of the string."
+        },
+        "answers": [
+          "dog", "by dog", "with dog", "on dog", "back by dog", "back with dog", "dogs mouth",
+          "mouth", "in mouth", "in dogs mouth", "ear", "dogs ear", "on ear", "on dogs ear",
+          "collar", "on collar", "send dog", "send dog back", "send dog home", "send dog to shop",
+          "send dog to pay window", "send dog with note", "send dog back with note",
+          "send note by dog", "send note with dog", "send note on dog", "send note back by dog",
+          "send note back with dog", "send it by dog", "send it with dog",
+          "send it back with dog", "send word by dog", "send word with dog",
+          "send wrapper with dog", "send paper with dog", "dog carries note",
+          "let dog carry note", "hand note to dog", "hand it to dog", "note to dog",
+          "note on dog", "note with dog", "note in mouth", "note in dogs mouth",
+          "tie note to dog", "tie note on dog", "tie note to collar", "tie note to dogs collar",
+          "tie note to ear", "tie note to dogs ear", "loop string over ear",
+          "loop string over dogs ear", "slip loop over ear", "slip note over ear",
+          "put note in mouth", "put note in dogs mouth", "put note on dog", "put note on collar",
+          "put note on ear", "put note on dogs ear", "put wrapper in dogs mouth", "dog mouth",
+          "same hand", "same dog", "loop ear", "loop over ear", "loop string on ear",
+          "loop note over ear", "slip loop on ear", "slip string over ear", "tie to ear",
+          "tie wrapper to ear", "tie wrapper to dog", "hook note on ear", "black ear", "paw",
+          "by mouth", "send wrapper by dog", "send wrapper back with dog", "dog can",
+          "dog can carry it", "send by dog", "slip over ear", "slip it over ear",
+          "put loop on ear", "dog ear", "around ear", "tie it to dog", "hang on ear",
+          "tie string to ear", "send with dog", "hook on ear", "loop around dogs ear",
+          "dog carries it", "ear of dog", "tie wrapper to dogs ear", "tie wrapper to dog's ear",
+          "tie wrapper to his ear", "tie wrapper to black ear", "tie wrapper to dog's black ear",
+          "tie paper to dogs ear", "tie paper to dog's ear", "tie wrapper on dogs ear",
+          "loop wrapper over ear", "loop wrapper over dogs ear", "loop wrapper over dog's ear",
+          "tie it to dogs ear", "tie it to dog's ear", "tie to dog's ear",
+          "tie wrapper to long ear", "tie wrapper to long black ear", "tie wrapper on dog's ear",
+          "put wrapper on dogs ear", "put wrapper on dog's ear", "attach wrapper to dogs ear",
+          "attach wrapper to dog's ear", "slip loop over dog's ear", "loop string over dog's ear",
+          "tie it to his ear", "slip it over his ear", "tie to his ear", "tie to dogs ear",
+          "tie string to his ear", "loop string over his ear", "loop it over his ear",
+          "put loop over his ear", "wrap string around his ear", "tie it round his ear",
+          "tie it around his ear", "slip loop over dogs ear", "slip it on his ear",
+          "tie note to his ear"
+        ],
+        "misses": [
+          "line", "wire", "high wire", "clothesline", "clothes line", "by line", "on line",
+          "by clothesline", "on clothesline", "cuffs", "cuff", "pin note", "pin note to line",
+          "pin note to cuffs", "pin it to line", "tie note to line", "put note on line",
+          "send note", "send note by line", "send note on line", "send it on line",
+          "send it by line", "send note by clothesline", "send note to pay window", "send it",
+          "carry note", "carry it", "myself", "me", "boy", "pay window", "shop", "steps", "note",
+          "wrapper", "paper", "thumb", "sign note", "swear", "cobbler", "man", "hook", "on hook",
+          "loop hook", "loop over hook", "loop string over hook", "hang note",
+          "hang note on hook", "tie wrapper to line", "slip loop on hook", "hook on line",
+          "by hook", "loop", "tie to hook", "send by line", "send down line", "send on line",
+          "send up line", "send without dog", "send it up line", "send by hook",
+          "send up on hook", "send with shirts", "wrap round hook", "tie to wire", "send by wire",
+          "send by washing line"
+        ],
+        "miss_text": "'I sent a slip up once with the shirts. They paid me for a shirt.' He smooths the fold with his nail. 'It was a very good shirt.'",
+        "hint": "The pay window wants the word back by the hand that brought the loaf. Allow for a hand with teeth.",
+        "success": "The ear slips through the loop. Off he goes. Soon you hear seven coins hit the sill above, one at a time. 'Seven loaves I owe that shop,' says the cobbler. 'I hope there's a hole in something up those steps south.'"
+      },
+      {
+        "room": "bread_round_shop",
+        "question": "What can you send down from the shop to give the cobbler the boy's exact size?",
+        "prompt": "A foot pokes out under the grille. There's a split clear across the ball of the shoe. 'How much of a shoe will seven loaves buy?' The boy can't leave the till. He stands on a fresh sheet of bread paper. A stub of pencil rolls against his heel.",
+        "details": {
+          "boy": "He has both hands deep in his pockets to keep the coins from falling out.",
+          "foot": "He plants it flat. His big toe makes a little tent of the leather.",
+          "feet": "One foot out on the paper. One foot in, on tiptoe.",
+          "shoe": "The top is sound. The split below opens and shuts when he rocks on his heel.",
+          "shoes": "He turns the other one up for you. A good sole on that one yet.",
+          "sole": "The edge is still good all the way around. Easy to run a point along it.",
+          "split": "A clean cut from side to side. Through it you can see a bit of sock darned in red.",
+          "cut": "A clean cut from side to side. Through it you can see a bit of sock darned in red.",
+          "sock": "The red wool is a good match for the wool on the key.",
+          "key": "There's a bare patch on the bow just about the size of a boy's big toe.",
+          "paper": "Plenty of room all around the shoe. A faint old line on the back curves round a much smaller heel.",
+          "bread paper": "Plenty of room all around the shoe. A faint old line on the back curves round a much smaller heel.",
+          "sheet": "Plenty of room all around the shoe. A faint old line on the back curves round a much smaller heel.",
+          "back": "A little foot in pencil. Inside it, in the cobbler's hand, First day on his feet.",
+          "line": "A little foot in pencil. Inside it, in the cobbler's hand, First day on his feet.",
+          "pencil": "Sharpened flat on one side so the point can ride snug against a shoe.",
+          "stub": "Sharpened flat on one side so the point can ride snug against a shoe.",
+          "heel": "The pencil has stopped against it. The boy holds very still.",
+          "grille": "He can just get a foot out. The rest of him is on duty.",
+          "dog": "He has his chin on the edge of the sheet to hold it down.",
+          "coins": "He has sorted them by how warm they are.",
+          "my foot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my feet": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my shoe": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my shoes": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my sole": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my boot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my boots": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "own foot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my heel": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my toes": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my size": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "his shoe and mine": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "our shoes": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "our feet": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "our two feet": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my left foot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my right foot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks.",
+          "my other foot": "He sets his shoe beside yours. Both of you have a little more growing to do, he thinks."
+        },
+        "answers": [
+          "trace", "trace foot", "trace feet", "trace shoe", "trace shoes", "trace sole",
+          "trace his foot", "trace his shoe", "trace boys foot", "trace boys shoe",
+          "trace around foot", "trace around shoe", "trace around sole", "trace around his foot",
+          "trace around his shoe", "trace foot on paper", "trace shoe on paper",
+          "trace sole on paper", "trace foot with pencil", "trace shoe with pencil",
+          "trace outline", "trace outline of foot", "trace outline of shoe", "tracing", "outline",
+          "outline foot", "outline shoe", "outline sole", "outline of foot", "outline of shoe",
+          "draw", "draw foot", "draw shoe", "draw sole", "draw outline", "draw outline of foot",
+          "draw outline of shoe", "draw around foot", "draw around shoe", "draw around his foot",
+          "draw around his shoe", "draw round foot", "draw round shoe", "draw line around shoe",
+          "draw line around foot", "mark paper", "mark foot", "mark shoe", "measure",
+          "measure foot", "measure shoe", "measure his foot", "measure sole", "footprint",
+          "foot print", "shoe print", "print", "pattern", "paper foot", "pencil", "pencil stub",
+          "pencil and paper", "paper and pencil", "pencil on paper", "send tracing",
+          "send outline", "send footprint", "send pattern"
+        ],
+        "misses": [
+          "foot", "feet", "shoe", "shoes", "sole", "send shoe", "send foot", "send shoes",
+          "send boy", "send dog", "dog", "boy", "paper", "bread paper", "send paper", "sock",
+          "send sock", "split", "cut", "cut shoe", "cut sole", "cut paper", "mend shoe",
+          "sew shoe", "glue shoe", "patch shoe", "lift grille", "open grille", "coins",
+          "seven loaves", "ask", "ask boy", "ask about work", "ask boy about work",
+          "ask boy about shoe", "ask boy about shoes", "work", "ask about shoe",
+          "ask about shoes", "trace my foot", "trace my shoe", "trace foot of dog",
+          "trace dog paw", "trace my feet", "draw my foot", "trace my boot",
+          "trace around my foot", "draw around my shoe", "trace my sole", "trace my hand"
+        ],
+        "miss_text": "'He can have the shape of it,' says the boy. 'I'll be wanting the rest to walk home on.' He holds his heel hard against the paper.",
+        "hint": "A shoe has an edge. A pencil can walk all the way around it.",
+        "success": "The pencil goes all the way around. The boy adds five toes for luck. Off goes the dog with a flat white foot. Down the steps north the cobbler calls for a hand with the belt."
+      },
+      {
+        "room": "bread_round_wash",
+        "question": "Where on the drive belt should the cobbler cut the boy a sole that will last?",
+        "prompt": "The paper shoe fits three times across the old drive belt. The cobbler sets his knife on the toe. 'I get one good cut before this cough comes back. Where do you want it?' The drum is just east.",
+        "details": {
+          "belt": "Two long dark rails of leather with a broad pale lane between. The pale part feels soft as a glove.",
+          "drive belt": "Two long dark rails of leather with a broad pale lane between. The pale part feels soft as a glove.",
+          "leather": "In the light the middle turns the color of weak tea.",
+          "light": "The shadow of your hand shows through the middle. At either edge it stops short.",
+          "middle": "So smooth the knife slides on it. Through it you can see the grain of the board.",
+          "center": "So smooth the knife slides on it. Through it you can see the grain of the board.",
+          "edge": "Thick and dark. The little pits left by the hair are still there.",
+          "edges": "Thick and dark. The little pits left by the hair are still there.",
+          "rails": "The two outer strips have never touched the face of the drum.",
+          "strips": "The two outer strips have never touched the face of the drum.",
+          "drum": "You can see where the belt rode on it just east of here.",
+          "knife": "The blade is short and hooked. One long pull will do it.",
+          "paper": "Five toes on one end. At the other, a wet spot where the dog held on.",
+          "paper shoe": "Five toes on one end. At the other, a wet spot where the dog held on.",
+          "foot": "The boy has drawn the nails on his toes too.",
+          "shoe": "The boy has drawn the nails on his toes too.",
+          "toe": "The big one has a fine square nail on it.",
+          "dog": "He is asleep with his mouth open. Both front feet are running.",
+          "cobbler": "He has a deep breath put by. His eyes go from one side of the belt to the other.",
+          "board": "There are two little piles of tacks on it. One for a heel and one for a toe.",
+          "bench": "Just west, past the tight stretch of belt. A few curls of leather lie under it."
+        },
+        "answers": [
+          "edge", "edges", "either edge", "outer edge", "outer edges", "outside edge",
+          "outside edges", "along edge", "at edge", "on edge", "on either edge", "on outer edge",
+          "edge of belt", "side", "sides", "either side", "one side", "outside", "outer strip",
+          "strip", "strips", "rail", "rails", "dark", "dark part", "dark strip", "dark edge",
+          "thick", "thick part", "thick strip", "thick edge", "left", "right", "left side",
+          "right side", "left edge", "right edge", "left strip", "right strip", "cut edge",
+          "cut edges", "cut at edge", "cut on edge", "cut from edge", "cut along edge",
+          "cut along side", "cut side", "cut outside", "cut outer edge", "cut outer strip",
+          "cut dark strip", "cut thick strip", "cut thick part", "cut left", "cut right",
+          "cut left edge", "cut right edge", "cut left side", "cut right side",
+          "cut sole from edge", "cut sole along edge", "cut along outer edge",
+          "move paper to edge", "move shoe to edge", "move knife to edge", "point to edge",
+          "point at edge", "cut belt along edge", "cut lengthwise along edge", "cut at side",
+          "cut shoe at edge", "cut on outside", "side of belt", "along side of belt",
+          "from side of belt", "long outside strip"
+        ],
+        "misses": [
+          "middle", "center", "centre", "in middle", "in center", "middle of belt", "pale",
+          "pale part", "pale lane", "lane", "smooth part", "soft part", "thin part", "cut middle",
+          "cut center", "cut centre", "cut in middle", "cut down middle", "cut through middle",
+          "cut pale part", "belt", "cut", "cut belt", "cut sole", "knife", "toe", "heel",
+          "across", "cut across", "cut across belt", "cut three soles", "three soles",
+          "cut three", "all three", "cut all three", "pair and spare", "make three",
+          "make three soles", "cut all", "three", "cut in thirds", "cut into thirds",
+          "make spare", "cut belt lengthwise", "cut lengthwise", "lengthwise", "widthwise",
+          "cut widthwise", "cut down center", "across belt", "cut straight", "cut sole out"
+        ],
+        "miss_text": "The cobbler stands a tack on the middle strip. It falls clean through, head and all. 'He would feel the first hard rain right up to his teeth.'",
+        "hint": "The drum has had its share of the hide. See how wide its face is next door.",
+        "success": "One pull. The sole falls free. The cough comes. Between fits he punches the holes and sets the tacks in a strip of cork for the boy to press home. The dog takes the lot. A long thin cut in the belt lets you through to the bench west."
+      }
+    ],
+    "after": "The cut in the belt is the shape of a boy's foot. Through it you can see the rain come down on the steps. From the shop comes a run of small hard blows. A pause. Then two good stamps."
+  },
+  "artifact": {
+    "id": "bread_round_belt_sole",
+    "name": "Belt Sole",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bread_round_bench"},
+    "description": "A spare sole cut from the other edge of the belt. A roll of clean dressings fills out the heel of its cloth bag. Keep it once for a hide, torn fabric and bandages on the pad. Or feed it once to the seed for 8 motes.",
+    "hint_sensory": "the smell of warm hide in a little cloth bag",
+    "notice_dc": -10,
+    "discovery_text": "The Belt Sole lies loose on the bench in an open cloth bag. It's yours to take home. In the soft side of the leather a thumb has left a deep black whorl.",
+    "keep_items": ["hide", "torn_fabric", "bandages"],
+    "keep_effect": "You split the bag at the seam and spread the hide, torn fabric and bandages on the pad. The hide cups up at the heel. It makes a fine little tray to keep the dressings dry.",
+    "mote_value": 8,
+    "feed_effect": "The seed takes the sole in two bites. All along the roots, little black heels come down hard together. For a moment the whole house is out for a walk. +8 motes."
+  }
+}
