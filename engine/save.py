@@ -54,6 +54,11 @@ def seed_name_taken(name):
                for _, meta in list_saves())
 
 
+def _write_state(file, state):
+    # A live turn waits for the whole world. Encode once, then write once.
+    file.write(json.dumps(state, separators=(",", ":")))
+
+
 def save_game(state, *, slot_name=None):
     """New worlds use the seed name. Loaded worlds keep the selected slot."""
     ensure_save_dir()
@@ -61,10 +66,10 @@ def save_game(state, *, slot_name=None):
     slot = slot_name or _slot_name_for(seed_name)
     filepath = SAVE_DIR / f"{slot}.json"
     # A failed write must leave the last playable save intact.
-    temp = tempfile.NamedTemporaryFile(dir=SAVE_DIR, mode="w", delete=False)
+    temp = tempfile.NamedTemporaryFile(dir=SAVE_DIR, mode="w", encoding="utf-8", delete=False)
     try:
         with temp:
-            json.dump(state, temp, indent=2)
+            _write_state(temp, state)
         os.replace(temp.name, filepath)
     finally:
         Path(temp.name).unlink(missing_ok=True)

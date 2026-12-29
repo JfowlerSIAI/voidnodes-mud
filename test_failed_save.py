@@ -1,6 +1,5 @@
 """A failed save must not close a solo or shared game or lose the session."""
 import io
-import json
 import os
 import random
 import tempfile
@@ -146,15 +145,15 @@ class FailedSaveTests(unittest.TestCase):
 
     def test_ctrl_c_during_a_write_keeps_the_turn(self):
         game = self.fresh(2)
-        dump, stops = json.dump, [KeyboardInterrupt]
+        write, stops = save._write_state, [KeyboardInterrupt]
 
-        def cut_short(state, file, **options):
+        def cut_short(file, state):
             if stops:
                 file.write('{"day": ')
                 raise stops.pop()
-            dump(state, file, **options)
+            write(file, state)
 
-        with patch("json.dump", side_effect=cut_short):
+        with patch.object(save, "_write_state", side_effect=cut_short):
             self.play(game, ["east", "save"])
         self.assertEqual(self.resume().state["explorer_location"], "skerry_central")
         self.assertEqual([p.name for p in self.folder.iterdir()], [self.file.name])
