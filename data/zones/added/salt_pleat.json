@@ -1,0 +1,589 @@
+{
+  "id": "salt_pleat",
+  "name": "Salt Pleat",
+  "trail": "Far shores",
+  "biome": "folded coast",
+  "landing_clue": "The sea has a hem. A thousand windows shine through the Salt Pleat.",
+  "aspect": {"text": "Salt Pleat", "affinity": ["Notice"]},
+  "entry_room": "salt_pleat_selvage",
+  "difficulty": "medium",
+  "scavenge_pool": ["torn_fabric", "bone_needles", "rope"],
+  "grid": [
+    [0, 0, "salt_pleat_selvage"],
+    [0, 1, "salt_pleat_shop"],
+    [0, 2, "salt_pleat_street"],
+    [0, 3, "salt_pleat_hill"],
+    [0, 4, "salt_pleat_spire"],
+    [1, 1, "salt_pleat_back"],
+    [1, 2, "salt_pleat_well"]
+  ],
+  "rooms": [
+    {
+      "id": "salt_pleat_selvage",
+      "name": "The Last Inch of Sea",
+      "description": "Here the waves end in a fine white fringe. On a brass rule sewn along the coast, six and seven stand three inches apart. Between them a thousand little upright strokes and one small bell are stamped into the brass. On the underside the bell stands out just far enough to catch a fingernail. The rule runs east into a sea beast's shop. West is the skerry.",
+      "exits": {"west": "skerry_landing", "east": "salt_pleat_shop"},
+      "features": [
+        {
+          "id": "salt_pleat_selvage_brass_rule",
+          "name": "Brass Rule",
+          "keywords": [
+            "rule", "ruler", "brass ruler", "six", "seven", "six and seven",
+            "between six and seven", "between the six and seven", "inches", "by six",
+            "by the six", "seventh inch", "inch", "numbers", "shoe", "mark", "rubbed patch"
+          ],
+          "description": "Close by the six you can see where the seven used to be. Someone has rubbed it out with the end of a very small shoe."
+        },
+        {
+          "id": "salt_pleat_selvage_small_bell",
+          "name": "Small Bell",
+          "keywords": [
+            "bell", "little bell", "underside", "under rule", "under the rule",
+            "under brass rule", "under the brass rule", "back of rule", "brass bell", "knock",
+            "back of brass", "on back", "on the back", "other side", "under ruler",
+            "under the ruler", "bright spot", "spot", "nail", "flick", "fingernail",
+            "back of bell"
+          ],
+          "description": "There's a bright spot where a child has been flicking the brass with her nail. You try it. A little knock comes back."
+        },
+        {
+          "id": "salt_pleat_selvage_white_fringe",
+          "name": "White Fringe",
+          "keywords": [
+            "fringe", "waves", "wave", "sea", "coast", "in fringe", "in the fringe", "puddle",
+            "little knot", "knot", "knots"
+          ],
+          "description": "Each wave ends in a little knot to keep it from running out. One has come loose and is making a long thin puddle in the dark."
+        },
+        {
+          "id": "salt_pleat_selvage_red_cord",
+          "name": "Red Cord",
+          "keywords": [
+            "cord", "rope", "red rope", "bell cord", "cord of bell", "red string", "bell rope",
+            "wire", "string", "rope under rule", "end of cord", "under bell", "under the bell",
+            "stitches", "knotted cord", "down cord", "down the cord", "end of rope", "soup"
+          ],
+          "description": "It goes down through a thousand little stitches. A drop of soup runs up it."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_shop",
+      "name": "While You Wait",
+      "description": "A sea beast works the treadle with the tip of her tail. The rest of her tail goes nine times round the shop. The brass rule runs under the foot of the machine. On the wall hangs a sample of her work. A blue bow holds a tuck shut. Red stitches bind the raw edge of a cut. West is the fringe. East is a street. A stair goes south under the cloth.",
+      "exits": {
+        "west": "salt_pleat_selvage",
+        "east": "salt_pleat_street",
+        "south": "salt_pleat_back"
+      },
+      "features": [
+        {
+          "id": "salt_pleat_shop_treadle",
+          "name": "Treadle",
+          "keywords": [
+            "pedal", "machine", "foot", "foot of machine", "tail", "tip of tail", "beast", "toe",
+            "hole", "hole in iron", "iron"
+          ],
+          "description": "The iron has worn through in the shape of a big toe. The beast has learned to put the end of her tail through the hole and work the treadle both ways."
+        },
+        {
+          "id": "salt_pleat_shop_brass_rule",
+          "name": "Brass Rule",
+          "keywords": [
+            "rule", "ruler", "brass ruler", "brass", "under foot", "under the foot",
+            "under machine", "under the machine", "under machine foot", "under the machine foot",
+            "under foot of machine", "under the foot of machine", "strokes", "marks",
+            "brass knob", "knob", "needle", "doors", "door", "under needle", "under the needle",
+            "six", "seven", "between six and seven", "between the six and seven", "under glass",
+            "under the glass", "rule under foot"
+          ],
+          "description": "Each time the needle comes down, a little brass knob turns on one of the doors."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_back",
+      "name": "The Wrong Side",
+      "description": "All the knots are down here. On the back of the street map a green hill rises one door WEST of the well. A pin goes clear through the well. Through the cloth you can see the word WELL in neat backward letters. North is the shop. East is the foot of the pin.",
+      "exits": {"north": "salt_pleat_shop", "east": "salt_pleat_well"},
+      "features": [
+        {
+          "id": "salt_pleat_back_knot",
+          "name": "Knot",
+          "keywords": [
+            "knots", "thread", "threads", "ends", "loose ends", "girl", "knees", "swing"
+          ],
+          "description": "Two loose ends stick out of each knot. On the ends of one a little girl has tied two more knots to make a swing for her knees."
+        },
+        {
+          "id": "salt_pleat_back_kettle_bottom",
+          "name": "Kettle Bottom",
+          "keywords": [
+            "kettle", "bottom of kettle", "bottom of the kettle", "under kettle",
+            "under the kettle", "in kettle", "in the kettle", "inside kettle",
+            "inside the kettle", "water", "bubbles", "stone", "tick", "whistle", "kitchen",
+            "under kitchen", "under the kitchen", "under kitchen floor",
+            "under the kitchen floor", "bottom of pot", "pot", "under pot", "under the pot",
+            "sound", "little stone", "in bubbles", "in the bubbles", "through cloth",
+            "through the cloth"
+          ],
+          "description": "Through the cloth you can feel the hot round bottom of a kettle. Put your ear to it and you can hear a little stone go up in the bubbles and come down with a tick."
+        },
+        {
+          "id": "salt_pleat_back_street_map",
+          "name": "Street Map",
+          "keywords": [
+            "map", "back of map", "back of street map", "on map", "on the map", "back",
+            "wrong side", "wrong side of map", "other side of map", "on back", "on the back",
+            "on back of map", "on the back of map", "reverse", "hill", "green hill", "red x", "x",
+            "little red x"
+          ],
+          "description": "Someone has sewn a little red X where you stand. On this side you can see the two loose ends and the knot that keeps you here."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_well",
+      "name": "The Bottom of the Well",
+      "description": "A long pin drips into a pail. On this side of the cloth the hill is to your left as you face the map. A small hand comes through a tear and feels about on your left for the hill. Its thumb is on the wrong end of the hand. West are the knots. A ladder leads north to the street above.",
+      "exits": {"west": "salt_pleat_back", "north": "salt_pleat_street"},
+      "features": [
+        {
+          "id": "salt_pleat_well_pail",
+          "name": "Pail",
+          "keywords": [
+            "in pail", "in the pail", "bottom of pail", "water", "pin", "drip", "drops",
+            "in water", "in the water", "in well", "in the well", "well", "drop", "bottom"
+          ],
+          "description": "In the still water you can see up the whole length of the well. Each drop makes the mouth of it say O."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_street",
+      "name": "One House Street",
+      "description": "Two long rows of front doors and just one house between them. Each door has a slot for the evening paper. A woman in a wet coat has worn a path from the last door back to the first. West is the shop. East a sheep path climbs the hem. South a ladder goes down the well.",
+      "exits": {
+        "west": "salt_pleat_shop",
+        "east": "salt_pleat_hill",
+        "south": "salt_pleat_well"
+      },
+      "features": [
+        {
+          "id": "salt_pleat_street_paper_slot",
+          "name": "Paper Slot",
+          "keywords": [
+            "slot", "slots", "paper slots", "mail slot", "through slot", "through the slot",
+            "through paper slot", "through the paper slot", "first door", "last door", "door",
+            "doors", "through slots", "through the slots", "through door", "through the door",
+            "warm room", "flap", "cups", "under flap", "under the flap", "under slot",
+            "under the slot", "under paper slot", "under the paper slot", "two cups", "paper",
+            "post"
+          ],
+          "description": "On the underside of the flap are two cups in blue pencil. Each time the post comes one tips a little tea into the other."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_hill",
+      "name": "The Sheep Path",
+      "description": "Four yards of cloth join the crown of the hill to the tip of a spire. A yard from the hill there's a crease full of shells. At two yards, grass. At three, blue roof tile. West the path drops to the street.",
+      "exits": {"west": "salt_pleat_street"},
+      "locked_exits": {
+        "east": {
+          "target": "salt_pleat_spire",
+          "condition": "solved:salt_pleat",
+          "locked_desc": "The cloth will bear a sheep as far as the shells. Past that even the shadow of a bird makes it sag.",
+          "open_text": "One short step over a brass weather vane. It swings back to point at the hill."
+        }
+      },
+      "features": [
+        {
+          "id": "salt_pleat_hill_part_in_the_grass",
+          "name": "Part in the Grass",
+          "keywords": [
+            "part", "part in grass", "worm", "hair", "grass", "in grass", "in the grass",
+            "under grass", "under the grass", "middle crease", "sign", "little sign", "in crease",
+            "in the crease", "crease", "parting", "comb", "tooth", "peg", "bed"
+          ],
+          "description": "A worm asleep in the grass has a fine straight part in its hair. On a peg by its bed hangs a comb with one tooth."
+        }
+      ]
+    },
+    {
+      "id": "salt_pleat_spire",
+      "name": "The Tip of the Spire",
+      "description": "There is room up here for two feet if one belongs to a pigeon. Far below, a little round table stands in the yard of the church. A spoon goes round in a cup all by itself. West is the soft green lip of the hill.",
+      "exits": {"west": "salt_pleat_hill"},
+      "features": [
+        {
+          "id": "salt_pleat_spire_round_table",
+          "name": "Round Table",
+          "keywords": [
+            "table", "round the table", "little round table", "cup", "spoon", "tea", "yard",
+            "church yard", "below", "spoon in cup", "in cup", "in the cup", "on table",
+            "on the table", "soles"
+          ],
+          "description": "Once each turn the spoon hits the side of the cup. You can feel it quite well through the soles of your feet."
+        },
+        {
+          "id": "salt_pleat_spire_pigeon",
+          "name": "Pigeon",
+          "keywords": [
+            "bird", "feet", "foot", "other foot", "one foot", "pink toe", "toe", "pink foot",
+            "his toe", "her toe", "pink toes", "one toe", "pigeons", "other feet", "other boot",
+            "my feet", "my boot", "pigeon foot", "pigeons foot", "bird foot", "bird on spire"
+          ],
+          "description": "You count your own feet and then you count hers. One of you is on the other one. The pigeon has known this for some time."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Three Inches for Tea",
+    "steps": [
+      {
+        "room": "salt_pleat_selvage",
+        "question": "How do you let the beast know she has a customer?",
+        "prompt": "A long red cord comes out of the sea beside the little brass bell. A card says RING FOR SERVICE. Below that, in much bigger letters, PULL IN CASE OF FLOOD. The shop is open from six to seven.",
+        "details": {
+          "cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "long cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "long red cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "red cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "rope": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "red rope": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "string": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "line": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "thread": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "end of cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "under cord": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "stitches": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "stitch": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "under water": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "water": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "drop": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "soup": "It goes down through a thousand little stitches. A drop of soup runs up it.",
+          "card": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "sign": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "service": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "hours": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "opening hours": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "notice": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "writing": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "letters": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "big letters": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "flood": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "shop": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "customer": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "service bell": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "back of card": "Somebody has crossed out the word TUESDAY. Below it in very small print, ANY DAY YOU LIKE.",
+          "woman": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "window": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "wash": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "washing": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "her wash": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "her washing": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "house": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "windows": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "foot": "The line is hung with tiny green socks. Every one of them has a hole in the heel.",
+          "flood mark": "The line is hung with tiny green socks. Every one of them has a hole in the heel."
+        },
+        "answers": [
+          "ring", "ring bell", "ring little bell", "ring small bell", "ring brass bell",
+          "ring little brass bell", "ring for service", "ring bell for service", "ring it",
+          "ring once", "ring twice", "ring service bell", "bell", "small bell", "little bell",
+          "brass bell", "little brass bell", "service", "service bell", "call for service",
+          "ding", "ding ding", "ding dong", "tinkle", "flick", "flick bell", "flick brass",
+          "flick little bell", "flick brass bell", "flick it", "flick it with nail", "flick nail",
+          "flick with fingernail", "flick bell with nail", "flick bell with fingernail", "tap",
+          "tap bell", "tap little bell", "tap brass", "tap brass bell", "tap bell with nail",
+          "tap bell with fingernail", "tap on bell", "tap back", "hit bell", "strike bell",
+          "knock", "knock on bell", "knock on brass", "knock back", "knock bell", "knock twice",
+          "press bell", "press little bell", "press brass bell", "press back of bell",
+          "push bell", "scratch bell", "scrape bell", "touch bell", "catch bell with fingernail",
+          "catch bell with nail", "pluck bell", "ping bell", "tink", "ping", "jingle bell",
+          "sound bell", "sound little bell", "thumb bell"
+        ],
+        "misses": [
+          "pull", "tug", "cord", "pull cord", "pull red cord", "pull long red cord", "yank cord",
+          "tug cord", "tug long red cord", "yank red cord", "pull rope", "pull red rope",
+          "tug red cord", "red cord", "rope", "pull string", "tug rope", "flood",
+          "pull for flood", "pull in case of flood", "pull it", "pull on cord",
+          "pull on red cord", "pull hard", "emergency", "case of flood", "pull bell cord",
+          "pull bell", "ring cord", "pull for service", "ring red cord", "ring emergency bell"
+        ],
+        "miss_text": "One tug and the whole sea comes up a foot to see what's wrong. A woman at a window takes her wash in. The sea goes down again.",
+        "hint": "The trouble with the sea is how little of it there is.",
+        "success": "You knock on the little bell. A spoon hits a cup somewhere under your feet. Then a great green head comes out of the shop to the east. \"Oh good. Have you got a spare finger? Oh, either hand will do.\" The head goes back in. One great green eye comes back out to see if you are coming."
+      },
+      {
+        "room": "salt_pleat_shop",
+        "question": "Which thread at the shop will let out three inches of sea without opening the cut?",
+        "prompt": "The beast has a cramp. She needs three more inches of sea. She lays the hem in your lap. Before you can say yes she has your finger under two loops of thread, one blue and one red. She lends you one sharp claw. From somewhere in the hem comes the thin high cry of a kettle.",
+        "details": {
+          "hem": "A deep tuck. Down in it a whole wet town has put its lamps on. The bottom of the tuck is cut clean through.",
+          "tuck": "A little street runs along the cut. Red thread holds its two banks together.",
+          "pleat": "A little street runs along the cut. Red thread holds its two banks together.",
+          "cut": "The two lips of the cut are sewn together in red. Socks hang by their toes from the stitches.",
+          "edge": "Two raw edges meet in a row of red stitches.",
+          "thread": "The blue runs in and out once. The red goes on for miles.",
+          "threads": "The blue runs in and out once. The red goes on for miles.",
+          "loops": "One loop is half a bow. The other is the last stitch in a very long seam.",
+          "blue": "A bow. Its two tails come out on the same side of the cloth.",
+          "blue thread": "A bow. Its two tails come out on the same side of the cloth.",
+          "blue loop": "Half a bow. One good tug ought to do it.",
+          "bow": "The blue bow has a long loose end.",
+          "red": "Through the red loop you can see a pair of small socks drying on the line.",
+          "red thread": "It carries the weight of a street and a pair of small socks.",
+          "red loop": "The last stitch in a very long seam.",
+          "stitches": "Each red stitch has a house number.",
+          "sample": "The bow takes up slack. The stitches keep a cut from spreading.",
+          "claw": "There is a little nick in it just the width of a thread.",
+          "beast": "She has wound the loose end of her tail round one finger to keep it out of the works.",
+          "tail": "At each turn of the wheel she has to breathe in.",
+          "machine": "The wheel is made of two ship's wheels with the handles sawn off.",
+          "kettle": "It stops for breath. Someone down there is doing it by mouth.",
+          "town": "The roofs are wet on both slopes and underneath.",
+          "socks": "One has a hole big enough to put a foot through. A very small foot is trying.",
+          "rule": "Each stroke has a little brass knob halfway up one side.",
+          "brass rule": "Each stroke has a little brass knob halfway up one side.",
+          "ruler": "Each stroke has a little brass knob halfway up one side.",
+          "brass ruler": "Each stroke has a little brass knob halfway up one side.",
+          "strokes": "Each stroke has a little brass knob halfway up one side.",
+          "marks": "Each stroke has a little brass knob halfway up one side.",
+          "thousand strokes": "Each stroke has a little brass knob halfway up one side.",
+          "on rule": "Each stroke has a little brass knob halfway up one side.",
+          "on brass rule": "Each stroke has a little brass knob halfway up one side.",
+          "upright strokes": "Each stroke has a little brass knob halfway up one side.",
+          "bell": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "knob": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "knobs": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "little bell": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "brass knob": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "brass knobs": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "small bell": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "between six and seven": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "in bell": "The bell has a bit of paper stuffed up it. Under the glass of the machine foot you can make out the words EVENING EDITION.",
+          "paper": "The print marks the date and the hour. It is always just time for tea.",
+          "bit of paper": "The print marks the date and the hour. It is always just time for tea.",
+          "evening edition": "The print marks the date and the hour. It is always just time for tea.",
+          "in paper": "The print marks the date and the hour. It is always just time for tea.",
+          "finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "spare finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "my finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "my fingers": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "under finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "under my finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "pad": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "dents": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "pad of finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "on my finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "tip of finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "on finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "my hand": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "spare hand": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "two loops": "Two little dents in the pad of your finger. In the red one you can feel a pulse.",
+          "thread round finger": "Two little dents in the pad of your finger. In the red one you can feel a pulse."
+        },
+        "answers": [
+          "blue", "blue thread", "blue loop", "blue bow", "bow", "loop of blue",
+          "loop of blue thread", "untie blue", "untie bow", "untie blue bow", "untie blue thread",
+          "untie blue loop", "undo bow", "undo blue bow", "undo blue", "undo blue thread",
+          "loosen bow", "loosen blue", "loosen blue thread", "tug blue", "tug blue loop",
+          "tug blue thread", "tug on blue", "tug on blue thread", "tug bow", "pull blue",
+          "pull blue loop", "pull blue thread", "pull blue bow", "pull bow",
+          "pull on blue thread", "cut blue", "cut blue loop", "cut blue thread", "cut blue bow",
+          "cut bow", "snip blue", "snip blue thread", "snip blue loop", "claw on blue",
+          "claw on blue thread", "cut blue thread with claw", "unpick blue thread"
+        ],
+        "misses": [
+          "red", "red loop", "red thread", "red stitches", "loop of red", "loop of red thread",
+          "cut red", "cut red thread", "cut red loop", "cut red stitches", "cut stitches",
+          "cut seam", "cut hem", "snip red", "snip red thread", "pull red", "pull red thread",
+          "pull red loop", "tug red", "tug red thread", "untie red", "untie red thread",
+          "undo red", "unpick red thread", "claw on red", "claw on red thread", "both",
+          "cut both", "cut both threads"
+        ],
+        "miss_text": "One red stitch lifts. A whole street tips its soup into the laps of the people across the way. The beast pats the stitch flat. With the back of her claw she strokes the bow on the wall.",
+        "hint": "On the sample, which thread could come out of a good pair of pants when a child grows an inch?",
+        "success": "The blue slips free. For a moment you have a little red street round your finger like a ring. Three inches of sea roll out. The beast gives a great kick of joy. In the red seam a whole wet town holds fast. A woman in a coat taps on the street map just east of the shop. She has a pin for you."
+      },
+      {
+        "room": "salt_pleat_street",
+        "question": "On the face of the street map, which door has the hill behind it? The back of the map is south of the shop.",
+        "prompt": "The woman wants to get home for tea. Her door is at the foot of the hill. On the face of her map a door with a pear stands one door west of the well. A door with a bell stands one door east. The hill is drawn on the back. She tries to turn the map over, but you're standing on it. She gives you a pin to mark her door.",
+        "details": {
+          "map": "Thin as skin. The well pin goes through both maps. Here WELL reads the right way round. The back is on view under the shop.",
+          "face": "From west to east, a pear, a well, a bell. A pinhead shines in the well.",
+          "face of map": "From west to east, a pear, a well, a bell. A pinhead shines in the well.",
+          "back": "You can get a good look at the back by going west to the shop and south under the cloth.",
+          "back of map": "You can get a good look at the back by going west to the shop and south under the cloth.",
+          "well": "A pin holds the two maps still. A ladder goes down beside it.",
+          "pin": "A dress pin with a little glass head. Even through the cloth you can see the glass shine.",
+          "pins": "One for the well. One for the door.",
+          "hill": "The green ink is on the other side. You can smell the grass.",
+          "doors": "The two doors on the map have real little hinges. Each has a mat with a wet half circle on it.",
+          "door": "She knows the hill used to come right down to her sill. She has been out since before the first tuck.",
+          "pear": "The pear has a bite out of its west side.",
+          "pear door": "The pear has a bite out of its west side.",
+          "bell": "A small brass bell with a bit of paper stuffed up it.",
+          "bell door": "A small brass bell with a bit of paper stuffed up it.",
+          "paper": "A strip torn off an evening paper. On the blank side three words in pencil and a fourth so faint it looks like breath. \"Please let her sleep.\" A few crumbs stick to the fold.",
+          "in bell": "A bit of paper, folded small to stop the clapper.",
+          "crumbs": "Still warm. The trail goes under the mat.",
+          "mat": "Two wet little arcs where a door has swung out and back. A corner of the mat curls up.",
+          "under mat": "A thin slice of toast on a doll's plate. In the butter someone has drawn a sun with a spoon.",
+          "toast": "On the other side of the toast is a moon. She has been out a long time.",
+          "woman": "She whistles like a kettle through a gap in her teeth. Somewhere in the house a real kettle answers.",
+          "coat": "A paper sticks out of each pocket. The dates are a day apart.",
+          "house": "One chimney. One smell of toast. A thousand ways to knock.",
+          "path": "Two sets of prints, one on top of the other. By the last door her heels have worn through.",
+          "street": "The red stitches run right under the sills. Between two of them you can see straight out of the world."
+        },
+        "answers": [
+          "bell", "bell door", "door with bell", "door with brass bell", "brass bell",
+          "eastern door", "door east of well", "right", "right door", "right hand door",
+          "door on right", "pin bell", "pin bell door", "pin door with bell", "pin east",
+          "pin east door", "pin eastern door", "pin right door", "pin door east of well",
+          "pin on bell", "pin in bell", "pin on bell door", "pin in bell door",
+          "pin through bell", "pin through bell door", "mark bell", "mark bell door",
+          "mark east door", "mark right door", "mark door with bell", "stick pin in bell",
+          "stick pin in bell door", "point to bell", "point at bell", "ring bell",
+          "knock on bell door", "open bell door"
+        ],
+        "misses": [
+          "pear", "pear door", "door with pear", "western door", "door west of well", "left",
+          "left door", "left hand door", "door on left", "pin pear", "pin pear door",
+          "pin door with pear", "pin west", "pin west door", "pin western door", "pin left door",
+          "pin door west of well", "pin on pear", "pin in pear", "pin on pear door",
+          "pin in pear door", "pin through pear", "pin through pear door", "mark pear",
+          "mark pear door", "mark west door", "mark left door", "mark door with pear",
+          "stick pin in pear", "stick pin in pear door", "point to pear", "point at pear",
+          "open pear door", "knock on pear door", "well", "pin well", "pin both doors",
+          "pin both", "pin pear and bell", "pin bell and pear", "pin both at once",
+          "pin both of them", "pin both at same time", "pin two doors", "pin them both",
+          "pin each door", "pin all doors", "both doors", "both", "pin pear and bell doors",
+          "pin pear door and bell door", "pin bell door and pear door"
+        ],
+        "miss_text": "The point comes out over deep water. A fish hangs its hat on it. The woman draws the pin back and turns her palm over, very slowly, keeping one finger on the well. She's only got the one pin. She's had to take it out of her hat.",
+        "hint": "Hold your hands palm to palm. Which thumb meets your left thumb? The two maps meet the same way.",
+        "success": "The pin comes out green. The hill on the back puckers up through the street at the bell door. The woman goes in. Up and down both rows a thousand bolts slide home at once. From the hill to the east you can see the tip of the spire. High on it sits what she used to wear on her sewing finger."
+      },
+      {
+        "room": "salt_pleat_hill",
+        "question": "Where on the hill should the pin go to bring the tip of the spire to your feet?",
+        "prompt": "A silver thimble caps the spire. The beast slips her tail under the far end. One flick will lay the spire over, tip first, wherever you please. She gives you a pin to mark the hinge. You have just one boot's width of firm ground here on the crown.",
+        "details": {
+          "cloth": "Hill, shells, grass, tile, spire. One yard between each pair. The underside is as green as the hill.",
+          "strip": "Hill, shells, grass, tile, spire. One yard between each pair.",
+          "strip of cloth": "Hill, shells, grass, tile, spire. One yard between each pair.",
+          "creases": "At the shells one yard lies behind you and three ahead. At the grass two and two. At the tile three and one.",
+          "crease": "There are three old folds. Enough wear in each that the cloth will bend at a touch.",
+          "fold": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "shells": "One yard to the hill. Three to the spire. Each shell has a little wet tongue.",
+          "shell": "An empty white shell. In it you can hear a spoon going round in a cup.",
+          "grass": "Two yards of bare cloth on either side. In the grass a sheep has lost a small brass bell.",
+          "tile": "She lifts the last yard over the tile crease. The silver tip kisses the grass. Two yards short. A sheep comes up to have its ear scratched.",
+          "tiles": "She lifts the last yard over the tile crease. The silver tip kisses the grass. Two yards short. A sheep comes up to have its ear scratched.",
+          "roof tile": "The broken bits fit together to make the blue roof of a very small church.",
+          "spire": "The silver thimble on the tip is four yards from your toes. The rest of the church is farther out to sea.",
+          "thimble": "Little pits all over the silver. In each pit stands one drop of rain.",
+          "silver thimble": "Little pits all over the silver. In each pit stands one drop of rain.",
+          "hill": "On the ground at your feet the green cloth has worn quite thin. Light is coming through a little round hole the size of the tip of a spire.",
+          "claw": "The flat of it is just wide enough to hold down one crease.",
+          "beast": "She has room to stretch now. Her tail goes out of sight over the edge of the sea.",
+          "scrap": "She puts a dot of spit at either end. One fold in the middle and the two wet dots kiss.",
+          "dots": "When she opens the scrap there is a little dry ring round each wet dot.",
+          "bell": "A sheep has been very quiet about losing it.",
+          "street": "Through a lit slot in every door you can see the same hand pouring tea.",
+          "hinge": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "pin": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "tail": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "on scrap": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "tip of tail": "She tries it on a scrap. A dot one inch past the pin lands one inch short of it.",
+          "tip": "The silver thimble on the tip is four yards from your toes. The rest of the church is farther out to sea.",
+          "point": "The silver thimble on the tip is four yards from your toes. The rest of the church is farther out to sea.",
+          "church": "The silver thimble on the tip is four yards from your toes. The rest of the church is farther out to sea.",
+          "tip of spire": "The silver thimble on the tip is four yards from your toes. The rest of the church is farther out to sea.",
+          "last crease": "She lifts the last yard over the tile crease. The silver tip kisses the grass. Two yards short. A sheep comes up to have its ear scratched.",
+          "blue tile": "She lifts the last yard over the tile crease. The silver tip kisses the grass. Two yards short. A sheep comes up to have its ear scratched.",
+          "third crease": "She lifts the last yard over the tile crease. The silver tip kisses the grass. Two yards short. A sheep comes up to have its ear scratched.",
+          "ground": "On the ground at your feet the green cloth has worn quite thin. Light is coming through a little round hole the size of the tip of a spire.",
+          "boots": "On the ground at your feet the green cloth has worn quite thin. Light is coming through a little round hole the size of the tip of a spire.",
+          "boot": "On the ground at your feet the green cloth has worn quite thin. Light is coming through a little round hole the size of the tip of a spire.",
+          "crown": "On the ground at your feet the green cloth has worn quite thin. Light is coming through a little round hole the size of the tip of a spire."
+        },
+        "answers": [
+          "grass", "grass crease", "grassy crease", "crease with grass", "green crease", "middle",
+          "middle crease", "middle fold", "center", "center crease", "second", "second crease",
+          "second fold", "two", "two yards", "halfway", "fold grass", "fold at grass",
+          "fold on grass", "fold along grass", "fold in grass", "fold by grass",
+          "fold grass crease", "fold at grass crease", "fold grassy crease", "fold middle",
+          "fold middle crease", "fold at middle crease", "fold on middle crease",
+          "fold at middle", "fold in middle", "fold in half", "fold cloth in half",
+          "fold strip in half", "fold cloth at grass", "fold cloth in middle", "fold at center",
+          "fold second crease", "fold at second crease", "fold at two yards", "bend at grass",
+          "bend middle crease", "press grass", "press middle crease", "claw under grass",
+          "claw at grass", "point at grass", "point to grass", "pin grass", "pin at grass",
+          "mark grass", "pin in grass", "hinge at grass", "put pin in grass", "pin middle",
+          "pin at middle", "mark middle", "pin in middle", "hinge at middle", "put pin in middle",
+          "pin middle crease", "pin at middle crease", "mark middle crease",
+          "pin in middle crease", "hinge at middle crease", "put pin in middle crease",
+          "pin second crease", "pin at second crease", "mark second crease",
+          "pin in second crease", "hinge at second crease", "put pin in second crease",
+          "pin two yards", "pin at two yards", "mark two yards", "pin in two yards",
+          "hinge at two yards", "put pin in two yards", "stick pin in grass", "pin grass crease",
+          "pin crease with grass", "put pin at grass", "mark middle fold",
+          "push pin through grass", "pin at halfway", "two yards in", "pin center", "pin 2",
+          "center fold", "pin halfway", "mark halfway", "stick pin in middle"
+        ],
+        "misses": [
+          "shell", "shells", "white shells", "shell crease", "first", "first crease", "one",
+          "one yard", "fold shells", "fold shell", "fold at shells", "fold on shells",
+          "fold along shells", "fold at shell", "fold first crease", "fold at first crease",
+          "fold cloth at shells", "press shells", "point at shells", "point to shells", "tile",
+          "tiles", "blue tile", "roof tile", "tile crease", "last", "last crease", "third",
+          "third crease", "three", "three yards", "fold tile", "fold tiles", "fold at tile",
+          "fold at tiles", "fold on tile", "fold along tile", "fold last crease",
+          "fold third crease", "fold at third crease", "fold at last crease",
+          "fold cloth at tile", "press tile", "point at tile", "point to tile", "jump", "reach",
+          "reach for thimble", "pin shells", "pin at shells", "mark shells", "pin in shells",
+          "hinge at shells", "put pin in shells", "pin tile", "pin at tile", "mark tile",
+          "pin in tile", "hinge at tile", "put pin in tile", "pin first crease",
+          "pin at first crease", "mark first crease", "pin in first crease",
+          "hinge at first crease", "put pin in first crease", "pin last crease",
+          "pin at last crease", "mark last crease", "pin in last crease", "hinge at last crease",
+          "put pin in last crease", "pin tiles", "pin third crease", "pin shell", "one yard in",
+          "pin one yard", "pin three yards", "stick pin in shells", "stick pin in tile",
+          "pin first", "pin last", "pin at one yard", "pin at three yards", "pin", "stick pin",
+          "mark hinge", "pin hinge", "flick tail", "flick", "pin tip", "pin spire", "one flick",
+          "reach for spire", "pin grass and tile", "pin tile and grass", "pin grass and tiles",
+          "pin roof and grass", "pin grass and roof", "pin two creases", "pin both", "fold twice"
+        ],
+        "miss_text": "The short end comes up against the belly of the long end. For a breath you are nose to nose with a worm in the grass. It has a very fine part in its hair. The beast shakes the cloth out flat.",
+        "hint": "Count a yard in from each end at the same time. Where do your fingers meet?",
+        "success": "One flick. Two yards of cloth fall on two yards of cloth. The point of the spire comes down in the little hollow your heel made. Just east of your boot the Hill Thimble rolls loose into the cup of the weather vane. One step east and you can take it."
+      }
+    ],
+    "after": "The spire lies snug against the hill. Below your boot the old cut still shows, red stitch by red stitch. Far off along the brass rule, between six and seven, a thousand doors stand open to let one wet coat dry."
+  },
+  "artifact": {
+    "id": "salt_pleat_hill_thimble",
+    "name": "Hill Thimble",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "salt_pleat_spire"},
+    "description": "A silver thimble with a bit of green wool caught in the rim. Keep it for +1 to one craft roll at home each day. Or feed it once for 8 motes.",
+    "hint_sensory": "a silver cap full of hill rain",
+    "notice_dc": -10,
+    "discovery_text": "The Hill Thimble rocks loose in the brass cup beside your foot. The pigeon lifts one pink toe so you can take the Hill Thimble.",
+    "daily_bonus": {
+      "action": "craft",
+      "text": "The Hill Thimble lets you push the needle through the thickest part."
+    },
+    "keep_effect": "The silver warms to your finger. You make a little pocket inside your work clothes. It takes all afternoon to find the bottom. The Hill Thimble adds 1 to one craft roll at home each day.",
+    "mote_value": 8,
+    "feed_effect": "The seed tips the thimble up and drinks the rain. Eight lights come on in a row. Behind each light the same woman lifts her cup to you. +8 motes."
+  }
+}
