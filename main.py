@@ -583,6 +583,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
                     before = self.state["day"]
                     self._destinations_shown_this_turn = False
+                    self._stop_for_eels = False
                     self.handle_command(cmd, args)
 
                     # Tutorial after-command hook — runs for ALL phases while active
@@ -590,7 +591,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
                         tutorial.after_command(cmd, args, self)
                         self.state.pop("_pre_cmd_location", None)
 
-                    if not self._save_new_day(before):
+                    if not self._save_new_day(before) or self._stop_for_eels:
                         break
 
             except EOFError:
@@ -674,6 +675,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
             "sky": self.state.get("sky"),
             "current_phase": self.state.get("current_phase"),
             "day": self.state["day"],
+            "beacons": self.state.get("beacons", {}),
             "grafted_zones": self.state.get("grafted_zones", {}),
             "pack": self.current_character().inventory,
             "house_waits": self._house_waits(),

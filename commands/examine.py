@@ -2,7 +2,7 @@
 
 import random
 
-from engine import display, dice, aspects, map_renderer, farming, masterwork
+from engine import erosion, display, dice, aspects, map_renderer, farming, masterwork
 from engine.aspects import normalize_aspect
 
 
@@ -564,6 +564,7 @@ class ExamineMixin:
                 for zone_id, room_id in beacons.items():
                     zone_name = self._get_zone_display_name(zone_id)
                     print(f"  {display.BRIGHT_CYAN}\u25c6{display.RESET} {zone_name}")
+                    display.info(erosion.warning(self.state["zones"][zone_id]))
             else:
                 print(f"  {display.DIM}No beacons placed.{display.RESET}")
             print()
@@ -855,6 +856,7 @@ class ExamineMixin:
 
         # Also check for undiscovered artifacts while searching
         self._scavenge_artifact_check(room, char)
+        erosion.work(self, room)
 
     def cmd_investigate(self, args):
         """INVESTIGATE — alias for SCAVENGE."""

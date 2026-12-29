@@ -153,9 +153,19 @@ def display_room(room, game_state):
         if names:
             prose("Near you: " + " · ".join(names))
     else:
-        room_desc(room.description)
+        if room.id == "ws_shore" and "north" in room.resources.get("lost_paths", []):
+            room_desc("A wave runs up the sand. The bell is still. White steps stop in midair.")
+        else:
+            room_desc(room.description)
     from engine import mysteries
     mysteries.describe(room, game_state)
+    for direction in room.resources.get("lost_paths", []):
+        if direction in room.exits:
+            continue
+        narrate(f"The way {direction} ends in teeth marks.")
+    if room.zone in game_state.get("beacons", {}) and room.zone not in game_state.get("grafted_zones", {}):
+        from engine import erosion
+        narrate(erosion.warning(game_state["zones"][room.zone]))
     if room.resources.get("fish_water") == "pond":
         from engine.fisheries import population
         count = population(room.resources, game_state.get("day", 1))

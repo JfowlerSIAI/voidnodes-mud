@@ -1,6 +1,6 @@
 """Fish for food or a living pair. A managed pond grows at dawn."""
 
-from engine import dice, display, fisheries, zones
+from engine import erosion, dice, display, fisheries, zones
 
 
 class FishingMixin:
@@ -66,6 +66,7 @@ class FishingMixin:
         dc = 2 if stock or room.resources.get("fish_water") == "wild" else 1
         _, shifts, _ = dice.skill_check(skill, dc)
         fisheries.finish_cast(room.resources, day, shifts >= 0)
+        erosion.work(self, room)
         if shifts < 0:
             display.narrate("A fish slips free. The water grows still.")
             return

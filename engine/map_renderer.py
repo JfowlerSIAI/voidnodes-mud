@@ -281,7 +281,13 @@ def _render_grid(grid, zone_name, zone_id, rooms, current_room_id):
 
 
 def zone_layouts(zones):
-    return {**ZONE_LAYOUTS, **{key: z for key, z in zones.items() if z.get("grid")}}
+    layouts = {**ZONE_LAYOUTS, **{key: z for key, z in zones.items() if z.get("grid")}}
+    for key, zone in zones.items():
+        if zone.get("eaten") and key in layouts:
+            layout = layouts[key]
+            grid = [cell for cell in layout["grid"] if cell[2] not in zone["eaten"]]
+            layouts[key] = dict(layout, grid=grid)
+    return layouts
 
 
 def render_zone_map(zone_id, rooms, current_room_id, zones=None):
