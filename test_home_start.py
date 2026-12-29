@@ -65,6 +65,19 @@ class HomeStartTests(unittest.TestCase):
         self.reload()
         self.assertEqual(self.g.explorer.inventory.count("wax_feather"), 1)
 
+    def test_trying_to_take_a_room_feature_points_to_a_real_view(self):
+        self.play("east", "south", "seek outlasted", "north", "north", "north")
+        self.assertEqual(self.g.current_room().id, "vw_root_wall")
+        before = self.g.explorer.inventory.copy()
+        for command in ("take roots", "get the root wall"):
+            reply = self.play(command).lower()
+            self.assertIn("look at the roots", reply)
+            self.assertNotIn("probe", reply)
+            self.reload()
+            self.assertIn("interwoven", self.play("look at the roots"))
+            self.assertEqual(self.g.explorer.inventory, before)
+        self.assertNotIn("look at the roots", self.play("take boots").lower())
+
     def test_object_words_are_local_to_the_action(self):
         for line in ("put feather", "set feather", "put feather in pack", "lay rope"):
             self.assertEqual(parser.parse(line)[0], "unknown")

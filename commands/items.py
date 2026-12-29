@@ -248,7 +248,8 @@ class ItemsMixin:
         for feature in room.features:
             keywords = feature.get("keywords", [])
             if target in feature.get("name", "").lower() or target in keywords:
-                display.narrate(f"The {feature['name']} is part of the room. Try PROBE to examine it.")
+                name = feature["name"].lower().removeprefix("the ")
+                display.narrate(f"That's part of the room. You can look at the {name}.")
                 return
 
         # Check if the player already has it
