@@ -1,0 +1,631 @@
+{
+  "id": "bowl_wood",
+  "name": "Bowl Wood",
+  "trail": "Next door",
+  "biome": "tidal mangroves",
+  "graft": {"cost": 40, "habitat": "tidal mangroves"},
+  "landing_clue": "A girl in Bowl Wood has put a lamp to bed in a saucer.",
+  "aspect": {"text": "Bowl Wood", "affinity": ["Notice"]},
+  "entry_room": "bowl_wood_cut",
+  "difficulty": "easy",
+  "scavenge_pool": ["resin", "rope", "coral_fragments"],
+  "grid": [
+    [2, 0, "bowl_wood_cut"],
+    [2, 1, "bowl_wood_yard"],
+    [1, 1, "bowl_wood_bed"],
+    [1, 2, "bowl_wood_roost"],
+    [2, 2, "bowl_wood_steps"],
+    [3, 2, "bowl_wood_door"],
+    [3, 1, "bowl_wood_mat"]
+  ],
+  "rooms": [
+    {
+      "id": "bowl_wood_cut",
+      "name": "The Cut",
+      "description": "A boat hangs belly up in a red tree. Under it is a room with no walls. Someone in there is telling a very long story about a peach. Three words come clear. 'Down she sat.' Eleven more boats hang farther in. Below, a cut through the salt grass fills and drains with a long wet kiss. A plank leads east under the boats.",
+      "exits": {"west": "skerry_landing", "east": "bowl_wood_yard"},
+      "resources": {"fish_water": "wild"},
+      "features": [
+        {
+          "id": "bowl_wood_cut_red_tree",
+          "name": "Red Tree",
+          "keywords": [
+            "tree", "boat", "boats", "under boat", "under the boat", "under boats",
+            "under the boats", "in boat", "in the boat", "room", "house", "in boats",
+            "in the boats", "hole in seat", "seat", "elbow", "table", "first boat"
+          ],
+          "description": "Each boat has a hole in the seat for the tree to grow through. In the first boat the tree has grown an elbow and put it on the table."
+        },
+        {
+          "id": "bowl_wood_cut_knot_hole",
+          "name": "Knot Hole",
+          "keywords": [
+            "knot", "hole", "knothole", "through hole", "through the hole", "story", "peach",
+            "words", "through knot hole", "through the knot hole", "in knot hole",
+            "in the knot hole", "in hole", "in the hole", "through knothole",
+            "through the knothole", "two words", "knock", "ear", "listener", "through wood",
+            "through the wood", "peach story", "long story", "story about peach", "voice", "girl",
+            "girl telling story", "three words", "down she sat", "down the she sat",
+            "other two words", "what she said", "two more words", "in room", "in the room",
+            "room with no walls"
+          ],
+          "description": "With your ear to the hole you get two more words. 'It knocked.'"
+        },
+        {
+          "id": "bowl_wood_cut_warm_hollows",
+          "name": "Warm Hollows",
+          "keywords": [
+            "rung", "heels", "your heels", "my heels", "bottom rung", "low rung", "hollows",
+            "crab", "chair rung", "step", "top rung", "claws", "ears", "two hollows", "rungs",
+            "under rung", "under the rung", "hole in rung", "lower rung", "first rung", "shoes",
+            "both feet", "toes", "my feet", "feet", "last rung", "hollow", "worn places",
+            "ladder", "little ladder", "heel", "top step", "rung of chair"
+          ],
+          "description": "Your heels fit the two warm hollows. Down below, the crab takes its claws off its ears."
+        },
+        {
+          "id": "bowl_wood_cut_tall_chair",
+          "name": "Tall Chair",
+          "keywords": [
+            "chair", "high chair", "warm chair", "on chair", "on the chair", "in chair",
+            "in the chair", "back of chair", "front of chair", "under chair", "under the chair",
+            "front legs", "back legs", "legs", "other side of chair", "legs of chair", "leg",
+            "handprints", "mud", "prints", "muddy handprints", "two handprints", "behind chair",
+            "behind the chair", "chair legs", "hands", "small hands", "finger marks",
+            "muddy hands"
+          ],
+          "description": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints."
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_yard",
+      "name": "Small Repairs",
+      "description": "Red roots walk out on stilts. A girl has hung her bed under the boat marked SMALL REPAIRS. The girl has come to the part where her mother speaks. She sits up a little straighter to do it. 'When I carried you, I'd tap on one side of my belly and you'd kick on the other. One wet night we spent the whole night trying to touch fingers.' Her bed hangs north over a pool. East, broad steps climb out of the wood. The cut is west.",
+      "exits": {"west": "bowl_wood_cut", "north": "bowl_wood_bed", "east": "bowl_wood_steps"},
+      "features": [
+        {
+          "id": "bowl_wood_yard_bed_net",
+          "name": "Bed Net",
+          "keywords": [
+            "net", "bed", "in net", "in the net", "small repairs", "boat", "toes", "ten toes",
+            "holes", "through net", "through the net", "ten holes", "in bed", "in the bed"
+          ],
+          "description": "Ten holes at the foot of the net are a good deal bigger than the rest. Two are very big indeed."
+        },
+        {
+          "id": "bowl_wood_yard_dry_mud",
+          "name": "Dry Mud",
+          "keywords": [
+            "under net", "under the net", "under bed", "under the bed", "under boat",
+            "under the boat", "print", "heels", "shelf", "mud", "bottom", "prints",
+            "under bed net", "under the bed net"
+          ],
+          "description": "A little shelf of dry mud holds two heels and the round print of a bare bottom. Someone else likes this story."
+        },
+        {
+          "id": "bowl_wood_yard_one_drop",
+          "name": "One Drop",
+          "keywords": [
+            "story", "mother", "mom", "mum", "woman", "her mother", "mama", "mother speaks",
+            "fingers", "drip", "hand", "wet night", "belly", "kick", "voice", "her voice",
+            "mothers voice", "night", "touch fingers", "daughter", "girl", "little girl",
+            "peach story", "talk", "words", "girls voice", "her story", "tap", "their fingers",
+            "inside boat", "inside the boat", "rain", "drops", "water", "drips"
+          ],
+          "description": "'Did we?' says the girl in her own voice. A long drip falls off the boat. 'Once.'"
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_bed",
+      "name": "A Bed for One",
+      "description": "A thin sweet spring ticks into a clam shell under the bed. All round it the pool is salt. Beside a row of empty jugs the girl has drawn a price in chalk. One peach a jug. She says a peach takes all day to come here by boat. A boat takes all year to mend. The yard is south. A limb runs east.",
+      "exits": {"south": "bowl_wood_yard", "east": "bowl_wood_roost"},
+      "features": [
+        {
+          "id": "bowl_wood_bed_clam_shell",
+          "name": "Clam Shell",
+          "keywords": [
+            "shell", "clam", "in shell", "in the shell", "under bed", "under the bed", "spring",
+            "water", "sweet spring", "pool", "salt", "jugs", "jug", "empty jugs", "price",
+            "chalk", "bed", "in clam shell", "in the clam shell", "inside clam shell",
+            "inside the clam shell", "in clam", "in the clam", "in spring", "in the spring",
+            "in pool", "in the pool", "in water", "in the water", "inside shell",
+            "inside the shell", "in jug", "in the jug", "under shell", "under the shell",
+            "lip of shell", "sweet water", "bottom", "down spring", "down the spring"
+          ],
+          "description": "At the lip of the shell the water is sweet. The salt starts a finger down. A little pink tongue has wiped off the price half a dozen times."
+        },
+        {
+          "id": "bowl_wood_bed_small_house",
+          "name": "Small House",
+          "keywords": [
+            "house", "hut", "home", "inside house", "inside the house", "in house",
+            "in the house", "roof", "wall", "blue house", "room", "under house",
+            "under the house", "outside", "under roof", "under the roof", "girl's house", "door",
+            "in small house", "in the small house", "inside small house",
+            "inside the small house", "in little house", "in the little house",
+            "inside little house", "inside the little house", "through window",
+            "through the window", "window", "in window", "in the window", "elbow",
+            "little white elbow", "white elbow", "in hut", "in the hut", "small white elbow",
+            "under small house", "under the small house", "through door", "through the door"
+          ],
+          "description": "A house on its toes over the spring. Far under the bed you can see a small white elbow come out of a window."
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_roost",
+      "name": "The Night Herons",
+      "description": "From here you can see the whole cut curl round the bed like an ear. At the flood the boats lift an inch off their forks. Little fish pour out of the wood into the air left under each hull. A heron stoops to drink and comes up with a mouth full of stars. The limb runs west to the bed.",
+      "exits": {"west": "bowl_wood_bed"},
+      "features": [
+        {
+          "id": "bowl_wood_roost_high_fork",
+          "name": "High Fork",
+          "keywords": [
+            "fork", "forks", "limb", "boat", "boats", "under boats", "under the boats", "hull",
+            "crab", "claws", "under boat", "under the boat", "little crab", "in fork",
+            "in the fork"
+          ],
+          "description": "An inch above the fork a little crab has his claws up against the bottom of a boat. From where you sit he lifts it all by himself."
+        },
+        {
+          "id": "bowl_wood_roost_long_neck",
+          "name": "Long Neck",
+          "keywords": [
+            "stars", "star", "heron", "herons", "neck", "night herons", "night heron", "in sky",
+            "in the sky", "in neck", "in the neck"
+          ],
+          "description": "One star goes a long way down the heron's neck. You can see it through the thin bits."
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_steps",
+      "name": "The Key Shelf",
+      "description": "Halfway up the steps a shelf holds six white curls of shell. Each has grown round a house key. In the oldest shell a spoon taps a bowl. A much smaller spoon taps back. While you have it to your ear, someone washes both. A reed runs through a hole in the shelf. Rain runs down the hollow reed to the spring below. A little green frog sits astride it with one foot in the flow. West is the yard. South is the smell of hot rice.",
+      "exits": {"west": "bowl_wood_yard", "south": "bowl_wood_door"},
+      "features": [
+        {
+          "id": "bowl_wood_steps_hollow_reed",
+          "name": "Hollow Reed",
+          "keywords": [
+            "reed", "in reed", "in the reed", "down reed", "down the reed", "frog", "green frog",
+            "foot", "feet", "rain", "drop", "in drop", "in the drop", "big toe", "reflection",
+            "toe", "face", "spring"
+          ],
+          "description": "The frog lets a drop build up on his big toe till he can see his whole face in it. Then he lends it to the spring."
+        },
+        {
+          "id": "bowl_wood_steps_oldest_shell",
+          "name": "Oldest Shell",
+          "keywords": [
+            "shell", "shells", "in shell", "in the shell", "key", "keys", "house key", "shelf",
+            "house", "in oldest shell", "in the oldest shell", "curl", "in curl", "in the curl",
+            "teeth", "light", "under key", "under the key"
+          ],
+          "description": "Deep in the curl you can just see the teeth of the key. A little strip of light comes through under them."
+        },
+        {
+          "id": "bowl_wood_steps_under_the_shelf",
+          "name": "Under the Shelf",
+          "keywords": [
+            "under table", "under the table", "under shelf", "underside", "under shells",
+            "under the shells", "under steps", "under the steps", "under keys", "under the keys",
+            "below shelf", "below the shelf", "on underside", "on the underside", "legs",
+            "shelf legs", "shelf bottom"
+          ],
+          "description": "Six little tables hang upside down. The last one has a long blue cloth on it that nearly brushes the ground."
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_door",
+      "name": "Supper for Eight",
+      "description": "By the door a family sits sewing great blue bowls with loops of brass. One bowl rests in your lap. The high water mark comes halfway up your little nail. In the crook of a red twig a boat lies belly up. You can see clear through the cut in the grass to the edge of the world. The steps are north.",
+      "exits": {"north": "bowl_wood_steps"},
+      "locked_exits": {
+        "west": {
+          "target": "bowl_wood_mat",
+          "condition": "solved:bowl_wood",
+          "locked_desc": "The family has the west end of the mat rolled tight against the bowl. A trickle of brine runs out between their knees.",
+          "open_text": "Four pairs of knees lift at once. The mat rolls out west with a soft clap."
+        }
+      },
+      "features": [
+        {
+          "id": "bowl_wood_door_door_sill",
+          "name": "Door Sill",
+          "keywords": [
+            "door", "sill", "house", "in house", "in the house", "inside", "through door",
+            "through the door", "floor", "wall", "far wall", "lap", "slope", "under door",
+            "under the door", "bottom"
+          ],
+          "description": "The floor slopes up at the far wall. How big a lap would it take to hold this house?"
+        },
+        {
+          "id": "bowl_wood_door_little_wick",
+          "name": "Little Wick",
+          "keywords": [
+            "lamp", "white saucer", "saucer", "little white dish", "dish", "light",
+            "little light", "flame", "wick", "oil lamp", "nut", "thread", "jug", "little lamp",
+            "lamp in saucer", "in jug", "in the jug", "reed", "by reed", "by the reed"
+          ],
+          "description": "When the tip of the flame leans out, the tip of a little pink tongue leans with it."
+        }
+      ]
+    },
+    {
+      "id": "bowl_wood_mat",
+      "name": "The Dry End of the Mat",
+      "description": "Here you sit level with the lip of the bowl. A girl poles a jug across a pool on a raft of two green leaves. At the far bank a hand comes out of a boat with a peach in it. The girl has to sit down to hold it. The door is east.",
+      "exits": {"east": "bowl_wood_door"},
+      "features": [
+        {
+          "id": "bowl_wood_mat_peach",
+          "name": "Peach",
+          "keywords": [
+            "fruit", "skin", "girl", "in peach", "in the peach", "stone", "pit", "ear", "cheek",
+            "knuckle", "knock", "knuckles", "on peach", "on the peach", "soft cheek"
+          ],
+          "description": "The girl lays her ear against the soft cheek of the peach. With one bent knuckle she knocks back."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Peach a Jug",
+    "steps": [
+      {
+        "room": "bowl_wood_cut",
+        "question": "Where can you put your feet to hear the end of the story?",
+        "prompt": "Here you sit, high on a warm chair with a little ladder up the front. Your heels bang on the wood each time you swing them. The voice goes on very softly. Down below, a crab has both claws to its ears.",
+        "details": {
+          "feet": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "heels": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "my feet": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "legs": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "my legs": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "my heels": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "under chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "heel": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "shoe": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "shoes": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "my shoes": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "boots": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "toes": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "knees": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "front of chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "under feet": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "toes of boots": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "back of heels": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "my boots": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "ladder": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "little ladder": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "rung": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "rungs": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "step": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "steps": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "ladder rungs": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "top rung": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "on ladder": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "seat": "Someone has worn two smooth hollows in the top rung. One big heel and one small one.",
+          "warm chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "tall chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "crab": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "claws": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "ears": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "crabs": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "little crab": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "little crabs": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "crab ears": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "other crabs": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "below": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "down": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "ground": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "food": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "claw": "It's put a dab of mud on the end of each claw. From where you sit they look like two little boxing gloves.",
+          "high chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints.",
+          "back of chair": "The front legs make a little ladder. On the back legs, just as high, are two small muddy handprints."
+        },
+        "answers": [
+          "rung", "top rung", "first rung", "step", "top step", "ladder", "little ladder",
+          "on ladder", "on top rung", "on rung", "on step", "chair", "steps", "put feet on rung",
+          "put feet on ladder", "put my feet on rung", "put my feet on ladder",
+          "put feet on top rung", "put my feet on top rung", "put feet on step", "feet on ladder",
+          "feet on rung", "feet on top rung", "put heels on rung", "top", "hook feet",
+          "hook heels", "brace feet", "stop", "stop swinging", "stop feet", "stop my feet",
+          "stop swinging feet", "stop swinging my feet", "stop swinging legs",
+          "stop swinging my legs", "still", "still feet", "still my feet", "sit still",
+          "be still", "stay still", "hold still", "sit quietly", "lift feet", "lift my feet",
+          "tuck feet up", "tuck feet", "tuck feet under me", "tuck up feet", "tuck up my feet",
+          "tuck my feet up", "hold feet still", "hold my feet still", "hold feet", "hold my feet",
+          "listen quietly", "sit and listen", "listen at hole", "listen through hole",
+          "listen at knot hole", "listen through knot hole", "put ear to hole", "ear to hole",
+          "press ear to wood", "stand on rung", "stand on ladder", "tuck legs", "climb ladder",
+          "kneel on chair", "sit on feet", "sit on my feet", "tuck my feet under me", "curl up",
+          "sit cross legged", "stop kicking", "stop banging", "be quiet", "quiet", "silence",
+          "step on rung", "sit back", "lean back", "put both feet on rung",
+          "put both feet on ladder", "put both feet on top rung", "put feet on top step",
+          "put heels on top rung", "top step of ladder", "stop moving", "stop swinging my heels",
+          "stop swinging heels", "brace feet on rung"
+        ],
+        "misses": [
+          "listen", "hear", "listen closely", "listen to story", "listen to voice",
+          "listen to girl", "listen to peach", "listen to book", "listen harder",
+          "listen carefully", "listen for words", "listen to words", "listen at chair",
+          "listen to chair", "shout", "louder", "speak up", "call", "call out", "call back",
+          "ask her to speak up", "what", "repeat", "tell me more", "wait", "yes", "swing",
+          "swing feet", "swing legs", "kick", "swing heels", "kick heels", "knock", "knock back",
+          "it knocked", "bang", "stamp feet", "thump", "bang heels", "tap feet"
+        ],
+        "miss_text": "You strain to hear. 'It...' Thump. A dozen voices in the wood say Shhh. You feel a pinch at one heel. Even the little crabs have stopped eating.",
+        "hint": "How many steps up that ladder did it take to get here?",
+        "success": "You settle your feet on the top rung. \"It knocked.\" Then a long wait. From under the boats east of you a small voice asks if you're still there."
+      },
+      {
+        "room": "bowl_wood_bed",
+        "question": "How can the girl mark her spring for someone as high as the house?",
+        "prompt": "The girl has a little oil lamp and two things that float, a black pot and a white saucer. She wants the light to ride the rise and fall of the spring. From the steps you will be looking straight down.",
+        "details": {
+          "girl": "She cups her hands round the lamp. From above you can see every line in her palms.",
+          "lamp": "A wick in half a nut. The nut has a flat foot and a crack just below its lip.",
+          "oil lamp": "A wick in half a nut. The nut has a flat foot and a crack just below its lip.",
+          "wick": "A little tongue of fire, quite still under the boat.",
+          "nut": "It would ship water through that crack in a wink.",
+          "pot": "It floats mouth down. Its round black back is slick with oil.",
+          "black pot": "It floats mouth down. Its round black back is slick with oil.",
+          "in pot": "A pocket of good dry air. Dark as the inside of your fist.",
+          "under pot": "A pocket of good dry air. Dark as the inside of your fist.",
+          "saucer": "It floats right side up. A dry white ring in the middle fits the foot of the lamp.",
+          "white saucer": "It floats right side up. A dry white ring in the middle fits the foot of the lamp.",
+          "in saucer": "In the dry ring sits a folded note no bigger than a tooth.",
+          "ring": "In the dry ring sits a folded note no bigger than a tooth.",
+          "note": "I owe you the first stone. On the back is a plan of an orchard.",
+          "folded note": "I owe you the first stone. On the back is a plan of an orchard.",
+          "back": "A plan of an orchard. Each tree has a name. The last is called Enough to Climb.",
+          "orchard": "Each tree has a name. The last is called Enough to Climb.",
+          "plan": "Each tree has a name. The last is called Enough to Climb.",
+          "stone": "A peach pit, drawn with such care you can feel the little runs in its skin.",
+          "spring": "One cool drop at a time. The shell rocks in its cradle of roots.",
+          "shell": "The spring brims over the lip. Anything afloat here will ride just under the bed.",
+          "bed": "A net of wide mesh. A light below would shine right through.",
+          "under bed": "A span of clear water between the roots. The girl has tied a loose loop of thread here to hold a little craft.",
+          "pool": "Salt water creeps in from the cut. A low ridge of mud keeps it out of the shell.",
+          "jugs": "Each has a little grass collar so the necks won't knock together at night.",
+          "jug": "A little grass collar keeps the neck from knocking against its neighbor.",
+          "boat": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "steps": "From the top even a white dish would be a speck.",
+          "boats": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "under boat": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "under boats": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "roof": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "in boat": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "overhead": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "holes": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "in roof": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "holes in roof": "A hundred little holes in the roof. The girl knows which ones to lie under when she's thirsty.",
+          "story": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "peach": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "her story": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "long story": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "about peach": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "skin of peach": "She has got as far as the skin. There is a good hour left in the flesh.",
+          "frog": "One wet foot. One dry foot. He changes feet now and then.",
+          "foot": "One wet foot. One dry foot. He changes feet now and then.",
+          "green frog": "One wet foot. One dry foot. He changes feet now and then.",
+          "feet": "One wet foot. One dry foot. He changes feet now and then.",
+          "foot of frog": "One wet foot. One dry foot. He changes feet now and then.",
+          "little frog": "One wet foot. One dry foot. He changes feet now and then."
+        },
+        "answers": [
+          "saucer", "white saucer", "dish", "white dish", "saucers", "on saucer", "in saucer",
+          "lamp on saucer", "lamp in saucer", "lamp on white saucer", "lamp in white saucer",
+          "oil lamp on saucer", "oil lamp in saucer", "float saucer", "float white saucer",
+          "float lamp on saucer", "float lamp in saucer", "float lamp on white saucer",
+          "float lamp in white saucer", "float saucer with lamp", "set lamp on saucer",
+          "set lamp in saucer", "set lamp on white saucer", "set lamp in white saucer",
+          "put lamp on saucer", "put lamp in saucer", "put lamp on white saucer",
+          "put lamp in white saucer", "put oil lamp on saucer", "put oil lamp in saucer",
+          "sit lamp on saucer", "light saucer", "choose saucer", "choose white saucer",
+          "point to saucer", "point at saucer", "put light on white saucer",
+          "put light in white saucer"
+        ],
+        "misses": [
+          "pot", "pots", "black pot", "in pot", "on pot", "under pot", "lamp in pot",
+          "lamp on pot", "lamp under pot", "lamp in black pot", "lamp on black pot", "float pot",
+          "float black pot", "float lamp in pot", "float lamp on pot", "put lamp in pot",
+          "put lamp on pot", "put lamp under pot", "set lamp in pot", "set lamp on pot",
+          "choose pot", "choose black pot", "point at pot", "point to pot",
+          "put lamp in black pot", "set lamp in black pot", "put lamp on black pot",
+          "put light on black pot", "put light in black pot", "put light in pot"
+        ],
+        "miss_text": "The lamp slides off the round back. The girl catches it in her skirt. For a breath you can see the bones of both her knees. She wants a flat deck.",
+        "hint": "Which little boat has a dry seat for the lamp and an open sky above it?",
+        "success": "The saucer rides in its loop of thread. The girl guides your hand along the salt line beside it. Three little pits, a smooth stretch, one deep split. You could find that place blind. She points you south to the yard, then east up the steps to supper."
+      },
+      {
+        "room": "bowl_wood_door",
+        "question": "Where on the blue bowl does the sea get into the girl's pool?",
+        "prompt": "A pin of light rides on a white speck. A seam runs round the bowl at the salt line. Your eyes lose it in the blue. Your thumb finds three little pits.",
+        "details": {
+          "bowl": "The glaze is so blue it stains the whites of your eyes. The rough line runs just inside the lip.",
+          "blue bowl": "The glaze is so blue it stains the whites of your eyes. The rough line runs just inside the lip.",
+          "in bowl": "A white speck rides by a bed of fine brown thread. A black pot bobs mouth down.",
+          "lip": "Three pits just inside the lip. Beyond them the glaze feels like a wet tooth.",
+          "salt": "The grains are coarse enough to count. They thin out past the pits.",
+          "salt line": "Three pits, then a run of smooth glaze. At the far end a sharp edge catches your skin.",
+          "line": "Three pits, then a run of smooth glaze. At the far end a sharp edge catches your skin.",
+          "seam": "Past the three pits your thumb skates on smooth glaze, then catches in a deep split. A pulse of cold brine wells up in it.",
+          "along seam": "Three pits. A thumb's width of smooth blue. Then a deep split wet with brine.",
+          "pits": "The pits are dry. Beyond them lies a smooth run just the width of your thumb.",
+          "three pits": "The pits are dry. Beyond them lies a smooth run just the width of your thumb.",
+          "little pits": "The pits are dry. Beyond them lies a smooth run just the width of your thumb.",
+          "pit": "A dry little cup in the glaze. Two more beside it.",
+          "thumb": "A grain of salt in each whorl. A sharp edge just past the smooth stretch.",
+          "smooth stretch": "At the end of it a deep split opens and shuts with each lap of the tide.",
+          "glaze": "At the end of the smooth blue a deep split opens and shuts with each lap of the tide.",
+          "split": "Cold brine comes through in little spurts. On the other side of the split the white saucer heaves.",
+          "deep split": "Cold brine comes through in little spurts. On the other side of the split the white saucer heaves.",
+          "crack": "Cold brine comes through in little spurts. On the other side of the split the white saucer heaves.",
+          "light": "It dips each time a bead of salt water breaks through the seam.",
+          "lamp": "So small a flame. When you breathe in, it leans toward you.",
+          "speck": "A saucer. You can just make out the loop of thread.",
+          "white speck": "A saucer. You can just make out the loop of thread.",
+          "saucer": "It pitches at the far end of the smooth stretch.",
+          "water": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "cut": "The cut is wide open to the tide. Two shrimp go out backward.",
+          "brass": "The loops hold the big pieces together. Between them the glaze can still part.",
+          "family": "A small boy has his cheek on the rim. He can hear the worms at work.",
+          "reed": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "stem": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "spring": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "hollow reed": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "frog": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "little foot": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "little green frog": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "green frog": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "hair": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "foot": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "green hair": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "drop": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot.",
+          "on reed": "A green hair laid across the blue. A drop slides down it. Halfway down, the drop goes round a very small foot."
+        },
+        "answers": [
+          "split", "deep split", "in split", "at split", "split in seam", "split in bowl",
+          "split past pits", "past smooth stretch", "after smooth stretch",
+          "end of smooth stretch", "crack", "deep crack", "crack in bowl", "crack in seam", "gap",
+          "break", "fissure", "wet split", "seam past pits", "point to split", "point at split",
+          "point to deep split", "point at deep split", "point to crack", "point at crack",
+          "touch split", "touch deep split", "touch crack", "feel split", "feel deep split",
+          "feel crack", "feel along seam", "trace seam", "trace salt line",
+          "trace seam with thumb", "slide thumb along seam", "press split", "press crack",
+          "press deep split", "finger on split", "thumb on split", "plug split", "plug crack",
+          "cover split", "cover crack", "feel seam", "feel salt line", "feel along salt line",
+          "feel bowl", "feel rim", "feel lip", "feel for split", "feel for crack", "sew split",
+          "sew crack", "mend split", "mend crack", "feel reed", "touch reed", "trace reed",
+          "feel along reed", "trace line", "feel along rim", "feel with thumb",
+          "trace seam with finger", "feel with finger", "feel for seam", "feel for pits",
+          "find crack", "feel past pits", "feel for leak", "feel past three pits",
+          "feel for deep split", "feel seam with thumb", "feel seam with finger",
+          "feel for deep pit", "feel along bowl", "trace seam of bowl", "trace rim",
+          "feel for gap", "feel split in seam", "feel around bowl", "feel for break",
+          "feel for deep crack", "touch split with thumb"
+        ],
+        "misses": [
+          "pits", "pit", "three pits", "little pits", "three little pits", "in pits", "at pits",
+          "first pit", "second pit", "third pit", "point to pits", "point at pits", "touch pits",
+          "feel pits", "press pits", "plug pits", "cover pits", "smooth stretch", "smooth glaze",
+          "glaze"
+        ],
+        "miss_text": "Dry as old teeth. Your thumb moves on a little way of its own accord. Something at the far end of the smooth blue bites it.",
+        "hint": "The girl taught your hand a short walk. Where did it come to a sharp stop?",
+        "success": "There. The split runs right under the bed. A reed as fine as a hair comes down from the key shelf beside it. Salt water surges through the split. One clear drop hangs in the mouth of the reed. The family waits to see how much of the seam your finger will cover. Look again."
+      },
+      {
+        "room": "bowl_wood_door",
+        "question": "How can your hand keep out the sea and leave the girl her trade?",
+        "prompt": "The pad of your finger spans both the split and the reed. The narrow edge of your nail fits between them. The girl holds an empty jug under the reed. Behind her the lamp dips almost out of sight.",
+        "details": {
+          "finger": "Flat, it would stop both mouths. Turned on edge, it could stand like a wall along the split alone.",
+          "pad": "Soft enough to close both holes at once.",
+          "hand": "At a slant the edge of your nail fits the split like a strip of glass.",
+          "thumb": "The thin edge of your thumbnail fits the split. The soft pad covers the reed as well.",
+          "nail": "A thin, curved wall. Just long enough for the split.",
+          "edge": "The edge of your nail fits in the split without so much as brushing the reed.",
+          "fingernail": "A thin, curved wall. Just long enough for the split.",
+          "thumbnail": "A thin, curved wall. Just long enough for the split.",
+          "split": "A tongue of salt water reaches through it for the lamp.",
+          "crack": "A tongue of salt water reaches through it for the lamp.",
+          "seam": "Two ways through. The split tastes of salt. The reed tastes of rain.",
+          "holes": "One breathes in and out with the sea. One drips at its own slow rate.",
+          "reed": "Rain from the shelf runs down the hollow stem. A drop falls into the jug with a deep sweet note.",
+          "stem": "A clear run from the key shelf to the jug.",
+          "in reed": "A long silver thread of rain.",
+          "mouth": "The mouth of the reed is just clear of the split.",
+          "jug": "In the round belly of the jug the first drop sounds as big as a gong.",
+          "jugs": "Grass collars, clay bellies. A day's work to fill one.",
+          "girl": "She has her ear to the jug. Every drop makes a higher note.",
+          "lamp": "The white saucer is hard against its thread. One more wash of brine will turn it over.",
+          "saucer": "The white saucer is hard against its thread. One more wash of brine will turn it over.",
+          "bed": "A wet fringe of net trails in the salt pool.",
+          "family": "One hand holds a loop of brass ready. Another has a thumb full of soft clay.",
+          "clay": "Enough to take the print of a nail and hold it when your hand is gone.",
+          "water": "Sweet from the reed. Salt from the split.",
+          "sea": "It comes and goes through the split. You can feel it tug at your skin.",
+          "bowl": "In your lap a whole tide weighs about as much as a bowl of soup.",
+          "frog": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "foot": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "feet": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "wet foot": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "one foot": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "green frog": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "little foot": "A frog has climbed over your nail. It took him most of the afternoon.",
+          "under foot": "A frog has climbed over your nail. It took him most of the afternoon."
+        },
+        "answers": [
+          "nail", "nails", "fingernail", "finger nail", "thumbnail", "thumb nail", "edge",
+          "edge of nail", "nail edge", "edge of fingernail", "side of finger", "turn finger",
+          "turn hand", "turn thumb", "turn finger sideways", "turn finger on edge",
+          "turn hand on edge", "turn nail on edge", "finger on edge", "nail in split",
+          "nail on split", "nail in crack", "nail on crack", "finger on split", "finger on seam",
+          "press nail", "press nail into split", "press nail in split", "press nail on split",
+          "press nail into crack", "press fingernail into split", "press thumbnail into split",
+          "press finger on split", "press split", "press seam with nail", "put nail in split",
+          "put nail on split", "put nail in crack", "put finger on split", "put finger on seam",
+          "slide nail into split", "slide nail in split", "fit nail in split",
+          "fit nail into split", "split", "split only", "only split", "just split", "crack",
+          "block split", "block crack", "block split with nail", "block crack with nail",
+          "block split only", "block salt water", "block sea", "stop sea", "stop split",
+          "plug split", "plug crack", "plug split with nail", "plug crack with nail",
+          "seal crack", "seal split with nail", "cover split", "cover crack", "cover only split",
+          "cover split only", "cover split with nail", "cover split with finger",
+          "leave reed open", "spare reed", "feel reed", "touch reed", "leave reed",
+          "spare spring", "leave reed alone", "leave spring open", "seal just split",
+          "close split only", "edge of my nail", "put nail between them",
+          "slip nail between them", "slip nail between", "slide nail between them",
+          "slip nail into gap", "nail between split and reed", "put nail between split and reed",
+          "slide nail between split and reed", "slip nail between split and reed",
+          "put edge of nail between them", "push nail into split", "hold nail between them",
+          "fit nail between", "turn hand sideways", "wedge nail between them",
+          "turn finger edge on", "turn finger edge-on", "turn my finger edge on",
+          "turn my finger edge-on", "turn nail edge on", "turn my finger", "turn edge of nail"
+        ],
+        "misses": [
+          "pad", "finger pad", "flat", "flat finger", "palm", "both", "both holes", "cover both",
+          "cover both holes", "plug both", "plug both holes", "seal both", "block both",
+          "press flat", "press finger flat", "plug reed", "stop reed", "close reed", "block reed",
+          "cover reed", "seal reed", "pinch reed", "cover with thumb", "cover crack and reed",
+          "plug split and reed", "cover reed and split", "cover split and reed",
+          "block both with thumb", "block both with finger", "pad of finger", "press pad",
+          "press finger", "press thumb", "whole finger", "plug hole and reed", "palm of hand",
+          "whole hand", "close both", "close both holes", "stop spring", "block spring",
+          "sew split", "sew crack", "seal split", "sew seam", "sew it up", "mend split",
+          "patch seam", "close seam", "patch split"
+        ],
+        "miss_text": "The jug falls silent. The girl puts her ear to it, then yours. A long way off, in the dark of the jug, a peach falls to the ground. She lifts your finger a hair. Try the thin edge.",
+        "hint": "A sea wall can be as thin as a nail. The rain still needs a way through.",
+        "success": "Your nail stands between the girl and the sea. She lifts her lamp to see how high you go. The family packs clay against your nail and slips a brass loop over the print. The jug sings up the scale. On the mat just west of you lies a loose white curl, the Salt Seam, small enough to take between two fingers."
+      }
+    ],
+    "after": "A thin wall bears the print of a fingernail. The lamp comes round on its little white dish. Each time it passes the reed you can see how full the jug is. The dry end of the mat lies west."
+  },
+  "artifact": {
+    "id": "bowl_wood_salt_seam",
+    "name": "Salt Seam",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bowl_wood_mat"},
+    "description": "A white curl cast from the edge of a tide. Keep it for resin and coral fragments at your pad, enough to start a small mend. Or feed it once for 6 motes.",
+    "hint_sensory": "a white curl with three little dents",
+    "notice_dc": -10,
+    "discovery_text": "The Salt Seam lies loose on the mat beside your hand. Three little pits fit the tip of your finger. You can take it.",
+    "keep_items": ["resin", "coral_fragments"],
+    "keep_effect": "At your pad the white curl comes apart into coral fragments and a bead of resin. Warm in your hand, the resin smells of a boat hauled out for the last time. You have the makings of a good tight seam.",
+    "mote_value": 6,
+    "feed_effect": "The white curl opens like a hand. For a moment the whole cut runs through it, boats afloat, lamps lit, a peach pit on its way out to sea. Then six small lights swim free. +6 motes."
+  }
+}
