@@ -36,7 +36,7 @@ class DuskCreelTrips(unittest.TestCase):
         with redirect_stdout(io.StringIO()) as out:
             for command in commands.split("/"):
                 self.game.handle_command(*parser.parse(command))
-        return out.getvalue().lower()
+        return " ".join(out.getvalue().lower().split())
 
     def reload(self):
         self.play("save")

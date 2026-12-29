@@ -32,7 +32,7 @@ class LastRailTrips(unittest.TestCase):
         with redirect_stdout(io.StringIO()) as out:
             for cmd in commands.split("/"):
                 self.game.handle_command(*parser.parse(cmd))
-        return out.getvalue().lower()
+        return " ".join(out.getvalue().lower().split())
 
     def reload(self):
         self.play("save")

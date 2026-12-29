@@ -124,7 +124,7 @@ class DiscoveryTests(unittest.TestCase):
     def test_the_skerry_moves_only_on_confirm_and_remembers_visits(self):
         text = self.run_game("skip", "east", "south", "seek apple slope", "seek sun",
                              "seek home", "seek farther", "look", "seek farther yes", "quit")
-        self.assertNotIn("sky", save.load_game("tuft"))
+        self.assertEqual(save.load_game("tuft")["sky"]["passed"], [])
         self.assertIn("lose these places", text)
         self.run_game("1", "seek farther", "seek farther yes", "quit")
         state = save.load_game("tuft")
