@@ -1,0 +1,651 @@
+{
+  "id": "shell_law",
+  "name": "Shell Law",
+  "trail": "House rules",
+  "biome": "painted wood and warm straw",
+  "landing_clue": "At Shell Law a red hen sits on twelve pairs of boots. Here comes a thirteenth pair.",
+  "aspect": {"text": "Shell Law", "affinity": ["Notice"]},
+  "entry_room": "shell_law_lip",
+  "difficulty": "easy",
+  "scavenge_pool": ["plant_fiber", "wire", "torn_fabric"],
+  "grid": [
+    [0, 1, "shell_law_floor"],
+    [1, 0, "shell_law_bench"],
+    [1, 1, "shell_law_last"],
+    [2, 1, "shell_law_run"],
+    [2, 2, "shell_law_dust"],
+    [3, 0, "shell_law_crop"],
+    [3, 1, "shell_law_court"],
+    [4, 1, "shell_law_lip"]
+  ],
+  "rooms": [
+    {
+      "id": "shell_law_lip",
+      "name": "The Cut Edge",
+      "description": "A saw has cut a game board clean through the middle of a town. Twelve men stand in the wood of the rim. Each holds out a hat. In the lining of each hat is one deep thumbprint. Your own thumb has left a print in the dust just past the last hat. The court lies north. The skerry lies south.",
+      "exits": {"south": "skerry_landing", "north": "shell_law_court"},
+      "features": [
+        {
+          "id": "shell_law_lip_wooden_hat",
+          "name": "Wooden Hat",
+          "keywords": [
+            "hat", "hats", "in hats", "in the hats", "thumbprint", "thumbprints", "votes", "men",
+            "rim", "next to hat", "beside hat", "hole", "my hand", "my print", "my thumbprint",
+            "fingerprint", "print", "thirteenth hat", "twelfth hat", "last hat", "thumb mark",
+            "deep thumbprint", "last wooden hat", "last man", "twelfth man", "twelve hats",
+            "under hat", "under the hat", "under last hat", "under the last hat", "under hats",
+            "under the hats", "first hat", "in first hat", "in the first hat", "last thumbprint",
+            "third print", "twelve men", "wood", "game board", "board"
+          ],
+          "description": "Eleven thumbs have gone in up to the nail. In the last hat you can see where a man had two tries. His third print lies snug in a dip right under yours."
+        },
+        {
+          "id": "shell_law_lip_one_more_vote",
+          "name": "One More Vote",
+          "keywords": [
+            "dip", "thumb", "my thumb", "vote", "my vote", "in dip", "in the dip", "dip in rim",
+            "smooth dip", "inside dip", "inside the dip", "try dip", "thumb in dip",
+            "my hand in dip", "in smooth dip", "in the smooth dip", "my thumb in dip",
+            "thumb in hat", "in dip in hat", "in the dip in hat", "my print in dust",
+            "thirteenth vote", "last vote", "thirteenth print", "in dust", "in the dust", "dust",
+            "my mark", "prints in dust", "my thumb in dust", "our thumb"
+          ],
+          "description": "You try your thumb in the dip. From up at the court comes a long low cluck. You lift your thumb. The hen goes back to counting at thirteen."
+        },
+        {
+          "id": "shell_law_lip_hat_lining",
+          "name": "Hat Lining",
+          "keywords": [
+            "in hat", "in the hat", "inside hat", "inside the hat", "inside last hat",
+            "inside the last hat", "inside wooden hat", "inside the wooden hat", "bottom",
+            "in last wooden hat", "in the last wooden hat", "in last hat", "in the last hat",
+            "bottom of hat", "bottom of last hat", "in wooden hat", "in the wooden hat",
+            "in thumbprint", "in the thumbprint", "inside thumbprint", "inside the thumbprint",
+            "deep in hat", "in last thumbprint", "in the last thumbprint", "lining",
+            "bottom of thumbprint", "in print", "in the print", "in hole", "in the hole",
+            "in wooden hats", "in the wooden hats", "deep in thumbprint", "in last print",
+            "in the last print", "in his hat", "in his thumbprint", "under thumb",
+            "under the thumb"
+          ],
+          "description": "Down in the thumbprint the rows of corn go round and round a little white house. You put your thumb over the hat. The kitchen light comes on."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_court",
+      "name": "The Full Court",
+      "description": "An old red hen sits on the bench. Now and then she sets one foot on a long black robe. A trough runs west. A strip of black and white squares runs north. South lies the cut.",
+      "exits": {"south": "shell_law_lip", "west": "shell_law_crop", "north": "shell_law_run"},
+      "features": [
+        {
+          "id": "shell_law_court_warm_hollow",
+          "name": "Warm Hollow",
+          "keywords": [
+            "hollow", "bench", "under hen", "under the hen", "nest", "shell", "eggs", "dip",
+            "dips", "two dips", "smooth dip", "two smooth dips"
+          ],
+          "description": "The bench has two smooth dips in it the size of eggs. You can warm the tips of both elbows at once."
+        },
+        {
+          "id": "shell_law_court_back_toe",
+          "name": "Back Toe",
+          "keywords": [
+            "feet", "hens feet", "hen's feet", "foot", "her feet", "under bench",
+            "under the bench", "under robe", "under the robe", "claws", "her claws", "claw marks",
+            "marks", "her foot", "back claw", "toes", "toe", "back of bench", "row", "rows",
+            "dust", "in dust", "in the dust", "ground", "under seat", "under the seat",
+            "feet of hen"
+          ],
+          "description": "In the dust under the bench are three neat rows of four claw marks. A little way off, all by itself, is one made with the back toe."
+        },
+        {
+          "id": "shell_law_court_steel_glasses",
+          "name": "Steel Glasses",
+          "keywords": [
+            "hen", "red hen", "old hen", "old red hen", "judge", "on bench", "on the bench",
+            "her", "hat", "bill", "beak", "eyes", "her glasses", "glasses", "lens", "left lens",
+            "right lens", "face", "grain", "wheat", "loaf", "spectacles", "under glasses",
+            "under the glasses"
+          ],
+          "description": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_crop",
+      "name": "The Feed Trough",
+      "description": "The hen ate the rules here. A wet scrap still clings to the tin. MUST does as you do. END puts all the men back in the box. A small blunt beak has punched a hole in the word box. The court lies east.",
+      "items": ["plant_fiber"],
+      "exits": {"east": "shell_law_court"},
+      "features": [
+        {
+          "id": "shell_law_crop_wet_scrap",
+          "name": "Wet Scrap",
+          "keywords": [
+            "scrap", "rules", "paper", "tin", "back", "back of scrap", "scrap of paper",
+            "rule book"
+          ],
+          "description": "On the back in tiny print, One, two, buckle my shoe. A star shines through the hole."
+        },
+        {
+          "id": "shell_law_crop_beak_hole",
+          "name": "Beak Hole",
+          "keywords": [
+            "hole", "in hole", "in the hole", "through hole", "through the hole", "box",
+            "word box", "through tin", "through the tin", "in tin", "in the tin", "star"
+          ],
+          "description": "One star fits in it. If you move your head a bit you can see the next one."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_run",
+      "name": "The Trial Run",
+      "description": "Three squares in a row bear a cup, a bell and a bun. The paint has worn through in the middle of each. Dust blows in from the east. The last row lies north and the court south.",
+      "exits": {
+        "south": "shell_law_court",
+        "east": "shell_law_dust",
+        "north": "shell_law_last"
+      },
+      "features": [
+        {
+          "id": "shell_law_run_painted_bell",
+          "name": "Painted Bell",
+          "keywords": ["bell", "under bell", "under the bell", "tongue", "paint", "worn paint"],
+          "description": "In the bare patch in the middle of the bell a woodworm has cut a fine little ear."
+        },
+        {
+          "id": "shell_law_run_bell_rope",
+          "name": "Bell Rope",
+          "keywords": [
+            "under board", "under the board", "under square", "under the square",
+            "under game board", "under the game board", "under paint", "under the paint",
+            "under cup", "under the cup", "rope", "thread", "thread under board", "woodworm",
+            "ear", "under squares", "under the squares", "behind bell", "behind the bell",
+            "below board", "below the board", "under bun", "under the bun", "under bell rope",
+            "under the bell rope", "under row", "under the row", "below bell", "below the bell",
+            "under feet", "under the feet"
+          ],
+          "description": "One fine thread runs from the tongue of the bell to a hook below the cup. A short way along it is a swing just right for a worm."
+        },
+        {
+          "id": "shell_law_run_painted_bun",
+          "name": "Painted Bun",
+          "keywords": [
+            "bun", "black currants", "currants", "crumb", "crumbs", "currant", "painted currants",
+            "painted bread", "in bun", "in the bun", "on bun", "on the bun", "bread", "buns",
+            "seventh", "seventh currant", "six legs", "six thin legs", "legs", "little legs",
+            "black nail", "little black nail", "nail", "nails"
+          ],
+          "description": "Six black currants are painted on the bun. A seventh, a little way off, has got as far as the edge of the board on six thin legs."
+        },
+        {
+          "id": "shell_law_run_painted_cup",
+          "name": "Painted Cup",
+          "keywords": [
+            "cup", "tea cup", "teacup", "in cup", "in the cup", "bottom of cup", "cup square",
+            "rim", "on cup", "on the cup", "drink", "inside cup", "inside the cup",
+            "in painted cup", "in the painted cup", "fly", "fly in cup", "in bottom of cup",
+            "in the bottom of cup", "wig"
+          ],
+          "description": "Someone has painted a fly in the bottom of the cup. It takes off its wig to drink."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_dust",
+      "name": "The Dust Bath",
+      "description": "A long line of boot prints ends at a child's bare knee. In each print but the last is a little three-toed star. At the turn the boots double back. So do the stars. The painted squares lie west.",
+      "exits": {"west": "shell_law_run"},
+      "features": [
+        {
+          "id": "shell_law_dust_knee_print",
+          "name": "Knee Print",
+          "keywords": [
+            "knee", "bare knee", "print", "prints", "boot prints", "dust", "stars", "last print"
+          ],
+          "description": "Just past the knee are two more dents in the dust. One for the chin and one for the very end of the nose."
+        },
+        {
+          "id": "shell_law_dust_nose_print",
+          "name": "Nose Print",
+          "keywords": [
+            "nose", "end of nose", "chin", "dents", "past nose", "past the nose", "ant",
+            "two fans", "sneeze", "two dents"
+          ],
+          "description": "Two thin fans of dust spread out from the nose. Between them, on a strip of still ground, an ant has got safely across."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_last",
+      "name": "The Last Row",
+      "description": "A great bare foot is painted across two squares. Heel on the left, toes on the right. A brass pin runs through the big toe. Beyond the foot the board ends in a flap to the north. A low bench lies west. The trial run lies south.",
+      "exits": {"south": "shell_law_run", "west": "shell_law_bench"},
+      "locked_exits": {
+        "north": {
+          "target": "shell_law_floor",
+          "condition": "solved:shell_law",
+          "locked_desc": "The flap will lift a hair. Under it a whole crowd of hats comes off at once.",
+          "open_text": "The first man walks off. He goes a long way down. A small hand comes up for the rest."
+        }
+      },
+      "features": [
+        {
+          "id": "shell_law_last_three_toes",
+          "name": "Three Toes",
+          "keywords": [
+            "must", "chick", "behind me", "behind you", "prints", "toes", "tracks", "dust",
+            "last print", "under foot", "under the foot", "behind", "print", "sparrow"
+          ],
+          "description": "In the dust just behind you, three little toes point the same way yours do. The next print is beside you."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_bench",
+      "name": "Under the Bench",
+      "description": "From here you can see the works. A stout spring under the heel needs the weight of a boot. The pin under the toes will sink for a sparrow. Both must sink at once. A blue chalk stocking fits the sole to a hair. East lies the last row.",
+      "items": ["wire"],
+      "exits": {"east": "shell_law_last"},
+      "features": [
+        {
+          "id": "shell_law_bench_blue_stocking",
+          "name": "Blue Stocking",
+          "keywords": ["stocking", "chalk", "blue chalk", "sole", "toe", "toes"],
+          "description": "A pink toe sticks out through a hole in the blue. Six short strokes of chalk have gone to the nail alone."
+        },
+        {
+          "id": "shell_law_bench_bench_edge",
+          "name": "Bench Edge",
+          "keywords": [
+            "bench", "low bench", "under bench", "under the bench", "edge", "seat", "heads",
+            "row of heads", "lunch", "under seat", "under the seat"
+          ],
+          "description": "A row of heads in chalk along the edge of the seat. From down here you can see what they all had for lunch."
+        }
+      ]
+    },
+    {
+      "id": "shell_law_floor",
+      "name": "Off the Board",
+      "description": "Down here the flap is a front step. The foot on its back fits a pair of blue chalk legs. A child on the floor walks the step along on two fingers. Behind it a file of little men goes out across the rug. The way back up lies south.",
+      "exits": {"south": "shell_law_last"},
+      "features": [
+        {
+          "id": "shell_law_floor_rug_fringe",
+          "name": "Rug Fringe",
+          "keywords": ["rug", "fringe", "edge of rug", "floor", "stars", "tracks", "prints"],
+          "description": "At the edge of the rug the loose ends are tied in pairs. One pair has come undone."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Law of the Hen",
+    "steps": [
+      {
+        "room": "shell_law_court",
+        "question": "Which egg at the court will hatch a second player?",
+        "prompt": "Two eggs roll out into the light. Through one shell you can see MUST. Through the other, END. A little man lends you his spoon. He would like to stay out of the box.",
+        "details": {
+          "eggs": "Both are soft as lips at the wide end. One tap there would do it.",
+          "egg": "One says MUST and one says END. Each has a soft spot for the spoon.",
+          "shell": "The words swim just under the skin.",
+          "shells": "The words swim just under the skin.",
+          "in eggs": "Two small bills. One opens each time you open your mouth. The other yawns.",
+          "must": "You knock on your knee. Something knocks back from inside MUST.",
+          "must egg": "You knock on your knee. Something knocks back from inside MUST.",
+          "in must": "A small bent leg kicks when you kick.",
+          "end": "Inside END a wee hand of a wing draws a lid shut.",
+          "end egg": "Inside END a wee hand of a wing draws a lid shut.",
+          "in end": "A long dark box. Each man has a bed cut to his shape.",
+          "spoon": "A good egg spoon. On the back is a dent the size of a beak.",
+          "man": "His wig has slipped round. He has one very grand ear.",
+          "men": "They tuck their cold hands up under the hen.",
+          "men of law": "They tuck their cold hands up under the hen.",
+          "hen": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "under hen": "Six pairs of boots and a hot little pot of tea.",
+          "box": "A snug fit for twelve. The men have put in for a window.",
+          "trough": "West of here. That was where she ate the rules.",
+          "bill": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "beak": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "under bill": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "red hen": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "old red hen": "A little pair of steel glasses rides well down her bill. The left lens makes a grain of wheat as big as a loaf.",
+          "glasses": "On the inside of each arm, eleven small bites and one neat hole. The court taught her to read by the light of a candle. She ate the wick.",
+          "lens": "On the inside of each arm, eleven small bites and one neat hole. The court taught her to read by the light of a candle. She ate the wick.",
+          "lenses": "On the inside of each arm, eleven small bites and one neat hole. The court taught her to read by the light of a candle. She ate the wick.",
+          "steel glasses": "On the inside of each arm, eleven small bites and one neat hole. The court taught her to read by the light of a candle. She ate the wick.",
+          "hats": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "hat": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "votes": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "thumbprint": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "thumbprints": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "vote": "Twelve men want to leave the game. They have put a thumb to the vote in each hat. All twelve prints point out.",
+          "robe": "Under the hem twelve pairs of little black boots stamp in turn.",
+          "black robe": "Under the hem twelve pairs of little black boots stamp in turn.",
+          "in box": "A snug fit for twelve. The men have put in for a window.",
+          "inside box": "A snug fit for twelve. The men have put in for a window.",
+          "under lid": "A snug fit for twelve. The men have put in for a window.",
+          "box lid": "A snug fit for twelve. The men have put in for a window.",
+          "game box": "A snug fit for twelve. The men have put in for a window.",
+          "in game box": "A snug fit for twelve. The men have put in for a window.",
+          "through window": "A snug fit for twelve. The men have put in for a window.",
+          "window": "A snug fit for twelve. The men have put in for a window.",
+          "little man": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "small man": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "man with spoon": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "man of law": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "man who lent spoon": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "owner of spoon": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "spoon man": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "man who gave me spoon": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "spoon owner": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "person": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "who lent me spoon": "He looks at himself in the back of the spoon and sets his wig straight. In the bowl it falls off.",
+          "wig": "Under the wig his hair is done up in just the same way.",
+          "his wig": "Under the wig his hair is done up in just the same way.",
+          "hair": "Under the wig his hair is done up in just the same way.",
+          "his hair": "Under the wig his hair is done up in just the same way.",
+          "man wig": "Under the wig his hair is done up in just the same way.",
+          "under wig": "Under the wig his hair is done up in just the same way.",
+          "in wig": "Under the wig his hair is done up in just the same way.",
+          "under his wig": "Under the wig his hair is done up in just the same way.",
+          "wig on man": "Under the wig his hair is done up in just the same way."
+        },
+        "answers": [
+          "must", "must egg", "egg must", "must shell", "first", "first egg", "break must",
+          "break must egg", "break must shell", "break first egg", "crack must", "crack must egg",
+          "crack must shell", "crack first egg", "tap must", "tap must egg", "tap first egg",
+          "tap must with spoon", "tap must egg with spoon", "hit must", "hit must egg",
+          "hatch must", "hatch must egg", "hatch first egg", "open must", "open must egg",
+          "choose must", "choose must egg", "spoon must", "spoon on must", "spoon on must egg",
+          "leave end", "leave end alone", "leave end in shell", "leave end egg alone",
+          "crack must with spoon", "crack must egg with spoon", "strike must",
+          "open must with spoon", "tap egg marked must", "hatch egg marked must", "must one"
+        ],
+        "misses": [
+          "end", "end egg", "egg end", "end shell", "second", "second egg", "break end",
+          "break end egg", "break second egg", "crack end", "crack end egg", "crack second egg",
+          "tap end", "tap end egg", "tap end with spoon", "tap end egg with spoon", "hatch end",
+          "hatch end egg", "open end", "open end egg", "choose end", "spoon on end", "both",
+          "both eggs", "break both", "break eggs", "break both eggs", "crack both", "crack eggs",
+          "crack both eggs", "hatch both", "hatch both eggs", "tap both", "spoon", "tap egg",
+          "crack egg", "break egg", "hatch egg", "crack end with spoon", "hit end", "ring bell",
+          "vote", "knock", "tip eggs", "buckle shoes", "buckle my shoes", "buckle shoe",
+          "buckle my shoe", "buckle boots", "buckle my boots", "tie shoes", "tie my shoes",
+          "one two", "one two buckle my shoe", "tap must and end", "tap end and must",
+          "tap both eggs", "tap end then must", "tap must then end", "crack end and must",
+          "tap both with spoon", "tap both eggs with spoon", "why", "why not", "why box",
+          "why in box", "why is that", "ask why", "ask him why", "why not end", "what happens",
+          "what if end", "what happens if end"
+        ],
+        "miss_text": "Your spoon dips near END. All twelve men lie flat and fold their hands on their chests. One peeks to see if you have gone. Both shells are still whole.",
+        "hint": "A bit of the old law stuck to the feed trough west of court.",
+        "success": "A wet little MUST falls out and takes you for its mother. You sneeze. A very small sneeze comes up from your shoe. The hen tucks END back under her. Out from under her come a hundred little black boots."
+      },
+      {
+        "room": "shell_law_court",
+        "question": "How can you tell which feet MUST has followed at court?",
+        "prompt": "A hundred small black boots. Somewhere in the crush is your chick. A bit of wet down tickles the tip of your nose.",
+        "details": {
+          "boots": "They come in pairs. One man has his on the wrong feet.",
+          "boot": "They come in pairs. One man has his on the wrong feet.",
+          "black boots": "They come in pairs. One man has his on the wrong feet.",
+          "little boots": "They come in pairs. One man has his on the wrong feet.",
+          "hundred boots": "They come in pairs. One man has his on the wrong feet.",
+          "hundred little black boots": "They come in pairs. One man has his on the wrong feet.",
+          "crush": "They come in pairs. One man has his on the wrong feet.",
+          "men": "They come in pairs. One man has his on the wrong feet.",
+          "little men": "They come in pairs. One man has his on the wrong feet.",
+          "man": "They come in pairs. One man has his on the wrong feet.",
+          "feet": "They come in pairs. One man has his on the wrong feet.",
+          "shoes": "They come in pairs. One man has his on the wrong feet.",
+          "little feet": "They come in pairs. One man has his on the wrong feet.",
+          "crowd": "They come in pairs. One man has his on the wrong feet.",
+          "wrong boots": "They come in pairs. One man has his on the wrong feet.",
+          "row": "They come in pairs. One man has his on the wrong feet.",
+          "little black boots": "They come in pairs. One man has his on the wrong feet.",
+          "for must": "A tiny pink toe pokes out of a boot. Before you can count the claws it goes in again.",
+          "for chick": "A tiny pink toe pokes out of a boot. Before you can count the claws it goes in again.",
+          "for boots": "A tiny pink toe pokes out of a boot. Before you can count the claws it goes in again.",
+          "for my chick": "A tiny pink toe pokes out of a boot. Before you can count the claws it goes in again.",
+          "for my shoe": "A tiny pink toe pokes out of a boot. Before you can count the claws it goes in again.",
+          "down": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "bit of wet down": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "wet down": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "feather": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "bit of down": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "tickle": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "tip": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "tip of nose": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "my nose": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "nose": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "tip of my nose": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "wet feather": "It won't come off the tip of your nose. You can see it with both eyes at once.",
+          "chick": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "must": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "little must": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my chick": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my foot": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my shoe": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my shoes": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my boots": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "shoe": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my boot": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "in boots": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "in shoe": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "in my shoe": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "inside boot": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "laces": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "toe": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "toes": "You say, 'Now where did you get to?' A little voice says, 'To?'",
+          "my toes": "You say, 'Now where did you get to?' A little voice says, 'To?'"
+        },
+        "answers": [
+          "sneeze", "sneeze again", "sneeze twice", "sneeze once", "sneeze into hand",
+          "sneeze into shoe", "sneeze loudly", "sneeze at boots", "sneeze at must",
+          "little sneeze", "another sneeze", "big sneeze", "make sneeze", "tickle my nose",
+          "tickle nose", "tickle tip of nose", "tickle myself", "tickle nose with feather",
+          "tickle my nose with feather", "tickle nose with down", "sneeze into boots",
+          "sneeze in boots", "achoo", "atchoo", "achoo again", "ah choo", "atchou", "ahchoo",
+          "aaaachoo", "achooo", "ahh choo", "a-choo", "haa choo", "ah-choo", "ah chew", "aaachoo",
+          "choo", "choo choo", "sneezing", "sneeze back", "sneeze at chick", "sneeze into boot",
+          "sneeze in shoe", "sneeze on boots"
+        ],
+        "misses": [
+          "stamp", "stomp", "jump", "jump up", "clap", "clap hands", "whistle", "tap", "tap feet",
+          "tap boot", "tap shoe", "tap boots", "tap must", "call must", "call", "call chick",
+          "shout", "yell", "cough", "must", "hop", "lift foot", "kick", "kick boots",
+          "shake foot", "shake boots", "raise foot", "wiggle toes", "walk", "stamp foot",
+          "stomp foot", "tap spoon", "tap boots with spoon", "tickle boots", "squeak", "knock",
+          "rub nose", "rub my nose", "wipe nose", "blow nose", "blow my nose", "touch nose",
+          "blow", "pull boots off"
+        ],
+        "miss_text": "The whole court jumps. A hundred little men come down with a bump. The feather takes a turn in the air and lands back on your nose.",
+        "hint": "Your chick did just what you did, down at the end of your leg. What did you do?",
+        "success": "You sneeze. A very small sneeze comes up from your shoe. The man in the wrong boots sneezes too. For a moment you have two children. The hen takes the big one back. North on the trial run a bell wants ringing."
+      },
+      {
+        "room": "shell_law_run",
+        "question": "Where can you step on the trial run to make MUST ring the bell?",
+        "prompt": "You step from the cup to the bell. BONG. It has a real tongue under the board. MUST steps onto the cup. Ahead lies the bun. A man of law shuts his eyes. He wants to hear the chick ring the bell all by itself.",
+        "details": {
+          "cup": "The cup is behind you. Three wet toes grip its rim.",
+          "on cup": "MUST rocks on its heels, just as you do.",
+          "bell": "It rang deep when you stepped here. What sort of note could a foot that small fetch out of it?",
+          "on bell": "Two boots. No room for a third foot.",
+          "under bell": "The tongue hangs by a thread. Even a chick could swing it.",
+          "tongue": "Light as a dry pea.",
+          "bun": "One square ahead. Each currant is a little black nail.",
+          "on bun": "No feet yet. Just a few crumbs of rust.",
+          "must": "It waits for you to leave a square. Then it has that square all to itself.",
+          "chick": "It waits for you to leave a square. Then it has that square all to itself.",
+          "feet": "Your boots are on the bell. The chick's feet are where yours just were.",
+          "boots": "Wet prints lead from the cup to the bell.",
+          "prints": "A star of three toes has come down in the print you left on the cup.",
+          "squares": "Cup, bell, bun. One short stride from each to the next.",
+          "run": "Cup behind, bell here, bun ahead. The dust east of here holds a much longer run of prints.",
+          "man": "He has his eyes shut tight. Both ears point at the ground.",
+          "man of law": "He has his eyes shut tight. Both ears point at the ground.",
+          "eyes": "He has left a slit just wide enough to see a bun.",
+          "under board": "The tongue hangs by a thread. Even a chick could swing it.",
+          "under game board": "The tongue hangs by a thread. Even a chick could swing it.",
+          "under square": "The tongue hangs by a thread. Even a chick could swing it.",
+          "beneath board": "The tongue hangs by a thread. Even a chick could swing it.",
+          "under painted bell": "The tongue hangs by a thread. Even a chick could swing it.",
+          "under bell rope": "The tongue hangs by a thread. Even a chick could swing it.",
+          "under feet": "The tongue hangs by a thread. Even a chick could swing it."
+        },
+        "answers": [
+          "bun", "red bun", "painted bun", "on bun", "to bun", "step on bun", "step to bun",
+          "step onto bun", "step on painted bun", "stand on bun", "walk to bun", "walk on bun",
+          "walk onto bun", "move to bun", "move onto bun", "jump to bun", "jump on bun",
+          "hop on bun", "hop to bun", "forward", "ahead", "step forward", "step ahead",
+          "one step forward", "one step ahead", "step forward one square", "move forward",
+          "move ahead", "next square", "step to next square", "cup", "on cup", "to cup",
+          "step on cup", "step onto cup", "step to cup", "step back to cup", "step back onto cup",
+          "back to cup", "stand on cup", "move to cup", "step back", "step backward",
+          "step backwards", "back", "backward", "backwards", "swap", "swap places",
+          "swap with must", "swap with chick", "off", "step off", "step off bell",
+          "move off bell", "leave bell", "walk forward", "step past bell", "hop forward",
+          "one step", "step one square", "turn back", "move back", "hop back", "jump off",
+          "step onto next square", "step off onto bun", "walk ahead", "step bun", "step cup",
+          "move bun", "move cup", "onward to bun", "step back cup"
+        ],
+        "misses": [
+          "bell", "on bell", "step on bell", "step to bell", "stand on bell", "stamp", "stomp",
+          "stamp on bell", "stomp on bell", "jump", "jump on bell", "ring", "ring bell",
+          "ring bell with must", "must", "chick", "lift must", "lift chick", "put must on bell",
+          "put chick on bell", "move must", "move chick", "move must to bell",
+          "move chick to bell", "wait", "stay", "stay still", "sound bell", "knock bell",
+          "knock on bell", "tap bell", "strike bell", "hit bell", "ring it", "stay put"
+        ],
+        "miss_text": "BONG. The little man opens one eye. He knows a size nine when he hears one. Your boots still fill the bell. MUST waits on the cup.",
+        "hint": "The chick has a great fondness for a spot you just left warm.",
+        "success": "You step clear. MUST steps into the print you left on the bell. Ting. The man of law puts that sound in his pocket for the walk home. North at the last row there are two squares to press at once."
+      },
+      {
+        "room": "shell_law_last",
+        "question": "Which half of the foot should you step on first at the last row?",
+        "prompt": "A white square as wide as the foot runs along its near edge. You stand on the white. MUST stands one square behind you. Two steps to press both catches. Heel or toes first?",
+        "details": {
+          "foot": "Heel to the left, toes to the right. You can reach either from here. Then one short step across.",
+          "painted foot": "A child's foot, drawn so large you could sleep in the arch.",
+          "heel": "You try it with a thumb. The spring pushes your whole arm back.",
+          "on heel": "A deep boot print. The spring has pressed the grain of the wood into the sole.",
+          "under heel": "A coil as thick as your wrist. The view is better from the bench to the west.",
+          "spring": "It will take your full weight to hold it down.",
+          "stiff spring": "It will take your full weight to hold it down.",
+          "toes": "The brass pin dips under the tip of your little finger.",
+          "toe": "The pin will sink for the weight of a chick.",
+          "big toe": "A small brass head sits flush with the nail.",
+          "on toes": "Someone has drawn three little claws in the dust.",
+          "under toes": "A wire fine as hair leads from the pin to the flap.",
+          "pin": "A chick could hold it down with one foot.",
+          "brass pin": "A chick could hold it down with one foot.",
+          "squares": "Your last step is where your boots will be. Your first is where MUST will be.",
+          "must": "The little bird is so light it can stand on a fold in your sock.",
+          "chick": "The little bird is so light it can stand on a fold in your sock.",
+          "flap": "Two catches. One goes to the heel and one to the toes.",
+          "under flap": "Twelve men wait below with their hats in their hands.",
+          "bench": "West of here you can get your head down low enough to see both catches.",
+          "boots": "Heavy enough for the stiff spring. The chick weighs about as much as a lace.",
+          "white": "From the white you can step onto either half of the foot. MUST will come up onto the white.",
+          "white square": "From the white you can step onto either half of the foot. MUST will come up onto the white.",
+          "start": "From the white you can step onto either half of the foot. MUST will come up onto the white.",
+          "edge": "From the white you can step onto either half of the foot. MUST will come up onto the white."
+        },
+        "answers": [
+          "toe", "toes", "big toe", "pin", "brass pin", "right", "right square", "toes first",
+          "toe first", "pin first", "on toes", "on toe", "step on toes", "step on toe",
+          "step on big toe", "step on pin", "step on brass pin", "step to toes", "step to toe",
+          "step onto toes", "step onto toe", "step on toes first", "step on toe first",
+          "stand on toes", "stand on toe", "stand on pin", "press pin", "press toes", "press toe",
+          "move to toes", "move to toe", "step right", "toes then heel", "toe then heel",
+          "toes heel", "toe heel", "pin then spring", "step on toes then heel",
+          "step on toe then heel", "step on toes then step on heel", "step on toes then on heel",
+          "toes and heel"
+        ],
+        "misses": [
+          "heel", "heels", "spring", "stiff spring", "left", "left square", "heel first",
+          "spring first", "on heel", "step on heel", "step on spring", "step to heel",
+          "step onto heel", "step on heel first", "stand on heel", "press heel", "press spring",
+          "move to heel", "step left", "heel then toes", "heel then toe", "heel toes", "heel toe",
+          "step on heel then toes", "step on heel then toe", "both", "both squares", "jump",
+          "jump on both", "step on both", "spring then pin", "both together"
+        ],
+        "miss_text": "You try the heel first and step across. MUST comes down on the spring. For a moment there is a very small bird at the very top of the sky. You catch it in both hands. Back to the start of the foot.",
+        "hint": "Your first square will end up with the lighter of the two players.",
+        "success": "You step on the toes. The pin sinks. MUST comes up onto the white square you just left. One step still to go, from the toes to the heel. MUST has one tiny foot in the air already."
+      },
+      {
+        "room": "shell_law_last",
+        "question": "Where should your boots land to let MUST hold the pin?",
+        "prompt": "You stand on the toes with the pin under your boot. MUST waits one step back on the white square. The heel stands high on its spring. Under the flap twelve men hold their breath.",
+        "details": {
+          "heel": "One step to your left. A hollow in the paint fits your boot.",
+          "on heel": "An old boot print, deep at the back.",
+          "under heel": "The stiff spring leads to the second catch.",
+          "spring": "It needs the whole weight of a grown player.",
+          "toes": "The chick can hold this pin as well as you can.",
+          "toe": "The pin is down. There is a little room on its head for three wet toes.",
+          "big toe": "The pin is down. There is a little room on its head for three wet toes.",
+          "pin": "It will rise as soon as you step off, unless a small foot comes down in your print.",
+          "brass pin": "It will rise as soon as you step off, unless a small foot comes down in your print.",
+          "must": "One foot is already in the air. It hangs there like a tiny pink rake.",
+          "chick": "One foot is already in the air. It hangs there like a tiny pink rake.",
+          "boots": "Both on the toes. The heel is a short step to the left.",
+          "feet": "Two big ones on the pin. Two small ones about to land there.",
+          "foot": "The toes are low. The heel is high.",
+          "flap": "One catch still holds, on the heel side.",
+          "under flap": "One small man has tied his hat on with string.",
+          "men": "One small man has tied his hat on with string.",
+          "breath": "A thin high whistle leaks out of the smallest man."
+        },
+        "answers": [
+          "heel", "heels", "spring", "stiff spring", "left", "left square", "on heel", "to heel",
+          "step left", "step on heel", "step to heel", "step onto heel", "step across",
+          "step across to heel", "step on spring", "step onto spring", "step on stiff spring",
+          "stand on heel", "stand on spring", "walk to heel", "walk onto heel", "move to heel",
+          "move onto heel", "move left", "hop to heel", "hop on heel", "jump to heel",
+          "jump on heel", "land on heel", "stamp on heel", "stomp on heel", "press heel",
+          "press spring", "push heel", "push spring", "boots on heel", "put boots on heel",
+          "put weight on heel", "put my weight on heel", "heel and toes",
+          "heel with must on toes", "heel now", "heel next", "step on left", "heel square",
+          "press down on heel", "shift to heel"
+        ],
+        "misses": [
+          "toe", "toes", "big toe", "pin", "brass pin", "right", "step on toes", "step on toe",
+          "step on pin", "stand on toes", "stand on pin", "press pin", "stay", "wait",
+          "step back", "back", "both", "both squares", "jump", "flap", "open flap", "lift flap",
+          "must", "chick", "put must on heel", "put chick on heel", "move must to heel",
+          "step onto toes", "stay here", "stay still"
+        ],
+        "miss_text": "The smallest man runs out of breath. He takes a fresh supply through the crack. The pin is still under your boot. The other catch needs something heavy.",
+        "hint": "Trust the little foot to find your print. There is a spring it could never press.",
+        "success": "Your boot bears down on the heel. Three wet toes land on the pin. The whole foot takes one step north. Below, a child laughs. Twelve men press their thumbs into their hats. On the rug to the north, MUST has found its old shell."
+      }
+    ],
+    "after": "At the cut edge, twelve votes are set in the wood for good. North of the foot a trail of little stars goes off alone."
+  },
+  "artifact": {
+    "id": "shell_law_must_shell",
+    "name": "Must Shell",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "shell_law_floor"},
+    "description": "Half an egg with a second pair of hands in it. Keep it for +1 to one upgrade roll at home each day. Or feed it once for 7 motes.",
+    "hint_sensory": "a white half shell that taps back",
+    "notice_dc": -10,
+    "discovery_text": "MUST steps out of the Must Shell. It walks a little way off, comes back and rubs its hot cheek round the inside of the cup. Then it noses the shell up against your pocket and sets off across the rug. The shell is yours to take. It is still warm.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "You shift your grip to drive the nail. The Must Shell holds the board just where your hand was."
+    },
+    "keep_effect": "You set the empty shell by the door. At the bench you let go of a board to reach for a nail. The wood stays warm under five small dents.",
+    "mote_value": 7,
+    "feed_effect": "The shell breaks into seven white chips. Far off, the lid of a game box falls shut. For the first time in years there is nothing in it. +7 motes."
+  }
+}
