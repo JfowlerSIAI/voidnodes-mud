@@ -1,0 +1,53 @@
+seek Snow Hall/north/turn boots round/west/hill/east/north/clothespin/north/take Thaw Nail/south/south/south/seek home | keep Thaw Nail
+seek white steps/north/take feather/south/seek home | feed White Feather
+seek Atlas Tide/north/eel/east/blow/north/16/flip/north/take Cape Clip/south/west/south/south/seek home | keep Cape Clip
+seek ferry bell/north/south/east/down/take reel/up/west/seek home | feed Brass Reel
+seek Stair Sale/knock/north/low/north/three/north/when key turns/west/take Sunday Yard/east/south/south/south/seek home | feed Sunday Yard
+seek apple slope/north/west/east/east/west/say gold/point at the crack/north/take pip/south/south/seek home | feed Hill Pip
+seek Shade Loft/north/high/north/punch/south/ticket/south/tap back/north/north/north/take Shade Punch/south/south/south/seek home | keep Shade Punch
+seek bell court/north/west/east/east/west/point at the pipe/say one stone per home/north/take weight/south/south/seek home | feed Fair Weight
+seek Cheap Seats/scrape boots/north/north/overlap/twice/join/north/take Thunder Pin/south/south/south/seek home | keep Thunder Pin
+seek drowned bell/north/west/east/east/west/say net/say blue glass/north/take line guide/south/south/seek home | keep Deep Line Guide
+seek Bean Stakes/north/pond/rain/north/stone/north/take Mill Deed/south/south/south/seek home | feed Mill Deed
+seek stacked homes/north/west/east/east/west/say bent bar/say counterweight/north/take coil/south/south/seek home | feed Lift Coil
+seek Cuff Lane/north/button/north/elbow/left/north/take Gilt Cuff/south/south/south/seek home | keep Gilt Cuff
+seek last rail/north/west/east/east/west/say red square/say two boxes/north/take medicine box/south/south/seek home | feed Medicine Box
+seek Open Singles/north/tea/duck/duck/north/both/north/fish stock/take Duck Strainer/south/south/south/seek home | keep Duck Strainer
+seek weigh gate/north/west/east/east/west/move the bar/show the ticket/north/take even scale/south/south/seek home | feed Even Scale
+seek Shell Law/north/must/sneeze/north/bun/north/toe/heel/north/take Must Shell/south/south/south/south/seek home | feed Must Shell
+seek night fold/north/south/west/take shards/east/north/east/take silk/west/south/seek home | feed Night Silk
+seek Bag Race/north/blue/north/knees/hook/north/take Lap Strap/south/south/south/seek home | keep Lap Strap
+seek ink fen/north/east/west/south/west/east/north/north/take nib/south/south/seek home | feed Marsh Nib
+seek Pear Bench/north/bite/north/tug/sweep/south/boy/east/take Pear Mold/west/south/seek home | keep Pear Mold
+seek glass dunes/east/west/north/take fabric/south/east/east/take scale/west/west/seek home | feed Sun Scale
+seek Pie Reel/crank/north/lick/north/back/south/shot/north/east/take Hen Lens/west/south/south/seek home | feed Hen Lens
+seek storm crag/north/south/east/take wire/west/north/north/take clock/south/south/seek home | feed Knock Clock
+seek Bat Rent/west/south/take Wire/north/east/north/west/east/weigh dark/crush crumb/east/empty pot/turn bill/north/take Rent Pan/south/west/south/seek home | keep Rent Pan
+seek ash grove/north/south/east/north/south/west/north/west/take thimble/east/south/seek home | feed Ash Thimble
+seek Dawn Call/north/east/whistle/long/throat/north/take Pay Pin/south/west/south/seek home | keep Pay Pin
+seek Bread Round/safe/north/north/dog/south/south/trace/north/north/edge/west/take Belt Sole/east/south/south/seek home | keep Belt Sole
+seek Short Beat/north/west/take Wire/east/north/west/east/south/belt/north/middle/east/boot/south/chip/east/take Splinter Key/west/west/south/seek home | feed Splinter Key
+seek Cab Fare/east/early/east/late/south/pond/west/take Fare Wheel/east/north/west/west/seek home | keep Fare Wheel
+seek Wet Sill/chair/north/east/spoon/east/both/both/north/take Pocket Mill/south/west/west/south/seek home | keep Pocket Mill
+seek High Sound/west/take Rope/east/north/east/west/tok tok/east/north/cast/north/three/scrape/west/take Depth Bob/east/south/south/west/south/seek home | keep Depth Bob
+seek Ninth Chair/water/north/cider/second/east/whisk/east/take Sauce Boat/west/west/south/seek home | keep Sauce Boat
+seek Bee Vote/north/north/take Torn Fabric/south/east/west/unfold note/west/west/pull pan/east/east/sea/dance down two/east/east/north/take Scout Comb/south/west/west/south/seek home | keep Scout Comb
+seek Pepper Sea/north/oil/south/west/bee/south/west/flip/west/take Glass Speck/east/north/east/east/seek home | keep Glass Speck
+seek Silk School/stick out tongue/east/tickle/north/still want/east/north/if/long/north/take Gold Cocoon/south/south/west/south/west/seek home | feed Gold Cocoon
+seek Cup Chain/wring out applicant/west/ceiling/east/north/toad/south/east/hole/south/take Blue Handle/north/west/seek home | feed Blue Handle
+seek Acorn Ward/west/south/take Plant Fiber/north/east/north/north/east/west/south/cut/north/meat/south/fork/east/take Root Shears/west/south/seek home | keep Root Shears
+seek Packet Road/east/weigh anchor/east/heave to/east/five/north/take Pocket Log/south/west/west/west/seek home | keep Pocket Log
+seek Taste Cape/north/west/take Frozen Water/east/north/east/east/south/north/west/west/roll/east/right/east/wool/north/take Salt Chime/south/west/west/south/south/seek home | feed Salt Chime
+seek Good Measure/fan/north/hole/east/north/grip/fan/east/take Bread Fan/west/west/south/south/seek home | feed Bread Fan
+seek Red Foot/north/thumb/east/left/north/short/north/take Down Chart/south/south/west/south/seek home | keep Down Chart
+seek Salt Pleat/ring/east/blue/east/bell/east/grass/east/take Hill Thimble/west/west/west/west/seek home | keep Hill Thimble
+seek Fine Chase/west/take Hide/east/east/north/south/beat drum/north/bend/east/mare/east/her/east/take Ink Spur/west/west/west/south/west/seek home | keep Ink Spur
+seek Town Cut/tap/east/south/outside/north/left/west/turn/north/take Proof Block/south/seek home | keep Proof Block
+seek Sound Pit/cracked/north/click squeak/east/no/west/north/twice/north/take Gate Bell/south/south/south/seek home | keep Gate Bell
+seek Bath Talk/north/north/west/take Resin/east/north/south/south/my/north/east/black/your/north/take Moon Peg/south/west/south/south/seek home | keep Moon Peg
+seek Penny Show/west/wink/west/pull/hand/lift felt/clap/west/take Palm Stage/east/east/east/seek home | feed Palm Stage
+seek Root Fair/east/beet/west/west/north/wring/south/float/south/take Sash Hook/north/east/seek home | keep Sash Hook
+seek Bowl Wood/rung/east/north/saucer/south/east/south/split/nail/west/take Salt Seam/east/north/west/west/seek home | keep Salt Seam
+seek Whisper Cliff/listen/east/back/south/south/elbow/west/perch/north/take Word Coat/south/east/north/north/west/seek home | keep Word Coat
+seek Dusk Creel/yes/east/bow/north/far/north/west/lie flat/south/wrist/west/take Hill Loop/east/north/east/south/south/west/seek home | keep Hill Loop
+seek Last Word/east/dry/west/north/chirp/peach/north/take Supper Tin/south/south/seek home | keep Supper Tin
