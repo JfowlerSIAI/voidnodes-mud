@@ -1,0 +1,592 @@
+{
+  "id": "ninth_chair",
+  "name": "Ninth Chair",
+  "trail": "Night work",
+  "biome": "a kitchen open to the night",
+  "landing_clue": "Eight hot plates sail out of Ninth Chair. Behind them comes a boy on a box, up to his elbows in the stars.",
+  "aspect": {"text": "Ninth Chair", "affinity": ["Notice"]},
+  "entry_room": "ninth_chair_sink",
+  "difficulty": "easy",
+  "scavenge_pool": ["metal_scraps", "torn_fabric", "resin"],
+  "grid": [
+    [0, 0, "ninth_chair_fire"],
+    [0, 1, "ninth_chair_slab"],
+    [0, 2, "ninth_chair_table"],
+    [1, 0, "ninth_chair_sink"],
+    [1, 1, "ninth_chair_well"],
+    [2, 1, "ninth_chair_sill"]
+  ],
+  "rooms": [
+    {
+      "id": "ninth_chair_sink",
+      "name": "The Pot Sink",
+      "description": "Half a house is gone. At the cut a child has set a box on end to reach the sink. Eight hot plates go by on a belt and out into the dark. Empty pans come back. North is the fire. East is the butter well. A step south leads back to the skerry.",
+      "exits": {
+        "south": "skerry_landing",
+        "north": "ninth_chair_fire",
+        "east": "ninth_chair_well"
+      },
+      "features": [
+        {
+          "id": "ninth_chair_sink_box",
+          "name": "Box",
+          "keywords": [
+            "top of box", "on box", "on the box", "under boy", "under the boy", "feet",
+            "wet prints", "shoes", "outline", "prints", "nail"
+          ],
+          "description": "Lots of little feet have stood here in the wet. One boy took the tip of a nail and drew all the way round his shoes."
+        },
+        {
+          "id": "ninth_chair_sink_belt",
+          "name": "Belt",
+          "keywords": ["plates", "hot plates", "cut", "dark"],
+          "description": "A plate goes out into the dark. For a good long way you can still see the steam putting its ears back."
+        },
+        {
+          "id": "ninth_chair_sink_town_stone",
+          "name": "Town Stone",
+          "keywords": [
+            "stone", "lump", "little stone", "small stone", "salt", "belt of salt", "flat side",
+            "town", "on stone", "on the stone", "small town", "soup stone", "gray stone",
+            "a stone", "under spoon", "under the spoon", "white belt", "stone in spoon"
+          ],
+          "description": "A little gray stone with a white belt of salt. On the flat side you can still make out the bottom of a very small town. Someone has scratched a few words round the edge."
+        },
+        {
+          "id": "ninth_chair_sink_spoon_mark",
+          "name": "Spoon Mark",
+          "keywords": [
+            "spoon", "mark", "apron", "boy", "ninth spoon", "place", "paint", "under apron",
+            "under the apron"
+          ],
+          "description": "A spoon hung here so long it kept a spoon's worth of paint from fading."
+        },
+        {
+          "id": "ninth_chair_sink_sink_leg",
+          "name": "Sink Leg",
+          "keywords": [
+            "under sink", "under the sink", "under lip", "under the lip", "inside sink",
+            "inside the sink", "leg", "legs", "sink legs", "lip", "under lip of sink",
+            "under the lip of sink", "behind sink", "behind the sink", "below sink",
+            "below the sink", "underside of sink", "drain", "sink drain", "under tap",
+            "under the tap", "under box", "under the box", "beneath sink", "beneath the sink"
+          ],
+          "description": "A ninth onion has wound a root round the leg. A dry silver spoon stands in the fork of the root, its bowl at the height of a child's mouth."
+        },
+        {
+          "id": "ninth_chair_sink_dry_spoon",
+          "name": "Dry Spoon",
+          "keywords": [
+            "in spoon", "in the spoon", "in dry spoon", "in the dry spoon", "inside spoon",
+            "inside the spoon", "in silver spoon", "in the silver spoon", "dry silver spoon",
+            "silver spoon", "mirror", "silver", "reflection", "mist", "in mist", "in the mist",
+            "mouth", "root", "fork of root", "in bowl", "in the bowl", "mist on spoon",
+            "ninth onion", "spoon below sink", "spoon under sink", "mustache", "spoon in root"
+          ],
+          "description": "You breathe on the silver. In the mist, in the same round hand as the note, a boy has been trying out a mustache."
+        },
+        {
+          "id": "ninth_chair_sink_lettering",
+          "name": "Lettering",
+          "keywords": [
+            "edge", "edge of stone", "around edge", "around the edge", "round edge",
+            "round the edge", "bottom of stone", "on bottom", "on the bottom", "on edge",
+            "on the edge", "under stone", "under the stone", "bottom", "under town stone",
+            "under the town stone", "words on stone", "scratched words", "scratches",
+            "on flat side", "on the flat side", "bottom of town", "writing on stone", "words",
+            "scratched on stone", "round stone", "round the stone"
+          ],
+          "description": "I GOT AS FAR AS THE GATE. THEN A WOMAN IN MY POCKET CALLED ME IN TO SUPPER."
+        },
+        {
+          "id": "ninth_chair_sink_open_note",
+          "name": "Open Note",
+          "keywords": [
+            "note", "paper", "list", "in note", "in the note", "back of note", "in list",
+            "in the list", "page", "recipe", "note under lip", "note under sink", "under note",
+            "under the note", "hand", "round hand", "round the hand", "small hand",
+            "under stone by sink", "under the stone by sink", "in open note", "in the open note",
+            "note in sink", "last line", "other side of note"
+          ],
+          "description": "A note under the lip of the sink. In a fine round hand, One stone. One pot. One town. In a small hand, One town at a time."
+        },
+        {
+          "id": "ninth_chair_sink_brass_tag",
+          "name": "Brass Tag",
+          "keywords": [
+            "tag", "string", "red string", "knots", "nine knots", "under apron string",
+            "under the apron string", "on apron", "on the apron", "tag on spoon",
+            "little brass tag", "on tag", "on the tag", "stamp", "little tag", "under spoon mark",
+            "under the spoon mark", "brass", "end of string"
+          ],
+          "description": "In tiny stamped letters. RETURN WITH THE PAN. The tag has been round the world on nine bits of red string."
+        }
+      ]
+    },
+    {
+      "id": "ninth_chair_fire",
+      "name": "The Long Fire",
+      "description": "A long iron stove runs east onto a slab of cold marble. Two rails run the whole length of it. A pan can slide all that way without spilling a drop. A row of little blue flames sings under the iron. South is the sink.",
+      "exits": {"south": "ninth_chair_sink", "east": "ninth_chair_slab"},
+      "features": [
+        {
+          "id": "ninth_chair_fire_blue_flame",
+          "name": "Blue Flame",
+          "keywords": [
+            "flame", "flames", "blue flames", "fire", "under stove", "under the stove", "gap",
+            "blue", "under pan", "under the pan", "coals", "iron", "gap in iron", "train"
+          ],
+          "description": "One little blue flame sings through a gap in the iron. Down here you can hear how badly it wants to be a train."
+        },
+        {
+          "id": "ninth_chair_fire_iron_rail",
+          "name": "Iron Rail",
+          "keywords": [
+            "rail", "rails", "iron rails", "under rail", "under the rail", "under rails",
+            "under the rails", "under iron rail", "under the iron rail", "under iron rails",
+            "under the iron rails", "on rail", "on the rail", "rail under pan", "two rails",
+            "penny", "nose", "coin", "under penny", "under the penny", "face on penny",
+            "flat nose"
+          ],
+          "description": "Under one rail a cook has slipped a penny to keep the pan level. The face on it has a splendid flat nose."
+        }
+      ]
+    },
+    {
+      "id": "ninth_chair_slab",
+      "name": "The Cold End",
+      "description": "Here the rails end in two big screws. A whisk hangs by its loop. Through a low arch to the east you can see the feet of nine chairs. A white cloth hangs down to the floor. West is the fire. A short flight of steps runs south to the butter well.",
+      "exits": {"west": "ninth_chair_fire", "south": "ninth_chair_well"},
+      "locked_exits": {
+        "east": {
+          "target": "ninth_chair_table",
+          "condition": "solved:ninth_chair",
+          "locked_desc": "A small hand holds the cloth down tight. From under it comes a whisper. Is it thick enough to ride on a fork yet?",
+          "open_text": "The cloth lifts. You go in on your knees. So does the cook."
+        }
+      },
+      "features": [
+        {
+          "id": "ninth_chair_slab_low_arch",
+          "name": "Low Arch",
+          "keywords": [
+            "arch", "through arch", "through the arch", "under arch", "under the arch", "feet",
+            "chairs", "bell", "felt", "sock", "socks", "felt socks", "under table",
+            "under the table", "cloth", "under cloth", "under the cloth", "under white cloth",
+            "under the white cloth", "beneath cloth", "beneath the cloth", "beneath white cloth",
+            "beneath the white cloth", "under hem", "under the hem", "under chairs",
+            "under the chairs", "under tablecloth", "under the tablecloth", "behind cloth",
+            "behind the cloth", "behind white cloth", "behind the white cloth", "past cloth",
+            "past the cloth", "through cloth", "through the cloth", "cloth hem", "below cloth",
+            "below the cloth", "underneath cloth", "underneath white cloth", "under table cloth",
+            "under the table cloth", "under white tablecloth", "under the white tablecloth",
+            "beyond cloth"
+          ],
+          "description": "Eight chairs have little felt socks to keep them quiet. The ninth has a bell."
+        },
+        {
+          "id": "ninth_chair_slab_brass_tag",
+          "name": "Brass Tag",
+          "keywords": [
+            "tag", "little brass tag", "on tag", "on the tag", "in pan", "in the pan", "pan",
+            "plate", "pan on belt", "clean pan", "soup pan", "red string", "on pan", "on the pan",
+            "tag on pan", "belt"
+          ],
+          "description": "In tiny stamped letters. RETURN WITH THE PAN. The tag has been round the world on nine bits of red string."
+        }
+      ]
+    },
+    {
+      "id": "ninth_chair_table",
+      "name": "Under the Long Table",
+      "description": "The boy sits on the rung of the ninth chair. He has the first helping. Yours runs through a hole in the bread and you catch it on your thumb. There's a good wide rung for you, too. Overhead the big shoes leave in pairs. One pair comes back. The minute you lift the cloth they walk away. A little hill of salt stands on the toe of each shoe. West is the cold end.",
+      "exits": {"west": "ninth_chair_slab"},
+      "features": [
+        {
+          "id": "ninth_chair_table_salt",
+          "name": "Salt",
+          "keywords": [
+            "hill", "hill of salt", "shoes", "shoe", "big shoes", "toe", "toes", "pair"
+          ],
+          "description": "You can tell just where those two stood to shake the salt out of their cuffs. Two white rings on the floor and a long bare strip where somebody sat down to help."
+        },
+        {
+          "id": "ninth_chair_table_chair_rung",
+          "name": "Chair Rung",
+          "keywords": [
+            "rung", "wide rung", "chair", "ninth chair", "under chair", "under the chair",
+            "under rung", "under the rung", "seat", "between heels", "between the heels", "floor"
+          ],
+          "description": "You can sit here with your legs out straight. Right between your heels is a little book made of old bills."
+        },
+        {
+          "id": "ninth_chair_table_little_book",
+          "name": "Little Book",
+          "keywords": [
+            "book", "bills", "old bills", "in book", "in the book", "pages", "page", "last page",
+            "last leaf", "in little book", "in the little book", "between pages",
+            "between the pages", "two shoes", "drawing"
+          ],
+          "description": "On each page the same two shoes drawn round in pencil, a bit bigger each time. On the last page he had to open the book flat."
+        },
+        {
+          "id": "ninth_chair_table_ninth_bell",
+          "name": "Ninth Bell",
+          "keywords": [
+            "bell", "bells", "under ninth chair", "under the ninth chair", "bell on chair",
+            "little bell", "under seat", "under the seat", "ninth", "chair leg", "leg", "legs",
+            "felt", "felt socks", "socks", "felt sock", "clapper", "on chair", "on the chair",
+            "under table", "under the table", "cloth", "under cloth", "under the cloth"
+          ],
+          "description": "The bell wears a little sock too. The toe has been cut off. When the boy swings his feet it sings right through the hole."
+        },
+        {
+          "id": "ninth_chair_table_last_drop",
+          "name": "Last Drop",
+          "keywords": [
+            "thumb", "my thumb", "your thumb", "on thumb", "on the thumb", "on my thumb",
+            "on your thumb", "fingers", "my fingers", "hole", "bread", "hole in bread",
+            "hole in the bread", "hole in my bread", "bread crust", "helping", "my helping",
+            "pork", "taste", "under thumb", "under the thumb", "in bread", "in the bread", "drop",
+            "last bite", "on bread", "on the bread", "first helping", "apple"
+          ],
+          "description": "You lick your thumb. Salt, then pork. A little butter melts behind your two front teeth. All at once there's the apple."
+        }
+      ]
+    },
+    {
+      "id": "ninth_chair_well",
+      "name": "The Butter Well",
+      "description": "A wet ring on the lip of the well shows where the butter crock stood. Two small handprints in butter lead up the steps. The boy has been here ahead of you. On the steps north to the slab a cook has left a lesson in yellow paint. A pan on the fire, a pat of butter, a hundred little yellow eyes. A pan on the cold stone, a whisk, one pat at a time, a single sheet of gold. West is the sink. South a draft smells of apples.",
+      "items": ["frozen_water"],
+      "exits": {
+        "north": "ninth_chair_slab",
+        "west": "ninth_chair_sink",
+        "south": "ninth_chair_sill"
+      },
+      "features": [
+        {
+          "id": "ninth_chair_well_handprint",
+          "name": "Handprint",
+          "keywords": [
+            "hand", "hands", "handprints", "small handprints", "steps", "seat", "pants",
+            "on step", "on the step", "in print", "in the print"
+          ],
+          "description": "Four fingers and a thumb on the first step. Four fingers and a thumb and the whole seat of a pair of pants on the next."
+        }
+      ]
+    },
+    {
+      "id": "ninth_chair_sill",
+      "name": "The Tasting Sill",
+      "description": "Three spoons lie on a sill with no window left above it. By the time you notice what you're doing you've tried all three with one finger. In the first the juice runs right back. In the next the road stays open for one slow beat. In the last your finger sticks. Only the middle spoon has been licked on both sides. A round dry spot in the dew. The boy has carried the cider up to the fire. You can smell where he spilled a little on each step. North is the well.",
+      "items": ["resin"],
+      "exits": {"north": "ninth_chair_well"},
+      "features": [
+        {
+          "id": "ninth_chair_sill_window_sill",
+          "name": "Window Sill",
+          "keywords": [
+            "sill", "window", "edge", "view", "out window", "over edge", "over the edge"
+          ],
+          "description": "Far below, a little square of glass goes on catching the light. A nose has left a flat round moon on it."
+        },
+        {
+          "id": "ninth_chair_sill_apple_juice",
+          "name": "Apple Juice",
+          "keywords": [
+            "apples", "apple", "crack", "in crack", "in the crack", "cider", "smell", "spill",
+            "spilled cider", "wood", "juice", "in wood", "in the wood"
+          ],
+          "description": "The smell comes from a crack in the wood. A whole fall of apples has gone down there, a drop at a time."
+        },
+        {
+          "id": "ninth_chair_sill_crescent",
+          "name": "Crescent",
+          "keywords": [
+            "spoon", "spoons", "three spoons", "middle one", "middle spoon", "under spoons",
+            "under the spoons", "back of spoon", "underside", "tooth", "handles", "handle",
+            "lick", "licked spoon", "both sides", "other side", "under middle spoon",
+            "under the middle spoon", "second spoon", "second", "middle", "down middle",
+            "down the middle", "back of middle spoon", "on middle spoon", "on the middle spoon",
+            "underside of middle spoon", "lick marks"
+          ],
+          "description": "On the underside of each handle a tooth has made a little crescent. On the middle one the next tooth has come in."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Supper for One More",
+    "steps": [
+      {
+        "room": "ninth_chair_sink",
+        "question": "How can you get the last of the onions out of the little pan?",
+        "prompt": "A boy on the box has tied a ninth spoon to his apron. He tips a little hot pan over your palm. Nothing falls. Eight whole onions went up on eight plates. Their brown rings are still stuck to the iron. The tap is running. You have a saucer full of water in one hand and the little hot pan in the other. Beside the dry scraper a note lies open under the lip of the sink. The boy would like you to show him how to get a taste.",
+        "details": {
+          "pan": "The rings are the color of toast. A drop from the tap hits one. Tss. A little brown sun spreads in the drop.",
+          "little pan": "The rings are the color of toast. A drop from the tap hits one. Tss. A little brown sun spreads in the drop.",
+          "in pan": "A drop of water rolls about on the hot iron. It gets darker with every turn.",
+          "in little pan": "A drop of water rolls about on the hot iron. It gets darker with every turn.",
+          "rings": "You can count the layers all the way in to the little green heart.",
+          "onions": "Eight neat beds of brown sugar where the onions slept.",
+          "tap": "A thin stream of water. The boy can reach it with his chin.",
+          "water": "Clear and cold. A few drops would make quite a stir in that pan.",
+          "scraper": "The edge is bright from years of rubbing. The handle is worn to fit a much bigger hand.",
+          "dry scraper": "A big fist has worn four deep dents in the handle.",
+          "boy": "His tongue has been out a little way ever since the onions went by.",
+          "spoon": "A bit of red string keeps it from going up with the plates.",
+          "note": "\"For the cook who taught me to make soup.\" Each O is a fine round pan. A small gray lump keeps the page flat.",
+          "folded note": "\"For the cook who taught me to make soup.\" Each O is a fine round pan. A small gray lump keeps the page flat.",
+          "lump": "A smooth gray stone. On the other side of the fold is a list.",
+          "gray lump": "A smooth gray stone. On the other side of the fold is a list.",
+          "stone": "A soup stone, worn flat on one side. It fits the dent in the bowl of the boy's spoon.",
+          "gray stone": "A soup stone, worn flat on one side. It fits the dent in the bowl of the boy's spoon.",
+          "soup stone": "It has a thin white belt of salt. The boy keeps it warm in his fist on the way to work.",
+          "list": "One stone. One pot. One town. The last line has been rubbed out and done over in a very small hand. One town at a time.",
+          "fold": "Inside is a list in the same round hand.",
+          "in note": "One stone. One pot. One town. The last line has been rubbed out and done over in a very small hand. One town at a time.",
+          "under note": "A round wet print and a few grains of salt.",
+          "string": "Nine knots in the string. A little brass tag hangs below the last one.",
+          "red string": "Nine knots in the string. A little brass tag hangs below the last one.",
+          "knots": "Nine knots in the string. A little brass tag hangs below the last one.",
+          "nine knots": "Nine knots in the string. A little brass tag hangs below the last one.",
+          "tag": "In tiny stamped letters. RETURN WITH THE PAN.",
+          "brass tag": "In tiny stamped letters. RETURN WITH THE PAN.",
+          "little tag": "In tiny stamped letters. RETURN WITH THE PAN.",
+          "saucer": "A ring of little blue onions runs around the edge. One full saucer would wet the whole pan.",
+          "in saucer": "A ring of little blue onions runs around the edge. One full saucer would wet the whole pan.",
+          "saucer of water": "A ring of little blue onions runs around the edge. One full saucer would wet the whole pan.",
+          "open note": "\"For the cook who taught me to make soup.\" Each O is a fine round pan. A small gray lump keeps the page flat.",
+          "page": "\"For the cook who taught me to make soup.\" Each O is a fine round pan. A small gray lump keeps the page flat."
+        },
+        "answers": [
+          "water", "tap", "water pan", "wet pan", "wet rings", "wet onions", "wet it",
+          "wet scraper", "wet", "splash", "splash water", "splash pan", "splash water in pan",
+          "splash water into pan", "splash water on pan", "splash with water",
+          "splash pan with water", "add water", "add water to pan", "add water to little pan",
+          "pour", "pour water", "pour in water", "pour water in", "pour water in pan",
+          "pour water into pan", "pour water on pan", "pour water over rings",
+          "pour water over onions", "rinse", "rinse pan", "rinse pan with water", "wash pan",
+          "wash", "fill pan", "fill pan with water", "turn tap", "turn on tap",
+          "hold pan under tap", "pan under tap", "soak", "soak pan", "boil water", "deglaze",
+          "deglaze pan", "deglaze with water", "deglaze pan with water", "scrape with water",
+          "scrape pan with water", "water and scrape", "saucer", "tip saucer", "pour saucer",
+          "pour out saucer", "empty saucer", "tip saucer into pan", "tip saucer over pan",
+          "pour water from saucer", "pour saucer into pan", "pour saucer in pan",
+          "pour water from saucer into pan", "wet pan with saucer", "empty saucer into pan",
+          "tip water", "pour it in"
+        ],
+        "misses": [
+          "scrape", "scraper", "dry scraper", "scrape pan", "scrape little pan", "scrape rings",
+          "scrape onions", "scrape iron", "scrape it", "scrape pan with scraper", "scrub",
+          "scrub pan", "scratch pan", "lick", "lick pan", "lick rings", "shake", "shake pan",
+          "tip pan", "bang pan", "pry", "pry rings", "spoon", "open note", "unfold note",
+          "turn note over", "open folded note", "dry scrape", "turn stone", "lift note",
+          "lift stone", "turn over note", "slide note", "pull note"
+        ],
+        "miss_text": "Skritch. One dry curl comes off. The boy eats it to be kind. A drip from the tap lands in the pan and comes up smelling of fried onions.",
+        "hint": "The tap has been doing a little of the work each time it leaks.",
+        "success": "TSSS. The rings come loose and swim one inside the next. The boy drinks half the broth and tips the rest into your mouth. Sweet as a fair. A much bigger pan comes down hard on the fire to the north. This one has to feed you both before the dawn wash."
+      },
+      {
+        "room": "ninth_chair_fire",
+        "question": "What will lift the roast from the big pan?",
+        "prompt": "Eight slices of pork have gone over the edge of the house. In the big pan you can see where the string went round the roast. The boy sets a jug of hard cider and a crock of cold butter by your elbow. The brown print of the string begins to smoke.",
+        "details": {
+          "pan": "Still hot. A rim of black char runs round a broad bed of good brown bits.",
+          "big pan": "A rim of black char runs round a broad bed of good brown bits. A little pool of apple juice has worked a hole right through the brown.",
+          "in pan": "The juice of a baked apple has washed one small patch of iron clean.",
+          "in big pan": "The juice of a baked apple has washed one small patch of iron clean.",
+          "print": "The fine brown lines smell of pork and pepper. They will come up in hot juice.",
+          "string": "The string went up with the roast. Even the little bow left its mark.",
+          "roast": "A crisp brown print, still whole except where an apple burst.",
+          "pork": "The boy counts the cuts in the crust. Eight slices, and the heel went to the man at the knife.",
+          "bits": "Brown is good. The black edge smells like a burnt match.",
+          "char": "Out by the rim. It can stay there.",
+          "jug": "Hard cider. A little sharp for a drink. Just right with pork.",
+          "in jug": "Thin sour apple juice with a fine white fizz.",
+          "cider": "It bites the tip of your tongue. The boy holds a thumb over the lip to let just a splash out.",
+          "hard cider": "Thin enough to run under every brown scrap in the pan.",
+          "crock": "Cold pats of butter. Each has the print of a thumb.",
+          "butter": "Cold and firm. On the crock is a picture of a whisk and a pan far from the flames.",
+          "cold butter": "Cold and firm. On the crock is a picture of a whisk and a pan far from the flames.",
+          "boy": "He is trying to blow the smoke back into the meat.",
+          "rails": "The pan rides on little iron wheels. The rails run east to the cold end."
+        },
+        "answers": [
+          "cider", "hard cider", "jug", "jug of cider", "apple cider", "apple juice", "juice",
+          "splash", "splash cider", "splash hard cider", "splash in cider", "splash cider in pan",
+          "splash cider into pan", "splash cider on pan", "splash pan with cider",
+          "splash with cider", "pour", "pour jug", "pour cider", "pour hard cider",
+          "pour in cider", "pour in hard cider", "pour cider in", "pour cider in pan",
+          "pour cider into pan", "pour cider over roast", "pour cider on pan",
+          "pour cider over pan", "pour hard cider into pan", "pour hard cider in pan",
+          "add cider", "add hard cider", "add cider to pan", "add hard cider to pan", "wet pan",
+          "wet pan with cider", "deglaze", "deglaze pan", "deglaze with cider",
+          "deglaze pan with cider", "deglaze with hard cider", "deglaze pan with hard cider",
+          "scrape with cider", "scrape pan with cider", "tip jug", "tip cider", "cider in pan",
+          "cider into pan", "cider and scrape"
+        ],
+        "misses": [
+          "butter", "cold butter", "crock", "add butter", "melt butter", "butter pan",
+          "add cold butter", "add butter to pan", "scrape", "scrape pan", "scrape bits",
+          "scrape roast", "scrape string", "water", "add water", "pour water", "splash water",
+          "deglaze with water", "deglaze pan with water", "slide pan", "move pan", "whisk"
+        ],
+        "miss_text": "The boy gives you the cook's tour of the stove. Here is the fire. Here is the butter that must stay cold. And here, just where you'd want a tap, is a jug with a good deal of fizz in it.",
+        "hint": "What did the water do at the sink? A sour drink will do it even better.",
+        "success": "A great wet roar. For a breath the whole pig is back, apples and all. A wooden spoon frees the last brown bits. Now the juice boils down fast. The boy holds out three spoons for you to judge, one thin, one thick, one sticky. Which one means it's time to slide the pan east?"
+      },
+      {
+        "room": "ninth_chair_fire",
+        "question": "At which spoon should the pan leave the fire?",
+        "prompt": "Plip plip plop. The boy draws a finger down the back of each spoon. On the first the road floods at once. On the second it stays clear for one beat. On the third it stays clear for good. His other hand is on the pan. His eyes are on you.",
+        "details": {
+          "spoon": "Three tastes of the same pan, a little farther along each time.",
+          "spoons": "Thin, thick, sticky. There is a set just like these on the sill south of the butter well.",
+          "three spoons": "The cook keeps a set just like these on the sill south of the well.",
+          "first": "The juice runs off like rain off a nose.",
+          "first spoon": "You can see your face in the bare wood before you even touch it.",
+          "thin spoon": "The juice runs clear off the wood.",
+          "second": "A coat of brown velvet. Your finger leaves a road. One beat later the two banks kiss.",
+          "second spoon": "A coat of brown velvet. Your finger leaves a road. One beat later the two banks kiss.",
+          "middle spoon": "The juice clings to the wood but still knows how to run.",
+          "third": "One long string of sugar ties your finger to the spoon.",
+          "third spoon": "One long string of sugar ties your finger to the spoon.",
+          "sticky spoon": "By the time you get this off your teeth it will be morning.",
+          "road": "A bare strip of wood down the back of a wet spoon.",
+          "finger": "He is saving the three fingers for last.",
+          "pan": "The little wheels are hot. One good shove will send the pan east along the rails.",
+          "rails": "Straight to the cold marble. The boy is waiting for a sign.",
+          "boy": "He wants to know how long the road should hold.",
+          "thin": "A drop has got all the way to your cuff before you feel it.",
+          "thin one": "A drop has got all the way to your cuff before you feel it.",
+          "thin juice": "A drop has got all the way to your cuff before you feel it.",
+          "thin sauce": "A drop has got all the way to your cuff before you feel it.",
+          "thick": "The juice holds the print of your finger just long enough to count the little roads in it.",
+          "thick one": "The juice holds the print of your finger just long enough to count the little roads in it.",
+          "thick spoon": "The juice holds the print of your finger just long enough to count the little roads in it.",
+          "thick juice": "The juice holds the print of your finger just long enough to count the little roads in it.",
+          "thick sauce": "The juice holds the print of your finger just long enough to count the little roads in it.",
+          "sticky": "You lift your finger. The spoon comes too.",
+          "sticky one": "You lift your finger. The spoon comes too.",
+          "sticky juice": "You lift your finger. The spoon comes too.",
+          "sticky sauce": "You lift your finger. The spoon comes too."
+        },
+        "answers": [
+          "second", "second spoon", "spoon two", "two", "number two", "middle", "middle one",
+          "middle spoon", "thick", "thick spoon", "one beat", "one slow beat", "for one beat",
+          "beat", "second one", "point middle", "point second", "point to middle",
+          "point to second", "point at middle", "point at second", "point at second spoon",
+          "point to second spoon", "point at middle spoon", "point to middle spoon",
+          "choose middle", "choose second", "choose second spoon", "choose middle spoon",
+          "signal second", "on second", "at second", "at second spoon", "slide at second",
+          "slide pan at second", "slide on second", "slide pan on second",
+          "slide pan at second spoon", "wait one beat", "one heartbeat", "2", "number 2",
+          "on one beat", "when it stays open for one beat", "on middle spoon", "on second spoon",
+          "on two", "second is ready", "licked spoon", "spoon in middle", "spoon 2", "thick one",
+          "thick one please", "choose thick", "choose thick one", "point to thick one",
+          "point at thick one", "thick sauce", "second is thick", "choose thick sauce",
+          "point to thick spoon", "point at thick spoon", "choose thick spoon",
+          "thick middle one", "second one please", "thick juice", "thick but not sticky",
+          "lift thick spoon", "lift thick one", "one with thick sauce", "one with thick juice",
+          "thick please"
+        ],
+        "misses": [
+          "first", "first spoon", "spoon one", "number one", "first one", "thin", "thin spoon",
+          "third", "third spoon", "spoon three", "three", "number three", "third one", "last",
+          "last spoon", "sticky", "sticky spoon", "point at first", "point at third",
+          "point to first", "point to third", "point at first spoon", "point at third spoon",
+          "point to first spoon", "point to third spoon", "choose first", "choose third", "slide",
+          "slide pan", "slide pan east", "push", "push pan", "push pan east", "move pan",
+          "shove pan", "now", "wait", "boil", "stir", "taste", "taste spoons", "1", "3",
+          "spoon 1", "spoon 3", "one", "number 1", "number 3", "test spoon", "test spoons",
+          "test first spoon", "test second spoon", "test third spoon", "try spoon", "try spoons",
+          "taste spoon", "taste sauce", "dip bread", "dip bread in sauce", "test sauce",
+          "lick spoon", "test", "wait two beats", "thin one", "sticky one", "choose thin one",
+          "choose sticky one", "thickest", "thickest one", "choose sticky", "choose thin",
+          "choose sticky spoon", "choose thin spoon", "thickest spoon", "point to sticky one",
+          "point to thin one", "thin sauce", "sticky sauce", "point at thin one",
+          "point at sticky one", "thin juice", "sticky juice", "lift first spoon",
+          "lift third spoon", "thin one please", "sticky one please", "point to thin spoon",
+          "point to sticky spoon", "point at thin spoon", "point at sticky spoon", "taste thin",
+          "taste thin spoon", "taste thin one", "taste thin sauce", "taste thin juice",
+          "taste thick", "taste thick spoon", "taste thick one", "taste thick sauce",
+          "taste thick juice", "taste sticky", "taste sticky spoon", "taste sticky one",
+          "taste sticky sauce", "taste sticky juice"
+        ],
+        "miss_text": "The boy holds the spoons over a slice of bread. The first soaks clear through and wets his knee. The third comes down in one lump and takes the crust off on the way back up. He fans out the three spoons again.",
+        "hint": "On the sill south of the well, someone has gone to a lot of trouble to get both sides of one spoon clean.",
+        "success": "One beat. You nod. The boy gives the pan a shove. It goes east on its little wheels with the low sweet rumble of a bed being rolled into a sickroom. Then a clack at the cold end. He runs after it with the butter."
+      },
+      {
+        "room": "ninth_chair_slab",
+        "question": "How do you work the cold butter into the hot juice?",
+        "prompt": "The pan ticks as it cools. The boy has cut the butter into six cold pats. He holds one over the juice. There is a whisk on the hook and a fork in his pocket. A little skin is starting to form on the juice.",
+        "details": {
+          "pan": "Off the heat at last. The juice is still hot enough to melt a little butter at a time.",
+          "in pan": "A dark pool, deep enough to cover the loops of the whisk.",
+          "juice": "There is just enough to wet two slabs of bread. It needs a bit of body to stay on top.",
+          "skin": "Thin as the wing of a fly. The juice needs to move.",
+          "butter": "Six small pats cut to melt one by one. The boy has the first one ready.",
+          "cold butter": "Six little pats. Five wait on the cold stone.",
+          "pat": "The first pat is already soft at the corners.",
+          "pats": "Each one is just big enough to vanish in a few quick turns of the whisk.",
+          "whisk": "Six wire loops. The handle fits in the hollow between your palms.",
+          "hook": "The whisk lifts free at a touch.",
+          "fork": "A table fork. A little gold coat on the back of it would please the boy very much.",
+          "pocket": "The fork sticks through a hole. A good inch of it is in the next pocket down.",
+          "boy": "He can let the pats fall one by one if you can keep the juice moving.",
+          "cloth": "Someone on the far side has a very firm grip on the hem.",
+          "stone": "Cold marble. The boy keeps the spare pats here, well away from the pan."
+        },
+        "answers": [
+          "whisk", "whisk butter", "whisk juice", "whisk sauce", "whisk pan", "whisk it",
+          "whisk in butter", "whisk in cold butter", "whisk butter in", "whisk butter into juice",
+          "whisk butter into pan", "whisk in pats", "whisk in pat", "whisk pat", "whisk pats",
+          "whisk one pat", "whisk one at time", "whisk one pat at time",
+          "whisk in one pat at time", "whisk butter one pat at time", "whisk butter one at time",
+          "whisk with whisk", "beat", "beat in butter", "beat butter", "beat butter in",
+          "beat in cold butter", "beat juice", "beat sauce", "stir", "stir juice", "stir pan",
+          "stir sauce", "stir butter", "stir in butter", "stir butter in", "stir in cold butter",
+          "stir with whisk", "stir butter into juice", "mix", "mix butter", "mix in butter",
+          "mix butter in", "mix butter into juice", "mix with whisk", "swirl", "swirl pan",
+          "swirl butter", "swirl in butter", "spin whisk", "turn whisk", "roll whisk", "whip",
+          "whip butter", "whip in butter", "mount butter", "mount sauce", "add one pat",
+          "add pat", "add one pat at time", "add butter one pat at time", "one at time",
+          "one pat at time", "one by one", "whisk in butter one pat at time",
+          "whisk in butter slowly", "whisk in pats one at time", "whisk in pats one by one",
+          "whisk in cold butter one pat at time", "whisk butter in one pat at time",
+          "whisk in butter one bit at time", "whisk in one pat", "whisk butter in slowly",
+          "whisk in butter bit by bit"
+        ],
+        "misses": [
+          "fork", "heat", "heat pan", "boil", "boil butter", "boil juice", "melt", "melt butter",
+          "melt all butter", "add all butter", "add all pats", "all", "all at once",
+          "dump butter", "dump in butter", "add butter", "pour butter", "butter", "cold butter",
+          "slide pan", "slide pan west", "wait", "skim skin", "lift skin", "serve", "serve sauce"
+        ],
+        "miss_text": "A corner of butter falls in and sits there in a yellow eye. The boy winks back. Now there are two. Quick, while they're still small enough to beat back in.",
+        "hint": "The boy has the butter well in hand. What can you spin between your palms?",
+        "success": "Six quick falls of snow. The whisk goes soft and quiet. The boy dips his fork. A little gold web holds from tooth to tooth. He lifts the cloth to the east. Just inside, on the low bread board, a silver Sauce Boat sits loose by its handle. He saves you a place beside it. You can take the Sauce Boat after supper."
+      }
+    ],
+    "after": "A clean pan goes up on the belt. A little brass tag goes with it. Under the cloth to the east two spoons knock by accident."
+  },
+  "artifact": {
+    "id": "ninth_chair_sauce_boat",
+    "name": "Sauce Boat",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "ninth_chair_table"},
+    "description": "A small silver boat with a lip at each end. Keep it at home for two portions of preserved food. Or feed it to the seed once for 6 motes.",
+    "hint_sensory": "a silver lip with a bead of gold on it",
+    "notice_dc": -10,
+    "discovery_text": "The boy wipes the Sauce Boat clean with his last bite of bread. He turns the handle your way. It sits loose on the board within easy reach. Take the Sauce Boat with you.",
+    "keep_items": ["preserved_food", "preserved_food"],
+    "keep_effect": "On the pad the boat parts down the keel. In each half a thick slice of pork lies snug under a seal of white fat. Two portions of preserved food, good for the long walk. Someone got the heel in there too.",
+    "mote_value": 6,
+    "feed_effect": "The seed takes the boat by the handle. For a little while the whole skerry smells of onions frying. Six motes roll out in a ring. A root comes up through the middle with a spoon on the end. +6 motes."
+  }
+}
