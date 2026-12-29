@@ -1,0 +1,687 @@
+{
+  "id": "good_measure",
+  "name": "Good Measure",
+  "trail": "Far shores",
+  "biome": "hill of bread ovens",
+  "landing_clue": "The hill of hot bread at Good Measure has a bite out of it. Half a mile across.",
+  "aspect": {"text": "Good Measure", "affinity": ["Notice"]},
+  "entry_room": "good_measure_shop",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "resin", "torn_fabric"],
+  "grid": [
+    [0, 0, "good_measure_road"],
+    [0, 1, "good_measure_yard"],
+    [0, 2, "good_measure_stall"],
+    [1, 0, "good_measure_hooks"],
+    [1, 1, "good_measure_oven"],
+    [2, 0, "good_measure_shop"],
+    [2, 1, "good_measure_cut"]
+  ],
+  "rooms": [
+    {
+      "id": "good_measure_shop",
+      "name": "The House of Good Measure",
+      "description": "An old woman in a red knit cap sells the holes in a loaf of bread. A paper bag stands open on the scale. Through the floorboards you can see stars. North is the coat room. East is the cut. South is home.",
+      "exits": {
+        "north": "good_measure_hooks",
+        "east": "good_measure_cut",
+        "south": "skerry_landing"
+      },
+      "features": [
+        {
+          "id": "good_measure_shop_patch_of_wall",
+          "name": "Patch of Wall",
+          "keywords": [
+            "wall", "patch", "behind scale", "behind the scale", "old patch", "fish", "shape",
+            "pale patch", "mark", "mark on wall", "fish on wall", "on wall", "on the wall",
+            "shape of fish", "on scale", "on the scale", "behind loaf", "behind the loaf"
+          ],
+          "description": "On the wall behind the scale there's a pale patch the exact shape of a big fan. Right in the middle of it is a much older patch the shape of a fish."
+        },
+        {
+          "id": "good_measure_shop_sharp_shadow",
+          "name": "Sharp Shadow",
+          "keywords": [
+            "in bag", "in the bag", "inside bag", "inside the bag", "bag", "paper bag",
+            "in paper bag", "in the paper bag", "crumb", "shadow", "fold", "in fold",
+            "in the fold", "bottom of bag", "in bottom", "in the bottom"
+          ],
+          "description": "Right down in the fold at the bottom, the sharp little shadow of a crumb. Tip the bag over and the shadow stays put."
+        },
+        {
+          "id": "good_measure_shop_floor_crack",
+          "name": "Floor Crack",
+          "keywords": [
+            "crack", "in crack", "in the crack", "under boards", "under the boards",
+            "floorboards", "cracks", "floor", "through crack", "through the crack", "under floor",
+            "under the floor", "in floor", "in the floor", "gap in floor", "between boards",
+            "between the boards", "between floorboards", "between the floorboards",
+            "through floor", "through the floor", "through floorboards",
+            "through the floorboards", "under floorboards", "under the floorboards",
+            "crack in floor", "through boards", "through the boards", "in gap", "in the gap",
+            "under shop", "under the shop", "gap", "stars", "in stars", "in the stars", "bird",
+            "birds", "in crack in floor", "in the crack in floor"
+          ],
+          "description": "Under the floor a small brown bird is teaching six lumps of fluff to fly. She goes first. Six little beaks come out over the edge of the board to see how she did."
+        },
+        {
+          "id": "good_measure_shop_red_knit_cap",
+          "name": "Red Knit Cap",
+          "keywords": [
+            "cap", "hat", "old woman", "old lady", "old baker", "baker", "woman", "her cap",
+            "her hat", "red cap", "knit cap", "red hat", "red knit hat", "smaller cap",
+            "under cap", "under the cap", "under hat", "under the hat", "under smaller cap",
+            "under the smaller cap", "little cap", "second cap", "under red cap",
+            "under the red cap", "stem", "on her head", "caps", "knitting"
+          ],
+          "description": "Under the little red stem there's a much smaller one. A bird has picked a tuft of wool out of each."
+        },
+        {
+          "id": "good_measure_shop_warm_bag",
+          "name": "Warm Bag",
+          "keywords": [
+            "holes", "hole", "bag of holes", "hole in bag", "holes in bag", "through holes",
+            "through the holes", "through hole", "through the hole", "side of bag", "through bag",
+            "through the bag", "warm holes", "in holes", "in the holes", "in hole", "in the hole",
+            "all holes", "paper bag of holes", "warm bag of holes", "my holes", "in warm bag",
+            "in the warm bag", "through side", "through the side", "finger", "little finger",
+            "my fingers", "hands"
+          ],
+          "description": "You put both hands in the bag. A little finger pokes out through the side. You count yours. All ten are in the bag."
+        }
+      ]
+    },
+    {
+      "id": "good_measure_cut",
+      "name": "The Half Loaf",
+      "description": "Here the cut took half a hill and half a loaf as big as the hill. In each hole in the bread a little brown bird sits facing out. A gust lifts a row of tails. The shop is west. A brick walk runs north to the oven.",
+      "exits": {"west": "good_measure_shop", "north": "good_measure_oven"},
+      "features": [
+        {
+          "id": "good_measure_cut_round_window",
+          "name": "Round Window",
+          "keywords": [
+            "window", "round the window", "hole", "holes", "bread", "loaf", "in bread",
+            "in the bread", "in hole", "in the hole", "in loaf", "in the loaf", "in crust",
+            "in the crust", "through window", "through the window", "through hole",
+            "through the hole", "in window", "in the window", "round windows",
+            "round the windows", "windows"
+          ],
+          "description": "Deep in the bread behind each bird is a little round window. Through the nearest one you can see the back of a bird looking out the other side."
+        },
+        {
+          "id": "good_measure_cut_brown_bird",
+          "name": "Brown Bird",
+          "keywords": [
+            "bird", "birds", "brown birds", "tail", "tails", "under tail", "under the tail",
+            "toes", "feet", "row of tails"
+          ],
+          "description": "One bird has both feet in a pair of little dents in the crust. When the wind lifts its tail you can see how hard its toes are working."
+        },
+        {
+          "id": "good_measure_cut_kitchen_table",
+          "name": "Kitchen Table",
+          "keywords": [
+            "through holes", "through the holes", "through loaf", "through the loaf",
+            "through windows", "through the windows", "past birds", "past the birds",
+            "past tails", "past the tails", "through bread", "through the bread",
+            "through round windows", "through the round windows", "child", "far end"
+          ],
+          "description": "Past the birds you can see a child at the far end of a long kitchen table. She slides off her chair and runs out to play."
+        },
+        {
+          "id": "good_measure_cut_front_step",
+          "name": "Front Step",
+          "keywords": [
+            "step", "cut", "edge", "in cut", "in the cut", "across cut", "across the cut",
+            "other side", "beyond cut", "edge of bread", "bread edge", "across edge",
+            "across the edge", "cut edge", "half loaf", "half hill", "front steps", "front door",
+            "stairs", "clean step", "on step", "on the step", "swept step", "through cut",
+            "through the cut", "up cut", "up the cut", "broken edge", "crumbs on step"
+          ],
+          "description": "Halfway up the cut a little front step sticks out of the bread. Somebody has swept it clean of crumbs."
+        }
+      ]
+    },
+    {
+      "id": "good_measure_hooks",
+      "name": "The Coat Room",
+      "description": "The low row of hooks is for tall folk. The high row is for their hats. A child's coat hangs by one sleeve from a nail well out of reach. The left cuff has been let out twice. The shop is south. East is the oven. North a road climbs the hill.",
+      "exits": {
+        "south": "good_measure_shop",
+        "east": "good_measure_oven",
+        "north": "good_measure_road"
+      },
+      "features": [
+        {
+          "id": "good_measure_hooks_left_cuff",
+          "name": "Left Cuff",
+          "keywords": ["cuff", "coat", "sleeve", "little coat", "stitches"],
+          "description": "Two rows of old stitch holes run round the cuff. At the end of each row someone has sewn the date in very small blue numbers."
+        },
+        {
+          "id": "good_measure_hooks_blue_stitch",
+          "name": "Blue Stitch",
+          "keywords": [
+            "stitch", "blue numbers", "numbers", "date", "dates", "blue stitches", "blue thread",
+            "old stitch holes", "stitch holes", "blue dates", "two dates", "date on cuff",
+            "on cuff", "on the cuff"
+          ],
+          "description": "June 8 and June 9 of the same year. What on earth did he have for supper?"
+        },
+        {
+          "id": "good_measure_hooks_big_fan",
+          "name": "Big Fan",
+          "keywords": [
+            "fan", "oar", "pole", "blade", "handle", "grip", "broad blade", "blade of fan",
+            "wood", "wooden fan", "ash pole", "big bread fan"
+          ],
+          "description": "Flour has got into all the little cracks in the blade. Along one edge, a salt white line where it held off a good deal of water."
+        }
+      ]
+    },
+    {
+      "id": "good_measure_oven",
+      "name": "The Back of the Oven",
+      "description": "On a hot brick a baker rolls a hole between his palms. He slips it over a thick thumb. Off it comes the size of his thumb. He slips it over a thin finger. Off it comes the size of his finger. West are the coats. South is the cut. North is the stone yard.",
+      "exits": {
+        "west": "good_measure_hooks",
+        "south": "good_measure_cut",
+        "north": "good_measure_yard"
+      },
+      "features": [
+        {
+          "id": "good_measure_oven_hot_brick",
+          "name": "Hot Brick",
+          "keywords": [
+            "brick", "bricks", "oven", "back of oven", "on brick", "on the brick", "writing",
+            "thumb", "thumbs", "prints", "thumb prints", "thumbprints"
+          ],
+          "description": "In the soft clay before the brick was baked somebody wrote HOW BIG IS A HOLE? Under it are the prints of ten different thumbs."
+        },
+        {
+          "id": "good_measure_oven_baker",
+          "name": "Baker",
+          "keywords": [
+            "man", "bakers", "baker at oven", "hand", "hands", "palms", "his palms", "his hands",
+            "finger", "thin finger", "his thumb", "his finger", "fingers", "hole", "warm hole",
+            "holes", "small hole", "big hole", "spoon", "handle", "wooden spoon", "spoon handle",
+            "handle of spoon"
+          ],
+          "description": "He slips a warm hole over the handle of his wooden spoon. 'Now I've got a hole the size of my spoon. What size do you want?'"
+        }
+      ]
+    },
+    {
+      "id": "good_measure_road",
+      "name": "The Long Way Up",
+      "description": "Little round dents run up the bare stone from the coat room south to the yard east. At each bend there are four small footmarks too, and a thin arc of spilled seed. At the last bend the door of a cage lies wide open on the ground.",
+      "exits": {"south": "good_measure_hooks", "east": "good_measure_yard"},
+      "items": ["wire"],
+      "features": [
+        {
+          "id": "good_measure_road_cage_door",
+          "name": "Cage Door",
+          "keywords": ["door", "cage", "footmarks", "marks", "little feet", "dents"],
+          "description": "The door has a little brass latch on each side. The one on the inside is worn quite smooth."
+        },
+        {
+          "id": "good_measure_road_hinges",
+          "name": "Hinges",
+          "keywords": [
+            "hinge", "bent wire", "wires", "end of wire", "wire on cage", "wire on door",
+            "hinges on cage", "curl", "two hinges", "on door", "on the door", "hinge of cage"
+          ],
+          "description": "A single bent wire still holds the two hinges together. There's a little curl at the end to get you started."
+        },
+        {
+          "id": "good_measure_road_card_print",
+          "name": "Card Print",
+          "keywords": [
+            "card", "picture", "print", "card in lime", "picture on card", "my card", "in lime",
+            "in the lime", "in print", "in the print", "print of card", "hands", "right hands",
+            "two right hands", "hand print", "in wet lime", "in the wet lime", "lime", "wet lime",
+            "stick", "thumbs"
+          ],
+          "description": "Someone laid a card face down in the wet lime. Two little right hands hold a long stick upright."
+        },
+        {
+          "id": "good_measure_road_round_dent",
+          "name": "Round Dent",
+          "keywords": [
+            "grip", "handle", "dent", "round dents", "round the dents", "end of grip",
+            "end of the grip", "under grip", "under the grip", "in dent", "in the dent",
+            "in dents", "in the dents", "round grip", "round the grip", "little round dents",
+            "in wood", "in the wood", "split", "fan grip", "fan handle", "round the dent"
+          ],
+          "description": "In the bottom of each dent is the print of the end of the grip. Even the little split in the wood comes out."
+        }
+      ]
+    },
+    {
+      "id": "good_measure_yard",
+      "name": "The Last Inch of Land",
+      "description": "The hill ends here in a flat white stone. Beyond it the stars go all the way down. At the mouth of the stall east stands a boy with one end of a tape tied to his nose. The stall is two posts and as much sky as you please. The road winds west. The oven is south.",
+      "exits": {"west": "good_measure_road", "south": "good_measure_oven"},
+      "locked_exits": {
+        "east": {
+          "target": "good_measure_stall",
+          "condition": "solved:good_measure",
+          "locked_desc": "A bolt of loose wind snaps between the posts. It could take an ear off. The boy is waiting for a stout peg to wind it on.",
+          "open_text": "The boy pays out a yard from his nose to the tip of his thumb. You duck under it."
+        }
+      },
+      "features": [
+        {
+          "id": "good_measure_yard_blue_tape",
+          "name": "Blue Tape",
+          "keywords": ["tape", "end", "other end", "end of tape", "nose", "boy"],
+          "description": "At the far end of the tape there's a loop for a thumb. A little way short of it there's an old loop just big enough for a boy's thumb."
+        },
+        {
+          "id": "good_measure_yard_white_nails",
+          "name": "White Nails",
+          "keywords": [
+            "hand", "hands", "fingers", "thumb", "nail", "nails", "left thumb", "under nail",
+            "under the nail", "left hand", "right hand", "both hands"
+          ],
+          "description": "The boy has a little half moon of white stone under each nail. Under the nail of his left thumb there's a much smaller moon coming up."
+        },
+        {
+          "id": "good_measure_yard_scuff_marks",
+          "name": "Scuff Marks",
+          "keywords": [
+            "man", "he", "him", "old man", "his hands", "traveler", "stranger", "sailor", "owner",
+            "man who came", "man with fan", "other man", "father", "his feet", "prints",
+            "footprints", "signs of man", "traveller", "blood", "scuffs", "tracks", "feet",
+            "scuff"
+          ],
+          "description": "No sign of him now but a long scrape in the dust. A man came up the hill with a great weight on one side. He went down with a hop in his step."
+        },
+        {
+          "id": "good_measure_yard_white_edge",
+          "name": "White Edge",
+          "keywords": [
+            "fan", "big fan", "edge", "oar", "pole", "blade", "handle", "grip", "broad blade",
+            "blade of fan", "wood", "wooden fan", "ash pole", "big wooden fan", "along blade",
+            "along the blade", "salt line", "edge of blade", "fan blade", "little bird", "bird",
+            "stems", "stalk", "trunk", "old blade"
+          ],
+          "description": "Along one edge is a line of salt where the blade once held off the sea. Out of a little crack in the white a green leaf is pushing its nose."
+        }
+      ]
+    },
+    {
+      "id": "good_measure_stall",
+      "name": "Wind by the Yard",
+      "description": "In the shade of the big blade a row of neat rolls hums on a shelf. A tiny bone pins a bill to the post. From the grocer in Cuff Lane, for one pound of wind, sent here in good faith. In pencil below, 'It came to eleven inches.' West is the yard.",
+      "exits": {"west": "good_measure_yard"},
+      "features": [
+        {
+          "id": "good_measure_stall_grocer_s_bill",
+          "name": "Grocer's Bill",
+          "keywords": [
+            "bill", "bone", "tiny bone", "post", "wind", "back of bill", "pencil", "grocer",
+            "back", "on back", "on the back", "on bill", "on the bill", "receipt", "penny",
+            "pocket", "in pocket", "in the pocket", "bill for wind"
+          ],
+          "description": "On the back is a bill made out to the wind. One penny for a pocket to keep a penny in. Paid in full."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Hole to Go",
+    "steps": [
+      {
+        "room": "good_measure_shop",
+        "question": "How can you get the holes out of the bread at Good Measure?",
+        "prompt": "Both your hands are round the grip of a big wooden fan. The old woman lets go of her end. 'First time I have had both hands free since Tuesday.' Its blade is as long as an ironing board. She sets a fresh loaf on end, holes facing the bag. 'Just a little breeze, dear. They're barely in there.'",
+        "details": {
+          "fan": "One long ash pole with a wide flat blade. The grip is worn smooth in two places a good way apart.",
+          "big fan": "It takes both hands. On the blade someone has drawn a bird with a crumb in its bill.",
+          "wooden fan": "It takes both hands. A salt crust comes off on your palms.",
+          "blade": "A long flat scoop. The bird cut in the wood has a crumb in its bill.",
+          "bird": "The crumb is a plug of dark wood. There's a fine seam round it.",
+          "crumb": "A tiny lid swings open under your nail. Inside is a folded note.",
+          "folded note": "Dear bird, if you beat me home, the key is in the pear.",
+          "note": "Dear bird, if you beat me home, the key is in the pear.",
+          "pear": "A wooden pear hangs from the scale. Through a split in its side you can see a little brass key.",
+          "key": "On the bow, a house with a round door just big enough for a bird.",
+          "grip": "You can fit a hand in either hollow. Best use both.",
+          "pole": "A blunt round end, much bruised.",
+          "loaf": "The back is all crust. The cut face is full of holes. A few are already loose at the edges.",
+          "fresh loaf": "Little rings of steam slip out and hang in the air over the bag.",
+          "bread": "A thin skin of flour holds the holes in. Even your breath makes it lift.",
+          "holes": "One slides halfway out each time the woman sighs.",
+          "hole": "The rim quivers in the draft.",
+          "bag": "Warm brown paper. On the side in blue ink, THIS END OPEN.",
+          "paper bag": "The mouth is wide enough to catch the whole lot.",
+          "in bag": "One old crumb and its sharp little shadow.",
+          "in paper bag": "One old crumb and its sharp little shadow.",
+          "scale": "A wooden pear serves for a weight.",
+          "woman": "She has both hands round the mouth of the bag.",
+          "old woman": "Her cap has a little red stem.",
+          "cap": "Something under it has a little red stem too.",
+          "floorboards": "A crack just wide enough for a very thin slice of night.",
+          "crack": "A few brown feathers cling to the edges.",
+          "through holes": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through hole": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through loaf": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through bread": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through holes in bread": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through holes in loaf": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "through one hole": "A child at the far end of the loaf puts her eye to yours. You both blink.",
+          "in crack": "A few brown feathers cling to the edges.",
+          "in crack in floor": "A few brown feathers cling to the edges.",
+          "crack in floor": "A few brown feathers cling to the edges.",
+          "through crack": "A few brown feathers cling to the edges.",
+          "in gap": "A few brown feathers cling to the edges.",
+          "under boards": "A few brown feathers cling to the edges.",
+          "under floorboards": "A few brown feathers cling to the edges.",
+          "under floor": "A few brown feathers cling to the edges.",
+          "between floorboards": "A few brown feathers cling to the edges.",
+          "through floor": "A few brown feathers cling to the edges.",
+          "through floorboards": "A few brown feathers cling to the edges.",
+          "between boards": "A few brown feathers cling to the edges."
+        },
+        "answers": [
+          "fan", "big fan", "wooden fan", "fan bread", "fan loaf", "fan fresh loaf", "fan holes",
+          "fan holes out", "fan holes into bag", "fan bread into bag", "fan loaf into bag",
+          "fan bread with fan", "fan loaf with fan", "fan gently", "gently fan bread",
+          "gently fan loaf", "wave", "wave fan", "wave big fan", "wave fan gently",
+          "wave fan at bread", "wave fan at loaf", "wave fan over bread", "wave fan over loaf",
+          "swing fan", "swing big fan", "flap fan", "fan on loaf", "fan on bread", "fan on holes",
+          "blow", "blow gently", "blow on bread", "blow on loaf", "blow on holes",
+          "blow holes out", "blow holes into bag", "make breeze", "fan softly", "fan slowly",
+          "fan lightly", "little breeze", "easy", "gently", "slowly fan", "lightly fan",
+          "fan it gently", "one gentle stroke", "softly", "soft breeze", "fan easy", "fan little",
+          "fan bread softly", "fan gently toward bag"
+        ],
+        "misses": [
+          "buy", "buy bread", "buy loaf", "buy whole loaf", "buy holes", "buy hole", "buy bag",
+          "cut", "cut bread", "cut loaf", "slice bread", "slice loaf", "cut out holes",
+          "cut holes out", "shake", "shake loaf", "shake bread", "squeeze loaf", "squeeze bread",
+          "poke holes", "pull holes", "pull holes out", "bag bread", "bag loaf", "fan hard",
+          "fan harder", "fan fast", "fan too hard", "wave fan hard", "swing fan hard",
+          "blow hard", "fan it hard", "fan as hard as i can", "hard", "wave it hard",
+          "blow too hard"
+        ],
+        "miss_text": "'Here, see what happens if you rush it.' One hard stroke and out of the loaf comes a whole kitchen, table set for six. She pokes it back in with a finger. 'Easy now.'",
+        "hint": "The fan is big enough to do the whole loaf in one stroke.",
+        "success": "Out fly the holes and one small brown bird. It darts down a crack. The woman lifts her cap. Under it is a much smaller red knit cap. 'That's two I've lost this week.' She gives you the warm bag of holes. 'No, dear, don't give it back. The man who left it had a job for it. His coat's north.'"
+      },
+      {
+        "room": "good_measure_hooks",
+        "question": "How can you get at the pocket of the little coat in the coat room?",
+        "prompt": "A stiff white corner sticks out of the pocket. The coat is high, but the big fan will reach. Its broad blade slides off the nail. A warm hole in your bag has curled round your finger like a ring.",
+        "details": {
+          "coat": "A grown man's coat cut down to fit a child. The sleeve is caught on the head of the nail.",
+          "little coat": "The old hem is still in the lining. Enough cloth in there for a good six years.",
+          "sleeve": "A loop of blue thread has caught on the nail. The least lift would free it.",
+          "loop": "Too small for the blade. The nail sticks out a good inch beyond it.",
+          "pocket": "A bit of stiff white card peeks out. Even on tiptoe you fall short.",
+          "in pocket": "You can just make out a drawing of the big fan.",
+          "corner": "The corner of a card. There's a fleck of white stone on it.",
+          "card": "A drawing of a fan. The rest is deep in the pocket.",
+          "nail": "A big round head. You need something on the end of the fan that will fit over it.",
+          "head": "About as big around as your finger.",
+          "fan": "The blade is thin enough to slide under the sleeve if you can hold it steady against the nail.",
+          "big fan": "A warm hole would stick to the end of the blade.",
+          "blade": "There's a round dust mark near the tip. A hole has been here before.",
+          "tip": "A few crumbs stick to the wood.",
+          "bag": "The holes are still warm. You can stretch one any way you like.",
+          "in bag": "A good dozen soft holes, each with a fine brown rim.",
+          "holes": "They stick to wood while warm. One would make a fine eye for the blade.",
+          "hole": "It slips over your finger and holds on tight. The nail is about that size.",
+          "finger": "The hole comes off with a soft pop.",
+          "hooks": "One hat has a long blue feather. One has a nest where the head should go.",
+          "hat": "A nest in the crown. Someone has tucked in a bit of blue thread.",
+          "nest": "Three tiny eggs and one very small red knit cap.",
+          "cap": "It fits the cold end of an egg."
+        },
+        "answers": [
+          "hole", "holes", "hole on fan", "hole on big fan", "hole on blade", "hole on tip",
+          "hole in fan", "hole in blade", "hole on nail", "hole over nail", "hole around nail",
+          "hole on coat", "hole on sleeve", "hole with fan", "fan with hole", "stick hole",
+          "stick hole on fan", "stick hole to fan", "stick hole on blade", "stick hole to blade",
+          "stick hole on tip", "fit hole on fan", "fit hole over nail", "slip hole over nail",
+          "slip hole on nail", "slip hole onto nail", "slide hole over nail",
+          "slide hole on nail", "stretch hole", "stretch hole over nail",
+          "stretch hole around nail", "loop hole over nail", "hook nail", "hook coat",
+          "hook sleeve", "hook nail with hole", "hook coat with hole", "hook coat with fan",
+          "lift coat with hole", "lift sleeve with hole", "lift coat with fan",
+          "lift sleeve with fan", "catch nail with hole", "ring nail", "thread nail",
+          "attach hole to fan", "attach hole to blade", "put hole on fan", "put hole on blade",
+          "put hole over nail", "put hole in fan", "put hole in blade", "put hole on nail",
+          "put hole on tip", "put hole over fan", "put hole on big fan", "hole fan",
+          "hole big fan", "hole blade", "hole fan blade", "make eye in fan", "make eye in blade"
+        ],
+        "misses": [
+          "fan", "big fan", "blade", "fan coat", "fan on coat", "fan on nail", "fan on sleeve",
+          "wave fan", "wave fan at coat", "lift", "lift coat", "lift sleeve", "reach",
+          "reach coat", "reach for coat", "reach pocket", "jump", "jump up", "jump for coat",
+          "climb", "climb hooks", "pull coat", "pull sleeve", "knock coat down", "hit nail",
+          "pry nail", "pull nail"
+        ],
+        "miss_text": "You get the coat to swing. A penny falls out, rolls clear across the room and stands on edge to watch. The blade needs an eye to catch the nail.",
+        "hint": "What in the bag would fit over the head of a nail?",
+        "success": "The hole fits over the nail like a buttonhole. One lift and the coat falls into your arms. You pocket the card. With a turn of the wrist you hang the coat back up. On the card two little hands steady the big fan in a white stone stand. Below them, 'At the last inch of land.' The road north is white with stone."
+      },
+      {
+        "room": "good_measure_yard",
+        "question": "How can you make a socket in the white stone that fits the grip?",
+        "prompt": "The boy runs a thumb over a shallow dent. 'He tried till his hands bled. Then he asked me what I'd call that thing. A bread fan, I said. You should have seen him smile.' 'That's my stand for the fan. All it lacks is the socket.' A warm hole slips out of the bag. It's wide enough to put both feet through.",
+        "details": {
+          "boy": "He holds his hands a foot apart. 'About that much ought to go in the ground.'",
+          "tape": "A yard of blue cloth. One end at his nose, the other at his thumb. He has a little nose and a long reach.",
+          "nose": "There is a knot in the tape just behind his left ear.",
+          "stone": "Hard as glass. A warm hole would stick to it. A cold one would stay for good.",
+          "white stone": "A round dent worn smooth by the end of a pole. The stone is cool to the touch.",
+          "dent": "Just the size of the grip. The hole is big enough to swallow the whole fan sideways.",
+          "dents": "All the same size. All the same depth. A man's whole weight got him the width of a nail.",
+          "fan": "The grip is the part that goes in the ground. It's smooth and round, like the baker's thumb.",
+          "big fan": "At the foot of the grip is a ring of fine white dust.",
+          "foot": "The blunt end of the grip. A ring of bread would fit round it nicely.",
+          "grip": "A good mold for a hole of just the right size.",
+          "handle": "A good mold for a hole of just the right size.",
+          "pole": "The end will fit the dent if you can get the hole to fit the end.",
+          "blade": "Wide enough to shade a whole stall. A little bird is cut in the wood.",
+          "hole": "Still soft. It shrinks to fit whatever you slip it over.",
+          "warm hole": "You can feel it draw in round your fingers.",
+          "holes": "The ones in the bag cling to each other for warmth.",
+          "bag": "The bottom is hot. The smell of toast comes up out of it.",
+          "in bag": "A few holes left. One has gone cold and hard the size of a pea.",
+          "card": "Two little hands hold the stick upright. The thumbs are both on the same side.",
+          "posts": "Wind snaps between them like a sheet on wash day.",
+          "wind": "It comes in long flat strips. The boy has a pair of shears tucked in his belt.",
+          "stall": "Two posts, a shelf and a fine view of the end of the world.",
+          "stand": "A shallow dent in the white stone. A good stand grips the stick as close as a fist.",
+          "socket": "A shallow dent in the white stone. A good stand grips the stick as close as a fist.",
+          "picture": "Two little hands hold the stick upright. The thumbs are both on the same side.",
+          "thumbs": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "hands": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "little hands": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "two hands": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "two thumbs": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "both hands": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "two little hands": "Two left hands. Somebody sat beside the boy and helped him draw.",
+          "thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "my thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "his thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "boy's thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "thumb of boy": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "over thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "finger": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "my finger": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'",
+          "size of thumb": "The boy holds his thumb up beside the grip. 'I'll have to be a good deal older.'"
+        },
+        "answers": [
+          "grip", "handle", "pole", "hole on grip", "hole over grip", "hole around grip",
+          "hole round grip", "hole on handle", "hole over handle", "hole around handle",
+          "hole round handle", "hole on pole", "hole over pole", "hole around pole",
+          "hole over foot", "hole on fan", "hole over fan", "hole around fan",
+          "hole on fan handle", "hole over fan handle", "hole around fan handle",
+          "hole on fan grip", "hole around fan grip", "fan in hole", "grip in hole",
+          "handle in hole", "pole in hole", "slip hole over grip", "slip hole on grip",
+          "slip hole around grip", "slip hole over handle", "slip hole on handle",
+          "slip hole around handle", "slip hole over pole", "slip hole over fan",
+          "slide hole over grip", "slide hole over handle", "fit hole to grip",
+          "fit hole over grip", "fit hole around grip", "fit hole to handle",
+          "fit hole over handle", "fit grip in hole", "fit handle in hole", "shrink hole",
+          "shrink hole around grip", "shrink hole around handle", "size hole", "shape hole",
+          "mold hole", "mold hole around grip", "wrap hole around grip",
+          "wrap hole around handle", "thread fan", "thread grip", "thread handle",
+          "thread fan through hole", "thread grip through hole", "insert grip", "insert handle",
+          "insert grip into hole", "insert handle into hole", "fan through hole",
+          "fit hole around handle", "fit hole round handle", "fit hole round grip",
+          "fit hole on handle", "fit hole on grip", "fit hole around pole",
+          "fit hole around fan handle", "fit hole around fan grip", "slip hole round handle",
+          "slip hole round grip", "slip hole around pole", "slide hole around handle",
+          "slide hole around grip", "fit warm hole around handle", "fit warm hole around grip",
+          "put hole on grip", "put hole on handle", "put hole over grip", "put hole over handle",
+          "put hole round grip", "put hole round handle", "put hole around handle",
+          "put hole around grip", "put hole on fan", "put hole around fan grip",
+          "put hole over fan grip", "put hole over fan handle", "put grip in hole",
+          "put handle in hole", "put grip through hole", "put handle through hole",
+          "slip hole over fan handle", "slip hole over fan grip", "slip hole over end of fan",
+          "slip hole over end of grip", "slip warm hole over grip", "slip warm hole over handle",
+          "fit fan handle in hole", "fit grip through hole", "fit handle through hole",
+          "fit hole round fan", "fit hole over fan", "thread handle through hole",
+          "slide hole on grip", "slide hole on handle", "slide hole onto grip",
+          "slip hole onto grip", "slip hole onto handle", "slide hole onto handle",
+          "wrap hole round handle", "wrap hole round grip", "hole grip", "hole handle",
+          "hole fan grip", "hole fan handle", "fit to grip", "fit to handle", "shrink to grip",
+          "shrink to handle"
+        ],
+        "misses": [
+          "hole", "holes", "hole on stone", "hole in stone", "hole on white stone",
+          "hole on dent", "hole in dent", "stick hole on stone", "stick hole to stone",
+          "stick hole on dent", "hammer fan", "pound fan", "pound stone", "hit stone",
+          "break stone", "widen dent", "stretch hole", "cool hole", "stand fan", "stand fan up",
+          "set up fan", "set fan up", "fan in stand", "stick fan in stand", "fit fan in stand",
+          "put hole in stone", "set hole in stone", "put hole in white stone",
+          "put warm hole on stone", "put warm hole in stone", "fit hole into stone",
+          "make hole in stone", "put hole in dent", "slide hole over dent", "slip hole over dent",
+          "set hole over dent", "lay hole on dent", "press hole into stone",
+          "put hole into stone", "fit hole around dent", "fit hole over dent", "fit hole to dent",
+          "fit hole on stone", "fit hole in dent", "put hole around dent", "put hole on dent",
+          "put hole over dent", "slide hole on dent", "fit hole on dent", "fit hole in stone",
+          "fit hole to stone", "fit hole around stone", "step through hole", "step in hole",
+          "step into hole", "climb through hole", "put foot through hole",
+          "put feet through hole", "put both feet through hole", "put feet in hole",
+          "put both feet in hole", "stand in hole", "stand on hole", "jump through hole", "thumb",
+          "my thumb", "his thumb", "fit hole", "fit hole over thumb", "fit hole to thumb",
+          "hole on thumb", "hole over thumb", "hole around thumb", "thumb hole", "finger",
+          "my finger"
+        ],
+        "miss_text": "The hole settles over the dent. You can see a good deal of sky through it, including a moon with a bite out of it. The boy toes it loose before it sets. 'I'd hate to be the one who lost the hill.'",
+        "hint": "The baker south of here can make a hole the size of any finger.",
+        "success": "The soft rim draws snug round the grip. The boy slides it off like a ring and pats it down over the dent. A round black shaft opens in the stone. A foot down you see the print of the boy's thumb. 'There's our stand.' The boy steps back."
+      },
+      {
+        "room": "good_measure_yard",
+        "question": "How will you set up the big fan at the last inch of land?",
+        "prompt": "The boy lays the card flat on the stone. He puts his left hand over one of the little hands in the picture. He cups both hands round the socket. \"I'll hold it steady. You slide it home.\"",
+        "details": {
+          "hole": "A foot down, the print of the boy's thumb. A white curl of dust in every little groove.",
+          "in hole": "One small brown feather lies across the print.",
+          "shaft": "A straight drop of one foot. Just right for the grip.",
+          "flour": "The boy takes a pinch of white dust, sniffs at it and shakes his head.",
+          "feather": "The tip has been dipped in ink.",
+          "fan": "A fine piece of work. All that length and the weight falls just between your hands.",
+          "big fan": "A fine piece of work. All that length and the weight falls just between your hands.",
+          "bread fan": "The boy has already picked out a spot in its shade.",
+          "grip": "White dust in every little crack. A good inch of wear at the very end.",
+          "handle": "White dust in every little crack. A good inch of wear at the very end.",
+          "blade": "On the blade a bird with a crumb in its bill faces the open sky.",
+          "stone": "The ring of bread has gone white and hard. You can barely tell where the stone begins.",
+          "boy": "He has his shears out, ready to cut his first yard.",
+          "card": "The fan stands straight up in its stand. You can see the whole sky on either side.",
+          "wind": "A long blue edge flaps in reach of the boy's shears.",
+          "stall": "Two posts in full sun. A little shade would be welcome.",
+          "posts": "A strip of wind strains between them.",
+          "stick": "White dust in every little crack. A good inch of wear at the very end.",
+          "stand": "A round hole a foot deep. Just room for the grip.",
+          "socket": "A round hole a foot deep. Just room for the grip.",
+          "in stand": "A round hole a foot deep. Just room for the grip.",
+          "picture": "The fan stands straight up in its stand. You can see the whole sky on either side.",
+          "wooden fan": "A fine piece of work. All that length and the weight falls just between your hands.",
+          "hands": "Two left hands. The boy's fits. There's an empty one for you.",
+          "little hands": "Two left hands. The boy's fits. There's an empty one for you.",
+          "thumbs": "Two left hands. The boy's fits. There's an empty one for you.",
+          "two hands": "Two left hands. The boy's fits. There's an empty one for you.",
+          "both hands": "Two left hands. The boy's fits. There's an empty one for you.",
+          "two little hands": "Two left hands. The boy's fits. There's an empty one for you.",
+          "in socket": "A foot down, the print of the boy's thumb. A white curl of dust in every little groove.",
+          "in shaft": "One small brown feather lies across the print.",
+          "under socket": "One small brown feather lies across the print.",
+          "dust": "The boy takes a pinch of white dust, sniffs at it and shakes his head.",
+          "print": "The boy takes a pinch of white dust, sniffs at it and shakes his head."
+        },
+        "answers": [
+          "fan", "big fan", "bread fan", "fan in hole", "fan on hole", "fan in stone",
+          "grip in hole", "handle in hole", "insert fan", "insert grip", "insert handle",
+          "insert fan in hole", "insert fan into hole", "insert grip into hole",
+          "insert handle into hole", "stick fan in hole", "stick fan in ground",
+          "stick fan in stone", "stick grip in hole", "stand fan", "stand fan in hole",
+          "stand fan up", "set fan", "set fan in hole", "set fan upright", "sink fan",
+          "sink grip", "lower fan", "lower fan into hole", "push fan into hole", "push fan in",
+          "raise fan", "bury grip", "bury handle", "set up fan", "set fan up", "fan in stand",
+          "stick fan in stand", "fit fan in stand", "stand", "stand it up", "stand fan upright",
+          "stand fan in stand", "stand fan in socket", "stand fan up in stand", "set up big fan",
+          "set fan in stand", "set fan in socket", "stick fan in", "stick it in",
+          "stick fan in socket", "stick grip in stand", "fit fan into stand",
+          "fit grip in socket", "fan in socket", "fan on stand", "insert fan into stand",
+          "insert fan into socket", "mount fan", "stand fan on end", "stick fan upright",
+          "raise big fan", "stick fan in white stone", "slide grip into stand",
+          "put fan in stand", "put fan in socket", "stand up fan", "stand up big fan",
+          "sit fan in stand", "set it up", "slot fan into stand", "slot fan into hole",
+          "put handle in hole", "put grip in hole", "set grip in hole", "push handle into stand",
+          "insert grip in stand", "put grip in stand", "slide grip into hole",
+          "stick handle in socket", "stick handle in hole", "stick it in hole",
+          "set fan into socket", "let go", "stand it in hole", "stand it in stand",
+          "stand it in socket", "insert handle into socket", "stick fan handle in hole",
+          "slide fan into socket", "put fan into stand", "put grip into socket",
+          "put fan in hole", "fan upright", "push grip into socket", "handle first", "grip first",
+          "stand big fan", "set big fan in stand", "stand fan upright in stand", "erect fan",
+          "put it in stand", "put fan in ground", "fit grip in hole", "put fan in stone",
+          "stick grip in socket", "slide grip in", "slide grip in socket",
+          "slide grip into socket", "slide it in", "slide handle in", "grip down",
+          "slide it home", "slide grip home", "slide handle home", "slide fan home",
+          "slide it into socket", "slide handle into hole", "slide it in socket", "slide in",
+          "slide fan in", "slide in grip", "slide handle into socket", "slide fan down",
+          "slide fan into stand", "slide it into stand", "slide it down", "slide it",
+          "slide home", "slip grip in", "slip it in", "push it home", "slide bottom into hole"
+        ],
+        "misses": [
+          "blade", "blade in hole", "insert blade", "bury blade", "bury fan", "wave fan",
+          "fan boy", "fan wind", "blow", "seeds", "put hole on grip", "slip hole over grip",
+          "fit hole on grip", "fit hole over grip", "slide hole over grip", "put hole over grip",
+          "fit hole around grip", "fit hole around handle", "put hole on handle",
+          "slip hole over handle", "fit hole on handle", "put hole over handle", "fit hole",
+          "move hole", "hole on grip", "hole over grip", "hole on handle"
+        ],
+        "miss_text": "The boy turns the card right side up for you. There's the wide blade up in the sun. Down at the man's feet the little round grip has quite gone out of sight.",
+        "hint": "Think of a wet umbrella in a hall.",
+        "success": "You stand the fan in its socket. You let go. So does the boy. It takes root with a sound like a bite of toast. A hundred brown birds light on the blade. The boy winds the loose wind round the trunk. 'Yours to take,' he says. On the low shelf east, in the new shade, lies a little Bread Fan."
+      }
+    ],
+    "after": "The big fan stands on its own. At the foot of it a worn spot in the stone fits two empty hands. The boy cuts wind by the yard at the stall east."
+  },
+  "artifact": {
+    "id": "good_measure_bread_fan",
+    "name": "Bread Fan",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "good_measure_stall"},
+    "description": "A little fan of crisp brown crust. Keep it for preserved food and wire. Or feed it to the seed once for 6 motes.",
+    "hint_sensory": "a little blade of toast with a salt white edge",
+    "notice_dc": -10,
+    "discovery_text": "The Bread Fan lies loose on the low shelf. The handle sticks out just far enough for you to take it.",
+    "keep_items": ["preserved_food", "wire"],
+    "keep_effect": "The handle comes off in one long curl of wire. You could make a whole cage out of it again. Inside the crust is a good dry lunch in wax paper. On the paper a bird has drawn a map home. A fine black line marks the end of the land. The little feet go right on walking.",
+    "mote_value": 6,
+    "feed_effect": "The seed blows through the holes in the crust. Far off, six small brown birds turn in the air and head for home. Six crumbs of light stay behind. +6 motes."
+  }
+}
