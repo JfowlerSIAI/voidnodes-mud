@@ -100,3 +100,21 @@ class DiscoveryTests(unittest.TestCase):
                 self.run_game("load tuft", "seek " + phrase, "quit")
                 self.assertEqual(save.load_game("tuft")["explorer_location"], "ws_shore")
                 save.save_game(before)
+
+    def test_custom_leads_keep_their_roles(self):
+        text = self.run_game("bond", "Fern", "open eyes", "hero steward Ash curls grey",
+                             "hero explorer Moss crop blue", "east", "north", "switch Moss",
+                             "hero steward Elm", "look Elm", "quit")
+        self.assertIn("1 fate point", text)
+        self.assertIn("SWITCH EXPLORER", text)
+        self.assertIn("Elm has curls and grey eyes.", text)
+        self.assertNotIn("Sevarik", text)
+        state = save.load_game("fern")
+        self.assertEqual(state["explorer"]["name"], "Moss")
+        self.assertNotIn("ash", state["agents"])
+        self.assertEqual(state["agents"]["elm"]["role"], "steward")
+        self.run_game("1", "hero explorer Elm", "hero explorer Fern",
+                      "hero explorer Leaf curls fog", "switch Elm", "quit")
+        state = save.load_game("fern")
+        self.assertEqual(state["current_phase"], "steward")
+        self.assertEqual(state["explorer_name"], "Moss")

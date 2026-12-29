@@ -51,6 +51,10 @@ class ExamineMixin:
             unit = "mote" if motes == 1 else "motes"
             display.info(f"  Worth {motes} {unit} to {self.seed_name}.")
 
+    def cmd_hero(self, args):
+        from engine import heroes
+        heroes.customize(self, args)
+
     def cmd_look(self, args):
         room = self.current_room()
         if not room:
@@ -70,6 +74,7 @@ class ExamineMixin:
                     display.narrate("ASPECTS lists them. INVOKE one for 1 fate point.")
                     display.narrate("Your next roll gets +2 for a skill on its list, or +1 for others.")
                     display.narrate("No list? Any skill gets +2.")
+                    display.prose("HERO lets you pick names and looks for both roles.")
             return
 
         self._examine_target(" ".join(args))
@@ -92,16 +97,20 @@ class ExamineMixin:
         if self._inspect_scenery(room, target):
             return
 
+        from engine import heroes
         # Examine self
         if target in ("self", "me", "myself"):
             char = self.current_character()
             display.display_self(char, self.items_db, self.artifacts_db)
+            heroes.describe(self, "explorer" if char is self.explorer else "steward")
             return
 
         # Look at NPC
         npc_id, npc = self._find_entity(room.npcs, target, self.npcs_db)
         if npc:
             display.header(npc["name"])
+            if npc_id == "sevarik":
+                heroes.describe(self, "explorer")
             raw_hc = npc.get("aspects", {}).get("high_concept", "")
             hc_text, _ = normalize_aspect(raw_hc) if raw_hc else ("", [])
             display.narrate(f"  {hc_text}")
@@ -115,6 +124,7 @@ class ExamineMixin:
         agent_id, agent = self._find_agent_in_room(target, room.id)
         if agent:
             display.header(agent["name"])
+            heroes.describe(self, agent["role"])
             display.narrate(f"  {agent['name']} — the {agent['role']}. {self.seed_name}'s tendril")
             display.narrate(f"  around them is dim but present, waiting.")
             return
@@ -955,3 +965,4 @@ class ExamineMixin:
             display.info("PLANT HOUSE BY SHELTER or PLANT HOUSE BY GARDEN. It stays there for good.")
 
         display.display_help(self.state["current_phase"], seed_name=self.seed_name)
+        display.prose("HERO · Pick names and looks for both roles.")

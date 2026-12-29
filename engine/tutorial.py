@@ -81,6 +81,8 @@ def _show_sevarik_encounter(game):
     explorer_name = game.state.get("explorer_name", "Sevarik")
     print()
     display.narrate("A scout sits by the door. A blade rasps on a stone. The sound stops.")
+    from engine import heroes
+    heroes.describe(game, "explorer")
     display.npc_speak(explorer_name, f"You can hear {seed_name} too? Good. I need your help.")
     print()
     game.state["tutorial_step"] = "handoff"

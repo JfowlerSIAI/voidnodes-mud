@@ -49,6 +49,7 @@ COMMAND_ALIASES = {
 # All recognized commands and which phase they're valid in
 COMMANDS = {
     # Universal commands (prologue included for tutorial)
+    "hero":      {"args": "optional"},
     "zones":     {"args": "optional"},
     "look":      {"phases": ["explorer", "steward", "prologue"], "args": "optional"},
     "go":        {"phases": ["explorer", "steward", "prologue"], "args": "required"},
