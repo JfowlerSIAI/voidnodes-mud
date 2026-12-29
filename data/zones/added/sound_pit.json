@@ -1,0 +1,739 @@
+{
+  "id": "sound_pit",
+  "name": "Sound Pit",
+  "trail": "In print",
+  "biome": "bell foundry",
+  "landing_clue": "A bell at Sound Pit sticks out its tongue. It's a teaspoon.",
+  "aspect": {"text": "Sound Pit", "affinity": ["Notice"]},
+  "entry_room": "sound_pit_stool",
+  "difficulty": "medium",
+  "scavenge_pool": ["metal_scraps", "wire", "rope"],
+  "grid": [
+    [3, 1, "sound_pit_stool"],
+    [2, 1, "sound_pit_floor"],
+    [2, 0, "sound_pit_road"],
+    [2, 2, "sound_pit_yard"],
+    [1, 0, "sound_pit_sand"],
+    [1, 1, "sound_pit_lip"],
+    [1, 2, "sound_pit_hooks"],
+    [0, 1, "sound_pit_sill"]
+  ],
+  "rooms": [
+    {
+      "id": "sound_pit_stool",
+      "name": "The Reader's Stool",
+      "description": "Half a bell foundry stands on the cut. The other half is a long way down. Beside a high stool hang three bells, one fat, one thin, one cracked. The casting floor lies north. A plank runs south to the landing.",
+      "exits": {"south": "skerry_landing", "north": "sound_pit_floor"},
+      "features": [
+        {
+          "id": "sound_pit_stool_low_rung",
+          "name": "Low Rung",
+          "keywords": [
+            "rung", "bottom rung", "stool", "seat", "high stool", "teeth", "under rung",
+            "under the rung", "under low rung", "under the low rung", "under stool",
+            "under the stool", "tooth", "square teeth", "underneath"
+          ],
+          "description": "The low rung is flat on top and quite round underneath. A row of small square teeth has been at it from below."
+        },
+        {
+          "id": "sound_pit_stool_left_hands",
+          "name": "Left Hands",
+          "keywords": [
+            "hands", "hand", "six hundred hands", "left hand", "right hands", "wall", "wet clay",
+            "clay", "prints", "palm", "marks"
+          ],
+          "description": "Here are six hundred left hands pressed into the wet clay of the wall. All the right hands were busy."
+        },
+        {
+          "id": "sound_pit_stool_chalk_line",
+          "name": "Chalk Line",
+          "keywords": [
+            "reader", "man", "first line", "on stool", "on the stool", "under seat",
+            "under the seat", "chalk", "words", "writing", "line", "on underside",
+            "on the underside"
+          ],
+          "description": "On the underside of the seat he has tried out the first line in chalk. A little girl went out to see how far her voice would go."
+        },
+        {
+          "id": "sound_pit_stool_white_plate",
+          "name": "White Plate",
+          "keywords": [
+            "down", "plate", "pea", "white plate below", "down pit", "down the pit",
+            "down into pit", "down the into pit", "down in pit", "into pit", "into the pit",
+            "below", "over edge", "over the edge", "over lip", "over the lip", "over cut",
+            "over the cut", "down cut", "down the cut", "bottom", "supper", "his plate",
+            "one pea", "food", "man below", "china", "little pea", "smaller pea", "round plate",
+            "round the plate", "down below", "down the below", "other half", "other side",
+            "down there", "far below", "down there at supper", "drop"
+          ],
+          "description": "A white plate down there is just the size of a pea. On it, if you shut one eye, you can see a much smaller pea."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_floor",
+      "name": "The Casting Floor",
+      "description": "Two small bells on a common foot. One has a latch for a tongue. The other has a rusty hinge. A long iron ear runs west to the road side of a gate. Its twin runs east to the yard side. North is the lip of the pit. South is the stool.",
+      "exits": {
+        "south": "sound_pit_stool",
+        "west": "sound_pit_road",
+        "east": "sound_pit_yard",
+        "north": "sound_pit_lip"
+      },
+      "features": [
+        {
+          "id": "sound_pit_floor_iron_ear",
+          "name": "Iron Ear",
+          "keywords": [
+            "ear", "ears", "iron ears", "inside ear", "inside the ear", "in ear", "in the ear",
+            "in ears", "in the ears", "under floor", "under the floor", "screw", "wax",
+            "screw in floor"
+          ],
+          "description": "The two long ears meet under the floor. There is a screw here to let the wax out."
+        },
+        {
+          "id": "sound_pit_floor_five_streaks",
+          "name": "Five Streaks",
+          "keywords": [
+            "fingers", "finger", "tall man", "man", "men", "soot", "streaks", "two men", "wall",
+            "on wall", "on the wall", "hands", "hand"
+          ],
+          "description": "High on the wall four long streaks of soot run down to a fifth. He had to stand on tiptoe once too."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_road",
+      "name": "The Road Side",
+      "description": "Here the iron ear widens to fit a man's head. A voice comes out of it. 'I know my own gate. Coming home I lift the latch. Click. Then I lean on the wood. Oh, that squeak.' A deep thumb dent shines in the iron. East lies the floor. Sand lies north.",
+      "exits": {"east": "sound_pit_floor", "north": "sound_pit_sand"},
+      "features": [
+        {
+          "id": "sound_pit_road_thumb_dent",
+          "name": "Thumb Dent",
+          "keywords": [
+            "dent", "thumb", "iron", "ear", "iron ear", "deep dent", "in dent", "in the dent",
+            "in thumb dent", "in the thumb dent", "voice", "latch"
+          ],
+          "description": "Your thumb fits nicely. With your hand spread wide like that your little finger falls into a hole."
+        },
+        {
+          "id": "sound_pit_road_finger_hole",
+          "name": "Finger Hole",
+          "keywords": [
+            "hole", "finger", "little finger", "little hole", "in hole", "in the hole",
+            "in finger hole", "in the finger hole", "inside hole", "inside the hole",
+            "under thumb", "under the thumb", "hand", "in little hole", "in the little hole"
+          ],
+          "description": "A little finger of cold iron hooks round yours. You can feel the nail."
+        },
+        {
+          "id": "sound_pit_road_knot_hole",
+          "name": "Knot Hole",
+          "keywords": [
+            "gate", "wood", "wooden gate", "in gate", "in the gate", "knot", "knothole",
+            "through gate", "through the gate", "through knot hole", "through the knot hole",
+            "through knothole", "through the knothole", "knot in gate", "knot in wood", "plum",
+            "branch", "plum branch", "his gate", "own gate", "my gate", "hinge", "hinges",
+            "other side of gate", "on gate", "on the gate", "gate latch", "over gate",
+            "over the gate", "under gate", "under the gate", "hole in gate",
+            "through hole in gate", "through the hole in gate", "fruit"
+          ],
+          "description": "A plum branch pokes through a hole in the gate. On this side you get the plum."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_yard",
+      "name": "The Yard Side",
+      "description": "A small voice lives in the curl of the iron ear. 'I know my own gate. From bed I hear it swing shut. Squeak. Then the latch falls. Click. Then he comes up to feel if my feet are cold.' West lies the floor. Coat hooks run north.",
+      "exits": {"west": "sound_pit_floor", "north": "sound_pit_hooks"},
+      "features": [
+        {
+          "id": "sound_pit_yard_curl_of_iron",
+          "name": "Curl of Iron",
+          "keywords": [
+            "curl", "iron", "ear", "iron ear", "in ear", "in the ear", "voice", "small voice",
+            "in curl", "in the curl", "inside curl", "inside the curl", "in iron", "in the iron",
+            "in curl of iron", "in the curl of iron", "deep in curl", "ear of iron", "nose",
+            "patch", "iron curl", "tip of nose", "other ear", "in iron ear", "in the iron ear",
+            "into ear", "into the ear", "far end of ear"
+          ],
+          "description": "A little round patch of iron has been rubbed quite smooth by the tip of a nose. You put yours there. A small voice, thick with sleep, says, 'Mine too.'"
+        },
+        {
+          "id": "sound_pit_yard_small_hole",
+          "name": "Small Hole",
+          "keywords": [
+            "hole", "finger hole", "in hole", "in the hole", "finger", "little finger",
+            "in small hole", "in the small hole", "inside hole", "inside the hole",
+            "in finger hole", "in the finger hole", "other end", "hand", "hook", "his finger",
+            "finger nail", "small iron nail", "his nail", "my finger", "fingertip",
+            "in little hole", "in the little hole", "my little finger", "other finger",
+            "his little finger"
+          ],
+          "description": "Just room for your little finger. From this end you have to do the hooking. Deep in the hole a small iron nail rests against yours."
+        },
+        {
+          "id": "sound_pit_yard_sleeping_boy",
+          "name": "Sleeping Boy",
+          "keywords": [
+            "boy asleep", "breath", "breathing", "my breath", "listen", "under quilt",
+            "under the quilt", "blanket", "in bed", "in the bed", "child", "under covers",
+            "under the covers", "his breath", "asleep", "sleep", "bed spring", "spring", "boy",
+            "boy in bed", "bed", "little boy", "his bed", "boy asleep in bed", "sleeping child",
+            "small boy", "quilt", "asleep boy", "sleeper"
+          ],
+          "description": "You can hear a small boy breathe in his sleep. Each time you hold your breath to hear him better, he holds his too."
+        },
+        {
+          "id": "sound_pit_yard_knot_hole",
+          "name": "Knot Hole",
+          "keywords": [
+            "gate", "wood", "wooden gate", "in gate", "in the gate", "knot", "knothole",
+            "through gate", "through the gate", "through knot hole", "through the knot hole",
+            "through knothole", "through the knothole", "knot in gate", "knot in wood", "plum",
+            "branch", "plum branch", "his gate", "own gate", "my gate", "hinge", "hinges",
+            "other side of gate", "on gate", "on the gate", "gate latch", "over gate",
+            "over the gate", "under gate", "under the gate", "hole in gate",
+            "through hole in gate", "through the hole in gate", "fruit"
+          ],
+          "description": "A plum branch goes out through a hole in the gate. On this side you can shake it."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_sand",
+      "name": "The Sand Bed",
+      "description": "In fine black sand lies the print of a kitchen table set for two. One spoon is in its place. The other has left a long thin hole right through the bed. A soft breath comes up it in two short puffs. South lies the road side. East is the lip.",
+      "items": ["wire"],
+      "exits": {"south": "sound_pit_road", "east": "sound_pit_lip"},
+      "features": [
+        {
+          "id": "sound_pit_sand_spoon_hole",
+          "name": "Spoon Hole",
+          "keywords": [
+            "hole", "thin hole", "long thin hole", "in hole", "in the hole", "through hole",
+            "through the hole", "other spoon", "through spoon hole", "through the spoon hole",
+            "in spoon hole", "in the spoon hole", "under table", "under the table", "toes",
+            "big toes", "feet"
+          ],
+          "description": "You put an eye to the hole. Under the table two big toes are playing a slow game of tag."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_hooks",
+      "name": "The Coat Rail",
+      "description": "Six hundred hooks. A little brass wheel on each lets the rail run out over the pit. Under the last hook a print in the dust shows two bare heels and ten toes dug in hard. A hand has drawn two short strokes beside them. West is the lip. South is the yard side.",
+      "exits": {"west": "sound_pit_lip", "south": "sound_pit_yard"},
+      "features": [
+        {
+          "id": "sound_pit_hooks_heel_print",
+          "name": "Heel Print",
+          "keywords": [
+            "print", "footprints", "feet", "heels", "bare heels", "toes", "dust", "last hook",
+            "heel", "prints", "pit", "pits", "toe", "in dust", "in the dust", "heel prints",
+            "brass wheel"
+          ],
+          "description": "The heels barely dent the dust. In the deep round pit of each big toe you could stand a little brass wheel on edge."
+        },
+        {
+          "id": "sound_pit_hooks_two_strokes",
+          "name": "Two Strokes",
+          "keywords": [
+            "strokes", "two marks", "marks", "hand", "woman", "wife", "her hand", "mother",
+            "whistler", "her marks", "lady", "her", "two lines", "short strokes", "fingers",
+            "chalk", "two short strokes", "her fingers"
+          ],
+          "description": "One stroke stops short at the heel. The next one runs on over the edge. A woman has gone past with a bit of chalk in each hand."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_lip",
+      "name": "The Lip of the Pit",
+      "description": "The cut goes through a kitchen. Half a blue tile still says HOT. Far below, a square of yellow light falls on the long wall of the pit. A narrow sill runs north along the wall. Sand lies west, coat hooks east and the casting floor south.",
+      "exits": {
+        "west": "sound_pit_sand",
+        "east": "sound_pit_hooks",
+        "south": "sound_pit_floor"
+      },
+      "locked_exits": {
+        "north": {
+          "target": "sound_pit_sill",
+          "condition": "solved:sound_pit",
+          "locked_desc": "A great thick wad of coat sleeves fills the gap between the rail and the wall.",
+          "open_text": "The last hook rolls past with a bit of red wool caught in its teeth."
+        }
+      },
+      "features": [
+        {
+          "id": "sound_pit_lip_blue_tile",
+          "name": "Blue Tile",
+          "keywords": [
+            "tile", "hot", "blue", "kitchen", "cut", "wall", "light", "yellow light", "pit",
+            "below", "down pit", "down the pit", "hands", "marks", "ear", "on tile",
+            "on the tile"
+          ],
+          "description": "On the back the tile says COLD the other way round. You can read it with your toes."
+        },
+        {
+          "id": "sound_pit_lip_bare_heels",
+          "name": "Bare Heels",
+          "keywords": [
+            "woman", "her", "she", "mother", "wife", "his wife", "mom", "bare feet", "heels",
+            "her heels", "her feet", "print", "heel marks", "footprints", "lady", "whistler",
+            "last call", "other side", "edge of cut", "tiptoe", "her hands"
+          ],
+          "description": "Two bare heels at the very edge of the cut. She stood on tiptoe to send the sound so far."
+        },
+        {
+          "id": "sound_pit_lip_long_drop",
+          "name": "Long Drop",
+          "keywords": [
+            "down", "over edge", "over the edge", "down into pit", "down the into pit",
+            "over lip", "over the lip", "over cut", "over the cut", "down below",
+            "down the below", "down there", "over sill", "over the sill", "down in pit",
+            "over side", "over the side", "cut edge", "over edge of pit", "over the edge of pit",
+            "drop", "grease", "drop of grease", "stove", "pan", "under stove", "under the stove",
+            "edge of stove", "below stove", "below the stove", "hot grease", "over lip of pit",
+            "over the lip of pit", "far below", "bottom of pit", "bottom", "from edge",
+            "from the edge"
+          ],
+          "description": "A drop of grease lets go of the cut edge of the stove. You have time to rub both hands warm before it hits the pan."
+        }
+      ]
+    },
+    {
+      "id": "sound_pit_sill",
+      "name": "The Window Sill",
+      "description": "A geranium has put one white root down the whole face of the cut. On the sill a clean round spot sits in a ring of soot. Just inside the window two wet spoons lie nose to nose on a folded cloth. The sill leads south to the lip.",
+      "exits": {"south": "sound_pit_lip"},
+      "features": [
+        {
+          "id": "sound_pit_sill_folded_cloth",
+          "name": "Folded Cloth",
+          "keywords": [
+            "cloth", "spoon", "window", "inside window", "inside the window", "lip", "edge",
+            "bite", "gap", "good edge", "under cloth", "under the cloth", "small spoon",
+            "smaller spoon", "in spoon", "in the spoon", "in bowl", "in the bowl", "bowl",
+            "bowl of smaller spoon", "cloth on sill"
+          ],
+          "description": "In the bowl of the smaller spoon lies a clean white tooth. Each time a bell sounds it skips a little higher up the handle."
+        },
+        {
+          "id": "sound_pit_sill_white_tooth",
+          "name": "White Tooth",
+          "keywords": [
+            "tooth", "loose tooth", "tooth in spoon", "clean tooth", "clean white tooth",
+            "my tooth", "missing tooth", "handle", "tooth on spoon", "my tongue", "old gap",
+            "smaller tooth", "under tooth", "under the tooth", "teeth"
+          ],
+          "description": "You put the tip of your tongue in the old gap. How did you ever get a tooth that big in there?"
+        },
+        {
+          "id": "sound_pit_sill_twin_spoons",
+          "name": "Twin Spoons",
+          "keywords": [
+            "noses", "two noses", "between noses", "between the noses", "between spoons",
+            "between the spoons", "between them", "fog", "mist", "on cloth", "on the cloth",
+            "cloth between spoons", "gap between spoons", "under spoons", "under the spoons",
+            "under noses", "under the noses", "breath", "my breath", "his breath", "her breath",
+            "breathing", "tip", "tips", "big spoon", "larger spoon", "wife", "other spoon",
+            "big one", "larger one", "two wet spoons", "on spoons", "on the spoons",
+            "nose to nose", "between bowls", "between the bowls", "nose", "spoons", "both spoons",
+            "wet spoons", "two spoons", "spoon bowls", "both bowls", "pair of spoons",
+            "on both spoons", "on the both spoons", "both wet spoons"
+          ],
+          "description": "You breathe on the big spoon. A little fog comes over it. You hold your breath till it clears. A little fog comes over the other one."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Last Line of the Shift",
+    "steps": [
+      {
+        "room": "sound_pit_stool",
+        "question": "Which bell at the stool can reach the man at supper down in the pit?",
+        "prompt": "The reader has come to the cut. 'At the lip of the pit my wife put two fingers in her mouth.' Here the paper ends. Six hundred hands stay put for the next line. 'He's down there at supper,' says the reader. 'See if you can get him to lay his spoon down.' He lends you his hammer.",
+        "details": {
+          "bells": "The fat bell has a lump of coal in it. The thin one has a needle. A bent silver spoon hangs in the crack of the third.",
+          "three bells": "Coal, a needle and a spoon. The men here cast a bell for each small noise they miss at work.",
+          "fat": "A lump of coal hangs by a black thread.",
+          "fat bell": "A lump of coal hangs by a black thread.",
+          "coal": "The lump has one red eye.",
+          "thin": "A needle hangs point down. A scrap of blue cloth still clings to it.",
+          "thin bell": "A needle hangs point down. A scrap of blue cloth still clings to it.",
+          "needle": "There is a double thread in the eye. Someone is in a hurry.",
+          "crack": "In the split you can see the back of a spoon. A small face looks out of it upside down.",
+          "cracked bell": "A bent spoon hangs in the crack. Its bowl has worn thin at one edge.",
+          "cracked": "There is a spoon in it, just the size of your mouth.",
+          "spoon": "A silver spoon. The sort you turn on its side to get the last of the gravy.",
+          "hammer": "The head is wrapped in a child's sock. The reader likes to hear the end of a sound.",
+          "reader": "He takes a bit of chalk from behind his ear. 'A cent a line. They owe me one more.'",
+          "chalk": "In the dust on his knee he has done the sum six times.",
+          "stool": "A long strip of paper goes over the seat and down through a slot.",
+          "paper": "The strip is cut clean across after the word mouth. A faint blue line runs down one edge.",
+          "book": "A long strip of paper goes over the stool and down through a slot. All you can see of the first line is a greasy thumbprint.",
+          "slot": "The strip runs north under the floor. A button too big for the slot holds it fast.",
+          "button": "Black horn. A loose end of red wool runs through two of the holes.",
+          "wife": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "pit": "Something down there is scraping a plate.",
+          "under stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under seat": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "back of stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under high stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under readers stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under reader's stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "back of seat": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under his stool": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "under stool seat": "A pay sheet is tacked up under the seat. The bottom row has been rubbed thin by a pair of heels.",
+          "pay": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "pay sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "bottom row": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "row": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "on sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "on pay sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "under sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "read pay sheet": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "wages": "Foreman, one dollar. Less one cent for the reader. Less one cent for the man who reads to the reader.",
+          "heels": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "heel marks": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "footrest": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "marks": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "legs": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "legs of stool": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "foot rest": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "pair of heels": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "marks on stool": "Two sets of heel marks. One pair goes scarcely halfway down the legs of the stool.",
+          "man who reads to reader": "The two names are very much alike. One of them has to go right up the side of the page.",
+          "second reader": "The two names are very much alike. One of them has to go right up the side of the page.",
+          "foreman": "The two names are very much alike. One of them has to go right up the side of the page.",
+          "other reader": "The two names are very much alike. One of them has to go right up the side of the page.",
+          "blue line": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "line": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "faint blue line": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "blue": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "line on paper": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "edge of paper": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "edge": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "blue ink": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "blue strip": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "faint line": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "blue thread": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "strip of blue": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "blue cloth": "A blue line no wider than a vein. It gives a little jump each time he clears his throat.",
+          "fingers": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "two fingers": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "her fingers": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "his wife": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "two": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "mouth": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "in mouth": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "her mouth": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "finger": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "his fingers": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "wife's fingers": "Wet at the ends. A small V. Try to hear past the paper and you can feel your own lips start to pull in.",
+          "sock": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "in sock": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "in hammer": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "under sock": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "wool": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "child's sock": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "head": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "hammer head": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "head of hammer": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "bit of wool": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "heel": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "toe": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound.",
+          "sock on hammer": "A hole at the toe. That's where he hits the bell if he wants to hear the front of the sound."
+        },
+        "answers": [
+          "cracked", "crack", "cracked bell", "broken bell", "split bell", "third", "third bell",
+          "spoon", "silver spoon", "bent spoon", "spoon bell", "bell with spoon",
+          "bell with crack", "ring cracked bell", "ring cracked", "ring third bell", "ring spoon",
+          "ring spoon bell", "ring bell with spoon", "strike cracked bell", "strike cracked",
+          "strike third bell", "strike spoon", "strike spoon bell", "strike bell with spoon",
+          "hit cracked bell", "hit cracked", "hit third bell", "hit spoon", "hit spoon bell",
+          "hit bell with spoon", "tap cracked bell", "tap spoon", "sound cracked bell",
+          "hammer cracked bell", "hammer on cracked bell", "hammer spoon", "bang cracked bell",
+          "swing spoon", "ring bell with spoon in it", "bell with spoon in it",
+          "ring bell with spoon for tongue", "strike bell with spoon for tongue",
+          "hit bell with spoon in it", "strike bell with spoon in it", "ring bell that has spoon",
+          "spoon for tongue", "one with spoon", "ring one with spoon", "ring cracked one",
+          "supper bell"
+        ],
+        "misses": [
+          "fat", "fat bell", "coal", "coal bell", "first bell", "thin", "thin bell", "needle",
+          "needle bell", "second bell", "ring fat", "ring thin", "ring fat bell",
+          "ring thin bell", "strike fat bell", "strike thin bell", "hit fat bell",
+          "hit thin bell", "tap fat bell", "tap thin bell", "ring coal bell", "ring needle bell",
+          "ring bells", "ring bell", "strike bell", "strike bells", "hit bell", "hit bells",
+          "hammer", "whistle", "whistle twice", "call", "shout"
+        ],
+        "miss_text": "Halfway down the pit the sound thins to a poor little whistle. By the time it comes back it's all breath. Down below the man goes on chasing one pea round his plate. What hangs inside each bell?",
+        "hint": "A man at supper knows the sound of his own silver.",
+        "success": "A spoon strikes china. A long way down, a second spoon is laid very gently on a table. 'Who's at my gate?' calls a man. Two men on the casting floor to the north put up a hand."
+      },
+      {
+        "room": "sound_pit_floor",
+        "question": "On the casting floor, in what order do the two bells sound as the man lets himself in from the road?",
+        "prompt": "A tall man says the squeak comes last. A short man says it comes first. Each has a key to the same gate. The voice in the pit calls up, 'Let me hear him open it!' Both bells fit under the head of your hammer, one after the other.",
+        "details": {
+          "bells": "The latch bell makes a click. The hinge bell gives a long high squeak. You can play the pair in either order.",
+          "two bells": "One little click and one long squeak. Which comes first on the way in?",
+          "latch": "It clicks as it clears the catch. Now the gate is free to swing.",
+          "latch bell": "Click. There is a small bright patch where a thumb would go.",
+          "hinge": "A rusty pin. The least swing of the gate would make it squeak.",
+          "hinge bell": "The squeak starts low and goes up till your teeth hurt.",
+          "gate": "Both keys have the same three teeth. There is a bed on one side of this gate and a long walk on the other.",
+          "keys": "The tall man's key is worn smooth. The short man's still has a bit of ribbon on it.",
+          "key": "Three teeth and a round hole for a string.",
+          "men": "The tall one stoops to hear the short one. The short one stands on his toes to be heard.",
+          "tall man": "His thumb fits the dent in the road ear. One knee of his pants is quite worn through.",
+          "short man": "He has rolled up his pants till the cuffs are as thick as loaves. There is a bit of blue ribbon on his key.",
+          "ribbon": "In tiny neat stitches, IF FOUND IN BED PLEASE LEAVE TILL MORNING.",
+          "ear": "One end of each iron ear is here. The wide ends are west and east.",
+          "ears": "One holds what a man hears from the road. The other holds what he hears from bed.",
+          "road": "The road ear runs west. It has a dent where a big thumb rests.",
+          "yard": "The yard ear runs east. A little blue thread sticks to the rim.",
+          "hammer": "A faint smell of hot wool comes off the sock.",
+          "foot": "Two bells cast on one foot. Underneath, in a child's hand, OURS.",
+          "blue line": "A blue line no wider than a vein. Each time a bell rings the line gives a jump.",
+          "line": "A blue line no wider than a vein. Each time a bell rings the line gives a jump.",
+          "paper": "A blue line no wider than a vein. Each time a bell rings the line gives a jump.",
+          "edge of paper": "A blue line no wider than a vein. Each time a bell rings the line gives a jump.",
+          "sock": "The toes have all gone brown except the little one. It's still white and just warm.",
+          "wool": "The toes have all gone brown except the little one. It's still white and just warm.",
+          "hot wool": "The toes have all gone brown except the little one. It's still white and just warm.",
+          "inside sock": "The toes have all gone brown except the little one. It's still white and just warm.",
+          "in sock": "The toes have all gone brown except the little one. It's still white and just warm."
+        },
+        "answers": [
+          "click squeak", "click then squeak", "click and squeak", "click first", "click",
+          "latch", "latch first", "latch bell", "latch bell first", "latch hinge",
+          "latch then hinge", "latch and hinge", "latch before hinge", "latch then squeak",
+          "latch bell hinge bell", "latch bell then hinge bell", "lift latch",
+          "lift latch then swing gate", "ring latch", "ring latch bell", "ring latch first",
+          "ring latch then hinge", "ring latch and hinge", "ring latch bell then hinge bell",
+          "ring click then squeak", "strike latch", "strike latch bell", "strike latch first",
+          "strike latch then hinge", "strike latch bell then hinge bell", "hit latch",
+          "hit latch bell", "hit latch then hinge", "play click squeak", "play click then squeak",
+          "play latch then hinge", "click before squeak", "squeak last", "hinge last", "tall man",
+          "road side", "click and then squeak", "latch and then hinge",
+          "click squeak squeak click", "click followed by squeak", "click first then squeak",
+          "click first squeak second", "clink squeak", "lift latch then open gate"
+        ],
+        "misses": [
+          "squeak", "squeak first", "squeak click", "squeak then click", "squeak and click",
+          "squeak before click", "hinge", "hinge first", "hinge bell", "hinge bell first",
+          "hinge latch", "hinge then latch", "hinge and latch", "hinge before latch",
+          "hinge bell then latch bell", "ring hinge", "ring hinge bell", "ring hinge first",
+          "ring hinge then latch", "ring hinge bell then latch bell", "strike hinge",
+          "strike hinge bell", "strike hinge then latch", "hit hinge", "hit hinge bell",
+          "hit hinge then latch", "play squeak then click", "short man", "yard side", "both",
+          "both bells", "ring both", "ring both bells", "ring bells", "together", "open gate",
+          "swing gate", "whistle", "squeak and then click", "squeak followed by click"
+        ],
+        "miss_text": "The short man shuts his eyes. 'That's when I stick my feet out from under the quilt.' You have the far end of the visit. What does a hand on the road side have to do first?",
+        "hint": "Try the wide end of the west ear. The man outside has yet to get the gate loose.",
+        "success": "Click. Squeak. Then, all by itself, squeak, click. The tall man bends and takes both the short man's feet in his hands. 'Cold as nails.' A bed spring takes a little weight. It comes from the yard side of the gate, to the east."
+      },
+      {
+        "room": "sound_pit_yard",
+        "question": "What can you tell the boy in the iron ear east of the casting floor?",
+        "prompt": "'Are you asleep?' says a small voice in the curl of the iron ear. It waits a good long time before it tries again. 'Are you asleep?'",
+        "details": {
+          "nose": "A little round patch of iron is still warm.",
+          "my nose": "A little round patch of iron is still warm.",
+          "his nose": "A little round patch of iron is still warm.",
+          "nose on iron": "A little round patch of iron is still warm.",
+          "tip": "A little round patch of iron is still warm.",
+          "patch": "A little round patch of iron is still warm.",
+          "patch of iron": "A little round patch of iron is still warm.",
+          "iron": "A little round patch of iron is still warm.",
+          "iron ear": "A little round patch of iron is still warm.",
+          "ear": "A little round patch of iron is still warm.",
+          "in ear": "A little round patch of iron is still warm.",
+          "curl": "A little round patch of iron is still warm.",
+          "curl of iron": "A little round patch of iron is still warm.",
+          "in curl": "A little round patch of iron is still warm.",
+          "tip of nose": "A little round patch of iron is still warm.",
+          "feet": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "his feet": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "my feet": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "toes": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "heel": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "heels": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "spring": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "bed spring": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "bed": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "boy in bed": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "cover": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "covers": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "quilt": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "under quilt": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "bed springs": "Two little knobs at the bottom of the quilt. The one on the left is keeping time.",
+          "little voice": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "child": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "voice": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "boy": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "small voice": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "quiet": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "mouth": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "breath": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "breathing": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "lips": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "his mouth": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "sound": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "inside ear": "He tries again in a whisper. It's the loudest whisper you ever heard.",
+          "in iron ear": "He tries again in a whisper. It's the loudest whisper you ever heard."
+        },
+        "answers": [
+          "no", "nope", "no i am not", "no im not", "no i'm not", "im not", "not yet",
+          "no not yet", "awake", "wide awake", "im awake", "i'm awake", "still awake",
+          "i'm still awake", "im still awake", "not asleep", "i'm not asleep", "im not asleep",
+          "no are you", "no, are you", "no, i'm not", "no, not yet", "no i am awake",
+          "no im awake", "no i'm awake", "no i am not asleep", "not quite", "not now",
+          "not anymore", "not any more", "i'm wide awake", "im wide awake", "no son", "no boy",
+          "no lad", "no sir", "no child", "nah", "no no", "no and you", "whisper no", "answer no",
+          "tell him no", "no i'm still here", "no i'm here", "no i am here", "i'm up",
+          "yes i'm awake", "shut eyes", "close eyes", "shut my eyes", "close my eyes", "i'm here",
+          "im here", "hear you", "no my dear", "no dear", "hold breath", "hold my breath",
+          "breathe", "breathe in", "breathe out", "stop breathing", "hook little finger",
+          "hook finger", "hook fingers", "hook pinky", "hook my little finger",
+          "curl little finger", "curl my little finger", "curl finger", "link fingers",
+          "link little fingers", "squeeze finger", "squeeze his finger", "hook my finger",
+          "hook finger in hole", "hook little finger in hole", "hook his finger",
+          "hook his little finger", "hook our fingers", "hook my pinky", "hook my finger in hole",
+          "hook my little finger in hole", "hook", "hook it", "hook it back", "hook pinkie",
+          "link pinkies", "hook my little finger round his", "hook my little finger around his",
+          "squeeze little finger", "squeeze his little finger", "hook finger round his",
+          "hold his finger", "hold little finger", "hook little fingers"
+        ],
+        "misses": [
+          "yes", "yes i am", "yes i'm asleep", "im asleep", "i'm asleep", "asleep", "yes asleep",
+          "y", "yep", "yes sir", "pretend to sleep", "pretend", "snore", "snoring", "yawn",
+          "whisper yes", "answer yes", "hush", "shh", "shhh", "good night", "goodnight"
+        ],
+        "miss_text": "'Then how did you do that?'",
+        "hint": "You are wide awake. What did the boy ask you?",
+        "success": "'Good. I'll tell you what I look like.' You shut your eyes. A long breath. 'I've got your nose.'\n\nClick. One heel against the other.\n\nFrom the lip of the pit, west of the coat rail, a woman draws a great breath."
+      },
+      {
+        "room": "sound_pit_lip",
+        "question": "At the lip of the pit, how did the wife call her husband home? How many notes?",
+        "prompt": "Two fingers in her mouth. Two chalk strokes on the tile. The reader holds his chalk ready. 'She had a call for him alone. Do it here and I'll have my last line.' A draft lifts the hems of six hundred coats. There is print on the linings. A strip of black paper runs out of the last sleeve and lies flat on the tile.",
+        "details": {
+          "fingers": "The tips meet just behind the teeth. A small round hole is left for the breath.",
+          "two fingers": "The tips meet just behind the teeth. A small round hole is left for the breath.",
+          "mouth": "Lips drawn tight over the teeth. A pea could just get through.",
+          "wife": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "call": "A call made with the lips. The sand bed to the west has kept the breath of it.",
+          "tile": "Two short strokes, a finger's width apart. In the blue glaze you see your own lips.",
+          "strokes": "Two little marks of equal weight. A small rest between.",
+          "chalk": "The reader has worn his bit of chalk down to the size of a tooth.",
+          "reader": "His free hand is cupped under the last coat. A penny is sewn into the hem.",
+          "penny": "It has spent so long in there that the date has come through on the cloth.",
+          "coats": "A strip of paper runs through the lining of each coat and on into the next. The first coat is a baby's. The last would cover a horse.",
+          "coat": "A strip of paper runs in at one cuff and out at the other. You can feel a penny in the hem.",
+          "linings": "Six hundred strips of print, joined end to end with red wool. The first starts at the reader's stool.",
+          "lining": "The words are sewn in with red wool. At the neck there is a little loop for a thumb.",
+          "print": "The words run up one sleeve, across the warm back and down the other. Here and there a word has worn away at an elbow.",
+          "book": "Here it is. A whole book in six hundred coats. Each hand has been taking a bit of it home at night.",
+          "hem": "A penny and a folded bit of paper. On the fold, in a big fist, I PROMISE.",
+          "paper": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "note": "I PROMISE TO COME IN QUIET. Under that, in a much smaller hand, I PROMISE TO BE ASLEEP.",
+          "folded note": "I PROMISE TO COME IN QUIET. Under that, in a much smaller hand, I PROMISE TO BE ASLEEP.",
+          "thread": "A scrap of blue ribbon. It slips off the folded note as easy as a ring.",
+          "pit": "A chair scrapes back. A man's face comes into the light. He holds a napkin to his chin.",
+          "light": "The square of light is a window. A man in it has turned his good ear up.",
+          "rail": "Each hook rides on its own little wheel. All six hundred lean toward the landing.",
+          "sill": "Beyond the sleeves, something small and round shines in the soot.",
+          "black paper": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "strip": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "cuff": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "black cuff": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "last sleeve": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "strip of paper": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "strip of black paper": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "strip of print": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "last coat": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "paper cuff": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "on black paper": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "on cuff": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "black paper cuff": "One last blank line. Two pinholes at the far end fit over two little brass studs in the tile.",
+          "pinholes": "Enough room for three words, if two of them are short.",
+          "studs": "Enough room for three words, if two of them are short.",
+          "brass studs": "Enough room for three words, if two of them are short.",
+          "holes": "Enough room for three words, if two of them are short.",
+          "line": "Enough room for three words, if two of them are short.",
+          "blank line": "Enough room for three words, if two of them are short.",
+          "last line": "Enough room for three words, if two of them are short.",
+          "husband": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "man": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "him": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "her husband": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "voice": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "spoon": "In the yellow light far down the wall, the shadow of a spoon. It's still half an inch from his mouth.",
+          "woman": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "lady": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "whistler": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "his wife": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "mother": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "her": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "she": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "heels": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "her heels": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "her feet": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "tiptoe": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "on tiptoe": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far.",
+          "mom": "Two bare heels at the very edge of the cut. She must have stood on tiptoe to send the sound so far."
+        },
+        "answers": [
+          "twice", "two", "two notes", "two short notes", "two whistles", "two short whistles",
+          "two puffs", "two short puffs", "whistle twice", "whistle two times", "whistle two",
+          "whistle two notes", "whistle two short notes", "whistle two short whistles",
+          "whistle twice with fingers", "whistle twice with two fingers",
+          "whistle with two fingers twice", "whistle with fingers twice", "whistle whistle",
+          "whistle then whistle", "whistle and whistle", "whistle again", "double whistle",
+          "blow twice", "blow two notes", "blow two short notes", "blow two whistles",
+          "blow two short whistles", "call twice", "call him twice", "puff twice", "short short",
+          "two calls", "whistle two times in row", "whistle twice in row",
+          "two short whistles in row", "two short blasts", "two sharp whistles",
+          "two quick whistles", "whistle two short ones", "whistle twice quickly",
+          "whistle twice fast", "whistle twice short"
+        ],
+        "misses": [
+          "whistle", "whistle once", "whistle with fingers", "whistle with two fingers",
+          "whistle for him", "whistle for husband", "one", "once", "one note", "one whistle",
+          "three", "three times", "whistle three times", "three whistles", "fingers",
+          "two fingers", "blow", "blow once", "blow on fingers", "puff", "call", "call him",
+          "call husband", "shout", "yell", "sing", "ring bell", "ring bells", "clap twice"
+        ],
+        "miss_text": "A dog comes to the window with a man's slipper in its mouth. The man stays put. The reader taps each chalk stroke in turn. 'Short ones. Mind the little gap.'",
+        "hint": "The wife could make a bird out of a breath. Count the marks she left.",
+        "success": "Two short whistles. A slipper drops. Up out of the pit comes a man with his napkin still tucked in. 'I came home,' reads the reader as he chalks it on the black cuff. For a beat you can hear the chalk roll on the tile. Then six hundred hooks run at once. One man fetches a coat on the end of a pole. One folds his over a thumb. The book breaks at every red stitch and goes home in bits. The last cuff lifts off the studs. A penny falls into the reader's palm. North on the sill lies the Gate Bell, loose in the soot. You can take it in one hand."
+      }
+    ],
+    "after": "On the tile where the last line lay, six hundred hands have scratched their marks. One is a perfect little ear. From out past the landing comes a click, a squeak, a squeak, a click. The sill lies clear to the north."
+  },
+  "artifact": {
+    "id": "sound_pit_gate_bell",
+    "name": "Gate Bell",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "sound_pit_sill"},
+    "description": "A little double bell with a rope pull and a coil of wire inside. Keep it for a one-time delivery of metal scraps, wire and rope to the pad. Or feed it to the seed once for 8 motes.",
+    "hint_sensory": "a little mouth of brass bright in the soot",
+    "notice_dc": -10,
+    "discovery_text": "The Gate Bell rests on the sill within easy reach. A loop of clean rope stands up just big enough for your hand. You can take the Gate Bell.",
+    "keep_items": ["metal_scraps", "wire", "rope"],
+    "keep_effect": "You draw the pin. The two halves come apart at the foot. Metal scraps, wire and rope lie on the pad, enough to rig a little gate of your own. The first sound it makes will be up to you.",
+    "mote_value": 8,
+    "feed_effect": "The seed swallows the bell. Deep under the pad a latch lifts. For a long time the gate stands open. Then a small voice says, 'Your hands are cold.' +8 motes."
+  }
+}
