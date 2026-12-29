@@ -82,6 +82,10 @@ class RetreatHomeTests(unittest.TestCase):
 
     def test_retreat_from_a_joined_place_is_still_a_walk(self):
         """A place joined to home is not a trip, so no one skips the walk or the day."""
+        if self.g.state["zones"]["glass_dunes"].get("mystery"):
+            self.play("seek glass dunes", "east", "use east stone", "west", "seek home")
+            self.assertEqual(self.g.state["quests"]["zone:glass_dunes"]["status"], "complete")
+        day = self.g.state["day"]
         self.g.rooms["glass_dunes_lip"].discover()
         self.g.state["artifacts_status"][self.g.state["zone_artifacts"]["glass_dunes"]] = "kept"
         self.g.seed.growth_stage, self.g.seed.motes = 2, 70
@@ -89,7 +93,7 @@ class RetreatHomeTests(unittest.TestCase):
         self.g.state["explorer_location"] = "glass_dunes_tent"
         self.assertIn("Walk back home", self.play("retreat"))
         self.assertEqual(self.g.current_room().id, "glass_dunes_tent")
-        self.assertEqual(self.g.state["day"], 1)
+        self.assertEqual(self.g.state["day"], day)
 
     def test_retreat_from_a_fight_still_costs_motes_and_one_day(self):
         self.play("seek dead ship", "north")
