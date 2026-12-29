@@ -1,0 +1,642 @@
+{
+  "id": "bat_rent",
+  "name": "Bat Rent",
+  "trail": "On oath",
+  "biome": "a court of law in a hollow hill",
+  "landing_clue": "A bat sleeps through a trial at Bat Rent. Every so often she signs her name.",
+  "aspect": {"text": "Bat Rent", "affinity": ["Notice"]},
+  "entry_room": "bat_rent_steps",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "metal_scraps"],
+  "grid": [
+    [0, 2, "bat_rent_pay"],
+    [1, 0, "bat_rent_bake"],
+    [1, 1, "bat_rent_court"],
+    [1, 2, "bat_rent_books"],
+    [2, 0, "bat_rent_coats"],
+    [2, 1, "bat_rent_steps"],
+    [3, 0, "bat_rent_porch"]
+  ],
+  "rooms": [
+    {
+      "id": "bat_rent_steps",
+      "name": "The Court Steps",
+      "description": "The cut goes clean through a flight of stone steps. On the last half step a small heel has worn a hole in the stone. A brass plate reads BAT RENT. Court sits north. Coats hang west. The landing is south.",
+      "exits": {
+        "south": "skerry_landing",
+        "north": "bat_rent_court",
+        "west": "bat_rent_coats"
+      },
+      "features": [
+        {
+          "id": "bat_rent_steps_heel_hole",
+          "name": "Heel Hole",
+          "keywords": [
+            "hole", "heel", "small heel", "half step", "in hole", "in the hole", "through hole",
+            "through the hole", "toes", "feet", "toe", "big toe", "small toes", "skin", "groove",
+            "coat", "print", "on steps", "on the steps", "heel mark", "in heel hole",
+            "in the heel hole", "through heel hole", "through the heel hole", "in hole in stone",
+            "in the hole in stone", "in hole in the stone", "in the hole in the stone",
+            "in heel mark", "in the heel mark", "in hole in step", "in the hole in step",
+            "inside heel hole", "inside the heel hole", "in little hole", "in the little hole",
+            "in stone", "in the stone", "inside hole", "inside the hole"
+          ],
+          "description": "Five small toes have had a good long try at getting through too. The big one is down to a thin blue skin of stone."
+        },
+        {
+          "id": "bat_rent_steps_brass_plate",
+          "name": "Brass Plate",
+          "keywords": [
+            "plate", "bat rent", "rent", "brass", "name", "last letter", "scratches", "on plate",
+            "on the plate", "letters", "writing", "on brass plate", "on the brass plate"
+          ],
+          "description": "Below BAT RENT, in fresh scratches, a child has tried out her name. The last letter goes off the brass and on down the road."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_coats",
+      "name": "The Coat Room",
+      "description": "A hundred black coats hang by the neck. Each has a slit in the back for a pair of wings. The smallest has a pair of sleeves as well. Through the slit you see two rows of buttons and the toes of a gray stocking. The steps lie east. A draft blows in from the porch south.",
+      "exits": {"east": "bat_rent_steps", "south": "bat_rent_porch"},
+      "features": [
+        {
+          "id": "bat_rent_coats_small_coat",
+          "name": "Small Coat",
+          "keywords": [
+            "coat", "coats", "smallest coat", "slit", "through slit", "through the slit",
+            "sleeves", "buttons", "stocking", "in slit", "in the slit", "in coat", "in the coat",
+            "through coat", "through the coat", "neck", "gray stocking", "through its slit",
+            "little coat", "under coat", "under the coat", "in smallest coat",
+            "in the smallest coat", "inside coat", "inside the coat"
+          ],
+          "description": "Both sleeves are tucked in. A little hand has done up all the buttons from inside and slipped out through the neck."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_porch",
+      "name": "The Fly Porch",
+      "description": "A fine wire screen bows out over the cut. On this side of it a fly walks up and down the long nose of a stone judge. On the far side a little pink tongue keeps pace. Loose wire curls at your feet. The coats are north.",
+      "items": ["wire"],
+      "exits": {"north": "bat_rent_coats"},
+      "features": [
+        {
+          "id": "bat_rent_porch_stone_nose",
+          "name": "Stone Nose",
+          "keywords": ["nose", "judge", "stone judge", "fly", "screen", "tongue"],
+          "description": "At the tip of the nose the fly stops to wash its two front feet. The tongue does the same to a square of screen."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_court",
+      "name": "Day Court",
+      "description": "Two wings spread across the wall above the bench in thick black lines. One wing tip dips into a real pot of ink. Under the bench sit a lamp and a pair of scales. A coat hook bent in the shape of an ear hangs on the wall. The pot shop is west, the books east and the steps south.",
+      "exits": {"south": "bat_rent_steps", "east": "bat_rent_books"},
+      "locked_exits": {
+        "west": {
+          "target": "bat_rent_bake",
+          "condition": "carry:wire",
+          "locked_desc": "The potter has gone to lunch with the knob. A small loop of wire would catch the bare stem. There's a whole screen of it out on the porch, south of the coats.",
+          "open_text": "You loop your wire round the stem and turn. A hot little clay knob rolls out of the shop and screws itself on. You wind the wire back up."
+        }
+      },
+      "features": [
+        {
+          "id": "bat_rent_court_rubber_stamp",
+          "name": "Rubber Stamp",
+          "keywords": [
+            "stamp", "under stamp", "under the stamp", "sole", "teeth", "front teeth", "tongue",
+            "knob", "stamp teeth", "pink tongue", "under rubber stamp", "under the rubber stamp",
+            "on stamp", "on the stamp"
+          ],
+          "description": "You turn the stamp over. A small pink tongue runs along the teeth and stops at each one to count."
+        },
+        {
+          "id": "bat_rent_court_ink_wing",
+          "name": "Ink Wing",
+          "keywords": [
+            "child", "wing", "wings", "pot of ink", "ink", "ink pot", "feather", "feathers",
+            "pair of wings", "wing tip", "drawing"
+          ],
+          "description": "Each feather is the print of a little finger. The last few had to be done on tiptoe."
+        },
+        {
+          "id": "bat_rent_court_witness",
+          "name": "Witness",
+          "keywords": [
+            "witnesses", "fly", "signature", "signature of fly", "witness mark", "tracks",
+            "ink tracks", "fly print", "print of fly", "line under bill", "signed name",
+            "fly tracks", "sum", "six tracks", "bottom of bill", "under bill", "under the bill"
+          ],
+          "description": "Six little ink tracks go once round the sum. On the straight run home the two back feet are up in the air."
+        },
+        {
+          "id": "bat_rent_court_coat_hook",
+          "name": "Coat Hook",
+          "keywords": [
+            "hook", "ear", "wall", "hook on wall", "bent hook", "in hook", "in the hook",
+            "in ear", "in the ear", "on hook", "on the hook", "other end of hook", "through hook",
+            "through the hook", "in coat hook", "in the coat hook", "through coat hook",
+            "through the coat hook", "coat peg", "peg", "ear on wall", "brass ear"
+          ],
+          "description": "The big end fits your ear. Far away, a woman tries a lid on a pot. Then another. Ah."
+        },
+        {
+          "id": "bat_rent_court_brass_cap",
+          "name": "Brass Cap",
+          "keywords": [
+            "lamp", "light", "cap", "lamp cap", "soot", "under cap", "under the cap",
+            "inside cap", "inside the cap", "in cap", "in the cap", "outside cap",
+            "outside the cap", "under lamp", "under the lamp", "on cap", "on the cap",
+            "lamp under bench", "open lamp", "inside lamp", "inside the lamp", "in lamp",
+            "in the lamp", "on lamp", "on the lamp", "lamp lid", "inside brass cap",
+            "inside the brass cap", "on brass cap", "on the brass cap", "oil lamp", "lamp light",
+            "cap of lamp", "spots", "spots of soot"
+          ],
+          "description": "On the inside of the brass cap a fly has left six little spots of soot. On the outside, six more."
+        },
+        {
+          "id": "bat_rent_court_in_the_ink",
+          "name": "In the Ink",
+          "keywords": [
+            "in ink", "in ink pot", "in the ink pot", "in pot of ink", "in the pot of ink",
+            "into ink", "into the ink", "in pot", "in the pot", "inside pot", "inside the pot",
+            "inside ink", "inside the ink", "in black ink", "in the black ink", "inside ink pot",
+            "inside the ink pot", "in inkpot", "in the inkpot", "in well", "in the well",
+            "in ink well", "in the ink well", "under ink", "under the ink", "ink surface", "hill",
+            "black hill", "little hill", "my nose", "nose"
+          ],
+          "description": "A little black hill stands up in the ink. As you lean in to see it, the hill leans in too. It's the tip of your nose."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_bake",
+      "name": "The Pot Shop",
+      "description": "Two little girls play store on a slate floor. One draws a pot of air in chalk. The other draws a pair of scales and sets an empty pot on the far pan. The beam hangs level. They agree that air is still free. One girl wets her thumb and lifts a pot clean off the slate. Court is east.",
+      "exits": {"east": "bat_rent_court"},
+      "features": [
+        {
+          "id": "bat_rent_bake_slate_floor",
+          "name": "Slate Floor",
+          "keywords": ["floor", "slate", "chalk", "pot", "pot of air", "girls", "thumb"],
+          "description": "All round the shop are white rings where the pots have stood. One has a little tail where the milk got out."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_books",
+      "name": "The Rent Desk",
+      "description": "A tall desk stands on the very lip of the cut. A groove runs down its face at the height of a child's thumb. Through the gap below you can see the soles of the court steps. Court lies west. The pay window faces north.",
+      "exits": {"west": "bat_rent_court"},
+      "locked_exits": {
+        "north": {
+          "target": "bat_rent_pay",
+          "condition": "solved:bat_rent",
+          "locked_desc": "A brass tongue sticks out of the pay window. A little sign on it reads NO PAY TILL THE BOOKS AGREE.",
+          "open_text": "The tongue curls up like a strip of sweet gum. There's room to duck through."
+        }
+      },
+      "features": [
+        {
+          "id": "bat_rent_books_paper_slip",
+          "name": "Paper Slip",
+          "keywords": ["slip", "slips", "paper", "back of slip"],
+          "description": "On the back of a slip a fly has walked through wet ink. Six dotted lines run off the edge and into the big book."
+        },
+        {
+          "id": "bat_rent_books_big_book",
+          "name": "Big Book",
+          "keywords": [
+            "book", "books", "in book", "in the book", "lines", "dotted lines", "tracks", "ink",
+            "in big book", "in the big book", "fly", "feet", "marks"
+          ],
+          "description": "On each page the six lines make a wider turn. By the last page they need the whole sky."
+        },
+        {
+          "id": "bat_rent_books_page_corner",
+          "name": "Page Corner",
+          "keywords": [
+            "page", "corner", "last page", "sky", "on last page", "on the last page", "dot",
+            "tail", "bottom of page"
+          ],
+          "description": "Far down in one corner, six little feet come in to land on a dot. The dot has a tail now."
+        },
+        {
+          "id": "bat_rent_books_thumb_road",
+          "name": "Thumb Road",
+          "keywords": [
+            "groove", "knot", "thumb", "child", "little road", "in groove", "in the groove",
+            "line", "thumb print", "print", "drawing", "girl", "boy", "both slips"
+          ],
+          "description": "Halfway down the groove there's a little side road for a thumb that felt like going round a knot."
+        },
+        {
+          "id": "bat_rent_books_bent_nail",
+          "name": "Bent Nail",
+          "keywords": [
+            "clerk", "bat", "under desk", "under the desk", "under rent desk",
+            "under the rent desk", "nail", "lamp", "clerk under desk", "under table",
+            "under the table"
+          ],
+          "description": "Under the desk a nail has been bent up at the tip. A good place to sleep without falling off."
+        },
+        {
+          "id": "bat_rent_books_green_ink",
+          "name": "Green Ink",
+          "keywords": [
+            "green strokes", "strokes", "green", "seventh", "green stroke", "every seventh",
+            "ink marks", "tally", "little strokes", "last stroke", "green marks",
+            "strokes in ink", "seventh stroke", "pen", "nights", "days off", "green pen"
+          ],
+          "description": "On her night off she used to bring her own pen."
+        },
+        {
+          "id": "bat_rent_books_brass_pin",
+          "name": "Brass Pin",
+          "keywords": [
+            "pin", "both sides", "bill", "clip", "in clip", "in the clip", "two slips", "on pin",
+            "on the pin", "around pin", "around the pin", "one pin", "back of bill",
+            "turning pin", "pin head", "under pin", "under the pin", "in pin", "in the pin",
+            "papers", "two slips on one pin", "two bills", "bills", "receipt", "front of bill"
+          ],
+          "description": "Both slips turn freely on the pin. A breath will bring either one to the top."
+        },
+        {
+          "id": "bat_rent_books_desk_scales",
+          "name": "Desk Scales",
+          "keywords": [
+            "scale", "scales", "pointer", "needle", "balance", "pans", "beam", "pan", "right pan",
+            "left pan", "dial", "under scales", "under the scales", "on scales", "on the scales",
+            "in scales", "in the scales", "grief", "set of scales", "pair of scales", "empty pan",
+            "desk scale", "desk", "child on scales"
+          ],
+          "description": "Up where they weigh grief the marks are a mile apart. Down at the thin end it can tell a tear from a drop of rain."
+        }
+      ]
+    },
+    {
+      "id": "bat_rent_pay",
+      "name": "The Pay Window",
+      "description": "Here the hill ends. A shelf a foot wide runs along the sky. A line of small wet noses has left its mark on the glass, each a good deal higher than the last. The rent desk is south.",
+      "exits": {"south": "bat_rent_books"},
+      "features": [
+        {
+          "id": "bat_rent_pay_nose_print",
+          "name": "Nose Print",
+          "keywords": [
+            "nose", "noses", "print", "prints", "nose prints", "glass", "mark", "marks", "window",
+            "nail", "on glass", "on the glass", "nose marks"
+          ],
+          "description": "The highest nose has left two wet spots a long way apart. Between them, quite dry, is the print of a smile."
+        },
+        {
+          "id": "bat_rent_pay_brass_cup",
+          "name": "Brass Cup",
+          "keywords": [
+            "cup", "little brass cup", "counter", "under counter", "under the counter",
+            "under shelf", "under the shelf", "under ledge", "under the ledge", "ledge",
+            "beneath shelf", "beneath the shelf", "under window", "under the window",
+            "bottom of shelf", "on shelf", "on the shelf", "underneath shelf", "small brass cup",
+            "under cup", "under the cup"
+          ],
+          "description": "Under the shelf a small brass cup is screwed to the wood, mouth down. There's a penny in it."
+        },
+        {
+          "id": "bat_rent_pay_penny",
+          "name": "Penny",
+          "keywords": [
+            "coin", "money", "inside cup", "inside the cup", "in cup", "in the cup",
+            "in brass cup", "in the brass cup", "inside brass cup", "inside the brass cup",
+            "inverted cup", "screw", "mouth", "in mouth", "in the mouth", "finger",
+            "inside penny", "inside the penny"
+          ],
+          "description": "You put a finger in to feel how it stays up. A little warm foot puts the penny back."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Weight of the Dark",
+    "steps": [
+      {
+        "room": "bat_rent_court",
+        "question": "How can the clerk weigh the dark?",
+        "prompt": "The clerk is a bat in a green eye shade, fast asleep on a nail. A bill for a ton of rent hangs from her toe. On the left pan a pot catches her black droppings. A fly goes round the lamp. A list of things yet to be weighed hangs by one nail. One word is left. DARK.",
+        "details": {
+          "bat": "Her eyes are shut. One ear turns a full circle with the fly.",
+          "clerk": "Her eyes are shut. One ear turns a full circle with the fly.",
+          "ear": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "ears": "At each turn one folds a little sooner. She's learning the lap.",
+          "badge": "CLERK OF THE NIGHT. The pin goes through the green shade.",
+          "tin badge": "CLERK OF THE NIGHT. The pin goes through the green shade.",
+          "bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "rent": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "toe": "Two toes hold the nail. One holds the bill. Two have the day off.",
+          "lamp": "A brass cap on a hinge fits right over the flame. A thread ties the cap to the beam.",
+          "flame": "A brass cap on a hinge fits right over the flame.",
+          "cap": "The least touch will shut out the light.",
+          "thread": "When the cap comes down the scales come free.",
+          "fly": "It makes a high thin sound like a wet finger on a glass.",
+          "scales": "A thread holds the beam fast while the lamp burns. A brown pot sits on the left. The right pan is bare.",
+          "beam": "A thread holds it fast while the lamp burns. A folded note is wedged in the fork.",
+          "fork": "A folded note is wedged in the fork.",
+          "note": "In the same round hand as the list. I PROMISE TO BE HERE WHEN YOU WAKE UP. There's a smear of ink on the back.",
+          "folded note": "In the same round hand as the list. I PROMISE TO BE HERE WHEN YOU WAKE UP. There's a smear of ink on the back.",
+          "back": "The ink has run into the fine lines of a thumb. A second print sits inside it.",
+          "back of note": "The ink has run into the fine lines of a thumb. A second print sits inside it.",
+          "thumb": "A child's thumb, with the print of a bat's whole foot in the middle. All five toes curled round the whorl.",
+          "print": "A child's thumb, with the print of a bat's whole foot in the middle. All five toes curled round the whorl.",
+          "second print": "A child's thumb, with the print of a bat's whole foot in the middle. All five toes curled round the whorl.",
+          "list": "Rain, smoke, a kiss and the light have all been crossed out. Dark has a little box beside it.",
+          "dark": "There's a little box for the weight. No one has put so much as a zero in it.",
+          "pot": "A brown pot with a court seal. A few black crumbs shine in the bottom.",
+          "in pot": "A few black crumbs shine in the bottom.",
+          "droppings": "Hard little black grains. Some shine like bits of tin.",
+          "pan": "The left pan holds a pot. The right is bare.",
+          "pans": "The left pan holds a pot. The right is bare.",
+          "hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "coat hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "brass hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "through hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "on bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "on rent bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "rent bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "bottom of bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "back of bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "green ink": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "bill for rent": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "on bottom": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "change": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "toes": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "on paper": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it.",
+          "in bill": "One ounce of rent for each ounce left on the floor. Due from the clerk to the town. A ton to date. A fly has signed as a witness. Across the bottom in green ink, PLEASE COUNT THE CHANGE. The clerk has drawn five little toes beside it."
+        },
+        "answers": [
+          "weigh dark", "weigh darkness", "dark", "darkness", "weigh night", "weigh in dark",
+          "turn out lamp", "turn off lamp", "turn lamp off", "turn out light", "turn off light",
+          "turn light off", "lights out", "lamp", "cap", "cap lamp", "close cap", "shut cap",
+          "lower cap", "cover lamp", "cover flame", "snuff lamp", "snuff out lamp", "snuff flame",
+          "blow out lamp", "blow lamp out", "blow out flame", "extinguish lamp", "put out lamp",
+          "put out light", "shut lamp", "put light out", "put lamp out", "blow out light",
+          "light off", "kill light", "douse light", "shut lamp off", "snuff light", "lamp off",
+          "cover light", "cap on lamp", "put cap on lamp", "turn lamp out", "turn light out",
+          "make it dark", "catch fly"
+        ],
+        "misses": [
+          "weigh bat", "weigh clerk", "wake bat", "wake clerk", "wake up bat", "ring bell",
+          "weigh pot", "weigh droppings", "weigh fly", "weigh light", "scales", "weigh",
+          "touch scales", "tip scales", "listen", "listen at hook", "listen to hook",
+          "listen at coat hook", "listen to coat hook", "ear to hook", "hook", "coat hook",
+          "brass hook", "listen to ear", "listen at ear", "listen through hook",
+          "put ear to hook", "touch hook", "tap hook", "hear hook", "listen at wall",
+          "put ear to coat hook", "ring hook", "listen to clerk", "weigh ink", "weigh pot of ink",
+          "weigh ink pot", "weigh inkpot", "put ink on scales", "put ink in pan",
+          "put ink pot on scale", "weigh black ink", "pay rent", "pay bill", "pay bat rent",
+          "pay for rent", "pay clerk", "pay bat", "pay her", "pay up", "pay my rent",
+          "pay her rent", "pay ton", "pay ton of rent", "pay it", "pay for dark", "pay debt"
+        ],
+        "miss_text": "The hook hums against your ear. Through it a small voice says, 'How much for the dark?' Another says, 'You'll have to put the light out first.'",
+        "hint": "The light has had its turn. The lamp and the scales share a catch.",
+        "success": "The cap falls. The pan goes up. One high note breaks off short. Tick. A fresh black crumb hits the pot and the pan sinks back. The lamp springs open. Two bright bits stick out of the crumb like the ends of a bow tie."
+      },
+      {
+        "room": "bat_rent_court",
+        "question": "What's in the fresh dropping that might earn the clerk her pay?",
+        "prompt": "The fly is gone. A fresh black crumb with two bright tips lies in the pot. Beside it stands a rubber stamp with a fat wood knob. On its sole is a fine set of teeth.",
+        "details": {
+          "crumb": "The crust is thin. Something inside has a knee.",
+          "crumbs": "The crust is thin. Something inside has a knee.",
+          "fresh crumb": "The crust is thin. Something inside has a knee.",
+          "dropping": "The crust is thin. Something inside has a knee.",
+          "droppings": "The crust is thin. Something inside has a knee.",
+          "fresh dropping": "The crust is thin. Something inside has a knee.",
+          "tips": "Each has a fine net of ribs. There's more inside the crumb.",
+          "bright tips": "Each has a fine net of ribs. There's more inside the crumb.",
+          "bits": "Each has a fine net of ribs. There's more inside the crumb.",
+          "pot": "The fresh crumb rests on top. The rest have dried hard.",
+          "in pot": "The fresh crumb rests on top. The rest have dried hard.",
+          "fly": "The lamp hums a little. The high note is gone.",
+          "bat": "She licks a thin black wire off her lip.",
+          "clerk": "She licks a thin black wire off her lip.",
+          "scales": "The pointer has come to rest at three ounces.",
+          "bill": "The charge is for dirt. The town pays for catching flies.",
+          "hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "coat hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "brass hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "ear": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "through hook": "The big end fits your ear. The little end goes through the wall of the pot shop.",
+          "stamp": "A full set, top and bottom. The two front teeth are quite new.",
+          "rubber stamp": "A full set, top and bottom. The two front teeth are quite new.",
+          "teeth": "A full set, top and bottom. The two front teeth are quite new.",
+          "sole": "A full set, top and bottom. The two front teeth are quite new.",
+          "under stamp": "A full set, top and bottom. The two front teeth are quite new.",
+          "knob": "A thumb has worn a nest in the wood.",
+          "wood knob": "A thumb has worn a nest in the wood.",
+          "handle": "A thumb has worn a nest in the wood.",
+          "black crumb": "The crust is thin. Something inside has a knee."
+        },
+        "answers": [
+          "crush crumb", "crush crumbs", "crush fresh crumb", "crush dropping", "crush droppings",
+          "crush fresh dropping", "crush it", "crush", "break crumb", "break open crumb",
+          "break dropping", "break open dropping", "break droppings", "break open droppings",
+          "split crumb", "split dropping", "open crumb", "open dropping", "rub crumb",
+          "grind crumb", "grind droppings", "press crumb", "press dropping", "press droppings",
+          "smash crumb", "smash dropping", "squash crumb", "squish crumb", "fly", "flies",
+          "fly wings", "wings", "wing", "fly wing", "stamp", "rubber stamp", "stamp crumb",
+          "stamp on crumb", "stamp dropping", "stamp droppings", "stamp on droppings",
+          "stamp fresh crumb", "stamp it", "press stamp", "press knob", "crush crumb with stamp",
+          "stamp on dropping", "stamp on it", "stamp black crumb", "press down", "push stamp",
+          "press down on stamp", "stamp on fresh crumb", "stamp pot", "stamp on crumbs", "insect",
+          "bug", "bits of fly", "part of fly", "bat ate fly", "fly legs", "fly and wings",
+          "dead fly", "its fly", "fly in crumb", "fly in dropping", "crack crumb", "crack it",
+          "crack open crumb", "crack crumb open", "crack black crumb", "crack fresh crumb",
+          "crack with stamp", "crack crumb with stamp", "crack dropping"
+        ],
+        "misses": [
+          "tin", "silver", "metal", "lead", "gold", "weigh crumb", "weigh droppings",
+          "weigh dropping", "weigh pot", "weigh dark", "smelt crumb", "smelt droppings",
+          "burn crumb", "bite crumb", "bite it", "bite", "lick crumb", "chew crumb",
+          "touch crumb", "pinch crumb", "push thumb into crumb", "crumb", "test crumb",
+          "stamp bill", "stamp paper", "stamp it on bill", "stamp receipt", "stamp rent bill",
+          "stamp book", "stamp page", "stamp ledger"
+        ],
+        "miss_text": "One bright bit folds along a seam no smith could make. The clerk gnashes her teeth in her sleep. She's put a neat ink circle round the crumb.",
+        "hint": "The court has a good set of teeth of its own.",
+        "success": "CHOMP. The stamp bites clean through the crumb. Six legs, two wings and a long soft nose. A bit of black skin sticks between the new front teeth. A little pink tongue comes out and works it free. At the rent desk east a drawer bangs open."
+      },
+      {
+        "room": "bat_rent_books",
+        "question": "How can you tell what the pot weighs by itself?",
+        "prompt": "The open drawer holds an empty brown pot. On the desk scales a full brown pot sits on the left pan. The right pan is bare. The dial reads three ounces. A slip says the town pays two ounces of silver for a pot's worth of flies. Rent costs one ounce of silver per ounce of dirt.",
+        "details": {
+          "drawer": "One empty court pot with a white thumb mark on the lip.",
+          "in drawer": "One empty court pot with a white thumb mark on the lip.",
+          "pot": "The two pots have the same seal, the same thick foot and the same little dent for a lip.",
+          "pots": "The two pots have the same seal, the same thick foot and the same little dent for a lip.",
+          "empty pot": "It feels heavy for a thing with nothing in it. Its foot fits the ring on the bare pan.",
+          "brown pot": "A thick foot fits the ring on either pan.",
+          "full pot": "Packed to the lip with black crumbs. The foot sits snug in a ring on the left pan.",
+          "in pot": "In the full one you can see the glint of a thousand little wings.",
+          "scales": "The dial shows how much more the left side weighs than the right.",
+          "desk scales": "The dial shows how much more the left side weighs than the right.",
+          "dial": "Three ounces more on the left than on the right.",
+          "pan": "Each has a ring just wide enough for the foot of a court pot.",
+          "pans": "Each has a ring just wide enough for the foot of a court pot.",
+          "right": "The bare pan bears a brown ring.",
+          "right pan": "A clean patch in the dust shows where a pot once sat.",
+          "bare pan": "A clean patch in the dust shows where a pot once sat.",
+          "left pan": "A full pot. Three ounces, clay and all.",
+          "slip": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "rent": "The town can charge for dirt. There's no fee for clay.",
+          "books": "Page after page of the same sum. At the foot of the last page the clerk owes a ton.",
+          "bill": "Page after page of the same sum. At the foot of the last page the clerk owes a ton.",
+          "groove": "A small thumb could slide a slip of paper along it without quite reaching the top of the desk.",
+          "open drawer": "One empty court pot with a white thumb mark on the lip.",
+          "stamp": "Over the clerk's shoulder you can see the stamp hanging up to dry. The tongue comes out again to wet its lips.",
+          "rubber stamp": "Over the clerk's shoulder you can see the stamp hanging up to dry. The tongue comes out again to wet its lips.",
+          "teeth": "Over the clerk's shoulder you can see the stamp hanging up to dry. The tongue comes out again to wet its lips.",
+          "front teeth": "Over the clerk's shoulder you can see the stamp hanging up to dry. The tongue comes out again to wet its lips.",
+          "slip of paper": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "paper slip": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "bill on desk": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "sum": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "rent slip": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "numbers": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "math": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green.",
+          "slip on desk": "Two ounces of silver in pay. Three in rent by the old count. One ounce due each night. Below the sum are thirty-two thousand strokes in ink. Every seventh one is green."
+        },
+        "answers": [
+          "empty pot", "pot", "brown pot", "weigh empty pot", "weigh pot", "balance pots",
+          "balance scales", "balance pot", "match pots", "weigh pots", "right pan",
+          "empty pot on right", "empty pot on right pan", "empty pot on bare pan",
+          "empty pot on pan", "empty pot on scales", "pot on right", "pot on right pan",
+          "pot on bare pan", "pot on pan", "pot on scales", "put pot on right",
+          "put pot on right pan", "put pot on bare pan", "put pot on empty pan", "put pot on pan",
+          "put pot on scales", "put empty pot on right", "put empty pot on right pan",
+          "put empty pot on bare pan", "put empty pot on empty pan", "put empty pot on other pan",
+          "put empty pot on pan", "put empty pot on scales", "set pot on right pan",
+          "set pot on bare pan", "set pot on scales", "set empty pot on right pan",
+          "set empty pot on bare pan", "set empty pot on scales", "add pot", "add empty pot",
+          "add pot to right pan", "add empty pot to right pan", "subtract pot", "tare",
+          "tare scales", "two", "two ounces", "two ounces of clay", "two ounces of pot",
+          "two for pot", "weigh empty brown pot", "put empty pot on scale",
+          "put empty pot on right side", "set empty pot on right", "match pot", "balance",
+          "balance with empty pot", "balance pans", "put pot on other side",
+          "put empty pot on other side", "weigh pot of air", "put pot of air on right pan",
+          "pot of air", "air"
+        ],
+        "misses": [
+          "three", "three ounces", "one", "one ounce", "full pot", "weigh full pot",
+          "empty full pot", "dump pot", "tip pot", "touch scales", "press pan", "press right pan",
+          "thumb", "thumb on scales", "push down", "push pan", "pay three ounces", "pay three",
+          "pay 3", "pay 3 ounces", "pay three ounces of silver", "pay three in rent",
+          "three ounces in rent", "three ounces of dirt", "three ounces of silver", "owe three",
+          "owe three ounces", "pay rent", "pay rent on pot", "three in rent",
+          "rent is three ounces", "pay one ounce", "pay two ounces", "pay two"
+        ],
+        "miss_text": "A small thumb comes up through the gap and tips the beam all the way to a ton in the clerk's favor. It waits a hopeful moment. Then it slips away. The empty pot is still in the drawer.",
+        "hint": "What would the girls in the pot shop charge for the air in that pot?",
+        "success": "The empty pot settles on the right. Two ounces of clay on each side. The dial falls to one ounce of dirt. Two in pay, one in rent. A little thumb slides the bill up the groove. It has writing on both sides."
+      },
+      {
+        "room": "bat_rent_books",
+        "question": "Who owes whom a ton of silver?",
+        "prompt": "The bill stands in a clip that turns on a pin. On the face, the clerk owes the town a ton. On the back, the town owes the clerk a ton. Only the face gets paid. A small thumb holds the bill still for you. Thirty-two thousand nights at an ounce a night. A ton either way.",
+        "details": {
+          "bill": "The same number of nights on each side. A ton one way or a ton the other.",
+          "face": "Three ounces of rent less two in pay. One ounce due from the clerk each night.",
+          "front": "Three ounces of rent less two in pay. One ounce due from the clerk each night.",
+          "back": "Two ounces in pay less one in rent. One ounce due from the town each night.",
+          "back of bill": "Two ounces in pay less one in rent. One ounce due from the town each night.",
+          "clip": "It turns either way. There is a little catch at each half turn.",
+          "pin": "Bright with wear on one side. A push will turn the clip.",
+          "thumb": "A green ink stain runs under the nail. A small voice says, 'She does the sums in her sleep.' There's a loose thread round the thumb.",
+          "hand": "Only the thumb comes up high enough to see.",
+          "clerk": "From the west comes the soft scratch of a wing tip on paper.",
+          "town": "Its seal shows a fly with a price on its head.",
+          "scales": "With a pot on each pan there's just one ounce of dirt to pay for.",
+          "rent": "One ounce a night. The town pays two for the flies.",
+          "books": "Every page has a clean back.",
+          "small thumb": "A green ink stain runs under the nail. A small voice says, 'She does the sums in her sleep.' There's a loose thread round the thumb.",
+          "thread": "It runs down the groove to a small gray stocking.",
+          "loose thread": "It runs down the groove to a small gray stocking.",
+          "stocking": "The heel is out. Through the hole you can see the last half step.",
+          "gray stocking": "The heel is out. Through the hole you can see the last half step.",
+          "heel": "The heel is out. Through the hole you can see the last half step.",
+          "toe": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "toes": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "her toes": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "little toes": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "feet": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "her feet": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "foot": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "hole in stocking": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "tiptoe": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "tiptoes": "All five toes are trying to stand on the same bit of stair. Two of them have come out through the gray wool.",
+          "coat": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "her coat": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "green coat": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "gray coat": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "girl": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "child": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "small voice": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "voice": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "small girl": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "cuff": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "child's coat": "A school coat worn inside out. The pocket with the pens is on the side that faces the wall.",
+          "pocket": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "coat pocket": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "pens": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "pen": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "in pocket": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "her pocket": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "pockets": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red.",
+          "in coat pocket": "A black pen for what comes in. A red pen for what goes out. She is down to the last drop of red."
+        },
+        "answers": [
+          "turn bill", "turn bill over", "turn over bill", "turn it", "turn it over", "turn",
+          "flip", "flip bill", "flip bill over", "flip over bill", "flip it", "flip it over",
+          "reverse bill", "turn clip", "flip clip", "spin clip", "spin bill", "turn pin",
+          "push clip", "push bill", "turn bill around", "turn clip around", "turn clip over",
+          "show back", "back", "back of bill", "town", "town owes clerk", "town owes bat",
+          "town owes clerk ton", "town owes bat ton", "town pays", "town pays clerk", "pay clerk",
+          "pay bat", "bill town", "charge town", "clerk is owed ton", "bat is owed ton",
+          "town owes clerk ton of silver", "town owes bat ton of silver", "town owes her",
+          "turn over", "other side", "other side of bill", "flip it around", "turn bill round",
+          "turn bill upside down", "turn bill to back", "town pays bat"
+        ],
+        "misses": [
+          "front", "face", "clerk", "bat", "clerk owes town", "bat owes town", "pay town",
+          "bill clerk", "charge clerk", "pay rent", "tear bill", "tear up bill", "burn bill",
+          "clerk owes town ton", "clerk owes town ton of silver", "bat owes town ton of silver",
+          "bat owes town ton", "no one", "nobody", "both"
+        ],
+        "miss_text": "The thumb goes white at the tip. From the west comes the sound of a pen starting on yet another night. One pot of flies earns twice what the dirt costs.",
+        "hint": "The sums on the back let the clerk go home with an ounce a night.",
+        "success": "Half a turn. The town owes the clerk a ton. A ton of silver falls one inch into a vault below your feet. The whole hill says OH. At the pay window north the brass tongue goes slack."
+      }
+    ],
+    "after": "The clerk hangs asleep under the rent desk. A child steps on the scales, tells her a grief and steps on again. One ear takes it all down. She keeps the two slips on one pin."
+  },
+  "artifact": {
+    "id": "bat_rent_pan",
+    "name": "Rent Pan",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bat_rent_pay"},
+    "description": "A brass pan with a shallow dent for a thumb. Keep it for +1 to one upgrade roll at home each day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a low brass note that lasts till you touch the shelf",
+    "notice_dc": -10,
+    "discovery_text": "The Rent Pan lies loose on the shelf just under the pay window, well within reach. You can take the Rent Pan home.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "The Rent Pan tips at the weight of one last screw. Now the joint sits true."
+    },
+    "keep_effect": "You hang the pan by the bench at home. The first thing you weigh is a box of nails. The next is the box. In the little dent your thumb fits over a much smaller one.",
+    "mote_value": 7,
+    "feed_effect": "The seed folds the brass into a bell. At dusk it rings once for the end of the workday. Out of the dark comes a bat in a green eye shade, flying for the sheer fun of it. +7 motes."
+  }
+}
