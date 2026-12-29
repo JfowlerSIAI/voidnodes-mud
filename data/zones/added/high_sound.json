@@ -1,0 +1,622 @@
+{
+  "id": "high_sound",
+  "name": "High Sound",
+  "trail": "Night work",
+  "biome": "high tide rooftops",
+  "landing_clue": "A boat sails past the attic window at High Sound. The sleeper rolls over and it comes about.",
+  "aspect": {"text": "High Sound", "affinity": ["Notice"]},
+  "entry_room": "high_sound_pay",
+  "difficulty": "easy",
+  "scavenge_pool": ["rope", "torn_fabric", "resin"],
+  "grid": [
+    [3, 0, "high_sound_pool"],
+    [3, 1, "high_sound_pay"],
+    [2, 1, "high_sound_boat"],
+    [2, 2, "high_sound_school"],
+    [1, 2, "high_sound_walk"],
+    [1, 3, "high_sound_press"],
+    [0, 2, "high_sound_pane"],
+    [0, 1, "high_sound_sill"]
+  ],
+  "rooms": [
+    {
+      "id": "high_sound_pay",
+      "name": "The Wake Man's Step",
+      "description": "A penny a week to be up in time for the boats. The long canes are chained up for the night. High on the brick runs a white salt line. The street ends in a clean cut through a flight of steps. West a pool laps at the cut. North lies a boat. South is home.",
+      "exits": {
+        "west": "high_sound_pool",
+        "north": "high_sound_boat",
+        "south": "skerry_landing"
+      },
+      "features": [
+        {
+          "id": "high_sound_pay_salt_line",
+          "name": "Salt Line",
+          "keywords": [
+            "salt", "white line", "line", "brick", "wall", "boat", "drawing", "under line",
+            "under the line", "salt mark"
+          ],
+          "description": "High up on the wall a child has drawn a boat in the salt with one finger. The sea comes just to the right place on it."
+        },
+        {
+          "id": "high_sound_pay_cane_rack",
+          "name": "Cane Rack",
+          "keywords": [
+            "rack", "canes", "cane", "chain", "butt", "longest", "longest cane", "house number",
+            "moon"
+          ],
+          "description": "Each cane has a house number burned into the butt. The longest one has a little moon."
+        },
+        {
+          "id": "high_sound_pay_wake_penny",
+          "name": "Wake Penny",
+          "keywords": [
+            "penny", "coin", "crack", "step", "head", "man on penny", "in crack", "in the crack",
+            "heads"
+          ],
+          "description": "A penny rests in a crack in the step. Heads up, so the man on it will see the sun come up too."
+        },
+        {
+          "id": "high_sound_pay_other_half",
+          "name": "Other Half",
+          "keywords": [
+            "under step", "under the step", "under steps", "under the steps", "under stairs",
+            "under the stairs", "stairs", "steps", "flight", "flight of steps", "below steps",
+            "below the steps", "over edge", "over the edge", "under street", "under the street",
+            "missing steps", "through cut", "through the cut", "under cut", "under the cut",
+            "down", "street", "heel", "other half of street", "half street", "cut", "other side",
+            "under flight of steps", "under the flight of steps", "under last step",
+            "under the last step", "under my feet", "bristle", "my heel", "my heels",
+            "under heel", "under the heel", "woman", "her", "where she is", "under my heel",
+            "end of street"
+          ],
+          "description": "The other half of the street is down there. A woman on her knees is washing the underside of your step. She tickles your heel with a bristle. Up it comes."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_pool",
+      "name": "The Last Six Steps",
+      "description": "Six stone steps go down into a little green sea. At the cut you can see right through the side of it. A school of fat fish turns all at once to keep from falling out. A coil of rope lies on the top step. The street is east.",
+      "resources": {"fish_water": "wild"},
+      "items": ["rope"],
+      "exits": {"east": "high_sound_pay"},
+      "features": [
+        {
+          "id": "high_sound_pool_school_of_fish",
+          "name": "School of Fish",
+          "keywords": ["fish", "fat fish", "school", "sea", "water", "cut"],
+          "description": "At each turn the last fish gets a nose full of tail. Each time it's a different fish."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_boat",
+      "name": "A Boat on Bricks",
+      "description": "A dry boat rests on the bricks. The hull rocks gently from heel to toe. Two wet footprints face each other on the seat. East, across a gap in the street, the school hangs by its coat hooks. The wake man's step is south.",
+      "exits": {"south": "high_sound_pay"},
+      "locked_exits": {
+        "east": {
+          "target": "high_sound_school",
+          "condition": "carry:rope",
+          "locked_desc": "The school swings out of reach. One big coat hook sticks out over the gap. A loop of rope would catch it. There's rope on the top step by the pool.",
+          "open_text": "You catch the hook with a loop of rope and haul the school in. Its front step fits the gap to a hair. You slip your rope free. Inside, a whole class of coats swings on."
+        }
+      },
+      "features": [
+        {
+          "id": "high_sound_boat_wet_print",
+          "name": "Wet Print",
+          "keywords": [
+            "print", "prints", "wet prints", "footprint", "footprints", "wet footprints", "seat"
+          ],
+          "description": "Two left feet. In the little print the toes are spread as wide as they will go."
+        },
+        {
+          "id": "high_sound_boat_hollow_cane",
+          "name": "Hollow Cane",
+          "keywords": [
+            "cane", "tok", "tok tok", "ear", "reed", "knock", "voice", "his end", "inside cane",
+            "inside the cane", "in cane", "in the cane", "taps", "hollow", "your end",
+            "other end", "boy"
+          ],
+          "description": "You hold quite still. Halfway down the hollow cane a knuckle has just come to the end of its knock."
+        },
+        {
+          "id": "high_sound_boat_left_socks",
+          "name": "Left Socks",
+          "keywords": [
+            "socks", "left feet", "right feet", "right sock", "right socks", "right foot",
+            "old socks", "under seat", "under the seat", "beneath seat", "beneath the seat",
+            "in boat", "in the boat", "nest", "in nest", "in the nest", "pile of socks",
+            "left sock", "left foot", "left", "right", "in socks", "in the socks", "under boat",
+            "under the boat", "in sock", "in the sock", "sock"
+          ],
+          "description": "Under the seat is a nest of old socks. All left feet. The right feet have gone to sea."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_school",
+      "name": "The School for Blind Pilots",
+      "description": "Under each desk lid is a patch of seabed. Soft mud has one brass stud beside it. Sharp shell has two. Fine sand has three. A cane has worn a pit in each stud. Over the door it says ONE TAP FOR EACH FOOT. West is the boat. Stairs climb north to the roofs.",
+      "exits": {"west": "high_sound_boat", "north": "high_sound_walk"},
+      "features": [
+        {
+          "id": "high_sound_school_desk_lid",
+          "name": "Desk Lid",
+          "keywords": [
+            "desk", "desks", "lid", "under desk", "under the desk", "under lid", "under the lid",
+            "under desk lid", "under the desk lid"
+          ],
+          "description": "On the underside of the lid someone has stuck a wad of gum. You can feel a very good set of teeth in it."
+        },
+        {
+          "id": "high_sound_school_class_coats",
+          "name": "Class Coats",
+          "keywords": [
+            "coats", "coat", "pockets", "hook", "coat hook", "coat hooks", "row",
+            "coats on hooks", "hooks", "class", "students", "sleeves"
+          ],
+          "description": "One small coat has both hands in the pockets of the coat next to it."
+        },
+        {
+          "id": "high_sound_school_sea_desk",
+          "name": "Sea Desk",
+          "keywords": [
+            "in desk", "in the desk", "inside desk", "inside the desk", "in desks",
+            "in the desks", "in each desk", "in school desk", "in the school desk", "under lids",
+            "under the lids", "mud", "shell", "sand", "brass studs", "studs", "patch", "seabed",
+            "school desk", "inside desks", "inside the desks", "desk top", "lid of desk",
+            "through lid", "through the lid", "bottom of desk"
+          ],
+          "description": "A line of tiny fish runs round the inside of the desk. They have to break ranks at the hole for the ink."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_walk",
+      "name": "The Red Tile Walk",
+      "description": "The salt line runs level with your ankles here. A row of chimneys sticks up like the teeth of a comb. Between two teeth the sky goes down a long way. The attic pane is north. A linen press stands east under a scrap of roof. The school is south.",
+      "exits": {
+        "south": "high_sound_school",
+        "east": "high_sound_press",
+        "north": "high_sound_pane"
+      },
+      "features": [
+        {
+          "id": "high_sound_walk_chimney_pot",
+          "name": "Chimney Pot",
+          "keywords": [
+            "chimney", "chimneys", "teeth", "comb", "gap", "in gap", "in the gap", "sky",
+            "between teeth", "between the teeth", "between chimneys", "between the chimneys",
+            "pot", "roof", "tiles", "tile"
+          ],
+          "description": "Inside one pot a sweep has written DOWN with an arrow. The arrow is bent. The boy has just room to turn round at the bend."
+        },
+        {
+          "id": "high_sound_walk_boy_in_the_wood",
+          "name": "Boy in the Wood",
+          "keywords": [
+            "cane", "reed", "inside cane", "inside the cane", "in cane", "in the cane", "tok",
+            "tok tok", "boy", "wood", "sound", "hollow cane", "tap", "taps", "end of cane", "ear",
+            "cane tip", "voice", "ear to cane", "other end", "boy in wood"
+          ],
+          "description": "There's a boy a long way off in the wood. You can hear him getting his breath back between knocks."
+        },
+        {
+          "id": "high_sound_walk_sea_overhead",
+          "name": "Sea Overhead",
+          "keywords": [
+            "up", "up at sky", "up at sea", "overhead", "above", "above me", "sea above",
+            "above chimneys", "above the chimneys", "over chimneys", "over the chimneys",
+            "above roof", "above the roof", "roof of sky", "up at water", "over my head",
+            "straight up", "over roof", "over the roof", "up between chimneys",
+            "up the between chimneys"
+          ],
+          "description": "A small white boat goes by overhead. A face leans over the side. Then two. They shade their eyes to look down at you."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_press",
+      "name": "The Sunday Press",
+      "description": "Six white shirts lie flat under a great dry screw. Each has a pair of blue cuffs. On the shelf a strip of blue wool runs from a brass tack to a mark one yard off. Odd how much longer a yard looks in the dark. The tiles lie west.",
+      "exits": {"west": "high_sound_walk"},
+      "features": [
+        {
+          "id": "high_sound_press_blue_cuff",
+          "name": "Blue Cuff",
+          "keywords": [
+            "cuff", "cuffs", "blue cuffs", "shirt", "shirts", "wash", "sleeve", "sleeves",
+            "left cuff", "in cuff", "in the cuff", "in shirt", "in the shirt", "in sleeve",
+            "in the sleeve", "inside cuff", "inside the cuff", "white hand"
+          ],
+          "description": "Inside each left cuff a small white hand is sewn in blue wool. Five fingers wide apart, palm out."
+        },
+        {
+          "id": "high_sound_press_blue_line",
+          "name": "Blue Line",
+          "keywords": [
+            "tack", "brass tack", "wool", "blue wool", "strip", "yard", "mark", "shelf",
+            "end of shelf", "over shelf", "over the shelf", "through roof", "through the roof",
+            "line", "hole in roof", "pants", "clothesline"
+          ],
+          "description": "A long blue line runs off the end of the shelf and out through a hole in the roof. Far down the line a pair of white pants is doing the splits."
+        },
+        {
+          "id": "high_sound_press_white_linen",
+          "name": "White Linen",
+          "keywords": [
+            "linen", "white shirts", "elbows", "six shirts", "six white shirts", "under screw",
+            "under the screw", "screw"
+          ],
+          "description": "In this light you can see clear through both elbows. A good two inches up the sleeves."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_pane",
+      "name": "The Night Window",
+      "description": "A woman sleeps on her side with one hand out of bed. Each time she draws breath the stars slide past the glass. At the foot of her bed a boy's height is marked in pencil on the wall, well past the top of his head. South lie the red tiles. A broad sill runs west.",
+      "exits": {"south": "high_sound_walk"},
+      "locked_exits": {
+        "west": {
+          "target": "high_sound_sill",
+          "condition": "solved:high_sound",
+          "locked_desc": "A black hull rides hard against the sill. You can hear the heads of the nails squeak in the wood."
+        }
+      },
+      "features": [
+        {
+          "id": "high_sound_pane_pencil_mark",
+          "name": "Pencil Mark",
+          "keywords": ["mark", "marks", "pencil", "height", "wall", "top mark"],
+          "description": "Beside the highest mark she has drawn a little shelf. On it sits a pie."
+        },
+        {
+          "id": "high_sound_pane_thick_end",
+          "name": "Thick End",
+          "keywords": [
+            "cane", "wood", "reed", "thin end", "tip", "ear", "other end", "listen", "in cane",
+            "in the cane", "voice", "boy in cane", "sound", "somebody", "your end", "end of cane",
+            "hollow cane", "skrrrr", "skrrr", "skrr", "scrape", "long scrape", "long stroke",
+            "noise", "both ends", "cane end"
+          ],
+          "description": "You put your ear to the thick end. Somebody at the thin end puts an ear to it too. For a good long while you listen to each other listen."
+        }
+      ]
+    },
+    {
+      "id": "high_sound_sill",
+      "name": "The Port of Call",
+      "description": "A broad pine sill, low enough to sit on. Two round dents in the paint fit the heels of a small pair of shoes. Far below, wet prints cross the bricks to a door. The last two are on the door itself, halfway up. The window is east.",
+      "exits": {"east": "high_sound_pane"},
+      "features": [
+        {
+          "id": "high_sound_sill_heel_mark",
+          "name": "Heel Mark",
+          "keywords": ["dent", "dents", "heel", "heels", "heel marks", "paint", "shoes", "sill"],
+          "description": "In the dip of each heel a little salt has dried. In one dip a finger has drawn a boat."
+        },
+        {
+          "id": "high_sound_sill_wet_door",
+          "name": "Wet Door",
+          "keywords": [
+            "door", "wet prints", "last two", "step", "doorstep", "on door", "on the door",
+            "under door", "under the door", "across bricks", "across the bricks", "through door",
+            "through the door", "halfway up", "last prints", "prints on door", "top prints",
+            "bricks", "down", "boy", "toes", "footprints", "wet footprints", "far below",
+            "last two prints"
+          ],
+          "description": "The toes point down. On the step below, two wet handprints and a little round spot where he put the top of his head."
+        },
+        {
+          "id": "high_sound_sill_handprints",
+          "name": "Handprints",
+          "keywords": [
+            "hand prints", "handprint", "hand print", "hands", "fingers", "wet handprints",
+            "two wet handprints", "spot", "round spot", "round the spot", "little round spot",
+            "nose", "head", "his head", "top of head", "his hands", "wet hand prints",
+            "little spot"
+          ],
+          "description": "One hand has all five fingers spread. The other has just three. He had two to spare for his nose."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Soundings",
+    "steps": [
+      {
+        "room": "high_sound_boat",
+        "question": "Can you send the boy's knock back along the cane?",
+        "prompt": "A boy sits with his palms turned up on his knees. 'Mom sails in her sleep. She is out there now.' The boy puts one end of a long cane in your palm. 'Here's how we know there's somebody at both ends.' With a knuckle on his end he goes tok tok. He holds his ear to the wood.",
+        "details": {
+          "boy": "He has his eyes shut. His lips move twice.",
+          "ear": "The tip of his ear folds over where it meets the cane.",
+          "cane": "A long hollow reed. Even the rub of his sleeve comes through. Your end has a little flat spot just the size of a knuckle.",
+          "reed": "A knock at either end runs the whole length of the cane.",
+          "end": "Your end has a little flat spot just the size of a knuckle.",
+          "wood": "You can feel the last knock dying away in your palm.",
+          "knuckle": "He has a neat round corn on his. You have a good way to go yet.",
+          "hand": "Your fingers curl around the cane. Your thumb falls on the flat spot.",
+          "palm": "Two small blows, as clear as if he'd knocked on your hand.",
+          "boat": "A brass weight on a fine line lies in a nest of old socks.",
+          "in boat": "A brass weight on a fine line lies in a nest of old socks.",
+          "weight": "The boy has put a dab of fat in a hollow in its heel.",
+          "line": "A fine strong line. There's a loop for your wrist.",
+          "socks": "All left feet. The right feet have gone to sea.",
+          "bricks": "Each brick has a little hollow worn in it. Even here the boat rocks.",
+          "footprints": "Two left feet. One print is quite a bit bigger than the other.",
+          "prints": "Two left feet. One print is quite a bit bigger than the other.",
+          "seat": "Two wet left feet, heel to heel. The big one has a little round corn on the ball of the foot.",
+          "feet": "The boy has a little round corn on the ball of his left foot.",
+          "salt": "The white line climbs the brick as the street falls away. Up by the roofs you could step over it.",
+          "salt line": "The white line climbs the brick as the street falls away. Up by the roofs you could step over it.",
+          "fish": "From here you can see them turn at the cut. One always has to go the long way round.",
+          "canes": "All chained up down the street. The boy keeps his own.",
+          "school": "A row of coat hooks holds it up. One big hook sticks out over the gap.",
+          "hook": "Big enough to catch a loop of rope from here.",
+          "coat hooks": "The last hook has pulled well out of the wall. A loop would slip right over it.",
+          "wet footprints": "Two left feet. One print is quite a bit bigger than the other.",
+          "wet prints": "Two left feet. One print is quite a bit bigger than the other."
+        },
+        "answers": [
+          "tok tok", "tock tock", "tap tap", "knock knock", "rap rap", "two", "twice", "two taps",
+          "two knocks", "two raps", "tap twice", "tap two", "tap two times", "tap twice on cane",
+          "tap cane twice", "tap on cane twice", "tap cane two times", "tap twice on wood",
+          "tap wood twice", "tap end twice", "tap my end twice", "tap back", "tap back twice",
+          "tap twice back", "tap cane", "tap on cane", "tap cane back", "knock twice",
+          "knock two times", "knock twice on cane", "knock on cane twice", "knock cane twice",
+          "knock on cane", "knock cane", "knock back", "knock back twice", "knock twice back",
+          "rap twice", "rap cane twice", "rap on cane twice", "rap back", "repeat",
+          "repeat knock", "repeat taps", "repeat knocks", "echo", "echo knock", "echo taps",
+          "answer knock", "answer boy", "send knock back", "send two taps", "send two knocks",
+          "cane"
+        ],
+        "misses": [
+          "tok", "tock", "tap", "knock", "rap", "one", "one tap", "one knock", "tap once",
+          "knock once", "tap cane once", "knock on cane once", "three", "three taps",
+          "tap three times", "knock three times", "tap tap tap", "tok tok tok",
+          "knock knock knock", "wake boy", "wake mom", "wake mother"
+        ],
+        "miss_text": "He takes his ear off the cane. 'That's the nice thing about wood. You can have another go and there's no hole to mend.' Tok tok.",
+        "hint": "A tok is a tap. The boy wants his own little tune back, down to the last note.",
+        "success": "Tok tok. His grin comes up at the far end. 'Good. She'll hear you in her sleep.' He fits a brass weight on a line to your wrist and lends you the cane. 'Through school, then north to the tiles. Find out how much sea she's got under her.' He lets go of the cane. Halfway down its hollow length a very small tok tok is still on its way to you."
+      },
+      {
+        "room": "high_sound_walk",
+        "question": "How can you reach the bed of the sea between the chimneys?",
+        "prompt": "A cold tide runs overhead. In the gap between the chimneys a shoal of fish shows you its white undersides. The brass weight swings from your wrist. Its heel is full of sticky fat.",
+        "details": {
+          "weight": "Heavy enough to fly a good way. Whatever the soft heel lands on will leave a bit of itself in the fat.",
+          "brass weight": "Heavy enough to fly a good way. Whatever the soft heel lands on will leave a bit of itself in the fat.",
+          "bob": "A small brass weight with a soft heel. It swings well clear of the tiles.",
+          "depth bob": "A small brass weight with a soft heel. It swings well clear of the tiles.",
+          "heel": "The hollow is packed level with fat. You can feel the whorls of the boy's thumb in it.",
+          "fat": "Soft and tacky. One grain of tile dust sticks where you brush it with your thumb.",
+          "sticky fat": "Soft and tacky. One grain of tile dust sticks where you brush it with your thumb.",
+          "line": "Plenty of slack for a long cast. By the wrist loop a little bit of blue wool has caught in the twist.",
+          "wrist": "A loose loop, a long line and a little bit of blue wool.",
+          "loop": "A little bit of blue wool has caught in the twist.",
+          "wool": "Two shades of blue. A pale strand runs into the seam of a tiny folded note.",
+          "blue wool": "Two shades of blue. A pale strand runs into the seam of a tiny folded note.",
+          "strand": "The pale strand holds a folded note to the line.",
+          "note": "Six shirts for six days. I owe you a yard of Sunday. Below, a little dish of milk and a shoe.",
+          "folded note": "Six shirts for six days. I owe you a yard of Sunday. Below, a little dish of milk and a shoe.",
+          "seam": "Inside the fold, in a much smaller hand, someone has drawn a pair of scissors.",
+          "scissors": "The blades have cut a little door in the paper. Through it you can see the whole night.",
+          "shirts": "Through the gap in the roof to the east you can see six pairs of cuffs laid out in a row.",
+          "sunday": "The wool runs east on the wind, toward the linen press.",
+          "gap": "There's room for a good swing here. Straight overhead you can see the fish. Beyond them it's dark.",
+          "in gap": "There's room for a good swing here. Straight overhead you can see the fish. Beyond them it's dark.",
+          "chimneys": "A long white streak on the inside of each lip, where a wet line has run over it.",
+          "chimney": "The lip is worn smooth by a wet line.",
+          "sky": "The fish swim belly down. The bed of their sea must be somewhere above their backs.",
+          "sea": "The fish swim belly down. The bed of their sea must be somewhere above their backs.",
+          "tide": "It lifts the loose end of the line until it points straight up.",
+          "fish": "You can count the ribs of the little ones against the moon.",
+          "shoal": "The fish part whenever the weight swings high.",
+          "cane": "It will reach the attic pane. It won't reach the far side of the sea.",
+          "tiles": "Dry as toast under your feet. All the wet is up in the air.",
+          "salt line": "The old sea stood here once. The new one is over your head.",
+          "dish": "The milk comes right up to the lip. A blue thread trails over the edge.",
+          "milk": "In the milk floats a tiny pair of scissors.",
+          "shoe": "A child's shoe. The sole has been cut from the fold of the paper.",
+          "sole": "With one finger through the hole you walk the little shoe about.",
+          "in note": "Six shirts for six days. I owe you a yard of Sunday. Below, a little dish of milk and a shoe.",
+          "in folded note": "Six shirts for six days. I owe you a yard of Sunday. Below, a little dish of milk and a shoe.",
+          "dish of milk": "The milk comes right up to the lip. A blue thread trails over the edge."
+        },
+        "answers": [
+          "cast", "cast up", "cast line", "cast weight", "cast brass weight", "cast bob",
+          "cast depth bob", "cast weight up", "cast line up", "cast into sky", "cast into sea",
+          "cast into gap", "cast between chimneys", "cast line into sky", "cast line into sea",
+          "cast line into gap", "cast line between chimneys", "cast weight into sky",
+          "cast weight into sea", "cast weight into gap", "cast weight between chimneys",
+          "cast weight overhead", "cast weight at sky", "cast line overhead", "throw",
+          "throw weight", "throw brass weight", "throw bob", "throw depth bob", "throw line",
+          "throw weight up", "throw line up", "throw weight into sky", "throw weight into sea",
+          "throw weight into gap", "throw weight between chimneys", "throw weight at sky",
+          "throw weight overhead", "throw line into sky", "throw line into sea",
+          "throw line between chimneys", "toss weight", "toss line", "toss weight up",
+          "toss weight into sky", "toss weight into sea", "swing weight", "swing line",
+          "swing weight up", "swing weight into sky", "fling weight", "fling line",
+          "lower weight", "lower line", "lower weight into sky", "lower line into sky",
+          "lower weight into sea", "lower line into sea", "raise weight", "raise line",
+          "send weight up", "send line up", "sound", "sound sea", "sound sky", "sound depth",
+          "sound depths", "sound gap", "sound between chimneys", "measure depth", "measure sea",
+          "find depth", "weight", "brass weight", "line", "bob", "depth bob", "lead", "cast lead",
+          "cast sounding lead", "heave lead", "heave weight", "heave line", "sound bottom",
+          "swing lead"
+        ],
+        "misses": [
+          "tap", "tap tap", "tap cane", "tap tiles", "tap chimney", "tap chimneys", "tap sky",
+          "tap sea", "cane", "stick", "poke sky", "poke sea", "reach with cane", "lower cane",
+          "lower stick", "lower stick into sky", "cast cane", "throw cane", "climb chimney",
+          "climb chimneys", "throw weight down", "cast down", "cast line down",
+          "cast weight down"
+        ],
+        "miss_text": "The tip of the cane comes back with one small fish asleep astride it. You put him back to bed. You'll need the long line to reach past the fish.",
+        "hint": "The boy has put something on your wrist that can fly. Here the bottom of the sea is up.",
+        "success": "The weight flies up between the chimneys. A tug, then slack. You haul it home. In the dark your thumb finds a bed of fine sand in the fat. Three little fingers close on the line, one by one, then let go. At the attic pane to the north a knuckle raps for news."
+      },
+      {
+        "room": "high_sound_pane",
+        "question": "How many feet of water should you report at the night window?",
+        "prompt": "The tip of the cane rests against the glass. 'How much under my keel?' she asks in her sleep. Fine sand rasps under your thumb. You can still feel those little fingers on the line.",
+        "details": {
+          "line": "You run it through your fist. Here a little finger pressed it flat. Here another. Here a third. Then the line runs round and smooth to the weight.",
+          "fingers": "One, two, three. Each left a warm flat spot on the line.",
+          "finger": "Three little prints in a row. Each as wide as the tip of your thumb.",
+          "prints": "Three flat spots, then smooth line.",
+          "weight": "Fine sand fills the heel. You remember the little brass studs under the school desks.",
+          "bob": "You feel fine sand in the heel. A blue thread has worked its way up to the eye.",
+          "heel": "The fat holds fine sand. No sharp edges, no smear of mud.",
+          "fat": "Full of fine sand. A pinch of it slips between your fingers like flour.",
+          "sand": "Fine as flour. At school the patch like this had three brass studs.",
+          "fine sand": "At school the patch like this had three brass studs. One tap for each foot.",
+          "thumb": "Fine sand in every crease. It will turn up in your bread for days.",
+          "cane": "The tip fits a small pit in the glass. A light knock here makes a round, low tok.",
+          "tip": "A little cap of hard wood. A tap with it sounds like tok.",
+          "glass": "A small round pit where the cane rests. Below it a long pale scratch runs sideways.",
+          "pane": "A small round pit where the cane rests. Below it a long pale scratch runs sideways.",
+          "window": "A small round pit where the cane rests. Below it a long pale scratch runs sideways.",
+          "scratch": "A single long stroke of the cane, right along the line where the glass meets the sill.",
+          "woman": "Her hand rocks in the air. 'He's never had his feet in it,' she says.",
+          "mother": "Her hand rocks in the air. 'He's never had his feet in it,' she says.",
+          "mom": "Her hand rocks in the air. 'He's never had his feet in it,' she says.",
+          "hand": "She has a hard little corn on one knuckle, just like the boy.",
+          "keel": "The black wood runs past the glass so close you can see the grain.",
+          "hull": "The black wood runs past the glass so close you can see the grain.",
+          "marks": "Each pencil mark has two dates. One for when she drew it. One for when he got there.",
+          "pencil": "Each pencil mark has two dates. One for when she drew it. One for when he got there.",
+          "wall": "The top mark has just one date.",
+          "height": "She has allowed him another good foot.",
+          "rock": "On rock the fat comes back clean. Sometimes you get the whole face of a stone to carry home.",
+          "stone": "On rock the fat comes back clean. Sometimes you get the whole face of a stone to carry home.",
+          "hard rock": "On rock the fat comes back clean. Sometimes you get the whole face of a stone to carry home."
+        },
+        "answers": [
+          "three", "three feet", "three foot", "three taps", "three knocks", "three times",
+          "tok tok tok", "tock tock tock", "tap tap tap", "knock knock knock", "rap rap rap",
+          "tap three", "tap three times", "tap thrice", "tap out three", "tap out three feet",
+          "tap three feet", "tap three taps", "tap cane three times", "tap glass three times",
+          "tap pane three times", "tap window three times", "tap on glass three times",
+          "tap on pane three times", "tap on window three times", "tap three times on glass",
+          "tap three times on window", "tap three times on pane", "tap window three",
+          "tap glass three", "tap three on glass", "tap three on window", "tap three with cane",
+          "tap three times with cane", "knock three", "knock thrice", "knock three times",
+          "knock on glass three times", "knock on window three times",
+          "knock three times on glass", "knock three times on window", "rap three times",
+          "rap three", "signal three", "signal three feet", "send three", "send three taps",
+          "send three feet", "report three feet", "three feet of water", "three feet under keel",
+          "three feet under your keel"
+        ],
+        "misses": [
+          "tap", "tok", "tap once", "one", "one foot", "one tap", "tap tap", "tok tok",
+          "knock knock", "tap twice", "knock twice", "tap two", "tap two times", "two",
+          "two feet", "two taps", "four", "four feet", "four taps", "tap four", "tap four times",
+          "tap tap tap tap", "tok tok tok tok", "five", "five feet", "tap five times", "zero",
+          "no feet", "sand", "fine sand", "tap window", "tap glass", "tap pane", "knock",
+          "knock on window", "scrape", "scrape glass", "wake her", "wake mother"
+        ],
+        "miss_text": "A cod slides out from under her pillow and shakes its head. 'I need the feet, love.' The warm prints on the line are still there to count.",
+        "hint": "The little hand and the school desk agree. A foot of water sounds like one tok on the glass.",
+        "success": "Tok tok tok. 'Three feet. Plenty.' The hull slides west. Down in the street the boat lifts off its bricks. Then the weight skips across bare pine. 'How much now?' Her cane draws a long dry scratch across the inside of the glass. Yours rests against the other side."
+      },
+      {
+        "room": "high_sound_pane",
+        "question": "How do you tell the sleeper there's no water left under the keel?",
+        "prompt": "The weight lies on bare wood. No wet at all. On her side of the pane the sleeper draws her cane across the glass in one long stroke. Skrrrr. She puts her ear to the spot where your cane rests.",
+        "details": {
+          "weight": "The heel has picked up a pine curl. The whole line lies slack.",
+          "bob": "A curl of dry pine sticks to the fat. There's no water here to measure.",
+          "line": "Slack from end to end. No fingers on it now.",
+          "wood": "Dry pine. You could strike a match on it.",
+          "pine": "The keel and the sill touch. You couldn't slip a sheet of paper between them.",
+          "sill": "The keel rests on the sill. Along the glass just above it runs a long white scratch.",
+          "keel": "Hard down on the pine. No room under it at all.",
+          "cane": "The tip sits in the round pit. Just below it a long groove runs sideways across the glass.",
+          "my cane": "Your tip fits the long groove as well as it fits the pit.",
+          "her cane": "She holds it sideways now. The tip has worn a long track across the pane.",
+          "tip": "It fits the long white scratch. A sideways stroke would make the glass sing.",
+          "glass": "One pit for all the depths you can count. One long scratch for the depth you can't knock out.",
+          "window": "One pit for all the depths you can count. One long scratch for the depth you can't knock out.",
+          "pane": "One pit for all the depths you can count. One long scratch for the depth you can't knock out.",
+          "scratch": "Her stroke starts at the left edge and runs all the way to the right. Your side has a matching groove.",
+          "groove": "Just wide enough for the tip of your cane. It runs level with the sill.",
+          "woman": "'One more inch and he'll feel it.' Her eyes are shut tight.",
+          "mother": "'One more inch and he'll feel it.' Her eyes are shut tight.",
+          "mom": "'One more inch and he'll feel it.' Her eyes are shut tight.",
+          "ear": "Pressed flat to the pane. She's waiting for her own sound to come back.",
+          "hand": "Her fingers are spread wide on the sheet. The little finger is steering.",
+          "boy": "Far below, two bare feet hang over the side of the boat. A wave stands on tiptoe under them.",
+          "feet": "Ten toes. Nine curled up tight. One brave one pointing down.",
+          "boat": "It floats just clear of its bricks. A wave stands on tiptoe under the boy's feet.",
+          "bricks": "You can see the hollows in the tops of them now. Each holds a little moon.",
+          "water": "All the water is down in the street. There's none under the keel.",
+          "stars": "For the first time tonight one stays put long enough to make a wish."
+        },
+        "answers": [
+          "scrape", "scratch", "skrrrr", "skrrr", "skrr", "skrrrrr", "scrape back",
+          "scratch back", "scrape sideways", "scratch sideways", "scrape cane", "scratch cane",
+          "scrape glass", "scratch glass", "scrape pane", "scratch pane", "scrape window",
+          "scratch window", "scrape sill", "scrape across glass", "scrape across pane",
+          "scrape across window", "scrape along glass", "scrape along sill",
+          "scrape cane sideways", "scrape cane across glass", "scrape cane across pane",
+          "scrape cane across window", "scrape cane along glass", "scrape cane along sill",
+          "scrape cane on glass", "scrape cane on window", "scrape glass with cane",
+          "scratch glass with cane", "scratch pane with cane", "scratch window with cane",
+          "draw cane across glass", "draw cane across pane", "draw cane sideways", "drag cane",
+          "drag cane sideways", "drag cane across glass", "drag cane across pane",
+          "drag cane across window", "drag cane along sill", "slide cane", "slide cane sideways",
+          "slide cane across glass", "slide cane across pane", "slide cane across window",
+          "rub cane on glass", "rub glass", "trace scratch", "trace groove", "trace line",
+          "long scratch", "long scrape", "one long scratch", "one long scrape", "echo scratch",
+          "echo scrape", "copy her", "copy mother", "repeat scratch", "repeat sound", "zero",
+          "zero feet", "no feet", "none", "nothing", "no water", "no water left", "no depth",
+          "dry", "aground", "signal zero", "signal no water", "send zero", "tap zero",
+          "zero taps", "no taps", "tap no times", "tap zero times", "stop tapping", "stay silent",
+          "silence", "draw cane", "draw cane across window", "draw my cane across glass",
+          "draw cane along glass", "draw across glass", "draw cane over glass",
+          "draw cane along sill", "draw line", "stroke glass", "one long stroke", "match stroke",
+          "copy stroke", "scratch across glass", "scrape across", "slide tip across glass",
+          "skrrrt", "long stroke", "one stroke", "draw cane across", "repeat stroke",
+          "copy sleeper", "slide across glass", "draw it across glass", "stroke", "wait",
+          "hold still", "hold cane still", "stay still", "stay quiet", "hold it still",
+          "hold cane to glass", "let it rest"
+        ],
+        "misses": [
+          "tap", "tap once", "one", "one foot", "one tap", "tok", "knock", "knock once",
+          "tap glass", "tap window", "tap cane", "tap tap", "tap twice", "tok tok", "two",
+          "two feet", "tap tap tap", "tok tok tok", "tap three times", "three", "three feet",
+          "wake her", "wake mother", "wake mom", "wake woman", "shout", "shout zero"
+        ],
+        "miss_text": "One of the boy's toes comes up dry. 'Don't wake me yet,' she says. 'I've come such a long way with this little bit of water.' Skrrrr goes her cane again.",
+        "hint": "At the boat you gave back the sound you heard. How does she make a sound without a single knock?",
+        "success": "Your cane comes to rest against the glass. The whole sea slides past its tip. Skrrrr. 'No feet,' she says. 'Well, here's two.' She lets one small wave over the side. It breaks across the boy's toes. His laugh comes up through the soles of your shoes. She sails on. Just west of you the Depth Bob lies loose on the sill. It's yours to take."
+      }
+    ],
+    "after": "The sleeper has drawn her feet up under the sheet. Down in the street a boy is making wet prints on the bricks. He has enough sea left on his feet for one more trip to the door. The sill is clear to the west."
+  },
+  "artifact": {
+    "id": "high_sound_bob",
+    "name": "Depth Bob",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "high_sound_sill"},
+    "description": "A small brass weight with a hollow heel full of soft fat. Keep it to lend a fisher at home for +1 to one fishing roll per day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a little brass weight with a blue thread caught in its eye",
+    "notice_dc": -10,
+    "discovery_text": "The Depth Bob lies loose on the sill between the two heel marks. The line comes free at a touch. It's yours to take.",
+    "daily_bonus": {
+      "action": "fish",
+      "text": "The fisher feels a bed of broken shell in the fat on the Depth Bob. A good place to let the bait rest."
+    },
+    "keep_effect": "You lend the Depth Bob to a fisher at home. That night a wet hand slips it back into yours under the table. You know by feel where supper came from.",
+    "mote_value": 7,
+    "feed_effect": "The seed takes the brass and pays out the line. Down it goes, all night long. At dawn seven small lights come up the line hand over hand. +7 motes."
+  }
+}
