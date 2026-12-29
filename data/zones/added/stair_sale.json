@@ -1,0 +1,584 @@
+{
+  "id": "stair_sale",
+  "name": "Stair Sale",
+  "trail": "Left behind",
+  "biome": "a house with a bare flight of stairs",
+  "landing_clue": "Every step has been sold at the Stair Sale. A girl is winding up the banister.",
+  "aspect": {"text": "Stair Sale", "affinity": ["Notice"]},
+  "entry_room": "stair_sale_mat",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "rope", "metal_scraps", "bone_needles"],
+  "grid": [
+    [3, 1, "stair_sale_mat"],
+    [2, 1, "stair_sale_foot"],
+    [2, 0, "stair_sale_door"],
+    [1, 1, "stair_sale_bend"],
+    [1, 2, "stair_sale_pantry"],
+    [0, 1, "stair_sale_counter"],
+    [0, 0, "stair_sale_parlor"]
+  ],
+  "rooms": [
+    {
+      "id": "stair_sale_mat",
+      "name": "The Front Mat",
+      "description": "A child has rubbed a patch clear in the glass at knee height. The house ends at the edge of a good thick mat. The sale is north. The skerry lies south.",
+      "exits": {"south": "skerry_landing", "north": "stair_sale_foot"},
+      "features": [
+        {
+          "id": "stair_sale_mat_clear_patch",
+          "name": "Clear Patch",
+          "keywords": [
+            "glass", "through glass", "through the glass", "patch", "through patch",
+            "through the patch", "hand", "little hand", "knuckle", "knock", "knuckles", "nose",
+            "white nose", "clear spot", "pink spot", "skin", "through window",
+            "through the window", "knee", "rubbed patch", "through clear patch",
+            "through the clear patch", "child", "ear", "key", "breath", "hands", "print",
+            "prints", "two prints", "finger"
+          ],
+          "description": "Two small prints on the glass, one on either side. You fit one finger to yours. The tips meet."
+        },
+        {
+          "id": "stair_sale_mat_dry_square",
+          "name": "Dry Square",
+          "keywords": [
+            "under mat", "under the mat", "mat", "wood", "square", "lights", "house",
+            "under thick mat", "under the thick mat", "under foot", "under the foot"
+          ],
+          "description": "A dry square of wood. In the middle of it somebody has drawn a house with all the lights on."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_foot",
+      "name": "The Foot of the Stairs",
+      "description": "Every step has been sold. The banister still goes all the way up. A strip of worn carpet runs north along the wall on the heads of the nails. West is the inside of the front door. The mat lies south.",
+      "exits": {
+        "south": "stair_sale_mat",
+        "west": "stair_sale_door",
+        "north": "stair_sale_bend"
+      },
+      "features": [
+        {
+          "id": "stair_sale_foot_carpet_nail",
+          "name": "Carpet Nail",
+          "keywords": ["nail", "nails", "carpet", "worn carpet", "strip of carpet"],
+          "description": "On the head of each nail a little tuft of the old red pile stands up between your toes."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_door",
+      "name": "The Back of the Front Door",
+      "description": "Three pale squares run down the wood. Each year someone moved the lock a little lower. At the last square a child could reach it. Through the wall a key clicks. For a breath the oak slides loose. A school bag hits the floor and draws it tight again. East is the foot of the stairs.",
+      "items": ["metal_scraps"],
+      "exits": {"east": "stair_sale_foot"},
+      "features": [
+        {
+          "id": "stair_sale_door_pale_square",
+          "name": "Pale Square",
+          "keywords": [
+            "square", "squares", "pale squares", "last square", "wood", "door", "lock"
+          ],
+          "description": "Beside the last square a small ear has worn the paint smooth. On this side somebody got down on the floor to listen too."
+        },
+        {
+          "id": "stair_sale_door_school_bag",
+          "name": "School Bag",
+          "keywords": [
+            "bag", "satchel", "behind door", "behind the door", "key", "child", "schoolbag",
+            "brass corner", "in lock", "in the lock", "line", "brown line"
+          ],
+          "description": "A short brown line runs from the lock to the floor. The brass corner of a school bag has drawn it one day at a time."
+        },
+        {
+          "id": "stair_sale_door_school_lunch",
+          "name": "School Lunch",
+          "keywords": [
+            "in bag", "in the bag", "in school bag", "in the school bag", "inside bag",
+            "inside the bag", "inside school bag", "inside the school bag", "in her bag",
+            "inside her bag", "lunch", "under flap", "under the flap", "bag flap",
+            "bottom of bag", "in schoolbag", "in the schoolbag", "brown paper", "sandwich"
+          ],
+          "description": "A brick in brown paper. Cut in two from corner to corner, with the crusts off."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_bend",
+      "name": "The Deep Lap",
+      "description": "Here the rail bows out over the drop. On the wall a row of coats hangs by the neck. Each has a fine round patch of pie grease just above the knees. The pantry is east. The carpet climbs north to the counter and curls south to the foot.",
+      "exits": {
+        "south": "stair_sale_foot",
+        "east": "stair_sale_pantry",
+        "north": "stair_sale_counter"
+      },
+      "features": [
+        {
+          "id": "stair_sale_bend_coat_sleeve",
+          "name": "Coat Sleeve",
+          "keywords": [
+            "sleeve", "sleeves", "cuff", "cuffs", "inside sleeve", "inside the sleeve", "coats",
+            "row of coats", "coat", "grease", "pie", "pie grease", "in sleeve", "in the sleeve",
+            "in coat sleeve", "in the coat sleeve", "in cuff", "in the cuff", "in coat",
+            "in the coat", "in blue cuff", "in the blue cuff", "inside coat", "inside the coat",
+            "up sleeve", "up the sleeve", "up coat sleeve", "up the coat sleeve"
+          ],
+          "description": "One blue cuff has a laundry ticket sewn to the inside. The thread goes right through the price."
+        },
+        {
+          "id": "stair_sale_bend_laundry_ticket",
+          "name": "Laundry Ticket",
+          "keywords": [
+            "ticket", "price", "thread", "back of ticket", "back of laundry ticket", "back",
+            "inside cuff", "inside the cuff"
+          ],
+          "description": "On the back in a wet hand, One blue cuff. Please leave the sea in it."
+        },
+        {
+          "id": "stair_sale_bend_tide_mark",
+          "name": "Tide Mark",
+          "keywords": [
+            "sea", "inside story", "inside the story", "water", "salt", "mark", "tide", "on cuff",
+            "on the cuff", "in sea", "in the sea", "inside blue cuff", "inside the blue cuff",
+            "salt water", "in wool", "in the wool", "in thread", "in the thread",
+            "in coat pocket", "in the coat pocket", "in pocket", "in the pocket",
+            "through sleeve", "through the sleeve"
+          ],
+          "description": "Halfway up the sleeve the salt has left a white ring. One tiny boat has come to rest on the seam."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_pantry",
+      "name": "Under the Bend",
+      "description": "On the low ceiling are three pairs of deep dents from Sunday shoes. Between the last two heels a bit of crust sticks fast. On the floor in the flour are the prints of a fourth pair, toes turned in. The bend is west.",
+      "items": ["torn_fabric"],
+      "exits": {"west": "stair_sale_bend"},
+      "features": [
+        {
+          "id": "stair_sale_pantry_shoe_print",
+          "name": "Shoe Print",
+          "keywords": [
+            "shoe", "shoes", "shoe prints", "prints", "fourth pair", "flour", "toes", "floor"
+          ],
+          "description": "The toes almost touch. In the little wedge of flour between them somebody has drawn a slice of pie."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_counter",
+      "name": "Sixpence the Yard",
+      "description": "A girl in stocking feet keeps a card of wound oak under one arm. Her shears hang from her waist by a long white lace. Beyond the counter to the west is a door with a mail slot wide enough for a pie. The bend is south.",
+      "exits": {"south": "stair_sale_bend"},
+      "locked_exits": {
+        "west": {
+          "target": "stair_sale_parlor",
+          "condition": "solved:stair_sale",
+          "locked_desc": "The door opens an inch. Six knees in good pants hold it there.",
+          "open_text": "Three pairs of knees swing to one side. You squeeze past. All three men rise to let you by, a little late."
+        }
+      },
+      "features": [
+        {
+          "id": "stair_sale_counter_mail_slot",
+          "name": "Mail Slot",
+          "keywords": [
+            "slot", "through slot", "through the slot", "through mail slot",
+            "through the mail slot", "door"
+          ],
+          "description": "The flap has a row of little teeth along the bottom. Every pie that goes through gets a nice edge."
+        },
+        {
+          "id": "stair_sale_counter_six_pins",
+          "name": "Six Pins",
+          "keywords": [
+            "girl", "woman", "stockings", "stocking feet", "pins", "pin", "lace", "mouth",
+            "card of wood", "ear", "head"
+          ],
+          "description": "She has six pins in her mouth and can still whistle."
+        },
+        {
+          "id": "stair_sale_counter_shy_shoe",
+          "name": "Shy Shoe",
+          "keywords": [
+            "shoe", "little shoe", "dish", "milk", "lace in dish", "toe", "tongue", "foot"
+          ],
+          "description": "A white ring inside the toe. Someone here likes to have a little in bed."
+        },
+        {
+          "id": "stair_sale_counter_brass_rule",
+          "name": "Brass Rule",
+          "keywords": [
+            "counter", "rule", "edge", "yard", "along counter", "along the counter", "on counter",
+            "on the counter", "wood", "brass", "ruler", "yardstick", "length", "sixpence", "bar",
+            "length of counter", "measure", "edge of counter"
+          ],
+          "description": "A brass rule runs along the edge. At each end of the yard a little hand has been drawn flat on the wood in pencil."
+        },
+        {
+          "id": "stair_sale_counter_pencil_hands",
+          "name": "Pencil Hands",
+          "keywords": [
+            "hands", "hand", "left hand", "fingers", "left hands", "little hand", "pencil",
+            "pencil marks", "each end", "little hands", "palm", "pencil hand", "hand on counter",
+            "finger marks"
+          ],
+          "description": "Two left hands. She had to go round to the other end to draw the second one."
+        },
+        {
+          "id": "stair_sale_counter_oak_card",
+          "name": "Oak Card",
+          "keywords": [
+            "card", "wound oak", "first card", "this card", "oak", "card of oak",
+            "bottom of card", "first word", "foot of card", "back of card", "oak cards", "cards"
+          ],
+          "description": "At the foot of the card, in tiny type, is the word Meanwhile. The next card begins Meanwhile, back at the foot of the stairs."
+        },
+        {
+          "id": "stair_sale_counter_next_card",
+          "name": "Next Card",
+          "keywords": [
+            "other card", "following card", "second card", "next one", "meanwhile",
+            "back of next card", "turn card", "last card"
+          ],
+          "description": "A small hand lets go of the key to get a better grip. At the foot of this card it says Meanwhile, too."
+        }
+      ]
+    },
+    {
+      "id": "stair_sale_parlor",
+      "name": "The Best Room",
+      "description": "The good chairs stand in a row facing the wall. Each has a little dish of milk on its seat for the cat. From the hall comes a warm dispute over who got the big piece. The counter is east.",
+      "exits": {"east": "stair_sale_counter"},
+      "features": [
+        {
+          "id": "stair_sale_parlor_chair_back",
+          "name": "Chair Back",
+          "keywords": [
+            "chair", "chairs", "good chairs", "back of chair", "wall", "behind chairs",
+            "behind the chairs"
+          ],
+          "description": "The backs of the chairs have rubbed away the roses on the wall. Under the roses is the last page of a book."
+        },
+        {
+          "id": "stair_sale_parlor_last_line",
+          "name": "Last Line",
+          "keywords": [
+            "paper", "scrap", "page", "last page", "book", "roses", "under roses",
+            "under the roses", "line", "on paper", "on the paper"
+          ],
+          "description": "All that's left is the last line. And this time the house knocked back."
+        },
+        {
+          "id": "stair_sale_parlor_nose_mark",
+          "name": "Nose Mark",
+          "keywords": [
+            "cat", "cats", "milk", "dish", "dishes", "dish of milk", "little dish", "nose",
+            "marks", "wall above chairs"
+          ],
+          "description": "On the wall above each chair, at just the same height, is a little wet nose mark."
+        },
+        {
+          "id": "stair_sale_parlor_chair_seat",
+          "name": "Chair Seat",
+          "keywords": [
+            "under chair", "under the chair", "under seat", "under the seat", "under chairs",
+            "under the chairs", "under chairs in row", "under the chairs in row",
+            "under good chair", "under the good chair", "under good chairs",
+            "under the good chairs", "under row", "under the row", "beneath chair",
+            "beneath the chair", "below chair", "below the chair", "under seats",
+            "under the seats", "bottom of chair", "underside", "between chairs",
+            "between the chairs", "under milk", "under the milk", "under dish", "under the dish",
+            "under cat", "under the cat", "under dish of milk", "under the dish of milk"
+          ],
+          "description": "Under the seat is a scrap of Sunday, wrong side out. All the loose ends are here. A long blue stitch goes out for a walk."
+        },
+        {
+          "id": "stair_sale_parlor_blue_stitch",
+          "name": "Blue Stitch",
+          "keywords": [
+            "stitch", "stitches", "blue thread", "thread", "long stitch", "long blue stitch",
+            "back of sunday", "back of yard", "scrap of sunday", "loose ends", "ends",
+            "wrong side", "under sunday", "under the sunday", "holes", "walk"
+          ],
+          "description": "Halfway round the seat it meets a much shorter stitch coming the other way. From there on the two go in and out of the same holes."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "How Much Sunday?",
+    "steps": [
+      {
+        "room": "stair_sale_mat",
+        "question": "How can she tell there's somebody home?",
+        "prompt": "On the far side of the glass a little hand turns a key. It has to let go twice to get it all the way around. The second time one knuckle knocks on the glass. A small ear takes its place.",
+        "details": {
+          "glass": "A little round patch of breath grows over the ear.",
+          "through glass": "A little nose goes white at the tip. The knock leaves a pink spot on one knuckle. Both eyes shut tight.",
+          "hand": "One pink knuckle. All the rest are white.",
+          "knuckle": "One pink knuckle. All the rest are white.",
+          "key": "One last turn to go.",
+          "child": "She has her ear to the glass and her eyes shut tight.",
+          "ear": "You can see the little curl at the top bend flat against the glass.",
+          "through patch": "A little nose goes white at the tip. The knock leaves a pink spot on one knuckle. Both eyes shut tight.",
+          "through clear patch": "A little nose goes white at the tip. The knock leaves a pink spot on one knuckle. Both eyes shut tight.",
+          "little hand": "A little nose goes white at the tip. The knock leaves a pink spot on one knuckle. Both eyes shut tight.",
+          "pink spot": "One pink knuckle. All the rest are white.",
+          "finger": "One pink knuckle. All the rest are white.",
+          "knuckles": "One pink knuckle. All the rest are white.",
+          "pink knuckle": "One pink knuckle. All the rest are white.",
+          "hands": "One pink knuckle. All the rest are white.",
+          "little ear": "You can see the little curl at the top bend flat against the glass.",
+          "ears": "You can see the little curl at the top bend flat against the glass.",
+          "curl": "You can see the little curl at the top bend flat against the glass.",
+          "girl": "She has her ear to the glass and her eyes shut tight.",
+          "kid": "She has her ear to the glass and her eyes shut tight.",
+          "eyes": "She has her ear to the glass and her eyes shut tight.",
+          "little girl": "She has her ear to the glass and her eyes shut tight.",
+          "lock": "One last turn to go.",
+          "turn": "One last turn to go.",
+          "in lock": "One last turn to go.",
+          "bag": "She is holding a school bag just clear of the floor. Her arm shakes.",
+          "school bag": "She is holding a school bag just clear of the floor. Her arm shakes.",
+          "satchel": "She is holding a school bag just clear of the floor. Her arm shakes.",
+          "floor": "She is holding a school bag just clear of the floor. Her arm shakes."
+        },
+        "answers": [
+          "knock", "knock back", "knock twice", "knock once", "knock on glass",
+          "knock back on glass", "knock on door", "tap", "tap back", "tap glass", "tap on glass",
+          "tap twice", "answer knock", "return knock", "rap on glass", "im home", "come in",
+          "knock on window", "knock back twice", "knock three times", "knock on door twice",
+          "knock back on door", "knock back on window", "knock on glass twice",
+          "knock once on glass", "knock again", "knock on front door", "knock glass",
+          "knock door", "knock on patch", "knock with knuckle", "knock with my knuckle", "rap",
+          "rap back", "rap twice", "tap back on glass", "tap window", "tap on door",
+          "tap on window", "tap knock", "tap tap", "tap three times", "tap once", "one knock",
+          "two knocks", "knock knock", "answer", "answer her", "answer child", "return tap",
+          "return her knock", "knock in reply", "bang on glass", "tap back twice", "knock softly",
+          "knock gently", "tap gently", "knock once back", "call out", "hello", "we are home",
+          "we're home", "i'm home", "here", "i'm here", "yes", "yes i am", "yes i'm home",
+          "someone is home", "somebody is home", "come on in", "let her in", "listen and knock",
+          "make noise", "make sound", "shout", "shout hello", "call hello", "whistle"
+        ],
+        "misses": [
+          "turn key", "turn lock", "open door", "unlock door", "wave", "wave back", "smile",
+          "wait", "turn key twice", "turn key again", "wink", "hold hand", "warm glass",
+          "breathe on glass", "hold up hand", "wave hand", "wave at her", "wave at girl",
+          "wave to her", "wave hello", "point", "push door", "push glass", "open lock", "unlock",
+          "turn knob", "open", "lift mat", "put hand on glass", "press hand to glass",
+          "press hand against glass", "put finger on glass", "smile back", "smile at her",
+          "stand still", "be quiet", "listen", "wait for knock", "put finger to glass",
+          "put finger on print", "put my finger to glass", "touch print", "put hand on print",
+          "match fingers", "put thumb on glass", "hold up finger"
+        ],
+        "miss_text": "She shuts her eyes a little tighter. All the work is being done by one ear.",
+        "hint": "What did she do with her knuckle?",
+        "success": "You answer her. The glass gives a little jump against her ear. Click. In she comes. The bag hits the floor and the whole house goes up one stair. North a loop of blue wool catches on the post."
+      },
+      {
+        "room": "stair_sale_foot",
+        "question": "Which hook has caught the loose end of Sunday?",
+        "prompt": "A loop of blue wool runs behind three brass hooks set high, middle and low in the post. One holds the whole rail tight. Each hook has a little square foot like the base of a lock.",
+        "details": {
+          "post": "Three sets of screw holes match the ones in the front door to the west.",
+          "hooks": "You can lift any of the three with one finger. Each has a scrap of blue on its tip.",
+          "hook": "All three have blue tips. A small square of paint has come off the post under each one.",
+          "brass hooks": "High, middle, low. The screws have been out of the door and into the post.",
+          "high hook": "A good height for a hat. A blue feather curls around the tip.",
+          "high": "A good height for a hat. A blue feather curls around the tip.",
+          "middle hook": "A bit of blue string holds a spare button here.",
+          "middle": "A bit of blue string holds a spare button here.",
+          "low hook": "The tip has worn a deep blue groove. A small wet thumb has left a print in the dust.",
+          "low": "The tip has worn a deep blue groove. A small wet thumb has left a print in the dust.",
+          "loop": "A whole afternoon strains at the loop. You can hear a fly beating against a shut window.",
+          "wool": "The blue wool smells of hot pie and the backs of knees.",
+          "blue wool": "The blue wool smells of hot pie and the backs of knees.",
+          "behind hooks": "The loop doubles back on itself. One strand runs through a groove in the brass.",
+          "rail": "Somewhere along it a man has started to sit down. His pants are under a great strain.",
+          "banister": "Somewhere along it a man has started to sit down. His pants are under a great strain.",
+          "lock": "The lock is on the door to the west. Its old screws are here.",
+          "door": "The inside of the front door is just west of the post.",
+          "glass": "The thumb rests over the key. Three fingers close under it. One stands out as straight as a pin.",
+          "hand": "The thumb rests over the key. Three fingers close under it. One stands out as straight as a pin.",
+          "little hand": "The thumb rests over the key. Three fingers close under it. One stands out as straight as a pin.",
+          "key": "The thumb rests over the key. Three fingers close under it. One stands out as straight as a pin."
+        },
+        "answers": [
+          "low", "lowest", "bottom", "last", "third", "low one", "lowest one", "bottom one",
+          "low hook", "lower hook", "lowest hook", "bottom hook", "last hook", "third hook",
+          "low brass hook", "bottom brass hook", "lift low", "lift lowest", "lift bottom",
+          "lift low hook", "lift lower hook", "lift lowest hook", "lift bottom hook",
+          "lift last hook", "lift third hook", "lift low brass hook", "unhook low",
+          "unhook bottom", "unhook low hook", "unhook bottom hook", "free low hook",
+          "free bottom hook", "pull low hook", "pull bottom hook", "lift loop off low hook",
+          "lift loop off bottom hook", "try low hook", "try low", "try lowest hook",
+          "try bottom hook", "try last hook", "try lower hook"
+        ],
+        "misses": [
+          "high", "highest", "top", "first", "middle", "second", "center", "high hook",
+          "highest hook", "top hook", "first hook", "middle hook", "second hook", "center hook",
+          "lift high", "lift top", "lift middle", "lift high hook", "lift highest hook",
+          "lift top hook", "lift middle hook", "lift first hook", "lift second hook",
+          "pull high hook", "pull top hook", "pull middle hook", "unhook high hook",
+          "unhook middle hook", "lift hook", "lift hooks", "lift loop", "unhook loop",
+          "pull wool", "knock", "knock back", "knock on door", "knock on glass",
+          "try middle hook", "try middle", "try high hook", "try high", "try top hook",
+          "try highest hook", "try first hook", "try upper hook"
+        ],
+        "miss_text": "A hat and a spare button come down together. The hat lands first. The button spends a long time going around the brim. The wool holds fast. A small hand taps on the glass to the west.",
+        "hint": "Who was the last person they moved the lock for?",
+        "success": "The low hook lifts. Click. A whole lap of Sunday slips through your hands before the bag hits the floor. The oak pulls tight. The lap hangs at the bend to the north."
+      },
+      {
+        "room": "stair_sale_bend",
+        "question": "How many seats fit in one deep lap of Sunday?",
+        "prompt": "A wide fold of blue wool hangs in the air. Far overhead, out of earshot, the girl holds up two pins. She points to the lap and holds up one finger, then two, then waits. Four coats hang in a row.",
+        "details": {
+          "fold": "The wool sags in broad scoops. Where one ends and the next begins is a matter of some dispute.",
+          "wool": "It gives under your palm. A little shower of crumbs falls into the pantry to the east.",
+          "blue wool": "It gives under your palm. A little shower of crumbs falls into the pantry to the east.",
+          "lap": "The lap is just deep enough for Sunday dinner. Below it is the pantry ceiling.",
+          "in lap": "A fork, a bent dime and a very flat pea.",
+          "seats": "Each seat has room for one guest with a hot pie on his knees. Their heels must have hit something hard.",
+          "seat": "Two heels kick back hard when a man sits down with a hot pie.",
+          "coats": "All four have eaten pie. One has a long streak of gravy all the way to the hem.",
+          "coat": "One has a long streak of gravy all the way to the hem. A hard way to eat standing up.",
+          "four coats": "Three have crumbs in the folds. The fourth has gravy clear down to the hem.",
+          "pockets": "Three return tickets and a note that says the walk will do him good.",
+          "in pockets": "Three return tickets and a note that says the walk will do him good.",
+          "pins": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "box": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "girl": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "pantry": "Just east. From here you can see a pair of shoes on the floor.",
+          "heels": "You can see what the heels did to the ceiling in the pantry to the east.",
+          "finger": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "fingers": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "her fingers": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "hand": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "her hand": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "up": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "high up": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "her pins": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "hands": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "her hands": "She touches a pin to each end of the fold. Then she counts on her fingers again, very slowly, for your sake.",
+          "my fingers": "You hold up your thumb. A small thumb comes up over the rail.",
+          "my hand": "You hold up your thumb. A small thumb comes up over the rail.",
+          "my hands": "You hold up your thumb. A small thumb comes up over the rail.",
+          "thumb": "You hold up your thumb. A small thumb comes up over the rail."
+        },
+        "answers": [
+          "three", "3", "three seats", "3 seats", "three people", "3 people", "three guests",
+          "3 guests", "three men", "three pairs", "3 pairs", "three pairs of shoes",
+          "three pairs of heels", "count three", "count 3", "count three seats", "count 3 seats",
+          "pin three", "pin 3", "pin three seats", "pin 3 seats", "seat three", "seat 3",
+          "room for three", "enough for three", "hold up three fingers", "put up three fingers",
+          "raise three fingers", "show three fingers", "show her three fingers",
+          "hold out three fingers", "stick up three fingers", "lift three fingers",
+          "signal three fingers", "three fingers", "hold three fingers up", "show three",
+          "signal three", "hold up 3 fingers", "put up 3 fingers", "raise 3 fingers",
+          "show 3 fingers", "show her 3 fingers", "hold out 3 fingers", "stick up 3 fingers",
+          "lift 3 fingers", "signal 3 fingers", "3 fingers", "hold 3 fingers up", "show 3",
+          "signal 3", "three coats", "3 coats", "three of four", "three of them",
+          "three of four men", "three men in coats", "three coats fit"
+        ],
+        "misses": [
+          "one", "1", "one seat", "1 seat", "two", "2", "two seats", "2 seats", "four", "4",
+          "four seats", "4 seats", "four people", "four guests", "four men", "four coats",
+          "four pairs", "five", "5", "five seats", "six", "6", "six seats", "6 seats",
+          "six heels", "six shoes", "count four", "count 4", "count six", "count 6", "pin four",
+          "pin 4", "pin four seats", "seat four", "count coats", "count seats",
+          "hold up two fingers", "put up two fingers", "raise two fingers", "show two fingers",
+          "show her two fingers", "hold out two fingers", "stick up two fingers",
+          "lift two fingers", "signal two fingers", "two fingers", "hold two fingers up",
+          "show two", "signal two", "hold up four fingers", "put up four fingers",
+          "raise four fingers", "show four fingers", "show her four fingers",
+          "hold out four fingers", "stick up four fingers", "lift four fingers",
+          "signal four fingers", "four fingers", "hold four fingers up", "show four",
+          "signal four", "4 coats", "all four coats", "two coats", "two guests", "three and half"
+        ],
+        "miss_text": "She tries it out. One end of the lap tips up and a fork shoots through the wall. From the pantry comes a small, hurt voice. \"I was saving that pea.\"",
+        "hint": "A coat can eat standing up. Count the pairs that kicked the pantry ceiling.",
+        "success": "She pins off three seats. Three men sit down at once. The fourth passes his pie over their heads and slips out for a walk. At the counter to the north the girl puts an ear to the wall."
+      },
+      {
+        "room": "stair_sale_counter",
+        "question": "At what sound should the girl snip Sunday free?",
+        "prompt": "The wool runs through the open shears. Behind the wall a chair scrapes, a key turns, a bag hits the floor. Then it all starts over. \"You call when,\" says the girl. \"I need both hands.\"",
+        "details": {
+          "shears": "The blades sit just shy of the first pin. The wool has to slip forward a hair to bring the bare gap between the pins under the blades.",
+          "blades": "A hair more slack and the points will meet in the bare gap.",
+          "pins": "Two bright heads mark the edges of the cut. The gap slips past very fast.",
+          "gap": "It comes level with the blades just as the tight wool goes slack.",
+          "wool": "At the scrape it draws tight. At the turn it goes slack. At the thump it doubles over the blades.",
+          "blue wool": "At the scrape it draws tight. At the turn it goes slack. At the thump it doubles over the blades.",
+          "wall": "Scrape, click, thump. The girl can hear you well enough if you name the sound with your call.",
+          "sounds": "Scrape, click, thump. The middle sound is so small you can feel it better through the oak.",
+          "chair": "At the scrape all three men lean forward. The wool draws tight enough to sing.",
+          "scrape": "The first pin is still a hair short of the blades.",
+          "key": "The key turns in the low lock. For a breath the rail slides loose and daylight shows between the pins.",
+          "lock": "One small click. The loose oak slides under her arm.",
+          "click": "For one click the blades have nothing between them but a single blue thread.",
+          "bag": "At the thump the far edge of the lap folds back over the near one. Two thick layers fill the shears.",
+          "school bag": "It hits the floor a beat after the lock lets go.",
+          "thump": "By the thump the wool is double. One of the men has his pants caught in it.",
+          "floor": "There is a dent the size of a school bag on the other side of the wall.",
+          "girl": "She mouths the three sounds in turn. She wants to know which one to cut on.",
+          "card": "At the foot of the card, in tiny type, is the word Meanwhile. The next card begins Meanwhile, back at the foot of the stairs.",
+          "rail": "A hard tug, a moment of play, then a great weight on your wrist.",
+          "banister": "A hard tug, a moment of play, then a great weight on your wrist.",
+          "bottom of card": "At the foot of the card, in tiny type, is the word Meanwhile. The next card begins Meanwhile, back at the foot of the stairs.",
+          "next card": "A small hand lets go of the key to get a better grip.",
+          "meanwhile": "A small hand lets go of the key to get a better grip.",
+          "foot of stairs": "A small hand lets go of the key to get a better grip."
+        },
+        "answers": [
+          "when key turns", "when key clicks", "when lock clicks", "when lock turns",
+          "when lock opens", "when i hear click", "when it clicks", "when it turns",
+          "when wool goes slack", "when wool is slack", "when rail slips",
+          "when rail slides loose", "when slack", "when click", "when key", "when on click",
+          "when at click", "when on key", "click", "key", "lock", "turn", "key turns", "key turn",
+          "key turning", "turn of key", "lock clicks", "key clicks", "on click", "at click",
+          "on key", "at turn", "on turn", "on key turn", "at key turn", "at sound of key",
+          "second sound", "middle sound", "second", "middle", "slack", "cut on click",
+          "cut at click", "snip on click", "snip at click", "cut when key turns",
+          "snip when key turns", "call when key turns", "call when lock clicks",
+          "call when on click", "call when at click", "call when it clicks", "when i hear key",
+          "when i hear lock", "when i hear second sound", "when it goes slack",
+          "when oak slides loose", "on second sound", "at second sound",
+          "between scrape and thump"
+        ],
+        "misses": [
+          "when", "now", "cut", "snip", "cut now", "snip now", "call when", "scrape", "chair",
+          "chair scrapes", "when chair scrapes", "when scrape", "when chair", "on scrape",
+          "at scrape", "cut on scrape", "snip on scrape", "first", "first sound", "thump", "bag",
+          "school bag", "bag hits floor", "when bag hits floor", "when school bag hits floor",
+          "when bag drops", "when bag falls", "when it thumps", "when thump", "when bag",
+          "on thump", "at thump", "cut on thump", "snip on thump", "third", "third sound",
+          "last sound", "listen", "listen again", "listen to wall", "listen at wall",
+          "listen to sounds", "listen to wool", "when bag lands", "when bag hits",
+          "when i hear thump", "on bag", "on third sound"
+        ],
+        "miss_text": "Scrape. The wool draws tight. Click. A crack of daylight. Thump. The wool snaps back and the shears catch a pants button. A red face comes up over the rail. The girl frees him and hands him his pie.",
+        "hint": "Remember what let the rail slide loose at the foot of the stairs. You want the instant of slack.",
+        "success": "\"WHEN!\" At the little click she snips. The cut springs apart like two blue lips. Three men slide a yard to the left, still eating. A neat roll of Sunday pops through the mail slot into the best room to the west."
+      }
+    ],
+    "after": "Two blue ends curl back from the cut. On the counter one shy shoe stands beside a little dish of milk."
+  },
+  "artifact": {
+    "id": "stair_sale_sunday_yard",
+    "name": "Sunday Yard",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "stair_sale_parlor"},
+    "description": "A yard of Sunday with a good firm crease in it. Keep it for two pieces of torn fabric and a rope on your pad. Or feed it once for 6 motes.",
+    "hint_sensory": "a blue roll with a warm spot where somebody sat",
+    "notice_dc": -10,
+    "discovery_text": "A yard of blue wool lies under the mail slot. You slip a finger into the crease. There is still time for a second helping.",
+    "keep_items": ["torn_fabric", "torn_fabric", "rope"],
+    "keep_effect": "You tear Sunday along the crease and draw out the thick cord at the edge. Two pieces of torn fabric and a rope land on your pad. Enough for a curtain around a sickbed, with room on the inside for a friend.",
+    "mote_value": 6,
+    "feed_effect": "The crease falls out. Somewhere a man on a long walk finds a warm piece of pie in his coat pocket. He sits on a low wall to eat it. +6 motes."
+  }
+}
