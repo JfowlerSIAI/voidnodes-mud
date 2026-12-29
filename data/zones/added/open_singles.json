@@ -1,0 +1,610 @@
+{
+  "id": "open_singles",
+  "name": "Open Singles",
+  "trail": "House rules",
+  "biome": "grass court",
+  "landing_clue": "A teaspoon clears the net at Open Singles. The crowd holds its breath for the cup.",
+  "aspect": {"text": "Open Singles", "affinity": ["Notice"]},
+  "entry_room": "open_singles_gate",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "resin"],
+  "grid": [
+    [3, 1, "open_singles_gate"],
+    [2, 1, "open_singles_end"],
+    [2, 0, "open_singles_hut"],
+    [2, 2, "open_singles_kitchen"],
+    [1, 1, "open_singles_net"],
+    [1, 0, "open_singles_wing"],
+    [0, 1, "open_singles_bath"]
+  ],
+  "rooms": [
+    {
+      "id": "open_singles_gate",
+      "name": "The Turnstile",
+      "description": "Half a country club hangs out over the dark. The turnstile has lost two arms. You can walk right through where the man who took the money used to sit. Grass runs north to the court. The skerry lies south.",
+      "exits": {"south": "skerry_landing", "north": "open_singles_end"},
+      "features": [
+        {
+          "id": "open_singles_gate_turnstile",
+          "name": "Turnstile",
+          "keywords": [
+            "arm", "arms", "gate", "under arm", "under the arm", "sock", "broken arm"
+          ],
+          "description": "The one good arm has a wool sock pulled over it. Just at the height of a small child's teeth."
+        },
+        {
+          "id": "open_singles_gate_chalk_man",
+          "name": "Chalk Man",
+          "keywords": [
+            "man", "seat", "money", "ticket", "chair", "on seat", "on the seat", "chalk",
+            "pockets", "teeth", "white chalk"
+          ],
+          "description": "A child has drawn a man on the seat in white chalk. Both his pockets are full of teeth."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_end",
+      "name": "Your End",
+      "description": "A white line runs under your toes and off the edge of the world. Across a cut in the lawn a man in white holds a big wire strainer by its long wood grip. The tea cart at your elbow has one drawer wide open. LOST IN PLAY. A bit of green thread trails over the lip. West is the club hut, east the kitchen. North is the net. The gate is south.",
+      "exits": {
+        "south": "open_singles_gate",
+        "west": "open_singles_hut",
+        "east": "open_singles_kitchen",
+        "north": "open_singles_net"
+      },
+      "features": [
+        {
+          "id": "open_singles_end_drawer_pull",
+          "name": "Drawer Pull",
+          "keywords": [
+            "drawer", "in drawer", "in the drawer", "cart", "tea cart", "lip", "thread",
+            "green thread", "lost in play", "spoon", "teaspoon", "under cart", "under the cart",
+            "open drawer", "inside drawer", "inside the drawer", "in open drawer",
+            "in the open drawer", "inside open drawer", "inside the open drawer", "cart drawer",
+            "in tea cart drawer", "in the tea cart drawer", "in cart", "in the cart",
+            "in tea cart", "in the tea cart", "six holes", "handle", "under handle",
+            "under the handle", "pull", "tea cart drawer", "pink paper", "slip of paper"
+          ],
+          "description": "Under the handle are the words PLEASE RETURN. A slip of pink paper with six little holes in it. Through the holes you can see the grass go by."
+        },
+        {
+          "id": "open_singles_end_watch_mark",
+          "name": "Watch Mark",
+          "keywords": [
+            "man", "man in white", "white", "his hand", "partner", "other player", "watch",
+            "across cut", "across the cut", "patch", "round patch", "round the patch"
+          ],
+          "description": "He has a little round patch of sunburn on the back of his hand where a watch used to be."
+        },
+        {
+          "id": "open_singles_end_last_of_sunday",
+          "name": "Last of Sunday",
+          "keywords": [
+            "sunday", "whole sunday", "last sunday", "last two", "day", "last one",
+            "rest of sunday", "price of sunday", "other thing", "last thing", "two hands",
+            "big hand", "small hand", "light left", "handwriting", "two lines"
+          ],
+          "description": "In the small round hand, Enough light left for one more game. In great loops under it, How about if we play with a white ball?"
+        },
+        {
+          "id": "open_singles_end_front_tooth",
+          "name": "Front Tooth",
+          "keywords": [
+            "tooth", "teeth", "price of tooth", "last tooth", "first tooth", "other tooth",
+            "front teeth", "little tooth", "big tooth", "two teeth"
+          ],
+          "description": "A front tooth drawn to size. Below it, in the same hand a good deal later, a much bigger one."
+        },
+        {
+          "id": "open_singles_end_tea_money",
+          "name": "Tea Money",
+          "keywords": [
+            "price", "prices", "sunday price", "sum", "game", "white ball", "two cups", "cost",
+            "cost of sunday", "list of prices", "price list", "how much", "list", "bill",
+            "tea bill"
+          ],
+          "description": "Each thing has a price beside it. A whole Sunday cost two cups of tea. Somebody has gone over the sum three times."
+        },
+        {
+          "id": "open_singles_end_pink_finger",
+          "name": "Pink Finger",
+          "keywords": [
+            "sad finger", "his finger", "little finger", "small finger", "sad pink finger",
+            "his little finger", "finger", "pinkie", "pinky", "his fingers", "his pink finger",
+            "white band", "on finger", "on the finger", "band", "loop", "loop of finger",
+            "little pink finger", "finger on hand", "ring", "handle of cup", "ring finger"
+          ],
+          "description": "A thin white band round his little finger. He used to wear the string there to remind him of something."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_hut",
+      "name": "The Club Hut",
+      "description": "A book lies open on a low desk. For years two hands signed in, one small and round, one with great loops that caught the line below. Then the big hand went on signing both names. On the last leaf it has made six slow tries at a little round O. Your end of the court lies east.",
+      "exits": {"east": "open_singles_end"},
+      "features": [
+        {
+          "id": "open_singles_hut_last_leaf",
+          "name": "Last Leaf",
+          "keywords": [
+            "leaf", "page", "last page", "little round o", "round o", "round the o", "on back",
+            "on the back", "back of page", "letter o", "o", "new o", "small round o", "last o",
+            "little o", "loops", "lower line"
+          ],
+          "description": "Six bumps on the back of the page where he bore down hard. Below them the paper is quite smooth."
+        },
+        {
+          "id": "open_singles_hut_club_book",
+          "name": "Club Book",
+          "keywords": ["book", "in book", "in the book", "names", "hands", "signatures"],
+          "description": "At the foot of each page the two hands add up the score. They seldom get the same sum."
+        },
+        {
+          "id": "open_singles_hut_desk_top",
+          "name": "Desk Top",
+          "keywords": [
+            "desk", "low desk", "under book", "under the book", "under last page",
+            "under the last page", "wood", "bumps", "under club book", "under the club book",
+            "under page", "under the page"
+          ],
+          "description": "Deep in the soft wood under the book, a small round hand has had a go at the great loops."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_kitchen",
+      "name": "The Service Hatch",
+      "description": "Three hooks bear three small signs. Tea first. Meat next. Seconds on the house. Below the last hook a cook has nailed up a pair of pants with the seat bit clean out. A little brass mill is bolted to the sill. A pea is stuck in the barrel. It points straight out at the court. The court lies west.",
+      "items": ["torn_fabric"],
+      "exits": {"west": "open_singles_end"},
+      "features": [
+        {
+          "id": "open_singles_kitchen_back_pocket",
+          "name": "Back Pocket",
+          "keywords": [
+            "pants", "seat", "hole", "pocket", "in pocket", "in the pocket", "in back pocket",
+            "in the back pocket", "in pants", "in the pants", "pockets", "in pockets",
+            "in the pockets", "tongue"
+          ],
+          "description": "You slip a finger into the back pocket. A small warm tongue counts it."
+        },
+        {
+          "id": "open_singles_kitchen_brass_mill",
+          "name": "Brass Mill",
+          "keywords": [
+            "mill", "pea", "barrel", "cook", "in barrel", "in the barrel", "brass wheel", "sill",
+            "weapon", "wheel", "sight"
+          ],
+          "description": "A small brass wheel at the back lets the cook set the height of your nose."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_net",
+      "name": "The Mouth of the Net",
+      "description": "The cut runs the full width of the court. Stars shine through the mesh at your knees. A strip of plank leads west to the side seats. Your end lies south. Across the cut to the north is a white tile bath with a diving board.",
+      "exits": {"south": "open_singles_end", "west": "open_singles_wing"},
+      "locked_exits": {
+        "north": {
+          "target": "open_singles_bath",
+          "condition": "solved:open_singles",
+          "locked_desc": "The diving board falls a good six feet short of your bank. Its far end rests on a pair of stout springs.",
+          "open_text": "Four feet come down hard on the far end of the board. The near end slips neatly under your shoes. You walk across on a long low bow."
+        }
+      },
+      "features": [
+        {
+          "id": "open_singles_net_wire_mesh",
+          "name": "Wire Mesh",
+          "keywords": [
+            "mesh", "wire", "net", "strainer", "strainers", "wire strainer", "through net",
+            "through the net", "through mesh", "through the mesh"
+          ],
+          "description": "Through the net the stars are square. Through a strainer they're round."
+        },
+        {
+          "id": "open_singles_net_shoe_print",
+          "name": "Shoe Print",
+          "keywords": ["shoe", "shoes", "green shoe", "print", "grass"],
+          "description": "A small shoe with a hole in the sole has left a print in the bank. In the hole stands a single blade of grass."
+        },
+        {
+          "id": "open_singles_net_far_pair",
+          "name": "Far Pair",
+          "keywords": [
+            "pair", "women", "two women", "wife", "wives", "girls", "ladies", "two ladies",
+            "pair in green", "women in green", "laugh", "voices", "other pair"
+          ],
+          "description": "You can tell them apart by the laugh. One has to sit down to finish hers."
+        },
+        {
+          "id": "open_singles_net_club_book",
+          "name": "Club Book",
+          "keywords": [
+            "book", "club", "page", "in book", "in the book", "in club book", "in the club book",
+            "names", "pairs", "small o", "loops", "loop", "great loops", "small round o", "name",
+            "marks", "mark", "open book", "ink", "today", "scores", "score", "score book",
+            "round o", "round the o", "zero", "pond water", "drops", "water", "two drops",
+            "droplet", "two drops of water", "drop", "foot of page", "bottom of page",
+            "signature"
+          ],
+          "description": "Down at the foot of the page two drops of pond water touch. Now there's one."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_wing",
+      "name": "The Side Seats",
+      "description": "Two deep hollows in the grass. Between them a long rut where two heels have worn the ground away. A brass plate on the rail says, \"For pairs, one bell at each end.\" A cord runs from each bell to a small tin dish by the net to the east. A pea would be quite a load for such a dish.",
+      "exits": {"east": "open_singles_net"},
+      "features": [
+        {
+          "id": "open_singles_wing_heel_mark",
+          "name": "Heel Mark",
+          "keywords": [
+            "heel", "heels", "rut", "hollow", "hollows", "grass", "seats", "in rut", "in the rut",
+            "in hollow", "in the hollow", "in hollows", "in the hollows", "deep hollows",
+            "heel marks"
+          ],
+          "description": "At one end of the rut the heels are a good foot apart. At the other they touch."
+        }
+      ]
+    },
+    {
+      "id": "open_singles_bath",
+      "name": "The Foot Bath",
+      "description": "All that is left of the pool is the shallow trough where you washed your feet on the way in. Six small fish swim laps. At the turn each one taps the tile with its nose. The board leads south to the net.",
+      "exits": {"south": "open_singles_net"},
+      "resources": {"fish_water": "wild"},
+      "features": [
+        {
+          "id": "open_singles_bath_end_tile",
+          "name": "End Tile",
+          "keywords": ["tile", "tiles", "fish", "nose", "noses", "trough", "pool"],
+          "description": "Six small dents in the white tile. You put a finger in the least of them and get a kiss on the nail."
+        },
+        {
+          "id": "open_singles_bath_end_of_thread",
+          "name": "End of Thread",
+          "keywords": [
+            "thread", "green thread", "duckling", "wet head", "little one", "tiny foot",
+            "last print", "wet prints", "prints", "head", "other end"
+          ],
+          "description": "A long green thread runs from the edge of the bath down to the far end of the pool. A small wet head is working its way along it. Each knot takes a little while."
+        },
+        {
+          "id": "open_singles_bath_diving_board",
+          "name": "Diving Board",
+          "keywords": [
+            "board", "board to net", "end of board", "under board", "under the board", "plank",
+            "board south", "under diving board", "under the diving board", "under plank",
+            "under the plank", "underside", "bottom of board", "underside of board",
+            "edge of board", "across board", "across the board", "print", "two prints",
+            "third print", "three prints", "wet print", "footprints", "third wet print"
+          ],
+          "description": "Three wet prints, then a patch as dry as bone. On the far side a drop of water with the sun in it. What a jump."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Seconds on the House",
+    "steps": [
+      {
+        "room": "open_singles_end",
+        "question": "What comes first at your end of the court?",
+        "prompt": "The man cups one hand to his lips. Your serve! On the cart are a hot cup of tea, a roast duck under a dome and a white ball. He holds out an empty saucer.",
+        "details": {
+          "cup": "A teaspoon springs out of its saucer with a bright little ting. It clears the net. The man catches it by the bowl and stirs the air.",
+          "cups": "A teaspoon jumps the net. The man catches it and stirs the air.",
+          "tea": "Milk in first. A small brown wave breaks on the rim.",
+          "cup of tea": "A teaspoon springs out of its saucer, clears the net and lands in his hand. He stirs the air.",
+          "in cup": "A tea leaf shaped like a very small ear floats in the milk.",
+          "in tea": "A tea leaf shaped like a very small ear floats in the milk.",
+          "spoon": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "teaspoon": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "saucer": "He holds it dead level. A wet brown ring gives you a good idea of the size of cup he wants.",
+          "empty saucer": "A wet brown ring marks the spot for a cup.",
+          "duck": "Both legs have little white paper boots.",
+          "roast duck": "Both legs have little white paper boots.",
+          "dome": "In the silver you can see the back of your own head.",
+          "under dome": "A brown duck lies on a bed of peas.",
+          "ball": "Quite hard. Quite white. A seam runs round its middle.",
+          "white ball": "Quite hard. Quite white. A seam runs round its middle.",
+          "cart": "The front wheels fit two deep ruts that run to the kitchen hatch.",
+          "tea cart": "A cup, a duck and a ball. The cup has its own little seat.",
+          "man": "He has tucked a napkin into the neck of his shirt.",
+          "strainer": "A fine wire bowl on a grip bound in white tape. He has a nice loose swing.",
+          "net": "High enough to make a good shot hurt a bit.",
+          "drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "slip": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "pink paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "names": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "signatures": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "club book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "thread": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "green thread": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "holes": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "handle": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "inside drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "inside open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in tea cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "open cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "lost": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "list": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "under spoon": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "things lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday."
+        },
+        "answers": [
+          "tea", "cup", "cups", "hot tea", "hot cup", "cup of tea", "hot cup of tea", "serve tea",
+          "serve hot tea", "serve cup", "serve cups", "serve cup of tea", "serve hot cup of tea",
+          "serve tea to man", "serve him tea", "send tea", "send cup", "send tea over",
+          "send cup over", "hit cup", "hit tea", "hit cup over net", "toss cup", "toss tea",
+          "throw cup", "throw tea", "pour tea", "pour him tea", "tea first"
+        ],
+        "misses": [
+          "ball", "balls", "white ball", "serve ball", "serve white ball", "hit ball",
+          "throw ball", "duck", "roast duck", "serve duck", "serve roast duck", "meat",
+          "serve meat", "spoon", "teaspoon", "serve spoon", "saucer", "serve saucer", "serve",
+          "open drawer", "open cart drawer", "open tea cart drawer"
+        ],
+        "miss_text": "He sets the saucer on his head to free both hands. With one he makes a loop for a handle. Through it he pokes one sad pink finger.",
+        "hint": "The cook keeps the order of play on the hooks east of here.",
+        "success": "You serve tea deep in the back court. He takes it in one long sip. Back comes the cup, washed and still warm. He sets a big blue plate on the grass and sharpens his knife on his fork. Your cart still holds the duck and the ball."
+      },
+      {
+        "room": "open_singles_end",
+        "question": "What goes on the blue plate after tea?",
+        "prompt": "The man pats his blue plate. A roast duck steams under the silver dome. The white ball sits in a small nest of salt.",
+        "details": {
+          "plate": "A blue pond with a little brown island of gravy.",
+          "blue plate": "A blue pond with a little brown island of gravy.",
+          "duck": "One paper boot has come loose. There is a neat pink foot in it.",
+          "roast duck": "One paper boot has come loose. There is a neat pink foot in it.",
+          "foot": "The toes spread wide as you lean in.",
+          "boots": "The cook has cut a small hole in each boot for a claw.",
+          "dome": "A faint tap comes from inside.",
+          "silver dome": "A faint tap comes from inside.",
+          "under dome": "A roast duck on peas. One pea rolls off as you watch.",
+          "ball": "It rocks a bit in the salt.",
+          "white ball": "It rocks a bit in the salt.",
+          "salt": "A few grains cling to the seam in the ball.",
+          "cup": "He has dried it with the tail of his shirt.",
+          "tea": "One cold drop in the cup.",
+          "cart": "The dome has a long grip. You could swing it with both hands.",
+          "man": "His knife and fork stand straight up in his fists.",
+          "peas": "Small, green and hard enough to roll.",
+          "drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "slip": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "pink paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "names": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "signatures": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "club book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "thread": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "green thread": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "spoon": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "teaspoon": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "holes": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "handle": "Six good stitches through six little holes in the handle. Whoever lost this spoon knew just where to find it.",
+          "open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "inside drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "inside open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in tea cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "open cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "lost": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "list": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "under spoon": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "in tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday.",
+          "things lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday."
+        },
+        "answers": [
+          "duck", "ducks", "roast", "roast duck", "roasted duck", "meat", "serve duck",
+          "serve ducks", "serve roast", "serve roast duck", "serve roasted duck", "serve meat",
+          "serve duck to man", "serve him duck", "send duck", "send roast duck", "send duck over",
+          "hit duck", "hit roast duck", "toss duck", "throw duck", "swing dome", "duck on plate",
+          "duck on blue plate"
+        ],
+        "misses": [
+          "ball", "white ball", "balls", "serve ball", "serve white ball", "hit ball", "salt",
+          "serve salt", "tea", "cup", "serve tea", "serve cup", "peas", "serve peas", "serve"
+        ],
+        "miss_text": "He saws away at the little island of gravy. It takes him five strokes to cut off a piece thin enough to see through. He has room for the main dish.",
+        "hint": "The middle hook in the kitchen is the one for this course.",
+        "success": "The duck sails out feet first. One fine sweep of his strainer and it comes back alive. It shakes off the gravy and toes the white line. He holds up two fingers. Seconds! The duck hops up on your head. A shot rings out from the kitchen."
+      },
+      {
+        "room": "open_singles_end",
+        "question": "How can you miss the pea and still serve seconds?",
+        "prompt": "A live duck stands on your head with its wings spread. The man holds his strainer high for seconds. A small green pea is coming straight for your nose.",
+        "details": {
+          "duck": "Both feet have a good grip on your hair. It crouches when you crouch.",
+          "live duck": "Both feet have a good grip on your hair. It crouches when you crouch.",
+          "wings": "Wide open. One good start and it could go the whole way on its own.",
+          "feet": "Both feet have a good grip on your hair. It crouches when you crouch.",
+          "line": "Two sets of webbed prints lead up to it. None lead back.",
+          "white line": "Two sets of webbed prints lead up to it. None lead back.",
+          "man": "He points to the duck, then to a spot high above his head.",
+          "strainer": "Through the hole in the wood he has his eye on you.",
+          "ball": "A fly has come to sit on it.",
+          "cart": "A few dry peas rattle in the tray.",
+          "peas": "Just below the bill. Just above your chin. You have time to bend your knees.",
+          "net": "The top tape is as high as your head. The duck has a good six inches on it.",
+          "seconds": "Two fingers. Two short hops. The same dish twice.",
+          "drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "in drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "slip": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "pink paper": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "names": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "signatures": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "club book": "One great loop goes right round the other name. In the little round O someone has drawn a yolk.",
+          "thread": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "green thread": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "spoon": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "teaspoon": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "holes": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "handle": "Five good stitches. One long loose end. The spoon has worked its way halfway out.",
+          "pea": "Just below the bill. Just above your chin. You have time to bend your knees.",
+          "flying pea": "Just below the bill. Just above your chin. You have time to bend your knees.",
+          "green pea": "Just below the bill. Just above your chin. You have time to bend your knees.",
+          "nose": "Just below the bill. Just above your chin. You have time to bend your knees.",
+          "bird": "Both feet have a good grip on your hair. It crouches when you crouch.",
+          "head": "Both feet have a good grip on your hair. It crouches when you crouch.",
+          "open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "in open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "inside drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "inside open drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "in cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "in tea cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "open cart": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "lost": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "list": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "under spoon": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "in tea cart drawer": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out.",
+          "things lost in play": "A teaspoon sewn to a slip of pink paper with green thread. Under it a long list in two hands of things lost in play. The last two are a front tooth and a whole Sunday. The spoon has worked its way halfway out."
+        },
+        "answers": [
+          "duck", "ducks", "live duck", "duck again", "duck twice", "seconds", "serve seconds",
+          "serve duck", "serve live duck", "serve duck again", "serve duck twice", "serve again",
+          "serve it again", "serve it", "return duck", "return live duck", "return duck again",
+          "send duck", "send duck back", "send duck over", "send duck again",
+          "send duck over net", "toss duck", "toss duck up", "throw duck", "lift duck",
+          "let duck fly", "fly duck", "duck fly", "fly", "hit duck", "hit duck again", "again",
+          "duck down", "dodge", "dodge pea", "duck under pea", "duck under", "duck and serve",
+          "duck duck", "bend", "bend knees", "bend my knees", "bend down", "crouch", "bow",
+          "lower head", "lower my head", "dip", "dip head", "dip my head", "heads down", "kneel",
+          "knees", "bow down", "duck head", "duck my head", "duck out of way", "duck low",
+          "duck pea", "crouch down", "duck under shot", "duck for cover", "bend over", "bob",
+          "bob down"
+        ],
+        "misses": [
+          "ball", "balls", "serve ball", "hit ball", "tea", "serve tea", "peas", "serve peas",
+          "cup", "serve cup", "roast duck", "cook duck", "serve", "stand still", "hold still",
+          "hide", "catch pea", "hit pea", "catch it", "catch", "hold duck", "wait", "stay still"
+        ],
+        "miss_text": "The duck takes your cuff in its bill and puts your arm back where it was at the start of its first great flight.",
+        "hint": "The bird is ready to fly. Can you get your head out from under it?",
+        "success": "You dip. The duck takes off. The pea goes through the hole in the handle of his strainer. He sends the duck back with a fine high lob. It lands by the net to the north, where two little dishes hang. A hatch in the post pops open. Out rolls a whole bin of peas."
+      },
+      {
+        "room": "open_singles_net",
+        "question": "How can you ring both bells at once for the next game?",
+        "prompt": "The bin is tipped on its side. Your shoe holds back a flood of peas. Two small tin dishes hang by strings from two bells. The duck has one string in its bill. The other is just out of reach. Two women in grass green watch from the side seats, a wire strainer in each lap.",
+        "details": {
+          "duck": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "hungry duck": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "dish": "A tin dish at each end of a short rail. There is room for a few peas in each.",
+          "dishes": "Each hangs just clear of the grass. A pea or two would bring it down.",
+          "tin dishes": "Each hangs just clear of the grass. A pea or two would bring it down.",
+          "near dish": "Its cord leads to a bell beside a green shoe.",
+          "far dish": "Its cord leads to a bell beside another green shoe.",
+          "in dishes": "Two small wet tracks where a tongue has been.",
+          "peas": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "cord": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "cords": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "bell cords": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "bell": "One for each end of the court.",
+          "bells": "Two bells. One tongue apiece. The duck has a third.",
+          "women": "Each has a foot on the rail, all set to spring.",
+          "partners": "The women have the same white tape on their grips as the man across the cut.",
+          "seats": "A brass plate on the rail catches the light. The seats lie west.",
+          "side seats": "The rule for pairs is on the rail to the west.",
+          "board": "With two players on the far end you might get a good deal of spring.",
+          "net": "A small green feather is caught in the mesh.",
+          "bin": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "whole bin": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "shoe": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "toe": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "feet": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "foot": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "peas in bin": "A little ridge of dirt runs from your toe to the gap between the dishes. A stream of peas would part on it.",
+          "ridge": "One slope to each dish. A good place to aim the lot.",
+          "dirt": "One slope to each dish. A good place to aim the lot.",
+          "gap": "One slope to each dish. A good place to aim the lot.",
+          "ridge of dirt": "One slope to each dish. A good place to aim the lot.",
+          "string": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "strings": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "bill": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down.",
+          "other string": "She gives one string a tug. A woman gets to her feet. The duck lets go to try for the other string. The woman sits down."
+        },
+        "answers": [
+          "both", "both dishes", "both tin dishes", "two dishes", "each dish", "peas in both",
+          "peas in both dishes", "peas in dishes", "peas in each", "peas in each dish",
+          "peas in two dishes", "split", "split peas", "split peas in half",
+          "split peas between dishes", "split peas between both dishes", "divide peas",
+          "divide peas between dishes", "share peas", "share peas between dishes", "half in each",
+          "half in each dish", "one in each", "one pea in each dish", "fill both", "fill dishes",
+          "fill both dishes", "fill both dishes with peas", "fill dishes with peas",
+          "put peas in both", "put peas in both dishes", "put peas in dishes", "put peas in each",
+          "put peas in each dish", "put peas in two dishes", "pour peas in both dishes",
+          "pour peas into both dishes", "both bells", "ring both", "ring both bells",
+          "ring bells", "ring two bells", "pull both cords", "pull cords", "pull both bell cords",
+          "whole bin", "all peas", "tip bin", "empty bin", "spill peas", "lift foot",
+          "lift my foot", "lift shoe", "raise foot", "move foot", "move shoe", "move my foot",
+          "move toes", "let go", "roll peas", "aim at ridge", "peas on ridge", "tug other string",
+          "pull other string", "bring strings together", "tie strings together", "both strings",
+          "move my shoe", "lift toe", "lift my shoe", "let peas roll", "let peas go",
+          "step aside", "step back", "step away", "step out of way", "tip peas", "split stream",
+          "pour peas", "tip over bin", "let them go", "tip bin over", "let peas out",
+          "pull both strings", "lift feet", "open floodgates", "put pea in each dish",
+          "put one pea in each dish", "put pea in both dishes", "pea in each dish",
+          "put one in each dish", "one pea each", "one pea per dish", "put pea on each dish",
+          "put pea in each"
+        ],
+        "misses": [
+          "near", "far", "near dish", "far dish", "one dish", "dish", "peas", "duck",
+          "peas in near dish", "peas in far dish", "put peas in near dish",
+          "put peas in far dish", "fill near dish", "fill far dish", "ring bell", "ring one bell",
+          "pull cord", "one bell", "throw peas", "serve peas", "dodge", "pull one string",
+          "tug one string", "one string", "pull string", "tug string", "cover dish"
+        ],
+        "miss_text": "One bell gives a small cough. One woman rises. The other holds on to the hem of her skirt. They have waited a long time to walk out side by side.",
+        "hint": "A little ridge at your toe has two sides. Follow one slope down to a dish.",
+        "success": "Split peas! A green tide parts at your toe. Both bells ring. The women run out hand in hand. One to each side. Your partner puts a strainer in your hand. His wife taps the ball to you. For a long time all four of you can keep it up. Then the ball cracks and a small wet head pokes out. Your partner slips her strainer under the little one. Across the cut it goes. She points north to the foot bath. Your prize is in there. Mind you let it climb out first."
+      }
+    ],
+    "after": "In the club book beside today's great loops is one small round O. The far pair hold the board steady for you. Two wet prints on the north tile. A third, much farther on."
+  },
+  "artifact": {
+    "id": "open_singles_duck_strainer",
+    "name": "Duck Strainer",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "open_singles_bath"},
+    "description": "A wire racket with a deep round belly. Keep it for +1 to one cast a day with a fishing line. Or feed it once for 7 motes.",
+    "hint_sensory": "a wet wire bowl with a white tape grip",
+    "notice_dc": -10,
+    "discovery_text": "On the warm tile, a duckling steps out of a wire bowl. The Duck Strainer lies at your feet. The tape on its handle bears two names in two hands. Under them, in both hands, Take it home.",
+    "daily_bonus": {
+      "action": "fish",
+      "text": "You hold the Duck Strainer still in the water. A fish comes up to tap the wire with its nose."
+    },
+    "mote_value": 7,
+    "feed_effect": "The wire lets go one loop at a time. For a breath it draws a whole court in the air, grass all the way across. Four small figures walk off arm in arm. +7 motes.",
+    "keep_effect": "You hang it up with the fishing line. A little spoon drops out. Six holes in the handle. One last bit of green thread."
+  }
+}
