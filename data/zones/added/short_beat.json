@@ -1,0 +1,691 @@
+{
+  "id": "short_beat",
+  "name": "Short Beat",
+  "trail": "Night work",
+  "biome": "sunless town",
+  "landing_clue": "A man turns all four corners of Short Beat at once. On one he's still a boy.",
+  "aspect": {"text": "Short Beat", "affinity": ["Notice"]},
+  "entry_room": "short_beat_stoop",
+  "difficulty": "medium",
+  "scavenge_pool": ["wire", "torn_fabric", "preserved_food"],
+  "grid": [
+    [0, 0, "short_beat_yard"],
+    [0, 1, "short_beat_barber"],
+    [0, 2, "short_beat_shoes"],
+    [1, 0, "short_beat_cage"],
+    [1, 1, "short_beat_baker"],
+    [1, 2, "short_beat_keys"],
+    [1, 3, "short_beat_supper"],
+    [2, 1, "short_beat_stoop"]
+  ],
+  "rooms": [
+    {
+      "id": "short_beat_stoop",
+      "name": "The Last Stoop",
+      "description": "The cut took the hill where the sun used to come up. The town still pays a Night Watch. A pair of boots goes by. A little brass bell swings at the hem of a blue coat. The boots are round the corner before the bell is. North to the baker, if you mean to catch up. South to the landing.",
+      "exits": {"north": "short_beat_baker", "south": "skerry_landing"},
+      "features": [
+        {
+          "id": "short_beat_stoop_blue_coat",
+          "name": "Blue Coat",
+          "keywords": [
+            "coat", "hem", "pocket", "coat pocket", "in pocket", "in the pocket", "in coat",
+            "in the coat", "new pocket", "pockets", "in pockets", "in the pockets",
+            "in coat pocket", "in the coat pocket", "in blue coat", "in the blue coat",
+            "inside coat", "inside the coat", "inside pocket", "inside the pocket"
+          ],
+          "description": "The mouth of the pocket is sewn up. A little way down, where a shorter arm could reach, someone has cut a new one."
+        },
+        {
+          "id": "short_beat_stoop_brass_bell",
+          "name": "Brass Bell",
+          "keywords": [
+            "bell", "little bell", "little brass bell", "boots", "pair of boots", "tread",
+            "coat hem", "hem of coat", "watch", "night watch"
+          ],
+          "description": "A girl on the step counts to three between the boots and the bell. She gets to four if she counts fast."
+        },
+        {
+          "id": "short_beat_stoop_wool_socks",
+          "name": "Wool Socks",
+          "keywords": [
+            "in boots", "in the boots", "in boot", "in the boot", "inside boot",
+            "inside the boot", "inside boots", "inside the boots", "in left boot",
+            "in the left boot", "in right boot", "in the right boot", "in pair of boots",
+            "in the pair of boots", "under coat", "under the coat", "under blue coat",
+            "under the blue coat", "under boots", "under the boots", "left boot", "right boot",
+            "socks", "wool", "boy", "little boy", "old man", "man in boots", "who", "feet",
+            "toes"
+          ],
+          "description": "In the left boot a little boy is up to his ears in warm wool. In the right boot he's standing on a book to see out."
+        },
+        {
+          "id": "short_beat_stoop_open_book",
+          "name": "Open Book",
+          "keywords": [
+            "book", "page", "in book", "in the book", "place", "toe", "his toe", "big toe",
+            "under his feet", "on book", "on the book", "book in boot", "inside book",
+            "inside the book", "in right shoe", "in the right shoe"
+          ],
+          "description": "He has it open at the page where he left off. His big toe is keeping his place."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_baker",
+      "name": "The All Night Baker",
+      "description": "A rut runs north to the barber, round by the shoe shop and back here from the key shop to the east. A board over the bread reads NIGHT WATCH. One nick at each corner. Start at the brass belt. One hand lower each time. At the ground your hour is up. West is a bird cage. South is the stoop.",
+      "exits": {
+        "north": "short_beat_barber",
+        "east": "short_beat_keys",
+        "west": "short_beat_cage",
+        "south": "short_beat_stoop"
+      },
+      "features": [
+        {
+          "id": "short_beat_baker_flour_hand",
+          "name": "Flour Hand",
+          "keywords": [
+            "hand", "in flour", "in the flour", "flour", "small hand", "board", "one", "wrist",
+            "mark", "on board", "on the board", "palm"
+          ],
+          "description": "A small hand in flour on the board. Someone has drawn a line across the wrist and written ONE beside it. Below the rules, a watch report in very small print."
+        },
+        {
+          "id": "short_beat_baker_watch_report",
+          "name": "Watch Report",
+          "keywords": [
+            "report", "small print", "very small print", "print", "tiny print",
+            "words below rules", "below rules", "below the rules", "report on board",
+            "little writing", "small writing", "watch", "under rules", "under the rules",
+            "note on board", "bottom of board", "report below rules", "night report",
+            "last report", "last line", "third line", "below board", "below the board"
+          ],
+          "description": "One child abroad after dark. Saw him home. One old man abroad after dark. He saw me home. No other persons abroad."
+        },
+        {
+          "id": "short_beat_baker_bread_map",
+          "name": "Bread Map",
+          "keywords": [
+            "map", "street map", "town map", "plan", "square", "map of town", "loaf", "crust",
+            "crumbs", "loaf of bread", "brown crust", "shops", "four shops", "map on loaf",
+            "road", "road of crumbs"
+          ],
+          "description": "Four little shops in flour on the brown crust of a loaf. At the baker's corner a road of crumbs leads south, out of town."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_cage",
+      "name": "The Crust Cage",
+      "description": "A cage hangs out over the cut. Half a loaf swings in it. A sparrow comes and goes through a gap in the bars with the same long piece of straw. On the sill lies a coil of wire just the size of a spare bar. East is the baker.",
+      "items": ["wire"],
+      "exits": {"east": "short_beat_baker"},
+      "features": [
+        {
+          "id": "short_beat_cage_bread_crust",
+          "name": "Bread Crust",
+          "keywords": [
+            "bread", "crust", "loaf", "half loaf", "sparrow", "in loaf", "in the loaf", "bars",
+            "cage", "through loaf", "through the loaf", "through bars", "through the bars",
+            "bird", "little bird", "beak", "in cage", "in the cage", "gap", "gap in bars"
+          ],
+          "description": "The sparrow has bored a hole clear through the loaf. The first hole in the bars was too small to bring the straw through sideways. This one has room to spare."
+        },
+        {
+          "id": "short_beat_cage_straw",
+          "name": "Straw",
+          "keywords": [
+            "bit of straw", "piece of straw", "in straw", "in the straw", "on straw",
+            "on the straw", "end of straw", "middle of straw", "thread", "blue thread",
+            "fine blue thread"
+          ],
+          "description": "A fine blue thread is wound round the middle. The Watch can vouch for it being the same straw."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_barber",
+      "name": "A Close Shave",
+      "description": "A boy in a blue cap stands on a box to see his chin in the glass. He has one hair. The barber has put a little white bib on it. A wood post holds up the striped pole. South is the baker. East is the shoe shop. A high gate leads west to the barber's back yard.",
+      "exits": {"south": "short_beat_baker", "east": "short_beat_shoes"},
+      "locked_exits": {
+        "west": {
+          "target": "short_beat_yard",
+          "condition": "carry:wire",
+          "locked_desc": "The latch has a small ear on the far side. A bit of wire bent into a hook would reach it through the slats. There's a whole cage made of the stuff west of the baker.",
+          "open_text": "Your wire hooks the little ear. The gate gives a great yawn and settles on its chin in the mud. You wind the wire back up and stow it."
+        }
+      },
+      "features": [
+        {
+          "id": "short_beat_barber_white_bib",
+          "name": "White Bib",
+          "keywords": [
+            "bib", "little white bib", "chin", "under bib", "under the bib", "hair", "one hair",
+            "bow", "behind hair", "behind the hair", "boy"
+          ],
+          "description": "The bib ties in back of the hair. You have to get down pretty low to see the bow."
+        },
+        {
+          "id": "short_beat_barber_blue_cap",
+          "name": "Blue Cap",
+          "keywords": [
+            "cap", "hat", "blue hat", "brim", "under cap", "under the cap", "his cap", "on cap",
+            "on the cap", "under blue cap", "under the blue cap", "boy's cap", "blue caps",
+            "peak", "under brim", "under the brim", "hair under cap"
+          ],
+          "description": "The peak comes down to the end of his nose. The barber has pinned it up out of harm's way."
+        },
+        {
+          "id": "short_beat_barber_box_lid",
+          "name": "Box Lid",
+          "keywords": [
+            "box", "lid", "on box", "on the box", "on lid", "on the lid", "top of box",
+            "under boy", "under the boy", "under his feet", "under feet", "under the feet",
+            "box under boy", "lid of box", "box top", "wooden box", "under box", "under the box",
+            "writing", "message", "under toes", "under the toes"
+          ],
+          "description": "On the lid in a child's fist, WHEN I AM TALL I WILL HAVE SOUP FOR BREAKFAST."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_yard",
+      "name": "School for Small Shavers",
+      "description": "Four posts stand in a row. A brass belt goes round each at the same height. On the first, a nick at the belt. On the next, one palm below. On the third, two palms below. On the last, a nick in the very foot of the post. Four small boys run along the row getting shorter and shorter. East is the barber.",
+      "exits": {"east": "short_beat_barber"},
+      "features": [
+        {
+          "id": "short_beat_yard_footprint",
+          "name": "Footprint",
+          "keywords": ["footprints", "feet", "boys", "small boys", "ground", "dirt"],
+          "description": "At the end of the row the prints of ten bare toes give way to the prints of two small round knees."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_shoes",
+      "name": "Boots While You Wait",
+      "description": "A man in a blue cap sits in his socks. His beard is black. One boot has gone round the block on a wood leg to see where it rubs. Beside the door a brass belt circles a post three hands off the ground. West is the barber. South is the key shop.",
+      "exits": {"west": "short_beat_barber", "south": "short_beat_keys"},
+      "features": [
+        {
+          "id": "short_beat_shoes_wood_knee",
+          "name": "Wood Knee",
+          "keywords": [
+            "leg", "wood leg", "wooden leg", "back of leg", "knee", "green leaf", "leaf", "knot",
+            "wood", "knee joint"
+          ],
+          "description": "There's a knot in the back of the wood knee. A small green leaf has got halfway out of it."
+        },
+        {
+          "id": "short_beat_shoes_black_beard",
+          "name": "Black Beard",
+          "keywords": [
+            "beard", "chin", "hair", "his beard", "whiskers", "man in socks", "beard on man",
+            "black hair", "under chin", "under the chin", "under beard", "under the beard"
+          ],
+          "description": "A little curl of white hair under the chin. He keeps it tucked in with a pin."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_keys",
+      "name": "Keys Cut Both Ways",
+      "description": "A fine rain of brass falls on the walk. Here the rut is so deep you can see through a low window under the shop. A long table runs away into the dark. At each place a cup has left a white ring in the wood. North is the shoe shop. West is the baker. East, a stair leads under the street.",
+      "exits": {"north": "short_beat_shoes", "west": "short_beat_baker"},
+      "locked_exits": {
+        "east": {
+          "target": "short_beat_supper",
+          "condition": "solved:short_beat",
+          "locked_desc": "A bar lies across the stair. From below comes the sound of a great many men trying to wait till the others get here."
+        }
+      },
+      "features": [
+        {
+          "id": "short_beat_keys_small_spoon",
+          "name": "Small Spoon",
+          "keywords": [
+            "little spoon", "spoon", "spoons", "cup", "cups", "soup", "in cups", "in the cups",
+            "in cup", "in the cup", "upside down", "spoon in cup", "handles"
+          ],
+          "description": "One spoon has two bends in the handle. A small fist can go on holding it the wrong way up and the soup will still get there."
+        },
+        {
+          "id": "short_beat_keys_guide_string",
+          "name": "Guide String",
+          "keywords": [
+            "string", "knot", "knots", "under window", "under the window", "stair", "stairs",
+            "loose string", "line", "on string", "on the string"
+          ],
+          "description": "There's a knot in the string for each stair. A small hand can find its way down in the dark."
+        },
+        {
+          "id": "short_beat_keys_box_on_the_chair",
+          "name": "Box on the Chair",
+          "keywords": [
+            "box", "lid", "on box", "on the box", "on lid", "on the lid", "box lid", "top of box",
+            "lid of box", "chair", "first chair", "on chair", "on the chair", "box on chair",
+            "first place", "seat", "writing", "message", "box top", "under box", "under the box",
+            "on first chair", "on the first chair"
+          ],
+          "description": "On the lid a grown hand has added, AND FOR SUPPER TOO."
+        },
+        {
+          "id": "short_beat_keys_bread_on_a_string",
+          "name": "Bread on a String",
+          "keywords": [
+            "bread", "under table", "under the table", "under long table", "under the long table",
+            "string under table", "knot under table", "bit of bread", "soft bread", "sleeve",
+            "blue sleeve", "under desk", "under the desk", "under chair", "under the chair",
+            "under place", "under the place", "below table", "below the table", "bread on string"
+          ],
+          "description": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot."
+        }
+      ]
+    },
+    {
+      "id": "short_beat_supper",
+      "name": "The Long Table",
+      "description": "The men sit down in order of age. It takes some time to get the boy up on his chair. The oldest man blows on the boy's soup. All along the wall blue caps hang on nails. At the far end the cut has taken out one brick. Through the hole you can see the stars again. The stair goes west.",
+      "exits": {"west": "short_beat_keys"},
+      "features": [
+        {
+          "id": "short_beat_supper_high_chair",
+          "name": "High Chair",
+          "keywords": [
+            "chair", "box", "lid", "box lid", "seat", "under chair", "under the chair", "soup",
+            "box on seat", "seat lid", "lid of box"
+          ],
+          "description": "On the lid of the box that serves for a seat, a little book lies open face down. Someone has sat on it hard enough to print a star on the wood."
+        },
+        {
+          "id": "short_beat_supper_missing_brick",
+          "name": "Missing Brick",
+          "keywords": [
+            "brick", "through hole", "through the hole", "wall", "stars", "sky", "cut",
+            "seven stars", "through gap", "through the gap", "night", "through wall",
+            "through the wall", "through missing brick", "through the missing brick",
+            "through brick", "through the brick", "out through brick",
+            "out through missing brick", "in missing brick", "in the missing brick", "in brick",
+            "in the brick", "through gap in wall", "through the gap in wall",
+            "through hole in wall", "through the hole in wall", "through gap in bricks",
+            "through the gap in bricks", "through bricks", "through the bricks", "between bricks",
+            "between the bricks", "out of wall"
+          ],
+          "description": "From the boy's seat you see seven stars. From a man's height you see three, and from the old man's bent head all seven again."
+        },
+        {
+          "id": "short_beat_supper_little_book",
+          "name": "Little Book",
+          "keywords": [
+            "book", "in book", "in the book", "pages", "star", "cover", "in little book",
+            "in the little book", "on page", "on the page", "under cover", "under the cover"
+          ],
+          "description": "A child has drawn the same seven stars on every page. On the last page one corner of a paper flap has curled up."
+        },
+        {
+          "id": "short_beat_supper_paper_flap",
+          "name": "Paper Flap",
+          "keywords": [
+            "flap", "under flap", "under the flap", "last page", "back", "end",
+            "under paper flap", "under the paper flap", "last leaf", "behind flap",
+            "behind the flap", "overleaf", "corner", "curled corner", "under corner",
+            "under the corner", "corner of flap", "under curled corner",
+            "under the curled corner", "last page of book", "beneath flap", "beneath the flap",
+            "under paper", "under the paper", "behind paper flap", "behind the paper flap"
+          ],
+          "description": "Under it, in a very old hand, the sun."
+        },
+        {
+          "id": "short_beat_supper_old_man",
+          "name": "Old Man",
+          "keywords": [
+            "man", "oldest", "oldest man", "his face", "face", "brows", "eyes", "seven",
+            "bent head", "old man at table", "under table", "under the table", "men",
+            "end of table", "white brows", "crumb"
+          ],
+          "description": "The old man bends low over the cup. Seven stars in the soup. One long puff and they all go out."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Short Hour",
+    "steps": [
+      {
+        "room": "short_beat_baker",
+        "question": "Where does the first nick go on the baker's post?",
+        "prompt": "An old watchman puts a sharp key in your hand. \"Mind the far corner. I'm still coming round it.\" On the soft pine post by the oven a brass belt sits three hands off the ground. Below it the wood is smooth as soap.",
+        "details": {
+          "post": "The belt has a gap one tooth wide. There's bare pine in the gap.",
+          "pine": "You could cut it with a nail.",
+          "wood": "Right at the belt a thin tongue of pine sticks out.",
+          "belt": "The two ends of the belt almost meet. A tooth of the key would fit between them.",
+          "brass belt": "The two ends of the belt almost meet. A tooth of the key would fit between them.",
+          "gap": "Just room for the sharp tooth.",
+          "key": "One tooth for cutting wood. The rest have been worn down by thumbs.",
+          "tooth": "A little curl of pine clings to the tip.",
+          "watchman": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow.",
+          "old man": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow.",
+          "board": "The baker has cut a little loaf beside the first line and a pair of shears beside the next. Below the rules, a watch report in very small print.",
+          "bread": "Four heel ends tied up in a clean cloth. A folded note sticks out.",
+          "loaf": "Four heel ends tied up in a clean cloth. A folded note sticks out.",
+          "crumb": "The crumbs lead to a bundle of bread with a folded note in the knot.",
+          "crumbs": "The crumbs lead to a bundle of bread with a folded note in the knot.",
+          "note": "For the one on the box. Soft part in the middle. On the back is a small grease spot.",
+          "folded note": "For the one on the box. Soft part in the middle. On the back is a small grease spot.",
+          "back": "A man drawn in grease. Two long legs and a loaf for a head.",
+          "grease spot": "By the oven light you can see two crumbs for brows.",
+          "spot": "By the oven light you can see two crumbs for brows.",
+          "bell": "There's a little tooth inside for a clapper. A child's milk tooth, with a bit of blue thread through it.",
+          "brass bell": "There's a little tooth inside for a clapper. A child's milk tooth, with a bit of blue thread through it.",
+          "little bell": "There's a little tooth inside for a clapper. A child's milk tooth, with a bit of blue thread through it.",
+          "little brass bell": "There's a little tooth inside for a clapper. A child's milk tooth, with a bit of blue thread through it.",
+          "tooth in bell": "A new one is coming in beside it.",
+          "milk tooth": "A new one is coming in beside it.",
+          "clapper": "A new one is coming in beside it.",
+          "milk teeth": "A new one is coming in beside it.",
+          "coat": "One sleeve is empty. The old man has pinned a little brass bell to the hem so he can hear his arm coming.",
+          "blue coat": "One sleeve is empty. The old man has pinned a little brass bell to the hem so he can hear his arm coming.",
+          "sleeve": "One sleeve is empty. The old man has pinned a little brass bell to the hem so he can hear his arm coming.",
+          "empty sleeve": "One sleeve is empty. The old man has pinned a little brass bell to the hem so he can hear his arm coming.",
+          "hat": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow.",
+          "cap": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow.",
+          "blue cap": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow.",
+          "man": "His face has gone soft at the edges like a bar of soap. A crumb rides in each white brow."
+        },
+        "answers": [
+          "belt", "brass belt", "at belt", "at brass belt", "belt height", "waist", "waist high",
+          "waist height", "gap", "in gap", "post", "nick", "cut", "mark", "nick post", "cut post",
+          "mark post", "nick belt", "cut belt", "mark belt", "nick at belt", "cut at belt",
+          "mark at belt", "nick at brass belt", "cut at brass belt", "mark at brass belt",
+          "nick post at belt", "cut post at belt", "mark post at belt", "nick gap", "cut in gap",
+          "nick in gap", "key", "key on post", "key on belt", "key in gap", "cut wood",
+          "nick wood", "make nick", "make mark", "carve nick", "scratch post", "three hands",
+          "three hands high"
+        ],
+        "misses": [
+          "ground", "at ground", "foot", "bottom", "nick ground", "cut ground", "nick at ground",
+          "cut at ground", "below belt", "one hand lower", "one hand below belt",
+          "cut below belt", "nick below belt", "kneel", "kneel down", "low", "lower", "two hands",
+          "one hand", "nick post below belt", "nick post under belt", "nick below old belt",
+          "nick wood below belt", "mark post below belt", "make nick below belt",
+          "nick post lower", "nick it below belt", "nick one hand below belt"
+        ],
+        "miss_text": "You bend low. In the oven door you see a whole file of bent backs waiting for you to start. The old man taps his belt. \"Plenty of time for that.\"",
+        "hint": "The first cut is the only one that needs a bit of brass to guide the tooth.",
+        "success": "The tooth bites at the belt. A hot chip slips under your thumbnail. The old man blows on it for you. \"Now the barber, north. A hand less there.\""
+      },
+      {
+        "room": "short_beat_barber",
+        "question": "Which of the barber's three slots is one hand lower than your first cut?",
+        "prompt": "The barber slips a comb over the post. Three slots show bare wood. The top one is level with the brass belt. The teeth of the comb are just a hand apart. The boy holds the box still with his toes.",
+        "details": {
+          "comb": "A big wood comb with three slots. The barber can slide it clear down to the dirt.",
+          "slots": "Top at the belt. Middle a hand below it. Bottom a hand below that.",
+          "slot": "Top at the belt. Middle a hand below it. Bottom a hand below that.",
+          "teeth": "A hand fits flat between two teeth, thumb tucked in.",
+          "belt": "The top slot lies flush with the belt, just where you started at the baker's.",
+          "brass belt": "The top slot lies flush with the belt, just where you started at the baker's.",
+          "post": "The belt is three hands above the walk. The lowest slot is still a hand off the ground.",
+          "top": "Three hands off the ground.",
+          "middle": "Two hands off the ground.",
+          "bottom": "One hand off the ground.",
+          "boy": "He has a gap in his front teeth just the width of the gap in the old man's.",
+          "box": "On the lid in a child's fist, WHEN I AM TALL I WILL HAVE SOUP FOR BREAKFAST.",
+          "hair": "The barber wets it with a drop of milk.",
+          "glass": "In the glass the boy is standing on the ground and the box is under the town.",
+          "hand": "The chip under your nail has turned the pink part white.",
+          "thumb": "The chip under your nail has turned the pink part white.",
+          "key": "The tooth will fit in any of the three slots."
+        },
+        "answers": [
+          "middle", "middle slot", "middle one", "center", "center slot", "second", "second slot",
+          "second one", "two", "slot two", "two hands", "two hands high", "one hand lower",
+          "one hand below", "one hand below belt", "below belt", "middle gap", "middle tooth",
+          "nick middle", "cut middle", "mark middle", "nick middle slot", "cut middle slot",
+          "mark middle slot", "nick in middle", "cut in middle", "nick in middle slot",
+          "cut in middle slot", "nick second slot", "cut second slot", "key in middle",
+          "key in middle slot", "key on middle slot", "nick post one hand lower",
+          "cut one hand lower", "nick one hand lower", "one slot lower",
+          "nick middle slot with key", "nick middle slot with my key", "nick middle with key",
+          "nick second slot with key", "make nick in middle slot", "nick middle slot on post",
+          "make middle nick", "cut middle slot with key", "nick middle slot with tooth",
+          "cut at middle slot", "nick post in middle", "make cut in middle slot",
+          "cut middle with key", "nick it in middle slot", "middle slot with key",
+          "nick second with key", "put key through middle slot", "nick slot in middle with key",
+          "file middle slot", "cut at middle with key", "second slot with key",
+          "nick at second slot with key", "cut one hand below belt", "nick one hand below belt"
+        ],
+        "misses": [
+          "top", "top slot", "top one", "first", "first slot", "belt", "brass belt", "bottom",
+          "bottom slot", "bottom one", "last", "last slot", "third", "third slot", "lowest",
+          "lowest slot", "three hands", "one hand", "ground", "cut top", "cut bottom", "nick top",
+          "nick bottom", "nick top slot", "nick bottom slot", "cut top slot", "cut bottom slot",
+          "nick post", "cut post", "key", "comb", "nick top slot with key",
+          "nick bottom slot with key", "nick at top with key", "nick at bottom with key",
+          "cut top slot with key", "cut bottom slot with key", "nick first slot with key",
+          "nick third slot with key", "cut all three slots", "nick belt", "nick brass belt",
+          "nick at belt", "nick post at belt", "nick at brass belt", "cut at belt", "cut belt",
+          "nick belt again", "nick post at brass belt", "mark belt", "belt height",
+          "nick at same height", "same height"
+        ],
+        "miss_text": "The boy puts one small hand flat under the belt. \"I get this much older between shops. How much do you get?\" He leaves his hand there for you to see.",
+        "hint": "The first slot would give you the same hour twice. The last would cost the boy a whole shop.",
+        "success": "A nick in the middle slot. Two hands left to go. The boy hops off the box and for one step he's as tall as you. East at the shoe shop a boot stamps for you to hurry."
+      },
+      {
+        "room": "short_beat_shoes",
+        "question": "How can you set the shoe shop cut just one hand off the ground?",
+        "prompt": "The post is bare below the belt. The boot is back. Its heel is one hand high. The man in his socks holds the key steady against the post while you fit something under the tooth.",
+        "details": {
+          "boot": "A fine high heel and a sole as thin as a leaf. A tooth has worn a groove across the back of the heel.",
+          "boots": "One is out on its trials. The one at your feet has a heel a hand high.",
+          "heel": "From the walk to the top of the heel, one hand. A small groove would hold the key steady.",
+          "groove": "A bright line of brass runs along the bottom of it.",
+          "sole": "Thin enough to feel a penny through. The heel is much higher.",
+          "post": "Two hands below the brass belt is one hand above the walk.",
+          "belt": "Three hands up, as at every shop.",
+          "brass belt": "Three hands up, as at every shop.",
+          "key": "It wants a rest exactly one hand high.",
+          "tooth": "The man can keep it level if you can give it a rest.",
+          "man": "In his black beard you find the first two white hairs.",
+          "socks": "Two big toes peep out. Each has a small face drawn on it in ink.",
+          "toes": "One face is asleep. The other is on watch.",
+          "wood leg": "The leg ends in a ball joint. It rolls off as soon as you set it upright.",
+          "hand": "You spread your hand flat. The heel comes just to the far edge of it.",
+          "ground": "An old heel print sits snug against the foot of the post."
+        },
+        "answers": [
+          "boot", "boots", "heel", "heels", "boot heel", "heel of boot", "high heel",
+          "boot under key", "heel under key", "boot under tooth", "heel under tooth",
+          "boot against post", "heel against post", "fit boot", "fit heel", "fit boot under key",
+          "fit heel under key", "fit heel under tooth", "fit boot under tooth", "slide boot",
+          "slide heel", "slide boot under key", "slide heel under key", "slide boot under tooth",
+          "slide heel under tooth", "key on heel", "key on boot", "groove", "key in groove",
+          "brace key with boot", "brace key with heel", "hand", "my hand", "one hand",
+          "one hand high", "hand under key", "hand under tooth", "one hand off ground",
+          "nick one hand above ground", "cut one hand above ground", "nick one hand high",
+          "cut one hand high", "nick at heel", "cut at heel", "nick above heel", "cut above heel",
+          "put heel under tooth", "put boot heel under tooth", "set heel under tooth",
+          "put his heel under tooth", "put heel under key", "put boot heel under key",
+          "put heel of boot under tooth", "push heel under tooth", "hold heel under tooth",
+          "fit boot heel under tooth", "slip heel under tooth", "put heel under key tooth",
+          "set boot under tooth", "put boot under tooth", "put boot under key",
+          "put boot under key tooth", "nick with heel", "nick with boot", "nick with boot heel",
+          "nick post with heel", "nick post with boot", "key on boot heel", "fit key on heel",
+          "put key on heel", "put key on boot"
+        ],
+        "misses": [
+          "sole", "sock", "socks", "leg", "wood leg", "wooden leg", "toe", "toes", "ground",
+          "dirt", "belt", "two hands", "nick ground", "cut ground", "nick post", "cut post",
+          "key", "penny"
+        ],
+        "miss_text": "The key slips. The man catches it between two bare toes. \"I had ten good nails when I took this job.\" He nods at the tall end of the boot.",
+        "hint": "A good boot can lend you an inch or two. This one can lend you a whole hand.",
+        "success": "With the heel for a rest you cut one hand high. The boot sets off again. South at the key shop you hear a thin scrape right at ground level. Someone has made the last cut ahead of you."
+      },
+      {
+        "room": "short_beat_keys",
+        "question": "Which thumb belongs to the man who made the last cut?",
+        "prompt": "A fresh nick at the foot of the post. Your hour is up. Three men in blue caps have a thumb through the bow of your key. Flour on one, ink on one, a pale chip under the nail of the third. The old man cups his hands round your ear. \"Which thumb?\"",
+        "details": {
+          "hands": "Flour on the left. Ink in the middle. A fresh pine chip on the right.",
+          "hand": "Flour on the left. Ink in the middle. A fresh pine chip on the right.",
+          "men": "All three have the same gap in their teeth. All three are trying to see what you have for supper.",
+          "caps": "The same bit of sky shows through the same moth hole in each.",
+          "flour": "A white thumb. In the fine dust you can see the whorls of the print.",
+          "ink": "A little blue face on the pad of a thumb. Both eyes shut.",
+          "chip": "Still wet with sap. It lifts the nail just as yours did at the baker's.",
+          "splinter": "Still wet with sap. It lifts the nail just as yours did at the baker's.",
+          "nail": "A bit of new pine under the nail on the right. The nail has gone white.",
+          "thumb": "Your own thumb aches in the same spot as the one on the right.",
+          "my thumb": "The chip you got at the baker's is still there. Now you know how the watch marks its men.",
+          "my hand": "The chip you got at the baker's is still there. Now you know how the watch marks its men.",
+          "nick": "The cut is so low a small curl of wood still stands in the dirt.",
+          "post": "A thin chip is missing from the fresh cut at the very bottom.",
+          "ground": "Three pairs of boots. Between the last two a drop of pine sap falls.",
+          "key": "Three thumbs packed in tight as peas. Your fingers still hold the stem.",
+          "window": "The cups are full of soup. One small spoon has a piece of string tied to it.",
+          "spoon": "The string goes under the table.",
+          "string": "At the other end is a soft bit of bread tied just high enough for a small hand to find.",
+          "table": "The legs at this end have been cut short to fit the slope of the street. There's a box on the first chair.",
+          "box": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "bow": "Three thumbs packed in tight as peas. Your fingers still hold the stem.",
+          "bow of key": "Three thumbs packed in tight as peas. Your fingers still hold the stem.",
+          "thumbs": "Flour on the left. Ink in the middle. A fresh pine chip on the right.",
+          "three thumbs": "Flour on the left. Ink in the middle. A fresh pine chip on the right.",
+          "third thumb": "Still wet with sap. It lifts the nail just as yours did at the baker's.",
+          "right thumb": "Still wet with sap. It lifts the nail just as yours did at the baker's.",
+          "last thumb": "Still wet with sap. It lifts the nail just as yours did at the baker's.",
+          "middle thumb": "A little blue face on the pad of a thumb. Both eyes shut.",
+          "second thumb": "A little blue face on the pad of a thumb. Both eyes shut.",
+          "first thumb": "A white thumb. In the fine dust you can see the whorls of the print.",
+          "left thumb": "A white thumb. In the fine dust you can see the whorls of the print.",
+          "under table": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "under low window": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "under shop": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "sleeve": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "blue sleeve": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "two fingers": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "fingers": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "knot": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "cuff": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "blue cuff": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "stitches": "On the cuff in small neat stitches, CONTINUED ON NEXT COAT.",
+          "old man": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "old watchman": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "watchman": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "man": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "old man's face": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "face": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "his face": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "eye": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "eyes": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "old man's eyes": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "ear": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "my ear": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "mouth": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "teeth": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "gap": "He takes in a breath to tell you. For half a beat the whistle through the gap in his teeth sounds just like yours.",
+          "pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "pockets": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "in pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "his pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "in his pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "old man's pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "in pockets": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "his pockets": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "in his pockets": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "in coat pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "coat": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "next coat": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "coat pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "my pocket": "In every coat a hole the size of a key. A weight in the lining. It clicks when the men bend down.",
+          "chair": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "first chair": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "chairs": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "seat": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "under chair": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "on chair": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "on first chair": "A good deal of soup has gone through that seat. On each leg a sock to save the floor.",
+          "bread": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "piece of bread": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "bit of bread": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "soft bit of bread": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "end of string": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "loaf": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "bread on string": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "crust": "A soft bit of bread hangs by a string. A blue sleeve comes in through the low window. Two fingers feel about for the knot.",
+          "lid": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "on lid": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "box lid": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "on box": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "writing": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "supper": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "on box lid": "On the lid a grown hand has added, AND FOR SUPPER TOO.",
+          "top of box": "On the lid a grown hand has added, AND FOR SUPPER TOO."
+        },
+        "answers": [
+          "chip", "pine chip", "pale chip", "fresh chip", "wood chip", "splinter", "nail",
+          "chip under nail", "chip under his nail", "hand with chip", "hand with splinter",
+          "man with chip", "man with splinter", "man with chip under his nail", "one with chip",
+          "one with splinter", "one with chip under his nail", "right", "right hand", "right one",
+          "on right", "man on right", "third", "third hand", "third man", "third one", "last",
+          "last hand", "last man", "point at chip", "point to chip", "point at splinter",
+          "point to splinter", "point right", "point at right hand", "choose chip",
+          "choose splinter", "choose right hand", "hand key to man with chip",
+          "hand key to man with splinter", "hand key to third man", "hand key to man on right",
+          "hand key to right hand", "key to man with chip", "key to right hand", "key to chip",
+          "key to splinter", "key in right hand", "key in hand with chip", "touch chip",
+          "touch splinter", "touch right hand", "third thumb", "last thumb", "right thumb",
+          "thumb with chip", "thumb with splinter", "chipped thumb", "sore thumb", "his thumb",
+          "chip thumb", "splinter thumb", "thumb with chip under nail", "touch sore thumb",
+          "touch third thumb", "touch right thumb", "point at third thumb",
+          "point to right thumb", "choose third thumb", "choose right thumb",
+          "one with pale chip", "one with chip under nail", "chip under thumbnail",
+          "thumb with pine chip", "thumb with pale chip", "thumb with wood chip", "number three",
+          "three", "3", "touch thumb with chip", "touch chipped thumb", "point to third thumb",
+          "one on right", "third mans thumb", "thumb on right", "one with splinter under nail",
+          "touch chip with my thumb", "touch thumb with splinter", "chip under his thumbnail",
+          "my thumb", "mine", "own thumb", "my own", "my own thumb", "my sore thumb", "my hand",
+          "ours", "yours", "both our thumbs", "our thumbs", "match my thumb",
+          "press my thumb to his", "touch my thumb to his"
+        ],
+        "misses": [
+          "flour", "ink", "left", "middle", "left hand", "middle hand", "first", "second",
+          "first hand", "second hand", "first man", "second man", "man with flour",
+          "man with ink", "one with flour", "one with ink", "hand with flour", "hand with ink",
+          "point at flour", "point at ink", "choose flour", "choose ink", "old man", "watchman",
+          "all", "all three", "me", "myself", "key", "cut post", "nick post", "nick ground",
+          "cut ground", "wait", "first thumb", "second thumb", "left thumb", "middle thumb",
+          "flour thumb", "ink thumb", "1", "2", "one", "two", "first one", "second one"
+        ],
+        "miss_text": "For a moment you feel the weight of another hour in your boots. Then the key turns in your grip and the chip under your own nail gives a sharp little kick.",
+        "hint": "Who else has just found out what a cut in soft pine does to a thumb?",
+        "success": "You touch the sore thumb with yours and let go. Two hands fall away. The man with the chip lifts the bar on the east stair. Below, a chair scrapes back. Then another. Then so many it sounds like rain."
+      }
+    ],
+    "after": "A boy in a blue cap goes by with a key. He has to lift it high to keep it out of the dirt. Through the low window you see a row of bent heads and spoons going up and down. The east stair is clear."
+  },
+  "artifact": {
+    "id": "short_beat_splinter_key",
+    "name": "Splinter Key",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "short_beat_supper"},
+    "description": "A small pine key cut to fit the gap where a beam meets a post. Keep it at home for +1 to one upgrade roll per day. Or feed it once to the seed for 7 motes.",
+    "hint_sensory": "a thin wedge of pine with a round hole for a thumb",
+    "notice_dc": -10,
+    "discovery_text": "On the near end of the table, beside an empty cup, lies a loose Splinter Key. It's yours if you want to take it home.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "The Splinter Key slips into the joint. The beam stays up by itself. The steward has both hands free."
+    },
+    "mote_value": 7,
+    "feed_effect": "The seed takes the key by its small end. A root makes one slow turn in the dirt. Out at the tip a blue bud folds up for the night. +7 motes.",
+    "keep_effect": "The steward taps the Splinter Key home with the heel of one hand. For the first time since you came here the house can take a deep breath without a creak."
+  }
+}
