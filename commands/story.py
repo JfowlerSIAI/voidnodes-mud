@@ -452,17 +452,19 @@ class StoryMixin:
         self._log_event("phase_change", comic_weight=3,
                         from_phase="prologue", to_phase="explorer")
 
-        # Sevarik starts where Miria found him (the prologue location)
+        # Both leads are in the room where the seed hands off sight.
         self.state["explorer_location"] = self.state.get("prologue_location", "skerry_central")
 
-        # Remove Sevarik-as-NPC (he's now the active explorer character)
+        self.state["steward_location"] = self.state["explorer_location"]
+
+        # Remove the prologue placeholder now that the explorer is active.
         for room in self.rooms.values():
             if "sevarik" in room.npcs:
                 room.remove_npc("sevarik")
         if "sevarik" in self.npcs_db:
             del self.npcs_db["sevarik"]
 
-        # Miria becomes an inactive agent on the skerry
+        # The steward stays visible here.
         self._deactivate_agent("steward")
 
         print()
