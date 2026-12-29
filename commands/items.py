@@ -691,6 +691,7 @@ class ItemsMixin:
             self._log_event("artifact_fed", comic_weight=5,
                             artifact_id=art_id, artifact_name=art["name"],
                             motes_gained=motes, total_motes=new_total)
+            display.show_maturity(self.seed, self.seed_name, motes)
             display.display_seed(self.seed.to_dict(), name=self.seed_name)
             return
 
@@ -725,6 +726,7 @@ class ItemsMixin:
                 display.success(f"\n  \u2727 {self.seed_name.upper()} GROWS STRONGER! \u2727")
                 display.seed_speak(self.seed.communicate(self.seed_name))
 
+            display.show_maturity(self.seed, self.seed_name, motes)
             display.display_seed(self.seed.to_dict(), name=self.seed_name)
             return
 

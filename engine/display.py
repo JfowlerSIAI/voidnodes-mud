@@ -283,6 +283,23 @@ def display_status(character, phase, char_key=None, consequence_meta=None):
         print(f"  Consequences: {cons_str}")
 
 
+def show_maturity(seed, name, gain, reports=None):
+    """Only a gain that crosses the lifetime goal earns the ending."""
+    fed = seed.total_motes_fed
+    if fed - gain < MATURATION_THRESHOLD <= fed:
+        lines = (
+            f"{name} is full grown! You fed your seed {fed} motes in all.",
+            "A drop of rain lands on your nose. Then a hundred more.",
+            "For the first time, the rain comes from a cloud of your own.",
+            f'"I made a sky," says {name}. "What shall we put in it?"',
+            f"You can set {seed.max_beacons} beacons now. Your world goes on.",
+        )
+        for line in lines:
+            success(line)
+        if reports is not None:
+            reports.extend(lines)
+
+
 def display_seed(seed_data, name="Tuft"):
     """Display world seed status."""
     motes = seed_data.get("motes", 0)
@@ -291,7 +308,7 @@ def display_seed(seed_data, name="Tuft"):
     if remaining > 0:
         progress = f"  ({remaining} more motes to be full grown)"
     else:
-        progress = f"  (mature)"
+        progress = f"  (mature)  Fed in all: {fed}"
     print(f"  {BRIGHT_GREEN}[{name}]{RESET} Motes: {motes}{progress}")
 
 

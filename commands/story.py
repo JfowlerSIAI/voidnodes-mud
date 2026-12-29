@@ -217,6 +217,7 @@ class StoryMixin:
                     display.success(line)
                     reports.append(line)
 
+        before_event = self.seed.total_motes_fed
         # Random event
         if random.random() < 0.4:
             events = self.events_db.get("steward_events", [])
@@ -283,6 +284,10 @@ class StoryMixin:
                             for nid in self.state.get("recruited_npcs", []):
                                 n = self.npcs_db.get(nid, {})
                                 n["mood"] = "content"
+
+        bonus = self.seed.total_motes_fed - before_event
+        if bonus:
+            display.show_maturity(self.seed, self.seed_name, bonus, reports)
 
         # ── Food consumption + spoilage ──
         if self.skerry.has_structure("storehouse") and self.skerry.food_stores:
