@@ -1,0 +1,664 @@
+{
+  "id": "pear_bench",
+  "name": "Pear Bench",
+  "trail": "On oath",
+  "biome": "orchard courts",
+  "landing_clue": "A wolf at Pear Bench is sewing a seventh button on a shirt with six holes.",
+  "aspect": {"text": "Pear Bench", "affinity": ["Notice"]},
+  "entry_room": "pear_bench_step",
+  "difficulty": "easy",
+  "scavenge_pool": ["plant_fiber", "resin", "torn_fabric"],
+  "grid": [
+    [0, 0, "pear_bench_yards"],
+    [0, 1, "pear_bench_stump"],
+    [0, 2, "pear_bench_ear"],
+    [1, 0, "pear_bench_laws"],
+    [1, 1, "pear_bench_bar"],
+    [1, 2, "pear_bench_country"],
+    [2, 1, "pear_bench_step"]
+  ],
+  "rooms": [
+    {
+      "id": "pear_bench_step",
+      "name": "The Court Step",
+      "description": "Half a flight of stone steps hangs in the dark. Six yard gates bang somewhere overhead. The top step has a square bite out of it. Two long white scrapes lead north into court. South is the skerry.",
+      "exits": {"south": "skerry_landing", "north": "pear_bench_bar"},
+      "features": [
+        {
+          "id": "pear_bench_step_square_bite",
+          "name": "Square Bite",
+          "keywords": [
+            "block", "missing block", "bite", "top step", "scrapes", "white scrapes", "square",
+            "curl", "in bite", "in the bite", "white curl", "stone", "missing stone", "top",
+            "behind bite", "behind the bite", "snail", "shell", "snail shell", "small snail",
+            "white snail", "in curl", "in the curl", "little white curl", "in stone",
+            "in the stone"
+          ],
+          "description": "In the back of the bite is half a little white curl. A snail shell split right down the stair. You could fit the tip of your pinky in it."
+        },
+        {
+          "id": "pear_bench_step_six_gates",
+          "name": "Six Gates",
+          "keywords": [
+            "gates", "gate", "yards", "six yards", "all six gates", "child", "girl", "first gate",
+            "last gate", "under gates", "under the gates"
+          ],
+          "description": "A child is going home by way of all six yards. You can tell which gate she likes best."
+        },
+        {
+          "id": "pear_bench_step_third_gate",
+          "name": "Third Gate",
+          "keywords": [
+            "favorite gate", "favourite gate", "favorite", "third", "favourite", "best gate",
+            "gate she likes best", "squeak", "which gate", "gate she likes", "her gate",
+            "her favorite", "her favourite", "gate she likes most", "third one"
+          ],
+          "description": "The third. It has a long squeak on the way out and a short one on the way in. She can play a tune on it."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_bar",
+      "name": "The Low Bar",
+      "description": "The wolf has come in a clean shirt. The widow has brought a knife. The wind has sent its boy. All three sit on one long bench. The bar is a slab cut from the court steps. In the cut face a little white snail lies shut up in the stone. West are the laws. North is the stump. A little door faces east. The steps go south.",
+      "exits": {
+        "south": "pear_bench_step",
+        "west": "pear_bench_laws",
+        "north": "pear_bench_stump"
+      },
+      "locked_exits": {
+        "east": {
+          "target": "pear_bench_country",
+          "condition": "solved:pear_bench",
+          "locked_desc": "The clerk has his foot against the door. On the far side a great many small feet scrape the floor.",
+          "open_text": "The clerk takes his foot away. Six children fall into court."
+        }
+      },
+      "features": [
+        {
+          "id": "pear_bench_bar_white_snail",
+          "name": "White Snail",
+          "keywords": [
+            "snail", "little white snail", "stone", "block", "slab", "curl", "house", "shell"
+          ],
+          "description": "The little house stands on end in the stone. In its mouth is a bed just big enough for a pear seed."
+        },
+        {
+          "id": "pear_bench_bar_shell_mouth",
+          "name": "Shell Mouth",
+          "keywords": [
+            "mouth", "in mouth", "in the mouth", "in shell", "in the shell", "in house",
+            "in the house", "bed", "seed", "pear seed", "speck", "mouth of shell", "in bed",
+            "in the bed", "under shell", "under the shell", "wool blanket"
+          ],
+          "description": "A black pear seed lies under a blanket of blue wool. One corner is turned down."
+        },
+        {
+          "id": "pear_bench_bar_blue_thread",
+          "name": "Blue Thread",
+          "keywords": [
+            "blanket", "under blanket", "under the blanket", "under wool", "under the wool",
+            "wool", "blue", "blue wool", "thread", "corner", "under corner", "under the corner",
+            "under blue wool", "under the blue wool", "under fold", "under the fold",
+            "blue blanket", "fold", "bedclothes"
+          ],
+          "description": "Under the fold is a second little hollow in the bed. Whoever got up first tucked the other one in."
+        },
+        {
+          "id": "pear_bench_bar_wind_boy",
+          "name": "Wind Boy",
+          "keywords": [
+            "boy", "his arm", "arm", "bare arm", "boy's arm", "buttons", "rolled sleeves",
+            "both sleeves", "wind", "wind's boy", "winds boy", "boy's sleeve", "sleeves",
+            "shirtsleeves", "sleeve", "white mark", "mark", "buttons on shirt", "shirt", "cuff",
+            "blue cuff", "blue sleeve", "wrist", "his wrist", "snail mark", "elbow"
+          ],
+          "description": "The youngest of the three wears a shirt that fastens on the wrong side. In the pocket something keeps taking a small round bite."
+        },
+        {
+          "id": "pear_bench_bar_wolf_paw",
+          "name": "Wolf Paw",
+          "keywords": [
+            "paw", "wolf", "wolf's paw", "paws", "wolf's shirt", "clean shirt",
+            "clean white shirt", "white shirt", "button", "thumb", "thumbs", "left paw",
+            "right paw", "buttons on cuff"
+          ],
+          "description": "Sewn to the cuff of the wolf's shirt is a flat white moon of bone. To do it up he has to borrow a thumb."
+        },
+        {
+          "id": "pear_bench_bar_shirt_pocket",
+          "name": "Shirt Pocket",
+          "keywords": [
+            "pocket", "in pocket", "in the pocket", "in his pocket", "his pocket",
+            "inside pocket", "inside the pocket", "boy's pocket", "boys pocket",
+            "pocket of shirt", "inside shirt pocket", "inside the shirt pocket",
+            "in shirt pocket", "in the shirt pocket", "in boys pocket", "in the boys pocket",
+            "in boy's pocket", "in the boy's pocket", "chewing", "in his shirt",
+            "in his shirt pocket", "finger in pocket", "boy's finger"
+          ],
+          "description": "The boy has a pear seed in his shirt pocket. Every time it bites him he puts a finger in for it to chew on."
+        },
+        {
+          "id": "pear_bench_bar_third_gate",
+          "name": "Third Gate",
+          "keywords": [
+            "favorite gate", "favourite gate", "favorite", "third", "favourite", "best gate",
+            "gate she likes best", "squeak", "which gate", "gate she likes", "her gate",
+            "her favorite", "her favourite", "gate she likes most", "third one", "under bench",
+            "under the bench", "wolf foot", "through bench", "through the bench",
+            "squeak under bench"
+          ],
+          "description": "A long squeak comes up through the bench. The wolf lifts one foot to let it out."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_laws",
+      "name": "Three Coats of Arms",
+      "description": "Three laws hang on the wall. Under a jaw, The first tooth in the flesh owns the fruit. Under a knife, Leave the stem on the tree and you may have the rest. Under an ear, A pear that falls by itself is free to all. North are the yards. East is the bar.",
+      "exits": {"east": "pear_bench_bar", "north": "pear_bench_yards"},
+      "features": [
+        {
+          "id": "pear_bench_laws_jaw",
+          "name": "Jaw",
+          "keywords": ["tooth", "teeth", "first tooth", "under jaw", "under the jaw"],
+          "description": "One tooth is on a little brass hinge. Behind it is a much bigger tooth coming in."
+        },
+        {
+          "id": "pear_bench_laws_forked_knife",
+          "name": "Forked Knife",
+          "keywords": [
+            "knife", "knife on wall", "tip", "blade", "fork", "glasses", "pair of glasses"
+          ],
+          "description": "The knife on the wall has a little fork at the tip. Someone has hung a pair of glasses on it."
+        },
+        {
+          "id": "pear_bench_laws_third_law",
+          "name": "Third Law",
+          "keywords": [
+            "ear", "tin ear", "under ear", "under the ear", "wall", "law of ear", "my ear",
+            "little ear", "last law", "ear to wall", "ear against wall", "voice", "small voice",
+            "law under ear"
+          ],
+          "description": "You put your ear to the wall. A long way down a small voice is reading the law aloud. It gets as far as ALL and starts again."
+        },
+        {
+          "id": "pear_bench_laws_word_for_everyone",
+          "name": "Word for Everyone",
+          "keywords": [
+            "all", "free to all", "everyone", "free", "to all", "us", "pipe", "hole",
+            "under floor", "under the floor", "little pipe", "word all"
+          ],
+          "description": "'Does that mean us too?' A little pipe takes the question away under the floor."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_yards",
+      "name": "The Foot of Six Yards",
+      "description": "Six long yards run to a point at the stump to the east. Each has a little gate with a latch too high for a child. Each has a string from the latch to a cut in the wood. The old game is there on the fence in six cuts. A fist holds a pear through five knocks. At six the fingers fly wide. South are the laws.",
+      "items": ["plant_fiber"],
+      "exits": {"east": "pear_bench_stump", "south": "pear_bench_laws"},
+      "features": [
+        {
+          "id": "pear_bench_yards_gate_post",
+          "name": "Gate Post",
+          "keywords": [
+            "post", "gate", "gates", "latch", "latches", "under latch", "under the latch"
+          ],
+          "description": "Below the latch a girl has kept a record of her height. There are two marks for today, one in boots."
+        },
+        {
+          "id": "pear_bench_yards_gate_string",
+          "name": "Gate String",
+          "keywords": [
+            "string", "strings", "cord", "knot", "two loops", "loops", "loop", "mitten"
+          ],
+          "description": "Halfway up the string is a knot with two loops. Just the height for a very small hand in a mitten."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_stump",
+      "name": "The Last Ring",
+      "description": "A pear stump stands all alone at the foot of six yards. Six deep cuts run side by side across its rim. In each cut lies a taut string. The wood between the cuts is worn as smooth as teeth. West are the yards. East is a great ear. South is the court.",
+      "exits": {
+        "west": "pear_bench_yards",
+        "east": "pear_bench_ear",
+        "south": "pear_bench_bar"
+      },
+      "features": [
+        {
+          "id": "pear_bench_stump_blue_snag",
+          "name": "Blue Snag",
+          "keywords": [
+            "snag", "snags", "six snags", "blue", "wool", "blue wool", "thread", "cuff"
+          ],
+          "description": "A loop of blue wool sticks up out of a crack in the wood. A little red ant goes through it like a circus horse."
+        },
+        {
+          "id": "pear_bench_stump_sixth_cut",
+          "name": "Sixth Cut",
+          "keywords": [
+            "last cut", "sixth", "last groove", "sixth groove", "in sixth cut",
+            "in the sixth cut", "in last cut", "in the last cut", "wood grain", "grain",
+            "up close", "up the close", "sixth string", "last string", "side of stump", "in bark",
+            "in the bark", "bark", "opposite side"
+          ],
+          "description": "The sixth cut turns up at the very end. On the far side of the stump are two small dents, just big enough to take the toes of a pair of shoes."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_ear",
+      "name": "The Ear of the Court",
+      "description": "A great tin ear cups the air above the gates. Its pipe goes under the floor to the brass wrist at the bar. On the pipe six little hammers stand in a row. Each waits for the bang of its own gate. The last has a long thin nose that slips under a catch. West is the stump.",
+      "items": ["wire"],
+      "exits": {"west": "pear_bench_stump"},
+      "features": [
+        {
+          "id": "pear_bench_ear_brass_wrist",
+          "name": "Brass Wrist",
+          "keywords": [
+            "wrist", "under floor", "under the floor", "hammers", "hammer", "nose", "catch",
+            "cuff", "watch", "little watch", "time"
+          ],
+          "description": "Through a hole in the floor you can see the cuff of the brass wrist. Someone has scratched a watch on it. It is half past six."
+        },
+        {
+          "id": "pear_bench_ear_tin_ear",
+          "name": "Tin Ear",
+          "keywords": [
+            "ear", "great ear", "in ear", "in the ear", "inside ear", "inside the ear", "folds",
+            "pink ear", "in tin", "in the tin", "tin", "great tin ear", "inside tin ear",
+            "inside the tin ear"
+          ],
+          "description": "Deep in the folds of the tin is a small pink ear. It listens for the quiet bits."
+        },
+        {
+          "id": "pear_bench_ear_lip_of_the_pipe",
+          "name": "Lip of the Pipe",
+          "keywords": [
+            "pipe", "little pipe", "underside", "underside of pipe", "lip", "lip of pipe",
+            "mouth", "lips", "answer", "voice", "under pipe", "under the pipe", "down pipe",
+            "down the pipe", "pipe under floor", "end of pipe"
+          ],
+          "description": "On the underside of the pipe is a hole just big enough to put your lips to. Round the lip of the hole someone has cut the word YES."
+        },
+        {
+          "id": "pear_bench_ear_daylight",
+          "name": "Daylight",
+          "keywords": [
+            "seventh gate", "number seven", "seven", "seventh", "yes", "word yes", "seventh bang",
+            "gate seven", "lookout", "in hole", "in the hole", "through hole", "through the hole",
+            "through pipe", "through the pipe", "other gate", "hole in pipe", "hole"
+          ],
+          "description": "Far down the pipe a square of daylight opens in the dark. You can hear a long squeak on the way out and a short one on the way in."
+        }
+      ]
+    },
+    {
+      "id": "pear_bench_country",
+      "name": "The Fourth Country",
+      "description": "A schoolroom just big enough for six desks. Out past the cut ends of the boards a pear turns slowly in the dark. On a strip of black wall the first word is in a big hand. The rest slopes down to the floor. WHOEVER gets the pear must save the seeds. The little door west leads to court.",
+      "exits": {"west": "pear_bench_bar"},
+      "features": [
+        {
+          "id": "pear_bench_country_last_desk",
+          "name": "Last Desk",
+          "keywords": [
+            "desk", "desks", "sixth desk", "in desk", "in the desk", "under desk",
+            "under the desk", "book", "last page", "drawing", "gate", "latch"
+          ],
+          "description": "The first drawing shows a gate with a latch on both sides. In the next drawing two small hands reach through and shake."
+        },
+        {
+          "id": "pear_bench_country_first_word",
+          "name": "First Word",
+          "keywords": [
+            "whoever", "first word on wall", "letter o", "door", "little door", "on wall",
+            "on the wall", "strip", "words", "first letter", "black wall", "big hand", "hand",
+            "wall", "through wall", "through the wall", "past wall", "past the wall",
+            "through letter o", "through the letter o", "through door", "through the door",
+            "through o", "through the o", "o in whoever", "first o", "word", "law", "chalk",
+            "blackboard", "on blackboard", "on the blackboard", "strip of black wall"
+          ],
+          "description": "The O is a little door cut right through the wall. On the far side a girl is halfway down the hill."
+        },
+        {
+          "id": "pear_bench_country_near_desk",
+          "name": "Near Desk",
+          "keywords": [
+            "near the desk", "teeth", "lid", "under lid", "under the lid", "drawing of pear",
+            "pear drawing", "inside pear", "inside the pear", "inside of pear",
+            "inside the of pear", "bed", "in bed", "in the bed", "first desk", "closest desk",
+            "nearest desk", "under near desk", "under the near desk", "drawing under lid",
+            "second drawing", "inside desk", "inside the desk", "under first desk",
+            "under the first desk", "six seeds", "black seeds", "in pear", "in the pear",
+            "new drawing", "seed bed", "seeds"
+          ],
+          "description": "Under the lid is a drawing of the inside of a pear. Six little black seeds in one long bed. The wolf has drawn in the teeth."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Who Opened the Hand",
+    "steps": [
+      {
+        "room": "pear_bench_bar",
+        "question": "How do you put a fourth set of teeth on the court pear?",
+        "prompt": "The charge is making the tree let go. The wolf is on his feet to plead guilty. The clerk waves him down. Only a country with teeth in the case may try it. The soft wax pear bears three bites. There is room for one more.",
+        "details": {
+          "pear": "Wax over a hard core. A cool bare cheek turns your way.",
+          "wax": "It gives under a nail. It smells faintly of honey.",
+          "wax pear": "Three mouths have left their marks. The fourth side is smooth.",
+          "court pear": "There is a good mouthful of wax on the near side.",
+          "bites": "One deep, one neat, one with a front tooth out.",
+          "marks": "Even the gap in the boy's teeth has a place in the record.",
+          "teeth": "The clerk has a little brush ready to get the wax out of yours.",
+          "hand": "A brass copy of a child's fist. A bit of tin pipe sticks out of the cuff.",
+          "brass hand": "Its fingers close round the stem. The pear hangs at the height of your mouth.",
+          "stem": "A green stem, whole from tip to pear.",
+          "wolf": "He has done up his shirt wrong. A folded note peeks out between two buttons.",
+          "shirt": "A folded note peeks out where he missed a button.",
+          "buttons": "Two in one hole. In the gap below is a folded note.",
+          "note": "\"If they put stones in you, come to our yard first. We have a wheelbarrow.\" The W has six legs. On the fold is a little map.",
+          "folded note": "\"If they put stones in you, come to our yard first. We have a wheelbarrow.\" The W has six legs. On the fold is a little map.",
+          "fold": "A little map shows a road round the hill to a well.",
+          "map": "The well is crossed out so hard the pencil went through. Six small arrows point the long way home.",
+          "little map": "The well is crossed out so hard the pencil went through. Six small arrows point the long way home.",
+          "widow": "She pares a curl off her thumbnail. Her knife has a fine straight edge.",
+          "knife": "Sharp enough to split a hair. The back is thick and round.",
+          "boy": "He puts the tip of his tongue through the gap in his teeth.",
+          "wind": "Its boy has a whistle on a cord and a gap in his teeth.",
+          "clerk": "He has a blank seal and a mouth full of pins.",
+          "bar": "There is a little step for the short of tooth.",
+          "snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "white snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "little white snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "stone": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "in stone": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "house": "A pear seed. Someone has made a bed for it in there.",
+          "shell": "A pear seed. Someone has made a bed for it in there.",
+          "in shell": "A pear seed. Someone has made a bed for it in there.",
+          "in house": "A pear seed. Someone has made a bed for it in there.",
+          "speck": "A pear seed. Someone has made a bed for it in there.",
+          "black speck": "A pear seed. Someone has made a bed for it in there.",
+          "seed": "The blanket is a scrap of blue wool. It has been turned down at one corner.",
+          "pear seed": "The blanket is a scrap of blue wool. It has been turned down at one corner.",
+          "bed": "The blanket is a scrap of blue wool. It has been turned down at one corner."
+        },
+        "answers": [
+          "bite", "bite pear", "bite wax", "bite wax pear", "bite court pear", "bite into pear",
+          "bite into wax pear", "bite it", "bite fruit", "bite into fruit", "bite soft wax",
+          "bite bare cheek", "bite cheek", "sink teeth into pear", "sink my teeth into pear",
+          "put teeth in pear", "put my teeth in pear", "leave bite", "leave bite mark",
+          "make bite mark", "mark pear with teeth", "teeth", "my teeth", "chomp", "chomp pear",
+          "nibble pear", "bite into wax", "press teeth into wax", "bite down",
+          "bite soft wax pear"
+        ],
+        "misses": [
+          "wolf", "blame wolf", "accuse wolf", "guilty", "plead guilty", "point at wolf",
+          "wolf did it", "widow", "boy", "wind", "knife", "cut pear", "sign", "sign name",
+          "swear", "swear oath", "let wolf plead", "let him plead", "let wolf plead guilty",
+          "wolf pleads guilty", "let wolf speak", "hear wolf", "let wolf talk", "hear him out",
+          "let him speak", "listen to wolf", "let wolf confess"
+        ],
+        "miss_text": "The clerk hands you a pen. Both ends are wet with spit. On closer study it is a little brush for getting wax out of teeth.",
+        "hint": "The boy got his country in with one front tooth missing. You have enough.",
+        "success": "The clerk takes a cast of your teeth. Now there are four countries. He puts a real pear in your fist. You are the tree. At six bangs you must let go. The boy says, \"I pulled one string. Just one. The pear fell by itself.\" North at the stump you can try it his way."
+      },
+      {
+        "room": "pear_bench_stump",
+        "question": "Can one finger on just one string open all six gates at the stump?",
+        "prompt": "The boy points to the string in the first cut. He says he gave it one little tug. Six strings lie snug in six cuts. A finger fits under each. The latches are set.",
+        "details": {
+          "stump": "The cuts go clear across the last ring. There is no hollow under them.",
+          "ring": "Six cuts, six strings. Nothing joins one to the next.",
+          "wood": "The high bits between the cuts shine. Something has gone across them many times.",
+          "cuts": "Each keeps its string well apart from the next. Across all six runs a single fresh streak of blue.",
+          "six cuts": "One string to a cut. A fresh blue streak runs across the lot.",
+          "cut": "A string sits in the bottom. You could hook it with a finger.",
+          "first cut": "The string runs straight out to the latch of the nearest gate.",
+          "in cuts": "Six strings. No knots, no loops between them.",
+          "in first cut": "One string, free of all the rest.",
+          "strings": "Each leads to a different latch. Each has a dab of blue at the same spot.",
+          "six strings": "Six separate lines to six separate gates. A sleeve could brush the lot.",
+          "string": "It goes tight when you slip a finger under it. A latch tips up a hair.",
+          "first string": "It leads to the nearest gate. There is a bit of blue fluff caught in the twist.",
+          "one string": "There is room to tug it without brushing its neighbors.",
+          "latches": "Each has a spring to set it again after the gate bangs shut.",
+          "latch": "A short tug would lift it.",
+          "gate": "A hard spring holds it shut. It wants to bang.",
+          "gates": "Each gate has a spring and a tin plate for a good loud bang.",
+          "finger": "The boy's finger is bare. His sleeve is blue wool.",
+          "boy": "He keeps pulling his blue sleeve down over his hand.",
+          "sleeve": "Blue wool. Six little snags in a row along the cuff.",
+          "cuff": "Six little snags in the blue wool, just as far apart as the cuts.",
+          "blue": "A streak of blue wool. It starts at the first cut and runs out past the sixth.",
+          "streak": "Blue wool dragged across the grain.",
+          "fluff": "Blue wool, like the boy's sleeve.",
+          "pear": "You have it safe in your other hand."
+        },
+        "answers": [
+          "tug", "tug string", "tug on string", "tug one string", "tug on one string",
+          "tug first string", "tug on first string", "tug it", "pull", "pull string",
+          "pull on string", "pull one string", "pull on one string", "pull first string",
+          "pull on first string", "pull it", "pull string in first cut",
+          "tug string in first cut", "pull string with finger", "tug string with finger", "pluck",
+          "pluck string", "pluck one string", "pluck first string", "pluck it", "hook string",
+          "hook first string", "hook one string", "lift string", "lift first string",
+          "lift one string", "try first string", "try one string", "first string", "one string",
+          "string", "first", "one", "tug strings", "pull strings", "pluck strings",
+          "pull just one string", "pull one", "tug first", "tug one", "lift one",
+          "tug first string once", "pull first string once", "pull one string once",
+          "pull string one"
+        ],
+        "misses": [
+          "pull all strings", "pull six strings", "tug all strings", "tug six strings",
+          "pluck all strings", "pluck six strings", "all", "all six", "six", "six strings",
+          "strum", "strum strings", "strum all strings", "strum six strings", "sweep strings",
+          "brush strings", "open gates", "ring gates", "blow", "blow on strings", "slide",
+          "brush them", "slide hand", "slide hand across strings", "slide over strings",
+          "pull six", "all six strings", "sweep all strings", "yes", "no", "only one",
+          "brush cuff across strings", "brush sleeve across strings", "brush cuff",
+          "brush sleeve", "brush strings with cuff", "brush strings with sleeve",
+          "brush all strings", "slide my hand down smooth rim", "slide hand down smooth rim",
+          "slide free hand down smooth rim", "slide free hand down rim", "slide my hand down rim",
+          "slide hand down rim", "slide hand along rim"
+        ],
+        "miss_text": "The boy sits on five strings. His small seat is just wide enough. He leaves you the one he swore to.",
+        "hint": "Give him the best chance you can. Try the very line he points to, all by itself.",
+        "success": "Bang. One sparrow leaves one fence. Five more sit tight. Your fist stays shut. The boy shows you where he stood to catch it. As he reaches out, his blue cuff catches on the first string. Six snags in that cuff. Six cuts in the wood."
+      },
+      {
+        "room": "pear_bench_stump",
+        "question": "What stroke across the six cuts will make your pear hand open?",
+        "prompt": "Your fist holds the pear. Your free hand can slide down the smooth rim like a sled on ice. Six strings stick up in its path.",
+        "details": {
+          "stump": "The rim is just the right height to slide the side of your hand along it.",
+          "rim": "Downhill all the way. One good slide would catch the lot.",
+          "cuts": "The strings rise a little above the lip of each cut when the gates are set.",
+          "six cuts": "The six little bridges of string stand up in the path of your hand.",
+          "strings": "A sweep across the row would catch them one by one.",
+          "six strings": "They stand proud of the wood, like strings on a fiddle.",
+          "string": "One bang to a string. There are six within a hand's span.",
+          "row": "Near to far, six strings in the way of one long stroke.",
+          "tufts": "The first is a thick little curl. The last is a single hair.",
+          "wool": "A sleeve came this way fast enough to leave some of itself behind.",
+          "blue wool": "One blue trail across all six strings.",
+          "cuff": "The boy tucks the torn edge well up his sleeve.",
+          "sleeve": "The wool on the side of his fist is worn right through.",
+          "hand": "One hand holds the pear. The edge of the other can skim the whole row.",
+          "free hand": "A little lower and the side of your hand will catch the strings as it goes.",
+          "pear hand": "Five fingers and a thumb would be handy. You have to count the bangs by ear.",
+          "pear": "Heavy in your fist. It will have a short fall onto the grass.",
+          "boy": "He cups his cap low, well past the last cut. He knows where to wait.",
+          "gates": "Six shut gates. Six springs drawn tight.",
+          "grass": "A little hollow in the grass, the size of a pear.",
+          "slope": "Downhill all the way. One good slide would catch the lot.",
+          "wood": "Downhill all the way. One good slide would catch the lot.",
+          "smooth rim": "Downhill all the way. One good slide would catch the lot.",
+          "cap": "He cups his cap low, well past the last cut. He knows where to wait."
+        },
+        "answers": [
+          "sweep", "sweep hand", "sweep free hand", "sweep strings", "sweep all strings",
+          "sweep six strings", "sweep across strings", "sweep across all strings",
+          "sweep across six strings", "sweep across cuts", "sweep across six cuts",
+          "sweep hand across strings", "sweep hand across cuts", "sweep hand along rim",
+          "sweep along rim", "sweep rim", "sweep cuts", "sweep row", "sweep across row",
+          "sweep cuff", "sweep sleeve", "sweep cuff across strings",
+          "sweep sleeve across strings", "strum", "strum strings", "strum six strings",
+          "strum all strings", "strum all six", "strum all six strings", "strum cuts",
+          "brush strings", "brush across strings", "brush all strings", "brush six strings",
+          "brush cuts", "slide hand across strings", "slide hand along rim",
+          "slide hand across cuts", "slide hand", "drag hand across strings",
+          "drag sleeve across strings", "drag cuff across strings", "stroke strings",
+          "stroke all strings", "rake strings", "rake hand across strings", "swipe",
+          "swipe strings", "swipe across strings", "skim strings", "pluck strings",
+          "pluck all strings", "pluck six strings", "pluck all six strings", "pull all strings",
+          "pull six strings", "pull all six strings", "tug all strings", "tug six strings",
+          "all six", "all strings", "six strings", "all six strings", "slide", "slide across",
+          "slide across strings", "slide down rim", "slide along rim", "slide hand down rim",
+          "slide hand over strings", "slide free hand", "slide sleeve", "slide cuff",
+          "slide across all six", "slide hand across", "slide free hand across strings",
+          "slide across all six strings", "slide over strings", "slide along strings",
+          "slide down strings", "slide hand along strings", "slide down", "play strings",
+          "sweep across all six", "sweep all six strings", "play fiddle", "play all six",
+          "brush cuff across strings", "brush sleeve across strings", "brush cuff",
+          "brush sleeve", "brush strings with cuff", "brush strings with sleeve",
+          "slide down smooth rim", "slide down it", "slide it down", "slide it", "slide along",
+          "slide it across", "slide it along rim", "slide down with hand", "slide my hand",
+          "slide hand along smooth rim", "slide hand down smooth rim",
+          "slide free hand down smooth rim", "slide side of hand down rim", "slide palm down rim",
+          "slide free hand along rim", "slide free hand down rim", "slide free hand down",
+          "slide my free hand down smooth rim", "slide my hand down smooth rim",
+          "slide my hand down rim", "slide hand down", "slide hand down it", "let hand slide",
+          "let hand slide down rim", "slide hand like sled", "slide down like sled", "sled",
+          "sled down rim", "slide like sled", "sweep free hand down rim",
+          "slide free hand along smooth rim"
+        ],
+        "misses": [
+          "tug", "tug string", "tug one string", "tug first string", "pull", "pull string",
+          "pull one string", "pull first string", "pluck", "pluck string", "pluck first string",
+          "first string", "one string", "open hand", "open fist", "let go", "let go of pear",
+          "shake tree", "shake hand", "shake stump", "knock", "knock six times"
+        ],
+        "miss_text": "The sparrow on the first fence has had enough. It walks the whole length of the row on foot, stepping over each string in turn.",
+        "hint": "A fiddle has fewer strings. You could still play this one with the edge of your hand.",
+        "success": "Bang bang bang bang bang BANG. Your fist flies open. The boy catches the pear in his cap. On the edge of your sleeve are six little snags just like his. South at the bar the clerk wants to see your sleeve."
+      },
+      {
+        "room": "pear_bench_bar",
+        "question": "Who made the pear fall?",
+        "prompt": "The wolf bites his pear off. The widow cuts hers free. Both stems stay in the brass fists. The boy says his pear fell by itself. Your sleeve tells the same tale as someone else's. Whose? The clerk sets up a strip of black wall and lays out the chalk. Your country is due a law.",
+        "details": {
+          "wolf": "The wolf gets up again. Very gently the clerk takes his paw and closes it round a stem. The wolf eats the pear out of his own fist. He looks down at what he is still holding. He sits down.",
+          "shirt": "The wolf has ironed it himself. He thought he might have to stand up in it for a long time.",
+          "teeth": "The wolf's bite went through the neck of the pear. The stem is still in the fist.",
+          "bite": "There is a wet white stump of pear under the first fist.",
+          "widow": "She shows both sides of her blade. A round slice of pear skin sticks to one.",
+          "knife": "It passed just below the brass thumb. The cut end of the stem is flat as a coin.",
+          "boy": "He keeps one hand in his pocket. A blue thread dangles from his cuff.",
+          "wind": "The wind sent a boy with a blue cuff. The wind has no cuffs of its own.",
+          "cuff": "Six snags in a row. One for each cut at the stump.",
+          "sleeve": "Six snags along the edge of the boy's hand.",
+          "hands": "The first two fists could go on holding those stems all winter. The third has let go.",
+          "hand": "A little brass catch under the wrist lifts at the sixth bang.",
+          "brass hand": "The catch has sprung. The fingers stand open.",
+          "palms": "A bitten stem, a cut stem, an empty palm.",
+          "stems": "One ragged, one sliced through. Both still held tight.",
+          "stem": "The boy's pear alone has brought its whole stem away with it.",
+          "pear": "The boy's pear still has its stem and a little green flag of leaf.",
+          "pears": "Two bare pears. One with a stem and leaf.",
+          "charge": "Making the tree let go. The clerk has had to rub out the word theft twice.",
+          "clerk": "He can draw a paw, a hand with a knife or a small hand in a long cuff.",
+          "door": "Six noses make six small drafts under the door.",
+          "snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "white snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "little white snail": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "stone": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "in stone": "Its house has five turns. In the mouth of the house is a speck of black.",
+          "house": "A pear seed. Someone has made a bed for it in there.",
+          "shell": "A pear seed. Someone has made a bed for it in there.",
+          "in shell": "A pear seed. Someone has made a bed for it in there.",
+          "in house": "A pear seed. Someone has made a bed for it in there.",
+          "speck": "A pear seed. Someone has made a bed for it in there.",
+          "black speck": "A pear seed. Someone has made a bed for it in there.",
+          "seed": "The blanket is a scrap of blue wool. It has been turned down at one corner.",
+          "pear seed": "The blanket is a scrap of blue wool. It has been turned down at one corner.",
+          "bed": "The blanket is a scrap of blue wool. It has been turned down at one corner.",
+          "his sleeve": "He keeps one hand in his pocket. A blue thread dangles from his cuff.",
+          "blue sleeve": "He keeps one hand in his pocket. A blue thread dangles from his cuff.",
+          "wall": "The wall is on little wheels. Most of the chalk dust is down near the floor.",
+          "law": "The wall is on little wheels. Most of the chalk dust is down near the floor.",
+          "chalk": "The wall is on little wheels. Most of the chalk dust is down near the floor.",
+          "fourth law": "The wall is on little wheels. Most of the chalk dust is down near the floor.",
+          "black wall": "The wall is on little wheels. Most of the chalk dust is down near the floor.",
+          "my sleeve": "Six little snags in a row. You put the boy's cuff over yours. The light shines through six holes.",
+          "my cuff": "Six little snags in a row. You put the boy's cuff over yours. The light shines through six holes.",
+          "wrist": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "brass wrist": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "under wrist": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "catch": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "brass catch": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "little brass catch": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "under brass wrist": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "bang": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "sixth bang": "A catch like a little brass thumb. A thread of blue wool is caught under the nail.",
+          "his wrist": "A small white O peeps out from under the cuff.",
+          "boy's wrist": "A small white O peeps out from under the cuff.",
+          "boy wrist": "A small white O peeps out from under the cuff.",
+          "other wrist": "A small white O peeps out from under the cuff.",
+          "under cuff": "A small white O peeps out from under the cuff.",
+          "under sleeve": "A small white O peeps out from under the cuff."
+        },
+        "answers": [
+          "boy", "wind boy", "winds boy", "wind's boy", "boy in blue", "boy with blue cuff",
+          "boy with blue sleeve", "small hand", "hand in long cuff", "small hand in long cuff",
+          "blue cuff", "cuff", "boy did it", "it was boy", "boy lied", "blame boy", "accuse boy",
+          "charge boy", "name boy", "choose boy", "point at boy", "point to boy", "draw boy",
+          "draw boys hand", "draw boy's hand", "draw small hand", "draw cuff", "boys hand",
+          "boy's hand", "blame wind boy", "accuse wind boy", "accuse winds boy",
+          "accuse wind's boy", "wind sent boy", "third", "third hand", "boy did",
+          "wind boy did it", "boy in blue sleeve", "boys sleeve", "boys cuff", "blue sleeve",
+          "wind sent its boy", "son of wind", "wind s boy", "he did", "child", "show cuff",
+          "show sleeve", "show boys sleeve", "match cuffs", "compare sleeves", "boy from wind",
+          "write boy", "call boy", "call wind boy", "call boy of wind", "call wind's boy"
+        ],
+        "misses": [
+          "wolf", "paw", "draw paw", "draw wolf", "blame wolf", "accuse wolf", "charge wolf",
+          "name wolf", "choose wolf", "point at wolf", "point to wolf", "wolf did it", "widow",
+          "knife", "draw knife", "draw widow", "blame widow", "accuse widow", "charge widow",
+          "name widow", "choose widow", "point at widow", "point to widow", "widow did it",
+          "wind", "blame wind", "accuse wind", "tree", "ground", "nobody", "no one", "all three",
+          "me", "my hand", "first", "second", "write law", "write fourth law", "make law",
+          "make fourth law", "write on wall", "write with chalk", "chalk", "chalk law", "govern",
+          "write new law", "write", "my sleeve", "call wolf", "call widow", "call tree",
+          "call clerk", "call pear", "call hand", "mine", "mine does", "my own", "my own sleeve",
+          "mine too", "my coat", "mine and his", "my country"
+        ],
+        "miss_text": "You write the first word of your law. WHOEVER. Six little hands reach round the door for the chalk. The clerk still needs a name for the charge.",
+        "hint": "Put your cuff beside his. Count the snags.",
+        "success": "The clerk draws a small hand with a long blue cuff. The boy owns up. He gets six days of lifting latches for small children. The wolf gets his bus fare back. Six little hands wheel the wall away east."
+      }
+    ],
+    "after": "The boy has rolled up both sleeves. High on one bare arm is the round white mark of a snail. The wolf is teaching him how to do the buttons with one hand. The little door east stands free."
+  },
+  "artifact": {
+    "id": "pear_bench_mold",
+    "name": "Pear Mold",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "pear_bench_country"},
+    "description": "A hollow wax pear in two halves. Your teeth have left a seal on one cheek. Keep it for torn fabric and resin to make a rope. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a smell of warm wax and ripe pear",
+    "notice_dc": -10,
+    "discovery_text": "On the nearest desk lies the Pear Mold. You can take it home in one hand. A small thumb fits in the gap where the boy's tooth should be.",
+    "keep_items": ["torn_fabric", "resin"],
+    "keep_effect": "You part the two halves. Six little holes lead out of the bed. Far down the cut a row of white teeth takes hold of the bank. You have torn fabric from the bed and resin from the seam. Enough for a rope to go down and see how they're doing.",
+    "mote_value": 7,
+    "feed_effect": "The seed takes the whole pear in one bite. Six small bangs run down its roots. A seventh comes from far below, where no one knew there was a gate. +7 motes."
+  }
+}
