@@ -200,6 +200,10 @@ class Session:
         # Discard the candidate on failure. Never acknowledge a partial write.
         game = copy.deepcopy(self.game)
         game.focus(self.role(seat))
+        if (getattr(game, "_sky_seat", None) != seat
+                or parser.parse(raw) not in (("seek", ["farther", "yes"]), ("seek", ["further", "yes"]))):
+            game._sky_warning = None
+        game._sky_seat = seat
         with redirect_stdout(io.StringIO()) as out:
             game.act(raw)
             if game.state["current_phase"] == "steward":

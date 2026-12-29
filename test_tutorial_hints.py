@@ -13,6 +13,8 @@ from main import Game
 
 class DiscoveryTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -100,3 +102,36 @@ class DiscoveryTests(unittest.TestCase):
                 self.run_game("load tuft", "seek " + phrase, "quit")
                 self.assertEqual(save.load_game("tuft")["explorer_location"], "ws_shore")
                 save.save_game(before)
+
+    def test_custom_leads_keep_their_roles(self):
+        text = self.run_game("bond", "Fern", "open eyes", "hero steward Ash curls grey",
+                             "hero explorer Moss crop blue", "east", "north", "switch Moss",
+                             "hero steward Elm", "look Elm", "quit")
+        self.assertIn("1 fate point", text)
+        self.assertIn("SWITCH EXPLORER", text)
+        self.assertIn("Elm has curls and grey eyes.", text)
+        self.assertNotIn("Sevarik", text)
+        state = save.load_game("fern")
+        self.assertEqual(state["explorer"]["name"], "Moss")
+        self.assertNotIn("ash", state["agents"])
+        self.assertEqual(state["agents"]["elm"]["role"], "steward")
+        self.run_game("1", "hero explorer Elm", "hero explorer Fern",
+                      "hero explorer Leaf curls fog", "switch Elm", "quit")
+        state = save.load_game("fern")
+        self.assertEqual(state["current_phase"], "steward")
+        self.assertEqual(state["explorer_name"], "Moss")
+
+    def test_the_skerry_moves_only_on_confirm_and_remembers_visits(self):
+        text = self.run_game("skip", "east", "south", "seek apple slope", "seek sun",
+                             "seek home", "seek farther", "look", "seek farther yes", "quit")
+        self.assertEqual(save.load_game("tuft")["sky"]["passed"], [])
+        self.assertIn("lose these places", text)
+        self.run_game("1", "2x seek farther yes", "quit")
+        self.assertEqual(save.load_game("tuft")["sky"]["passed"], [])
+        self.run_game("1", "seek farther", "seek farther yes", "quit")
+        state = save.load_game("tuft")
+        self.assertEqual(len(state["sky"]["near"]), 4)
+        self.run_game("1", "seek ice", "quit")
+        self.assertEqual(save.load_game("tuft")["explorer_location"], "skerry_landing")
+        self.run_game("1", "seek sun", "quit")
+        self.assertEqual(save.load_game("tuft")["explorer_location"], "ws_shore")

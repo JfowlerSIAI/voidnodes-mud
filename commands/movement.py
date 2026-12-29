@@ -2,7 +2,7 @@
 
 import random
 
-from engine import display, dice, grafting
+from engine import display, dice, grafting, horizon
 from engine.aspects import normalize_aspect
 
 
@@ -72,6 +72,10 @@ class MovementMixin:
                 if (zone.get("landing_clue") and zone["entry_room"] in self.rooms
                         and key not in self.state.get("grafted_zones", {})):
                     crossings["seek:" + key] = self.rooms[zone["entry_room"]]
+        if room.id == "skerry_landing":
+            local = horizon.nearby(self.state)
+            return {d: t for d, t in crossings.items()
+                    if t.zone in local or horizon.known(self, t.zone)}
         return crossings
 
     def _get_zone_aspect_for_zone(self, zone_id):
@@ -123,14 +127,18 @@ class MovementMixin:
             return "A beacon shines here."
         return self._entry_block(zone_id) or "You can set a beacon here."
 
+    def cmd_zones(self, args):
+        room = self.current_room()
+        if not room or room.id != "skerry_landing":
+            display.info("You can see the paths from the landing pad.")
+            return
+        self._show_landing_pad_destinations(room)
+
     def _show_landing_pad_destinations(self, room):
-        """Show available void destinations from the landing pad."""
+        """Show only this stretch of sky. Old paths still work by name."""
         if self.state["current_phase"] != "explorer":
+            display.info("The explorer can see the paths.")
             return
-        # Guard against showing twice in the same turn
-        if getattr(self, "_destinations_shown_this_turn", False):
-            return
-        self._destinations_shown_this_turn = True
         crossings = self._get_void_crossings(room)
         if not crossings:
             return
@@ -146,6 +154,25 @@ class MovementMixin:
             destinations.append((target.zone, aspect, depleted))
         if not destinations:
             return
+        if room.id == "skerry_landing":
+            local = horizon.nearby(self.state)
+            destinations = [d for d in destinations if d[0] in local]
+            for key, aspect, spent in destinations:
+                zone = self.state["zones"][key]
+                name = zone["name"]
+                trail = zone.get("trail")
+                label = f"{name} · {trail}" if trail else name
+                display.prose(display.aspect_text(label))
+                display.narrate(zone.get("landing_clue") or aspect)
+                if spent:
+                    display.prose(f"(cleared • {self._entry_note(key)})")
+            display.prose(f"SEEK a name. It costs 1 mote to go. Home is free. You have {self.seed.motes}.")
+            if next(horizon.ahead(self), None):
+                display.prose("SEEK FARTHER shows what you would leave behind.")
+            if any(t.zone not in local for t in crossings.values()):
+                display.prose("MAP ALL shows old paths. SEEK a name to go back.")
+            return
+
         print()
         display.seed_speak("I sense nodes in the void...")
         for zone_id, aspect, depleted in destinations:
@@ -185,6 +212,9 @@ class MovementMixin:
             return None, None
 
         if room.id == "skerry_landing":
+            for direction, target in crossings.items():
+                if query == self._get_zone_display_name(target.zone).lower():
+                    return direction, target
             clue = query.removeprefix("the ")
             for direction, target in crossings.items():
                 if clue in LANDING_CLUES.get(target.zone, ()):
@@ -270,6 +300,9 @@ class MovementMixin:
         if not room:
             return
 
+        if args[0] in ("farther", "further"):
+            horizon.advance(self, args[1:], getattr(self, "_last_sky_warning", None))
+            return
         crossings = self._get_void_crossings(room)
         if not crossings:
             display.error("There are no void crossings from here.")
@@ -437,7 +470,10 @@ class MovementMixin:
         if not room:
             return
 
-        crossings = self._get_void_crossings(room, include_drifters=False)
+        if room.id == "skerry_landing" and self.state["sky"]["passed"]:
+            self._show_landing_pad_destinations(room)
+            return
+        crossings = self._get_void_crossings(room)
         if not crossings:
             display.error("There's no void to cross here.")
             return
@@ -524,6 +560,9 @@ class MovementMixin:
         if room.zone != target_room.zone and not grafting.is_joined_crossing(self.state, room.id, target_room.id):
             if self.state["current_phase"] != "explorer":
                 display.seed_speak(f"The void crossing is too dangerous. {self.explorer_name} can handle it.")
+                return
+            if room.id == "skerry_landing" and direction not in self._get_void_crossings(room):
+                display.info("That light is gone.")
                 return
             display.narrate("The void stretches before you.")
             if target_room.zone == "skerry":

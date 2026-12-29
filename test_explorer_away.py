@@ -9,14 +9,17 @@ from unittest.mock import patch
 
 from engine import parser, recruit, save
 from main import Game
+from test_first_rooms import bring_into_view
 
-PLACES = ("dead ship", "white steps", "blue light", "green light", "ice")
+PLACES = ("dead ship", "white steps", "blue light", "ice")
 SCRAPS = ("metal_scraps", "wire", "torn_fabric", "resin")
 MOVES = {"WHEEDLE": (-1, 0), "APPEAL": (0, -1), "SUGGEST": (1, 0), "DESCRIBE": (0, 1)}
 
 
 class ExplorerAwayTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
@@ -125,6 +128,13 @@ class ExplorerAwayTests(unittest.TestCase):
                 turn()
                 if len(self.finds() if plan == "finds" else self.people()) >= goal:
                     return
+            # After all four, move on. The four known paths stay open.
+            if not self.g.rooms["vw_airlock"].discovered:
+                bring_into_view(self.g, "verdant_wreck")
+            self.visit("green light", plan)
+            turn()
+            if len(self.finds() if plan == "finds" else self.people()) >= goal:
+                return
         self.fail(f"{plan}: goal not met in {days} days")
 
     def earn_fare(self):

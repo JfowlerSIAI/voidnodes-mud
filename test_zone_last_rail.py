@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class LastRailTrips(unittest.TestCase):
@@ -31,7 +32,7 @@ class LastRailTrips(unittest.TestCase):
         with redirect_stdout(io.StringIO()) as out:
             for cmd in commands.split("/"):
                 self.game.handle_command(*parser.parse(cmd))
-        return out.getvalue().lower()
+        return " ".join(out.getvalue().lower().split())
 
     def reload(self):
         self.play("save")
@@ -46,7 +47,8 @@ class LastRailTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("last rail", self.play("look"))
+                bring_into_view(self.game, "last_rail")
+                self.assertIn("last rail", self.play("seek"))
                 self.assertNotIn("for the sick", self.play("quests"))
                 self.play("seek last rail/north")
                 self.assertEqual(self.game.current_room().id, "last_rail_freight")

@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 COCOON = "silk_school_gold_cocoon"
@@ -35,7 +36,7 @@ class SilkSchoolTrips(unittest.TestCase):
         with redirect_stdout(io.StringIO()) as out:
             for command in commands.split("/"):
                 self.game.handle_command(*parser.parse(command))
-        return out.getvalue().lower()
+        return " ".join(out.getvalue().lower().split())
 
     def reload(self):
         self.play("save")
@@ -45,7 +46,8 @@ class SilkSchoolTrips(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self, tickle="tickle man", greeting="stick my tongue out"):
-        self.assertIn("silk school", self.play("look"))
+        bring_into_view(self.game, "silk_school")
+        self.assertIn("silk school", self.play("seek"))
         self.assertIn("white milk", self.play("seek Silk School"))
         self.assertIn("twelve different hands", self.play("look sign"))
         self.assertIn("no class till", self.play("look"))

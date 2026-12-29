@@ -479,7 +479,7 @@ class SkerryMgmtMixin:
                 "role": "steward",
                 "location": location,
                 "dialogue": {
-                    "greeting": f"{self.steward_name} looks up from her work. 'Everything's holding together.'",
+                    "greeting": f"{self.steward_name} looks up from work. 'Everything's holding together.'",
                     "idle": f"'{self.seed_name} is focused on you right now. I'll keep busy.'",
                     "happy": "'The skerry feels stronger today. We're getting somewhere.'",
                 },

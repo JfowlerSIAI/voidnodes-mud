@@ -13,6 +13,8 @@ from main import Game
 
 class YardSearchTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         random.seed(14)
         temp = tempfile.TemporaryDirectory()

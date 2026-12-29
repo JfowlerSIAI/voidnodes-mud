@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class StackedHomesTrips(unittest.TestCase):
@@ -46,7 +47,8 @@ class StackedHomesTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("stacked homes", self.play("look"))
+                bring_into_view(self.game, "stacked_homes")
+                self.assertIn("stacked homes", self.play("seek"))
                 self.assertNotIn("water on the roof", self.play("quests"))
                 self.play("seek stacked homes/north")
                 self.assertEqual(self.game.current_room().id, "stacked_homes_lift")

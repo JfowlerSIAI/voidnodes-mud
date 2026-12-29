@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class WeighGateTrips(unittest.TestCase):
@@ -46,7 +47,8 @@ class WeighGateTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("weigh gate", self.play("look"))
+                bring_into_view(self.game, "weigh_gate")
+                self.assertIn("weigh gate", self.play("seek"))
                 self.assertNotIn("a weight too much", self.play("quests"))
                 self.play("seek weigh gate/north")
                 self.assertEqual(self.game.current_room().id, "weigh_gate_scale")

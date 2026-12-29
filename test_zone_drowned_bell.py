@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class DrownedBellTrips(unittest.TestCase):
@@ -46,7 +47,8 @@ class DrownedBellTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("drowned bell", self.play("look"))
+                bring_into_view(self.game, "drowned_bell")
+                self.assertIn("drowned bell", self.play("seek"))
                 self.assertNotIn("down in the blue", self.play("quests"))
                 self.play("seek drowned bell")
                 self.assertEqual(self.game.current_room().id, "drowned_bell_dock")

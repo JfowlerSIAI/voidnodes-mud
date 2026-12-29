@@ -314,6 +314,7 @@ def render_all_zones_overview(zones_data, rooms, current_room_id):
     bar = "\u2588" * skerry_discovered + "\u2591" * (skerry_total - skerry_discovered)
     lines.append(f"  {display.GREEN}The Skerry{display.RESET} [{bar}] {skerry_discovered}/{skerry_total}{marker}")
 
+    hidden = 0
     for zone_id, layout in zone_layouts(zones_data).items():
         grid = layout["grid"]
         total = len(grid)
@@ -323,7 +324,7 @@ def render_all_zones_overview(zones_data, rooms, current_room_id):
         zone_marker = " *" if zone_id == current_zone else ""
 
         if discovered == 0:
-            lines.append(f"  {display.DIM}??? (undiscovered zone){display.RESET}")
+            hidden += 1
         else:
             if zone_id == current_zone:
                 color = display.BRIGHT_YELLOW
@@ -333,6 +334,8 @@ def render_all_zones_overview(zones_data, rooms, current_room_id):
             lines.append(f"  {color}{layout['name']}{display.RESET} [{bar}] {discovered}/{total}{zone_marker}")
 
     lines.append("")
+    if hidden:
+        lines.append(f"  {display.DIM}??? (undiscovered zone) × {hidden}{display.RESET}")
     lines.append(f"  Type {display.BOLD}MAP <zone>{display.RESET} for a detailed view.")
     lines.append(f"  Zones: skerry, debris, coral, wreck, verdant, steps")
 

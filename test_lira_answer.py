@@ -13,6 +13,8 @@ from main import Game
 
 class LiraAnswerTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self, "verdant_wreck")
         self.addCleanup(random.setstate, random.getstate())
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)

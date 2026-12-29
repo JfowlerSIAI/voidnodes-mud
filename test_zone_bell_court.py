@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class BellCourtTrips(unittest.TestCase):
@@ -46,7 +47,8 @@ class BellCourtTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("bell court", self.play("look"))
+                bring_into_view(self.game, "bell_court")
+                self.assertIn("bell court", self.play("seek"))
                 self.assertNotIn("one voice each", self.play("quests"))
                 self.play("seek bell court/north")
                 self.assertEqual(self.game.current_room().id, "bell_court_square")
