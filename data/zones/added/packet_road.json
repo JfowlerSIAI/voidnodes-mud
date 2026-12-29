@@ -1,0 +1,605 @@
+{
+  "id": "packet_road",
+  "name": "Packet Road",
+  "trail": "Far shores",
+  "biome": "inland tide",
+  "landing_clue": "A snail on Packet Road is passing a ship under full sail.",
+  "aspect": {"text": "Packet Road", "affinity": ["Notice"]},
+  "entry_room": "packet_road_porch",
+  "difficulty": "medium",
+  "scavenge_pool": ["rope", "wire", "metal_scraps", "torn_fabric"],
+  "grid": [
+    [0, 1, "packet_road_loft"],
+    [0, 3, "packet_road_gate"],
+    [1, 0, "packet_road_porch"],
+    [1, 1, "packet_road_bow"],
+    [1, 2, "packet_road_waist"],
+    [1, 3, "packet_road_wheel"],
+    [2, 2, "packet_road_school"],
+    [2, 3, "packet_road_rail"]
+  ],
+  "rooms": [
+    {
+      "id": "packet_road_porch",
+      "name": "Number Nine",
+      "description": "A brass nine hangs on a porch post. Three knocks on the front door. From inside. A ship's bow fits under the porch roof. A round hole has been cut in the roof for the mast. West the floorboards end at the skerry. East is the bow.",
+      "exits": {"west": "skerry_landing", "east": "packet_road_bow"},
+      "features": [
+        {
+          "id": "packet_road_porch_round_hole",
+          "name": "Round Hole",
+          "keywords": [
+            "hole", "round the hole", "roof", "porch roof", "mast", "around mast",
+            "around the mast", "through hole", "through the hole", "gutter", "ring",
+            "rain gutter", "sky", "in roof", "in the roof", "through roof", "through the roof"
+          ],
+          "description": "A ring of blue sky fits between the mast and the roof. Someone has put a little rain gutter all the way round it on the inside."
+        },
+        {
+          "id": "packet_road_porch_brass_nine",
+          "name": "Brass Nine",
+          "keywords": [
+            "nine", "number", "number nine", "house number", "sign", "post", "porch post",
+            "on post", "on the post", "9", "brass 9"
+          ],
+          "description": "On the porch post is the face of a little girl in chalk. The brass nine is her ear."
+        },
+        {
+          "id": "packet_road_porch_missing_ear",
+          "name": "Missing Ear",
+          "keywords": [
+            "girl", "face", "ear", "earring", "chalk", "other ear", "holes", "two holes",
+            "other side", "nail"
+          ],
+          "description": "Two small holes in the wood show where her other ear used to be. She's got that one off the nail."
+        },
+        {
+          "id": "packet_road_porch_lawn_seam",
+          "name": "Lawn Seam",
+          "keywords": [
+            "lawn", "seam", "long seam", "in seam", "in the seam", "under seam", "under the seam",
+            "down seam", "down the seam", "seam in lawn", "foot of step", "cut", "cut in lawn",
+            "edge of lawn", "under porch", "under the porch", "grass", "ground", "step", "path",
+            "walk", "road", "front walk", "daisies", "daisy", "beyond lawn", "below lawn",
+            "below the lawn", "over edge", "over the edge", "row of daisies", "white head",
+            "below porch", "below the porch", "end of lawn"
+          ],
+          "description": "Where the lawn ends, a row of daisies leans out over the dark. One has let go."
+        },
+        {
+          "id": "packet_road_porch_brass_flap",
+          "name": "Brass Flap",
+          "keywords": [
+            "slot", "letters", "mail", "letter slot in door", "mail slot", "flap", "mail box",
+            "mailbox", "door", "front door", "inside door", "inside the door", "behind door",
+            "behind the door", "through slot", "through the slot", "letter box", "letterbox",
+            "mail flap", "low flap", "postman", "knocks", "knock", "knocking", "on door",
+            "on the door", "through door", "through the door", "through flap", "through the flap",
+            "inside front door", "inside the front door", "behind front door",
+            "behind the front door", "in door", "in the door", "three knocks", "who is there",
+            "who is knocking", "girl knocking", "her hand", "knuckle", "knuckles", "knocker",
+            "door knocker"
+          ],
+          "description": "A brass flap low in the front door lifts from the inside. A girl takes your hand to write a letter on."
+        },
+        {
+          "id": "packet_road_porch_stamp",
+          "name": "Stamp",
+          "keywords": [
+            "hand", "small hand", "postage", "postage stamp", "back of hand", "envelope",
+            "in letter", "in the letter", "stamp on letter", "address", "on hand", "on the hand",
+            "postmark", "fingers", "other side of letter", "letter", "palm", "my hand",
+            "letter on hand", "writing", "on palm", "on the palm", "girl writes", "my palm",
+            "wet finger", "last line"
+          ],
+          "description": "The girl turns your hand palm up. She writes a letter on it with one wet finger. It takes some time. On the last line she has to go up your thumb. The stamp goes on the back of your hand."
+        },
+        {
+          "id": "packet_road_porch_thumb_letter",
+          "name": "Thumb Letter",
+          "keywords": [
+            "thumb", "my thumb", "on thumb", "on the thumb", "on my thumb", "last line of letter",
+            "line", "up thumb", "up the thumb", "line on thumb", "on nail", "on the nail",
+            "message", "what she wrote", "tip of thumb", "under nail", "under the nail"
+          ],
+          "description": "Please tell my brother I can do it now."
+        },
+        {
+          "id": "packet_road_porch_little_brother",
+          "name": "Little Brother",
+          "keywords": [
+            "brother", "her brother", "boy", "other child", "little boy", "where is he",
+            "chalk boy", "name", "to whom", "way to brother"
+          ],
+          "description": "He must have stood here to draw her. Two bare heels in the paint. A line between them where he set his hoop."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_bow",
+      "name": "The Front Lawn",
+      "description": "Grass comes up through the grate under your feet. A chain runs over a drum at the nose of the ship. West is the porch of Number Nine. A short ladder leads north to the sail loft. The deck runs east.",
+      "exits": {
+        "west": "packet_road_porch",
+        "north": "packet_road_loft",
+        "east": "packet_road_waist"
+      },
+      "features": [
+        {
+          "id": "packet_road_bow_lawn_seam",
+          "name": "Lawn Seam",
+          "keywords": [
+            "seam", "lawn", "in seam", "in the seam", "seam in lawn", "under lawn",
+            "under the lawn", "dirt", "address", "mill lane", "black dirt", "enamel",
+            "blue enamel", "label"
+          ],
+          "description": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane."
+        },
+        {
+          "id": "packet_road_bow_daisy",
+          "name": "Daisy",
+          "keywords": ["daisies", "stems", "flowers", "heads"],
+          "description": "The cut ends of the stems are all at one height. A very short daisy has had a close shave on one side of its nose."
+        },
+        {
+          "id": "packet_road_bow_pie_tin",
+          "name": "Pie Tin",
+          "keywords": [
+            "tin", "inside pie", "inside the pie", "in pie", "in the pie", "pie", "wax paper",
+            "paper", "under wax paper", "under the wax paper", "on mast", "on the mast", "in tin",
+            "in the tin", "in pie tin", "in the pie tin", "map on wax paper", "under paper",
+            "under the paper"
+          ],
+          "description": "A pie tin nailed to the mast holds a map on wax paper. A little cape sticks out over the rim of a blue plate next door."
+        },
+        {
+          "id": "packet_road_bow_blue_plate",
+          "name": "Blue Plate",
+          "keywords": [
+            "plate", "cape", "little cape", "rim of plate", "map", "on plate", "on the plate",
+            "door", "tiny door", "house", "hinge on door", "on blue plate", "on the blue plate",
+            "tip of cape"
+          ],
+          "description": "At the tip of the cape a house the size of a pea has a door on a hinge of dough. A pinhole lets out a fine white jet of steam."
+        },
+        {
+          "id": "packet_road_bow_pinhole",
+          "name": "Pinhole",
+          "keywords": [
+            "through pinhole", "through the pinhole", "steam", "hinge", "hinge of dough",
+            "apple peel", "peel", "little propeller", "tiny propeller", "door hinge", "white jet",
+            "apple", "propeller", "steam hole", "propeller of apple peel", "through steam",
+            "through the steam"
+          ],
+          "description": "In the steam a little propeller of apple peel turns so fast you can see right through it. A woman at the sink is washing a blue plate."
+        },
+        {
+          "id": "packet_road_bow_paper_twist",
+          "name": "Paper Twist",
+          "keywords": [
+            "sock", "stocking", "in sock", "in the sock", "good sock", "in good sock",
+            "in the good sock", "inside sock", "inside the sock", "inside good sock",
+            "inside the good sock", "twist", "grate", "in grate", "in the grate", "through grate",
+            "through the grate", "under grate", "under the grate", "wax paper in grate"
+          ],
+          "description": "Caught in the grate is a twist of wax paper. Whoever wrapped the pie left a long end to pull it out by."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_loft",
+      "name": "The Sail Loft",
+      "description": "Six small sails hang here to dry. Each has one big red dot. A scrap of the ship's log is pinned to the wall with a sail needle. Noon. Set one sail. Made one post a minute. Set two. Made two. At tea we hung out a shirt and made a bit more. The ladder leads south.",
+      "items": ["torn_fabric"],
+      "exits": {"south": "packet_road_bow"},
+      "features": [
+        {
+          "id": "packet_road_loft_needle_eye",
+          "name": "Needle Eye",
+          "keywords": [
+            "needle", "sail needle", "eye", "eye of needle", "through needle",
+            "through the needle", "through eye", "through the eye", "shirt", "clothesline",
+            "drawers", "red drawers", "through eye of needle", "through the eye of needle"
+          ],
+          "description": "Through the eye of the needle you can see a whole clothesline two fields off. A pair of long red drawers is trying to walk along it."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_waist",
+      "name": "The Clothesline",
+      "description": "A long line runs from mast to mast. The white sails slide on it like sheets on wash day. At the foot of the mast a ship's log lies open under a thick green pane. West is the bow. East is the wheel. A schoolroom takes up the south side of the deck.",
+      "exits": {
+        "west": "packet_road_bow",
+        "east": "packet_road_wheel",
+        "south": "packet_road_school"
+      },
+      "features": [
+        {
+          "id": "packet_road_waist_green_pane",
+          "name": "Green Pane",
+          "keywords": [
+            "pane", "green glass", "glass", "through pane", "through the pane", "log",
+            "ships log", "open book", "line", "sails", "sail", "sheets"
+          ],
+          "description": "There's one pea in the glass. On wash day someone has to sit with a spoon and chase it off the page before they can write."
+        },
+        {
+          "id": "packet_road_waist_running_post",
+          "name": "Running Post",
+          "keywords": [
+            "brother", "boy", "her brother", "hoop", "hand", "letter", "stamp", "palm",
+            "thumb letter", "my thumb", "my hand", "handwriting", "letter on hand", "postmark",
+            "palm of hand", "palm of my hand"
+          ],
+          "description": "The writing on the palm of your hand still shines. You have to keep the fingers wide apart to let this much wind through."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_school",
+      "name": "A School for Pilots",
+      "description": "A book of little sums lies on a desk. How fast does the tide run here? In one minute we went from the first post to the sixth. Six posts a minute. In the margin a small wet thumb has rubbed a hole right through the answer. North is the clothesline. East is the low rail.",
+      "items": ["scattered_notes"],
+      "exits": {"north": "packet_road_waist", "east": "packet_road_rail"},
+      "features": [
+        {
+          "id": "packet_road_school_thumb_hole",
+          "name": "Thumb Hole",
+          "keywords": [
+            "hole", "thumb", "thumbprint", "through hole", "through the hole", "margin", "answer",
+            "desk", "book", "in book", "in the book", "through book", "through the book",
+            "hole in book", "through hole in book", "through the hole in book", "lake", "shore"
+          ],
+          "description": "Through the hole in the book you can see a little round lake in the top of the desk. It has a shore of pencil shavings."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_rail",
+      "name": "The Low Rail",
+      "description": "The rail is low enough to sit on with your heels in the beans. On the road below, each white post stands just one turn of a boy's hoop from the next. A tack in the rim leaves a neat little dent by each post. West is the schoolroom. North is the wheel.",
+      "exits": {"west": "packet_road_school", "north": "packet_road_wheel"},
+      "features": [
+        {
+          "id": "packet_road_rail_tack_hole",
+          "name": "Tack Hole",
+          "keywords": [
+            "hoop", "tack", "rim", "dent", "post", "posts", "white post", "white posts", "beans",
+            "rail", "below rail", "below the rail", "under rail", "under the rail"
+          ],
+          "description": "In every third dent a bean has come up. Two leaves, one for the wind to blow on and one to give the bean a bit of shade."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_wheel",
+      "name": "The Wheelhouse",
+      "description": "A big wheel of dark wood. Six red cords run through the roof, one to each sail. Through the north window you can see a white gate with a slot cut in the top bar for a ship's plank. West is the clothesline. South is the low rail.",
+      "exits": {"west": "packet_road_waist", "south": "packet_road_rail"},
+      "locked_exits": {
+        "north": {
+          "target": "packet_road_gate",
+          "condition": "solved:packet_road",
+          "locked_desc": "The tip of the plank has to sit still in that slot. It's a long way down on either side.",
+          "open_text": "The plank bends under your weight. At the far end the gate swings in on one good hinge."
+        }
+      },
+      "features": [
+        {
+          "id": "packet_road_wheel_red_cord",
+          "name": "Red Cord",
+          "keywords": [
+            "cord", "six cords", "red cords", "cords", "wheel", "roof", "window",
+            "through window", "through the window", "gate", "slot", "slot in gate"
+          ],
+          "description": "Knots in the cords big as fists. At each knot a toy sailor has tied on his little white wash."
+        },
+        {
+          "id": "packet_road_wheel_silver_trail",
+          "name": "Silver Trail",
+          "keywords": [
+            "snail", "latch", "trail", "silver line", "along gate", "along the gate", "on gate",
+            "on the gate", "loop", "silver", "snail trail", "line"
+          ],
+          "description": "A silver line runs up the latch and out along the top of the gate. Halfway along it there's a little loop where she went back for something."
+        },
+        {
+          "id": "packet_road_wheel_gray_stitches",
+          "name": "Gray Stitches",
+          "keywords": [
+            "stocking", "sock", "heel", "stitches", "gray wool", "splinter", "top bar",
+            "top of gate", "stockings", "top rail", "rail of gate", "yarn", "hole in sock",
+            "hole in stocking"
+          ],
+          "description": "On the top bar of the gate a little row of gray stitches has caught on a splinter. Somebody has been over it the hard way."
+        },
+        {
+          "id": "packet_road_wheel_gate_post",
+          "name": "Gate Post",
+          "keywords": [
+            "brother", "boy", "her brother", "boy with hoop", "behind boy", "behind the boy",
+            "hand", "thumb", "my hand", "letter", "stamp", "palm", "girl", "sister",
+            "thumb letter", "letter on hand", "brother and sister", "his sister", "child"
+          ],
+          "description": "The boy has put a copper tack in the post. He can tell how far past it she has grown without having to ask."
+        }
+      ]
+    },
+    {
+      "id": "packet_road_gate",
+      "name": "The End of the Road",
+      "description": "Rain dimples the last yard of road. At the cut you can see the tar, the gravel and a thin white layer of shells. Fish shelter under the lip. There's room on the flat stone for you and a coil of line. Across the yard a row of front doors stands open to the wind. On the back of each door a brass propeller turns at its own sweet rate. South is the ship.",
+      "resources": {"fish_water": "wild"},
+      "exits": {"south": "packet_road_wheel"},
+      "features": [
+        {
+          "id": "packet_road_gate_stocking_print",
+          "name": "Stocking Print",
+          "keywords": [
+            "sock", "socks", "stocking", "print", "footprint", "stone", "flat stone", "toe",
+            "hole"
+          ],
+          "description": "In the soft tar beside the stone is the print of a child's sock, down to the last stitch. Through a hole at the big toe you can see the whorls of a bare thumb."
+        },
+        {
+          "id": "packet_road_gate_low_whistle",
+          "name": "Low Whistle",
+          "keywords": [
+            "hand", "my hand", "thumb", "my thumb", "palm", "letter", "message", "brother", "boy",
+            "nail", "my palm", "stamp", "my nail", "postman", "envelope", "little hand",
+            "on thumb", "on the thumb", "my fingers", "fingers", "return post", "answer",
+            "letter on hand"
+          ],
+          "description": "You hold out your hand. A boy reads it all the way up to the nail. He puts two fingers in his mouth and gives a long, low whistle. From Number Nine, just as low and just as long, an answer."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Good Speed to Stand Still",
+    "steps": [
+      {
+        "room": "packet_road_bow",
+        "question": "What holds the ship at Number Nine? Start at the bow.",
+        "prompt": "There's a long seam in the lawn where the front walk ought to be. The chain is drawn tight. Down in the grass an iron anchor has one fluke hooked under the front step. A long crank sticks out of the drum. A folded note is wound round the handle. The front door swings out over the deck. A brass propeller on the back of it just clears your nose.",
+        "details": {
+          "chain": "Each link has a clean bright patch where it rides on the drum.",
+          "drum": "A tooth on the drum fits each link of chain. The crank will wind it in.",
+          "crank": "The handle is worn to the shape of a hand. A folded note hugs the wood.",
+          "handle": "There is a folded note round it. The ink has come off on your palm.",
+          "anchor": "One iron arm has a good hold on the house. The other has a sock on it.",
+          "iron anchor": "One iron arm has a good hold on the house. The other has a sock on it.",
+          "fluke": "It's the curved bit at the end of the anchor. The step sits in it like a foot in a shoe.",
+          "step": "Deep bites in the wood. This house has seen a lot of ships.",
+          "front step": "Deep bites in the wood. This house has seen a lot of ships.",
+          "grass": "A neat part in the grass leads from the anchor to the drum.",
+          "note": "Please call at the white gate. I left my good sock on your anchor. There's a bit of pie in the toe for the trip.",
+          "folded note": "Please call at the white gate. I left my good sock on your anchor. There's a bit of pie in the toe for the trip.",
+          "sock": "A long gray sock with a lump in the toe. A few brown crumbs cling to the heel.",
+          "in sock": "A wedge of pie in wax paper. The crust has a tiny door in it.",
+          "toe": "A wedge of pie in wax paper. The crust has a tiny door in it.",
+          "pie": "A tiny door cut in the crust lets out the steam. It has a hinge of dough.",
+          "crust": "A tiny door cut in the crust lets out the steam. It has a hinge of dough.",
+          "door": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "tiny door": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "crumbs": "They lead up the heel to a patch sewn on with red thread. A little pocket.",
+          "patch": "In the pocket is a flat tin fork with one bent tine.",
+          "pocket": "In the pocket is a flat tin fork with one bent tine.",
+          "in pocket": "A flat tin fork with one bent tine. Just the thing to lift a hot pie door.",
+          "house": "A propeller ticks on the back of the front door. The chain gives a little jerk with each tick.",
+          "porch": "The anchor has caught the bottom step.",
+          "propeller": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "brass propeller": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "screw": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "front door": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "in door": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "on door": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "back of door": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "blades": "Three blades and a small crank of its own. The blades have clipped the heads off a row of daisies.",
+          "seam": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "lawn": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "in seam": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "seam in lawn": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "under lawn": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "dirt": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "address": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "mill lane": "Down in the seam, under an inch of good black dirt, a strip of blue enamel still says 14 Mill Lane.",
+          "hinge": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "hinge of dough": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "dough": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "through tiny door": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "little door": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "in tiny door": "The hinge bends. A propeller of apple peel goes round in the steam. Through the door you see a spoon on the edge of a kitchen table.",
+          "spoon": "It's a caraway seed. One end has been scooped out.",
+          "tiny spoon": "It's a caraway seed. One end has been scooped out.",
+          "kitchen table": "It's a caraway seed. One end has been scooped out.",
+          "table": "It's a caraway seed. One end has been scooped out."
+        },
+        "answers": [
+          "weigh anchor", "weigh", "raise anchor", "lift anchor", "haul anchor", "haul in anchor",
+          "haul up anchor", "hoist anchor", "pull anchor", "pull up anchor", "pull anchor up",
+          "wind anchor", "wind up anchor", "anchor", "crank", "turn crank", "wind crank",
+          "turn handle", "crank handle", "turn drum", "wind drum", "crank drum", "wind chain",
+          "wind in chain", "wind up chain", "haul chain", "haul in chain", "pull chain",
+          "pull in chain", "raise chain", "reel in chain", "free anchor", "unhook anchor",
+          "crank anchor", "crank chain", "turn long crank", "turn iron crank", "turn big crank",
+          "turn crank on drum", "turn long handle", "work crank", "wind long crank",
+          "turn drum crank", "turn long crank on drum", "turn crank handle", "wind chain up",
+          "wind anchor up", "turn handle on drum", "turn drum handle",
+          "turn long crank on anchor"
+        ],
+        "misses": [
+          "set sail", "set sails", "sail", "sail away", "lower anchor", "let out chain",
+          "unwind chain", "push house", "push off", "cut chain", "cast off", "spin propeller",
+          "turn propeller", "spin screw", "turn screw", "crank propeller", "turn door",
+          "spin door", "turn front door", "propeller", "turn brass propeller",
+          "spin brass propeller", "spin front door", "turn propeller on door",
+          "spin propeller on door", "spin", "open tiny door", "open little door", "crank door",
+          "open front door", "start motor", "open doors", "pull door", "pull paper twist",
+          "pull twist", "pull it", "pull wax paper", "tug paper", "tug twist", "pull paper",
+          "tug on twist", "pull end", "pull long end", "pull it out", "pull out paper",
+          "pull sock", "pull on paper", "pull on twist", "tug paper twist", "open door",
+          "open house door", "open door of house", "swing door", "swing door open", "open it",
+          "push door", "push front door", "open back door"
+        ],
+        "miss_text": "Something gives. The house starts for Mill Lane. The ship goes with it. In the kitchen a spoon slides off the table. That iron hook still has the step.",
+        "hint": "The ship can lift quite a bit with one turn of that handle.",
+        "success": "Up comes the anchor, sock and all. Six sails fill with wind. A boy rolls a hoop beside the ship. He has time to tie his shoe and catch up again. East by the clothesline the ship's log flaps under its glass."
+      },
+      {
+        "room": "packet_road_waist",
+        "question": "How can you feel the pull of the tide on dry land? The ship's log is by the clothesline.",
+        "prompt": "The log lies open. \"Noon. All six sails full. Same boy beside us for an hour. Still within reach of the latch at Number Nine. To find the set of the tide, let the wind have none of the ship.\" Two ropes hang by the glass. One spreads the sails. One draws them into a bunch.",
+        "details": {
+          "log": "Yesterday. Passed Number Nine twice, once on each side of the road. At dusk she shut her front door and made for the hills. Below, a sketch of six bare poles and a hedge bent flat.",
+          "ships log": "Yesterday. Passed Number Nine twice, once on each side of the road. At dusk she shut her front door and made for the hills. Below, a sketch of six bare poles and a hedge bent flat.",
+          "ship's log": "Yesterday. Passed Number Nine twice, once on each side of the road. At dusk she shut her front door and made for the hills. Below, a sketch of six bare poles and a hedge bent flat.",
+          "glass": "The green pane lifts on a hinge. Two words scratched on the underside. \"No canvas.\"",
+          "under glass": "A sketch of a hedge in flight. Three birds sit tight in it.",
+          "ropes": "The long rope spreads the sails. The short rope gathers all six to the mast.",
+          "rope": "The long rope spreads the sails. The short rope gathers all six to the mast.",
+          "short rope": "Six little loops run up to the sails. One good tug will bunch the lot.",
+          "long rope": "It runs out to the far ends of the sails. There isn't an inch of slack in it.",
+          "sails": "All six are full. The short rope runs through a ring on each one.",
+          "sail": "A red dot swells like a cheek in the wind.",
+          "canvas": "The wind has its hands full of it.",
+          "line": "The sails can slide right up against the mast.",
+          "clothesline": "The sails can slide right up against the mast.",
+          "mast": "The short rope comes down here through a bone ring.",
+          "wind": "It blows straight down the road at the gate.",
+          "tide": "No water in sight. The log calls for a trial under bare poles.",
+          "boy": "He rolls his hoop with a bent bit of wire. He hardly seems to move.",
+          "hoop": "Once a turn a bright tack winks in the sun.",
+          "latch": "It brushes your sleeve. Very slowly it works its way toward your elbow.",
+          "hedge": "A nest at eye level. A small bird looks you over as if you might do for a tree.",
+          "book": "Yesterday. Passed Number Nine twice, once on each side of the road. At dusk she shut her front door and made for the hills. Below, a sketch of six bare poles and a hedge bent flat.",
+          "in log": "Yesterday. Passed Number Nine twice, once on each side of the road. At dusk she shut her front door and made for the hills. Below, a sketch of six bare poles and a hedge bent flat.",
+          "brother": "He rolls his hoop with a bent bit of wire. He hardly seems to move.",
+          "her brother": "He rolls his hoop with a bent bit of wire. He hardly seems to move.",
+          "little brother": "He rolls his hoop with a bent bit of wire. He hardly seems to move.",
+          "boy with hoop": "He rolls his hoop with a bent bit of wire. He hardly seems to move."
+        },
+        "answers": [
+          "heave to", "heave", "furl sails", "furl sail", "furl all sails", "furl all six sails",
+          "furl", "lower sails", "lower sail", "lower all sails", "strike sails", "strike sail",
+          "reef sails", "reef sail", "reef", "gather sails", "gather sail", "bunch sails",
+          "bunch up sails", "draw sails", "draw in sails", "draw sails in", "pull in sails",
+          "pull sails in", "close sails", "roll up sails", "short", "short rope",
+          "pull short rope", "tug short rope", "yank short rope", "haul short rope",
+          "haul on short rope", "tug on short rope", "pull on short rope", "short line",
+          "pull short line", "no sails", "no canvas", "bare poles", "spill wind", "let out wind",
+          "stop ship", "stop sailing", "stop"
+        ],
+        "misses": [
+          "long", "long rope", "pull long rope", "pull on long rope", "tug long rope",
+          "tug on long rope", "yank long rope", "haul long rope", "haul on long rope",
+          "long line", "pull long line", "spread sails", "open sails", "set sails", "set sail",
+          "raise sails", "more sail", "more sails", "full sail", "race boy", "race hoop", "race",
+          "sail faster", "show boy letter", "show him letter", "show letter", "show him my hand",
+          "show my hand to boy", "show him hand", "show hand", "show hand to boy",
+          "show boy my hand", "show letter to boy", "show letter to brother", "show boy my thumb",
+          "show boy hand", "deliver letter", "deliver message", "show boy message",
+          "relay message", "show him thumb", "show him my thumb", "show boy thumb",
+          "tell boy she can do it now", "tell him she can do it now",
+          "tell brother she can do it now", "tell boy his sister can do it now", "tell him",
+          "show boy letter on my hand", "show boy my letter", "show boy stamp",
+          "show him message", "show him stamp"
+        ],
+        "miss_text": "The seams sing. The boy gets half a hoop ahead. He can see your palm. He can't quite read it. What would go by if the wind had nothing to push?",
+        "hint": "A bare mast casts a very thin shadow.",
+        "success": "The sails fold up. The boy shoots past. So does the gate. A whole hedge goes by with a blackbird walking the length of it against the rush. Then the bean field flies, each vine wound tight round its pole. East at the wheel a minute glass tips over."
+      },
+      {
+        "room": "packet_road_wheel",
+        "question": "How many sails will hold the ship still at the gate? Try the wheelhouse. The schoolroom and low rail have a sum to settle.",
+        "prompt": "As the sand starts to fall, the boy plants his hoop at the first post. He rolls it along the deck as the posts fly past. At the sixth post the sand runs out. He shuts his hand over something black. The book on the wheel says six. Each red cord sets one sail. How many will you set?",
+        "details": {
+          "boy": "He taps his thumb against the first finger of his other hand. Then he lays his hoop flat so you can see the rim.",
+          "hand": "Four fingers and a thumb. A black smear on the tip of each.",
+          "fingers": "Five black smudges. The boy has been touching the tack each time it comes round.",
+          "thumb": "One black mark, just like the ones on his fingers.",
+          "hoop": "A tack in the rim prints a dot on the deck at each post. There are six dots. The boy draws a little arch from each dot to the next.",
+          "rim": "One turn takes the tack from one post to the next.",
+          "tack": "It was on the deck before the sand began to fall. That's the first dot.",
+          "dots": "Six dots in a row. A thumb fits neatly in each of the five gaps.",
+          "arches": "The boy counts them on one hand. He has just enough fingers.",
+          "gaps": "Five gaps from the first post to the sixth.",
+          "posts": "The first was level with the wheel when the glass tipped. The sixth was level when the last grain fell.",
+          "post": "One turn of the hoop to the next white post.",
+          "first post": "The tack was already touching the deck here when the trial began.",
+          "sixth post": "The last dot. The boy stops the hoop with his foot.",
+          "book": "From the first post to the sixth in one minute. Six posts a minute. A small hand has drawn a hoop round the word from.",
+          "sums": "One sail makes one post a minute against the tide. The book allows a whole post for the place you start.",
+          "log": "The last line of the day says, \"With one sail set we gain one post a minute on a ship under bare poles.\"",
+          "cord": "One pull puts one sail to work. One sail buys one post a minute against the tide.",
+          "cords": "One pull puts one sail to work. One sail buys one post a minute against the tide.",
+          "red cords": "Each cord has a little ivory post for a grip. One sail for one post a minute.",
+          "sail": "One sail makes good one post a minute against the tide.",
+          "sails": "One sail makes good one post a minute against the tide. All six are furled.",
+          "wheel": "The spokes have been worn smooth by hands waiting for the gate to hold still.",
+          "glass": "Just a minute from end to end.",
+          "minute glass": "Just a minute from end to end.",
+          "sand": "The first grain fell at the first post. The last fell at the sixth.",
+          "gate": "It comes round again with the same bent hinge and the same small snail on the latch.",
+          "plank": "The tip has been shaved thin by a lot of near misses.",
+          "snail": "It has made a good inch up the latch in the time you've been at sea.",
+          "brother": "He taps his thumb against the first finger of his other hand. Then he lays his hoop flat so you can see the rim.",
+          "her brother": "He taps his thumb against the first finger of his other hand. Then he lays his hoop flat so you can see the rim.",
+          "little brother": "He taps his thumb against the first finger of his other hand. Then he lays his hoop flat so you can see the rim.",
+          "boy with hoop": "He taps his thumb against the first finger of his other hand. Then he lays his hoop flat so you can see the rim."
+        },
+        "answers": [
+          "five", "5", "five sails", "5 sails", "five sail", "five cords", "five red cords",
+          "five posts", "five posts per minute", "five posts minute", "five turns", "five gaps",
+          "set five", "set 5", "set five sails", "set 5 sails", "set sails five",
+          "set sails to five", "raise five", "raise five sails", "hoist five sails",
+          "spread five sails", "open five sails", "unfurl five sails", "pull five",
+          "pull five cords", "pull five red cords", "pull 5 cords", "sail five", "sail at five",
+          "all but one", "set all but one", "boy", "trust boy", "believe boy", "boys answer",
+          "boy's answer"
+        ],
+        "misses": [
+          "six", "6", "six sails", "6 sails", "six cords", "six red cords", "six posts",
+          "six posts per minute", "six posts minute", "set six", "set 6", "set six sails",
+          "set 6 sails", "set sails to six", "raise six sails", "pull six", "pull six cords",
+          "pull six red cords", "all", "all six", "all sails", "set all sails", "set all six",
+          "set all six sails", "pull all cords", "full sail", "book", "trust book",
+          "believe book", "one", "one sail", "set one sail", "two", "two sails", "set two sails",
+          "three", "three sails", "set three sails", "four", "four sails", "set four sails",
+          "pull four cords", "none", "zero", "no sails", "show boy letter", "show him letter",
+          "show letter", "show him my hand", "show my hand to boy", "show him hand", "show hand",
+          "show hand to boy", "show boy my hand", "show letter to boy", "show letter to brother",
+          "show boy my thumb", "show boy hand", "deliver letter", "deliver message",
+          "show boy message", "relay message", "show him thumb", "show him my thumb",
+          "show boy thumb", "tell boy she can do it now", "tell him she can do it now",
+          "tell brother she can do it now", "tell boy his sister can do it now", "tell him",
+          "show boy letter on my hand", "show boy my letter", "show boy stamp",
+          "show him message", "show him stamp"
+        ],
+        "miss_text": "The plank skims the gate. A curl of white paint lands on the boy's tongue. He spits it out. 'At the gate,' he calls, pointing at your hand. Back goes the hoop to the first post. How far has it rolled so far?",
+        "hint": "A fence with two posts has room for one gate.",
+        "success": "Five sails crack full. The hedge stops so fast the blackbird walks off the end. The plank slips into the slot. A small bare foot pokes through the gate. The boy fits the sock on it. They split the pie. At the white gate to the north a little brass reel jumps out of the boy's hoop and lands on the flat stone. His Pocket Log lies loose there, close enough to take once you're across."
+      }
+    ],
+    "after": "The boy draws five gates between six posts in the book. His sister counts the posts again. Six. She gives him the bigger half of the pie. The ship makes five posts a minute. A snail on the gate is gaining on her."
+  },
+  "artifact": {
+    "id": "packet_road_pocket_log",
+    "name": "Pocket Log",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "packet_road_gate"},
+    "description": "A brass reel with a mile of red thread and a tiny white post at the end. Keep it for +1 to one eligible fishing roll at home per day. Only one bonus applies per roll. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a fine red thread ticking in the rain",
+    "notice_dc": -10,
+    "discovery_text": "The Pocket Log lies loose on the flat stone beside your knee. Its little white post taps your boot. You can take the Pocket Log.",
+    "daily_bonus": {
+      "action": "fish",
+      "text": "The red thread of the Pocket Log bows where two currents meet. Your hook slips into the still patch between them."
+    },
+    "keep_effect": "You tie the little post to your fishing line. Even on a dead calm day it leans a bit. Down under the pad a tide runs past your house.",
+    "mote_value": 7,
+    "feed_effect": "The seed winds in a mile of red thread. At the very end comes a white gate. It swings wide and seven motes roll through, each with a tap of a stick to help it on its way. +7 motes."
+  }
+}
