@@ -520,7 +520,9 @@ class ExamineMixin:
                     else:
                         print(f"    {display.DIM}Working:   —{display.RESET}")
                 elif room.id == "skerry_landing":
-                    node_count = len(self._get_void_crossings(room))
+                    from engine import horizon
+                    node_count = sum(t.zone in horizon.nearby(self.state)
+                                     for t in self._get_void_crossings(room).values())
                     print(f"    {display.DIM}{node_count} node{'s' if node_count != 1 else ''} within sensing distance{display.RESET}")
                 else:
                     print(f"    {display.DIM}—{display.RESET}")

@@ -66,6 +66,20 @@ class LiveTests(unittest.IsolatedAsyncioTestCase):
         writer.close()
         await writer.wait_closed()
 
+    def test_only_the_warned_seat_can_move_the_sky(self):
+        session = self.world()
+        for line in ("east", "south", "seek farther"):
+            session.turn("1", line, session.view("1"))
+        before = session.game.state["sky"]
+        session.turn("2", "seek farther yes", session.view("2"))
+        self.assertEqual(session.game.state["sky"], before)
+        with patch.object(save, "save_game", side_effect=OSError("full")):
+            with self.assertRaises(OSError):
+                session.turn("2", "seek farther yes", session.view("2"))
+        self.assertEqual(session.game.state["sky"], before)
+        session.turn("2", "seek farther yes", session.view("2"))
+        self.assertEqual(self.world(resume=True).game.state["sky"]["passed"], before["near"])
+
     async def test_same_role_look_and_smaller_restart(self):
         for size in (2, 3, 4):
             for role in ("explorer", "steward"):

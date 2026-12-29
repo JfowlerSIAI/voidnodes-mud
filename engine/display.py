@@ -176,7 +176,8 @@ def display_room(room, game_state):
         elif room.id == link["entry"]:
             narrate(f"Home lies {link['back']}. The path is joined.")
     if room.id == "skerry_landing":
-        narrate("SEEK shows each path. SEEK FARTHER shows what you could lose.")
+        if game_state.get("current_phase") == "explorer":
+            narrate("SEEK shows each path. SEEK FARTHER shows what you could lose.")
         feather = game_state.get("artifacts_status", {}).get("wax_feather")
         if feather == "kept":
             narrate("A white feather hangs by the fire. A bead of wax shines on its tip.")

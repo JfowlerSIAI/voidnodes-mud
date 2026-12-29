@@ -126,6 +126,8 @@ class DiscoveryTests(unittest.TestCase):
                              "seek home", "seek farther", "look", "seek farther yes", "quit")
         self.assertEqual(save.load_game("tuft")["sky"]["passed"], [])
         self.assertIn("lose these places", text)
+        self.run_game("1", "2x seek farther yes", "quit")
+        self.assertEqual(save.load_game("tuft")["sky"]["passed"], [])
         self.run_game("1", "seek farther", "seek farther yes", "quit")
         state = save.load_game("tuft")
         self.assertEqual(len(state["sky"]["near"]), 4)

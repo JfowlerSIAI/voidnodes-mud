@@ -552,6 +552,8 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
                 if cmd is None:
                     continue
+                if cmd == "seek" and args[:1] in (["farther"], ["further"]):
+                    repeat = 1  # A repeat must never confirm its own warning.
 
                 if cmd == "unknown":
                     # Report a typo once, outside repeat and tutorial hooks.
@@ -657,6 +659,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
         return {
             "live_rooms": self.rooms,
             "sky": self.state.get("sky"),
+            "current_phase": self.state.get("current_phase"),
             "day": self.state["day"],
             "grafted_zones": self.state.get("grafted_zones", {}),
             "pack": self.current_character().inventory,
