@@ -517,7 +517,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
                 # QUIT alone ends the recruit puzzle. Keep that choice distinct.
                 if self.in_compel or self.in_recruit or self.in_social_encounter:
                     action = " ".join(raw.lower().split())
-                    if not self.in_compel and action in ("help", "?"):
+                    if not self.in_compel and action in ("help", "?", "commands"):
                         if self.in_recruit:
                             recruit.display_help_text()
                         else:
@@ -614,7 +614,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
                     display.seed_speak("What did I miss?")
                     heroes.how_to_change()
                 return
-            if cmd not in ("save", "quit", "help", "look", "steward", "explorer", "describe"):
+            if cmd not in ("save", "quit", "help", "hint", "commands", "look", "steward", "explorer", "describe"):
                 self.state.pop("portrait_question")
         self._last_sky_warning = getattr(self, "_sky_warning", None)
         self._sky_warning = None
@@ -629,7 +629,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
             if cmd == "look":
                 display.narrate("A green thread beats against your wrist.")
                 return
-            if cmd not in ("help", "hint", "skip", "bond", "quit", "save"):
+            if cmd not in ("help", "commands", "hint", "skip", "bond", "quit", "save"):
                 display.narrate("You reach out. Only the thread is near.")
                 return
         # Clear overflow confirmation if doing anything other than picking up the same item

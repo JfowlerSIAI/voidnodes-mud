@@ -972,6 +972,12 @@ class ExamineMixin:
         """ASPECTS — Show all invokable aspects, with used ones dimmed."""
         self.cmd_invoke([])
 
+    def cmd_commands(self, args):
+        display.command_index(self.state["current_phase"],
+                              awakening=self.state["current_phase"] == "prologue"
+                              and self.state.get("tutorial_step") == "awakening"
+                              and not self.state.get("tutorial_complete"))
+
     def cmd_help(self, args):
         if self.state["current_phase"] == "steward" and self._house_waits():
             display.info("PLANT HOUSE BY SHELTER or PLANT HOUSE BY GARDEN. It stays there for good.")

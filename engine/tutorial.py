@@ -100,7 +100,11 @@ def hint(game):
     step = game.state.get("tutorial_step")
     room = game.current_room()
     if game.state["current_phase"] == "prologue":
-        if step == "awakening":
+        if game.state.get("portrait_question"):
+            from engine import heroes
+            display.prose("Say YES to keep this look or NO to change it.")
+            heroes.how_to_change()
+        elif step == "awakening":
             display.info("BOND lets the thread take hold.")
         elif step == "handoff":
             display.info("Use SWITCH and the scout's name to see through their eyes.")

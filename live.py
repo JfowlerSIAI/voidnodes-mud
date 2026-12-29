@@ -108,6 +108,11 @@ class LiveGame(Game):
     def unresolved(self):
         return self.in_recruit or self.in_social_encounter or getattr(self, "_overflow_confirmed", None)
 
+    def cmd_commands(self, args):
+        if self.state["current_phase"] == "prologue":
+            return super().cmd_commands(args)
+        display.command_index(self.state["current_phase"], live=True)
+
     def act(self, raw):
         cmd, args = parser.parse(raw)
         if cmd == "switch" and (self.unresolved() or self.in_compel):

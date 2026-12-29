@@ -2,7 +2,7 @@
 
 Unzip the game. Open a terminal in the folder with `main.py`. Run `python3 main.py` on Mac or Linux. On Windows, try `py main.py`. Use Python 3.10 or newer.
 
-Type one line at a time. Press Enter after each line. Try `HELP` for tips. Use `LOOK` to see the way out.
+Type one line at a time. Press Enter after each line. Type `COMMANDS` for a short list, `HELP` for details or `HINT` for a clue. Use `LOOK` to see the way out.
 
 ## Meet your seed
 
