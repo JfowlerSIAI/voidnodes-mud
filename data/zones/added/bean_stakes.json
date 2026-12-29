@@ -1,0 +1,571 @@
+{
+  "id": "bean_stakes",
+  "name": "Bean Stakes",
+  "trail": "House rules",
+  "biome": "millpond and wet pasture",
+  "landing_clue": "One lamp lights the mill at Bean Stakes. A hundred little lamps go under the wheel.",
+  "aspect": {"text": "Bean Stakes", "affinity": ["Notice"]},
+  "entry_room": "bean_stakes_road",
+  "difficulty": "medium",
+  "scavenge_pool": ["torn_fabric", "plant_fiber", "rope"],
+  "grid": [
+    [3, 1, "bean_stakes_road"],
+    [2, 1, "bean_stakes_table"],
+    [2, 0, "bean_stakes_yards"],
+    [2, 2, "bean_stakes_school"],
+    [1, 1, "bean_stakes_cut"],
+    [1, 0, "bean_stakes_bank"],
+    [0, 1, "bean_stakes_mill"]
+  ],
+  "rooms": [
+    {
+      "id": "bean_stakes_road",
+      "name": "A Mile of Road",
+      "description": "A white road curls round and round a tall porch to fit a whole mile in. A bare nail sticks out of the first milepost. Under it two black streaks of boot grease end in little half moons of clean wood. A lamp burns over a card table to the north. The landing lies south.",
+      "exits": {"south": "skerry_landing", "north": "bean_stakes_table"},
+      "features": [
+        {
+          "id": "bean_stakes_road_bare_nail",
+          "name": "Bare Nail",
+          "keywords": [
+            "nail", "post", "milepost", "first milepost", "grease", "boot grease", "streaks",
+            "heels", "boot", "nails", "bare post", "half moons", "far side", "point",
+            "under nail", "under the nail", "moons", "moon", "clean wood", "half moon",
+            "two moons", "two streaks", "black streaks"
+          ],
+          "description": "The nail goes clean through the post. On the far side its point has been bent up to hang a much smaller pair."
+        },
+        {
+          "id": "bean_stakes_road_short_mile",
+          "name": "Short Mile",
+          "keywords": [
+            "road", "mile", "bends", "curls", "fence", "porch", "around porch",
+            "around the porch", "way through", "gap", "path", "white road"
+          ],
+          "description": "A narrow path runs straight across the curls of the road. At each fence there is a gap just wide enough to let a child through sideways."
+        },
+        {
+          "id": "bean_stakes_road_brass_plate",
+          "name": "Brass Plate",
+          "keywords": [
+            "plate", "hook", "boots", "shoe", "shoes", "my boots", "smaller pair", "small boots",
+            "lace", "laces", "sign", "back of post", "little hook", "other end",
+            "back of milepost", "pair", "words", "price"
+          ],
+          "description": "BOOTS LEFT HERE WILL BE CLEANED FREE OF CHARGE. Under the hook a snail is hard at work on the toe of a black boot drawn in ink."
+        },
+        {
+          "id": "bean_stakes_road_black_boot",
+          "name": "Black Boot",
+          "keywords": [
+            "snail", "ink", "toe", "wet trail", "heel", "ink boot", "black ink", "drawing",
+            "boot in ink", "on plate", "on the plate", "drawn boot", "on sign", "on the sign",
+            "line of ink"
+          ],
+          "description": "He has got as far as the heel. Behind him the wood is clean and white."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_table",
+      "name": "The High Stool",
+      "description": "The legs of a high stool go through the porch floor into the mud. Two deep hollows in the rung fit a pair of bare heels. A tin cup of beans stands on the table. West lie six yards, east a school. The mill cut runs north. The road winds south.",
+      "exits": {
+        "south": "bean_stakes_road",
+        "west": "bean_stakes_yards",
+        "east": "bean_stakes_school",
+        "north": "bean_stakes_cut"
+      },
+      "features": [
+        {
+          "id": "bean_stakes_table_stool_rung",
+          "name": "Stool Rung",
+          "keywords": ["rung", "hollows", "heels", "bare heels", "under rung", "under the rung"],
+          "description": "On the underside of the rung two big toes have polished a little strip of wood between them."
+        },
+        {
+          "id": "bean_stakes_table_deep_pocket",
+          "name": "Deep Pocket",
+          "keywords": [
+            "pocket", "pockets", "in pocket", "in the pocket", "in his pocket", "in coat pocket",
+            "in the coat pocket", "his coat pocket", "in pockets", "in the pockets",
+            "in his pockets", "his pocket", "his pockets", "coat", "coat pocket", "his coat",
+            "moths", "moth", "sleeve", "cuff", "lining", "seam", "in sleeve", "in the sleeve",
+            "on nail", "on the nail", "bit of lining", "rag", "scrap", "scrap of lining",
+            "in coat", "in the coat", "coat lining", "moth hole"
+          ],
+          "description": "A scrap of red lining hangs from a nail under the table. A bit of pocket by the look of it. A moth has eaten a way in but no way out."
+        },
+        {
+          "id": "bean_stakes_table_table_brace",
+          "name": "Table Brace",
+          "keywords": [
+            "under table", "under the table", "beneath table", "beneath the table",
+            "under table top", "under the table top", "underside", "underside of table",
+            "table leg", "legs of table", "other end of thread", "under cards", "under the cards",
+            "under board", "under the board", "under cup", "under the cup", "braces", "brace",
+            "table legs", "underside of board", "below table", "below the table"
+          ],
+          "description": "A second set of cards is nailed under the table. On this side of the board a man has to play by touch. One card has been licked smooth."
+        },
+        {
+          "id": "bean_stakes_table_dab_of_gum",
+          "name": "Dab of Gum",
+          "keywords": [
+            "under seat", "under the seat", "under stool seat", "under the stool seat",
+            "under stool top", "under the stool top", "under high seat", "under the high seat",
+            "under side of seat", "under the side of seat", "underside of seat",
+            "bottom of stool", "seat", "under his seat", "between legs", "between the legs",
+            "back of stool", "under his stool", "gum", "piece of gum", "other half",
+            "other half of bean", "half bean", "bean under seat"
+          ],
+          "description": "On the underside of the seat, in a little bed of gum, is half a bean. The flat side has been polished till you can see your eye in it."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_yards",
+      "name": "The Old Bounds",
+      "description": "Six little yards meet at a pear stump. The old bounds are cut in the fence. From the well to the pear. From the ash pit to the pear. From the back step to the pear. Three more, much the same. On the stump are six short cuts at the height of a child's chin. The porch lies east. A stile leads north to the bank.",
+      "items": ["torn_fabric"],
+      "exits": {"east": "bean_stakes_table", "north": "bean_stakes_bank"},
+      "features": [
+        {
+          "id": "bean_stakes_yards_pear_stump",
+          "name": "Pear Stump",
+          "keywords": [
+            "stump", "pear", "cuts", "six cuts", "marks", "bark", "nick", "cut", "sixth",
+            "bounds", "fence", "knife marks"
+          ],
+          "description": "Five cuts go straight across the bark. The sixth goes up a little at the end, as if the knife had got up on its toes."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_school",
+      "name": "The Night School",
+      "description": "Four deeds in chalk. Rain pays one bean. Road pays one. Pond pays two with Rain, else none. Mill pays four with Pond, else none. A small hand has drawn a dry pond beside a mill at work. Under it a fine round hand asks, \"The mill needs the deed to the pond. Who said it needs the water?\" The porch lies west.",
+      "exits": {"west": "bean_stakes_table"},
+      "features": [
+        {
+          "id": "bean_stakes_school_chalk_mill",
+          "name": "Chalk Mill",
+          "keywords": ["mill", "drawing", "pond", "dry pond", "chalk", "small hand"],
+          "description": "On the dry bed of the pond a little boy lies flat on his back. A fish on a string floats over him like a kite."
+        },
+        {
+          "id": "bean_stakes_school_chalk_hand",
+          "name": "Chalk Hand",
+          "keywords": [
+            "hand", "thumb", "fingers", "six fingers", "on wall", "on the wall",
+            "chalk hand on wall"
+          ],
+          "description": "A small chalk hand on the wall has six fingers. The thumb is on twice."
+        },
+        {
+          "id": "bean_stakes_school_last_sum",
+          "name": "Last Sum",
+          "keywords": [
+            "sum", "sums", "numbers", "score", "last week", "beans", "bean", "chalk beans",
+            "chalk bean", "blackboard", "on board", "on the board", "board", "half bean",
+            "wrong answer", "bean on board", "other half", "check", "half check", "teacher",
+            "gum", "slate", "on slate", "on the slate", "school slate", "teacher slate",
+            "chalkboard", "chalk board"
+          ],
+          "description": "Last week's sums are still on the board. Beside three beans in chalk someone has stuck half a real bean, flat side down. The teacher has put half a check beside it."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_cut",
+      "name": "The Fork in the Cut",
+      "description": "Pond water comes to a fork under a plank. One arm runs north under the mill wheel. The other runs through a bed of mint and out over the lip of the world. A long iron beam spans both arms. A path runs west along the bank. The porch is south.",
+      "exits": {"south": "bean_stakes_table", "west": "bean_stakes_bank"},
+      "locked_exits": {
+        "north": {
+          "target": "bean_stakes_mill",
+          "condition": "solved:bean_stakes",
+          "locked_desc": "The wheel sweeps the steps clean ten times a minute. A brass plate on the beam says only the new owner may turn the water.",
+          "open_text": "One last cup of water tips out on your head. The wheel comes to rest with a step to spare."
+        }
+      },
+      "features": [
+        {
+          "id": "bean_stakes_cut_mint_stem",
+          "name": "Mint Stem",
+          "keywords": [
+            "stem", "mint", "root", "spillway", "key", "brass key", "lost key", "lost brass key"
+          ],
+          "description": "A stem of mint grows through the bow of a brass key. All round the bow, on the thin edge, runs a line of print."
+        },
+        {
+          "id": "bean_stakes_cut_print_on_the_key",
+          "name": "Print on the Key",
+          "keywords": [
+            "bow", "key bow", "bow of key", "edge", "thin edge", "print", "line of print",
+            "writing", "letters", "rule", "edge of key", "bow of brass key", "around bow",
+            "around the bow", "print on key"
+          ],
+          "description": "Last rule of the house. At the sound of the bell let all the children out."
+        },
+        {
+          "id": "bean_stakes_cut_bell_belt",
+          "name": "Bell Belt",
+          "keywords": [
+            "bell", "belt", "leather belt", "wire", "bell wire", "mouth", "bell mouth"
+          ],
+          "description": "The belt runs under the porch to a brass bell. From here you can see right into its mouth, all the way up to a wad of old wool."
+        },
+        {
+          "id": "bean_stakes_cut_three_bricks",
+          "name": "Three Bricks",
+          "keywords": [
+            "prints", "feet", "tracks", "footprints", "wet prints", "wet feet", "bricks", "brick",
+            "wet bricks", "heels", "half moon", "dust", "clay"
+          ],
+          "description": "A child ran across the bricks while the clay was soft. For three whole bricks in the middle she was in the air."
+        },
+        {
+          "id": "bean_stakes_cut_mill_stone",
+          "name": "Mill Stone",
+          "keywords": [
+            "cup", "cups", "stone", "weight", "mill cup", "stone in cup", "iron cup", "beam",
+            "grips", "two grips", "stone in mill cup", "mint cup", "gate", "gates", "mint gate",
+            "mill gate", "thumb", "thumb mark", "grooves", "grip", "other grip"
+          ],
+          "description": "One grip fits your hand. The other has room for a good six fingers. By the last deep groove, one more has made a start."
+        },
+        {
+          "id": "bean_stakes_cut_old_wool",
+          "name": "Old Wool",
+          "keywords": [
+            "wool", "wad", "wad of wool", "in bell", "in the bell", "in mouth", "in the mouth",
+            "in brass bell", "in the brass bell", "in its mouth", "in bell mouth",
+            "in the bell mouth", "in mouth of bell", "in the mouth of bell", "inside bell",
+            "inside the bell", "inside mouth", "inside the mouth", "inside brass bell",
+            "inside the brass bell", "wad of old wool", "loose end", "braid", "braided wool",
+            "little hands", "wet wool", "end of wool", "under bell", "under the bell",
+            "wool in bell"
+          ],
+          "description": "A loose end trails down to the water. Two small hands have braided it as far as they could reach."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_bank",
+      "name": "The Millwright's Bench",
+      "description": "Rain runs down a sheet of bronze set on end on the bench. In the bronze a little mill stands out so fine you can count the spoons on its wheel. A stone weighs down the mint end of a beam. Under that end the gate is shut tight. Every drop runs under the high gate to the spoons. The real fork lies east. Six yards lie south.",
+      "items": ["rope"],
+      "exits": {"east": "bean_stakes_cut", "south": "bean_stakes_yards"},
+      "features": [
+        {
+          "id": "bean_stakes_bank_bronze_spoon",
+          "name": "Bronze Spoon",
+          "keywords": [
+            "spoon", "spoons", "wheel", "little wheel", "bronze", "mill", "little mill"
+          ],
+          "description": "One spoon has a row of small square dents in the bowl. Somebody had a good set of bottom teeth."
+        },
+        {
+          "id": "bean_stakes_bank_mint_weight",
+          "name": "Mint Weight",
+          "keywords": [
+            "mint", "stone", "end", "mint end", "on beam", "on the beam", "gate", "rock",
+            "on stone", "on the stone", "under stone", "under the stone", "under mint",
+            "under the mint"
+          ],
+          "description": "One little mint leaf has slipped under the stone. Now it has the head of a king on it."
+        }
+      ]
+    },
+    {
+      "id": "bean_stakes_mill",
+      "name": "The Toll Room",
+      "description": "A scoop hangs in a sack of flour. A little scoop hangs inside it. Even the man who took the toll had to pay a toll. Through a low slot you can see the whole white mile at once. The wet steps lead south.",
+      "exits": {"south": "bean_stakes_cut"},
+      "features": [
+        {
+          "id": "bean_stakes_mill_low_slot",
+          "name": "Low Slot",
+          "keywords": [
+            "slot", "through slot", "through the slot", "out slot", "mile", "road", "view",
+            "post", "nail", "through scoop", "through the scoop", "hook", "little hook",
+            "back of post", "back of milepost"
+          ],
+          "description": "You can see the back of the first milepost. Just above the little hook is a brass plate. You can make out the big word at the top. BOOTS."
+        },
+        {
+          "id": "bean_stakes_mill_little_scoop",
+          "name": "Little Scoop",
+          "keywords": [
+            "scoop", "little one", "handle", "sack", "in scoop", "in the scoop", "on scoop",
+            "on the scoop", "in sack", "in the sack", "flour", "toll", "enough"
+          ],
+          "description": "On the handle of the little scoop someone has cut a very small word. Enough."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Last Hand",
+    "steps": [
+      {
+        "room": "bean_stakes_table",
+        "question": "Which card should be yours first at the high stool?",
+        "prompt": "An old man swings his bare feet. His boots hang by their laces in the lamplight. 'I'd like to lose once before I die.' Four cards. Rain and Road pay one bean each. Pond pays two with Rain, else none. Mill pays four with Pond, else none. You choose, he chooses, you choose. He gets the last. Most beans wins the real mill. A tie goes to him. 'Name one,' he says. 'Which card first?'",
+        "details": {
+          "man": "He has a bean tucked in the fold of each ear. 'Those are mine. I brought those.'",
+          "old man": "His feet swing clear of the floor by a good six inches. He has worn the hair off both shins.",
+          "feet": "A bit of boot lace serves as a ring on one big toe.",
+          "stool": "The rule is on the seat, just where he can't read it. \"Winner sits till beaten. Loser gets the road.\"",
+          "under stool": "Winner sits till beaten. Loser gets the road.",
+          "table": "Four slots, two on your side and two on his. A little notch has been worn in the edge by his cuff.",
+          "rules": "You choose first and third. He chooses second and gets what's left. Add the beans on each side. He wins ties.",
+          "beans": "One each for Rain and Road. Two for Pond with Rain. Four for Mill with Pond. Nothing for a lone Pond or Mill.",
+          "cup": "Inside the rim, a line at four beans. No one has ever had five.",
+          "deeds": "Four little copies of deeds. Mill pays if you own Pond, even if your Pond is dry. Only cards on the same side pay each other.",
+          "cards": "Four little copies of deeds. Mill pays if you own Pond, even if your Pond is dry. Only cards on the same side pay each other.",
+          "rain": "The right to all that falls on six roofs. One bean. A blue tooth fits a nick in Pond.",
+          "rain deed": "One bean for the rain off six roofs. With this deed your pond pays two more.",
+          "road": "One bean, come wet or dry. The bounds run from a nail to a stool.",
+          "road deed": "One bean. From the boot nail round the field to the high stool, one mile on foot.",
+          "pond": "Two beans with Rain. None alone. It has a nick on one edge and a tooth on the other.",
+          "pond deed": "A nick for Rain, a tooth for Mill. Two beans if you also hold Rain.",
+          "mill": "Four beans with Pond. The small print says a dry pond will do.",
+          "mill deed": "Four beans if you own Pond too. No beans for Mill alone.",
+          "bounds": "From the back step to the pear. The ink has run where a thumb has traced the line.",
+          "sleeve": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "cuff": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "thread": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "black thread": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "hand": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "his hand": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "in sleeve": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "card": "Four little copies of deeds. Mill pays if you own Pond, even if your Pond is dry. Only cards on the same side pay each other.",
+          "moth": "The moth folds one wing over the other. On the inside of the left wing are the rules in very small print.",
+          "white moth": "The moth folds one wing over the other. On the inside of the left wing are the rules in very small print.",
+          "on wing": "On the right wing a little map of the way out. It runs straight down the sleeve.",
+          "wing": "On the right wing a little map of the way out. It runs straight down the sleeve.",
+          "wings": "On the right wing a little map of the way out. It runs straight down the sleeve.",
+          "moth wings": "On the right wing a little map of the way out. It runs straight down the sleeve.",
+          "boots": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "laces": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "boot": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "boot laces": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "nail": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "milepost": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "nick": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "notch": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "little notch": "A snip in the cloth just here. A little black thread pulls in like the tail of a mouse.",
+          "in cuff": "A snip in the cloth just here. A little black thread pulls in like the tail of a mouse.",
+          "inside cuff": "A snip in the cloth just here. A little black thread pulls in like the tail of a mouse.",
+          "left cuff": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "his left cuff": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "fingers": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "hand in sleeve": "A loop of black thread runs from his cuff round a tooth on the Pond card. His hand lies quite still. The loop gets smaller.",
+          "blue nick": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "tooth": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "blue tooth": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "teeth": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "notch in pond": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "edge": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill.",
+          "edge of pond": "Mill has a nick too. The three fit in a row. The old man rests one nail on the joint between Pond and Mill."
+        },
+        "answers": [
+          "pond", "pond deed", "deed to pond", "pond card", "ponds", "stake pond",
+          "stake pond deed", "bet pond", "bet on pond", "choose pond", "choose pond deed",
+          "claim pond", "buy pond", "deal pond", "play pond", "point at pond", "point to pond",
+          "pond first", "pin pond", "hold pond", "cover pond", "pin pond down", "hold down pond",
+          "put finger on pond", "put my finger on pond", "block sleeve", "catch hand",
+          "catch his hand", "stop hand", "stop his hand", "pull pond from sleeve", "draw pond",
+          "touch pond", "my pond", "pond for me", "play pond deed", "bid pond",
+          "choose deed to pond"
+        ],
+        "misses": [
+          "rain", "rain deed", "deed to rain", "rain card", "rains", "stake rain",
+          "stake rain deed", "bet rain", "bet on rain", "choose rain", "choose rain deed",
+          "claim rain", "buy rain", "deal rain", "play rain", "point at rain", "point to rain",
+          "rain first", "road", "road deed", "deed to road", "road card", "roads", "stake road",
+          "stake road deed", "bet road", "bet on road", "choose road", "choose road deed",
+          "claim road", "buy road", "deal road", "play road", "point at road", "point to road",
+          "road first", "mill", "mill deed", "deed to mill", "mill card", "mills", "stake mill",
+          "stake mill deed", "bet mill", "bet on mill", "choose mill", "choose mill deed",
+          "claim mill", "buy mill", "deal mill", "play mill", "point at mill", "point to mill",
+          "mill first", "draw mill", "draw rain", "draw road", "play beans", "play", "play game",
+          "play cards", "cheat", "stall", "touch mill", "touch rain", "touch road", "win", "deal",
+          "deal cards", "choose it", "choose one", "that one", "this one", "that card",
+          "first card", "choose first", "choose that one", "choose this one"
+        ],
+        "miss_text": "Before you touch your card, Pond slips up his sleeve. He looks down at his hand in some surprise. 'I thought I'd quit that.' He shakes out his sleeve. A small white moth comes out first. All four cards lie flat again.",
+        "hint": "One deed has a friend on either side. He can only part it from one of them.",
+        "success": "You pin Pond to the table. A loop of black thread snaps. He draws Mill with his other hand. 'Well, that's four beans you won't get.' Rain and Road lie between you. Which goes beside Pond?"
+      },
+      {
+        "room": "bean_stakes_table",
+        "question": "Which card belongs beside your Pond, Rain or Road?",
+        "prompt": "Your Pond faces his Mill. Rain and Road each pay one. Pond pays two with Rain. Mill pays four with Pond. You have one choice left. He gets the other deed and wins all ties.",
+        "details": {
+          "table": "Your side, Pond. His side, Mill. In the middle, Rain and Road. His left cuff has crept out over the edge of Pond.",
+          "deeds": "Rain has a tooth to fit Pond. Road is smooth on all four sides.",
+          "cards": "Your Pond and his Mill are on opposite sides. Neither pays a bean yet.",
+          "rain": "One bean. The six roofs drain into your pond.",
+          "rain deed": "One bean of its own. The right to fill Pond is yours with it.",
+          "road": "One bean. A fine white line curls all the way to the toe of a boot.",
+          "road deed": "The loser gets to walk this mile. The winner must sit for the next hand.",
+          "pond": "Your pond is dry. Two beans wait on the far side of a little blue nick.",
+          "mill": "A little copy worth nothing without Pond. The real deed stays in the mill till the beans are paid.",
+          "beans": "He has set out two piles of one. Two more beans wait in his palm.",
+          "man": "He mouths the sums. His toes do them too.",
+          "old man": "He keeps one eye on the nail down the road.",
+          "cuff": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "sleeve": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "stool": "Winner sits till beaten. Loser gets the road.",
+          "rules": "Only deeds on your own side count. He wins ties. Winner sits till beaten. Loser gets the road.",
+          "boots": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "laces": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "boot": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "boot laces": "Two square heels, fresh with black grease. Each has a little half moon missing at the back.",
+          "under table": "His big toe has got through the loop of a boot lace. He is drawing the boots to him an inch at a time.",
+          "feet": "His big toe has got through the loop of a boot lace. He is drawing the boots to him an inch at a time.",
+          "toes": "His big toe has got through the loop of a boot lace. He is drawing the boots to him an inch at a time.",
+          "under stool": "His big toe has got through the loop of a boot lace. He is drawing the boots to him an inch at a time.",
+          "thread": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "hand": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "mill deed": "A little copy worth nothing without Pond. The real deed stays in the mill till the beans are paid.",
+          "mill card": "A little copy worth nothing without Pond. The real deed stays in the mill till the beans are paid.",
+          "left cuff": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "his left cuff": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "inside cuff": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "in cuff": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "fingers": "Two short bits of black thread dance on his cuff. He catches one and tries to tie it to the other. His fingers are too big.",
+          "nick": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "blue nick": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "tooth": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "blue tooth": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "notch": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "blue notch": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "edge": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "edge of pond": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "teeth": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "in nick": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup.",
+          "pond nick": "The tooth on Rain would fit it. A bead of water hangs on the end. The old man holds out a dry cup."
+        },
+        "answers": [
+          "rain", "rains", "rain deed", "rain card", "deed to rain", "stake rain",
+          "stake rain deed", "bet rain", "bet on rain", "choose rain", "choose rain deed",
+          "claim rain", "buy rain", "deal rain", "play rain", "point at rain", "point to rain",
+          "rain with pond", "rain beside pond", "rain and pond", "pond and rain",
+          "pair rain with pond", "fill pond", "draw rain", "touch rain", "rain for me",
+          "rain please", "rain next", "rain on pond", "bid rain", "put rain beside pond",
+          "put rain next to pond", "rain goes beside pond"
+        ],
+        "misses": [
+          "road", "roads", "road deed", "road card", "deed to road", "stake road",
+          "stake road deed", "bet road", "bet on road", "choose road", "choose road deed",
+          "claim road", "buy road", "deal road", "play road", "point at road", "point to road",
+          "road with pond", "road beside pond", "road and pond", "pond and road",
+          "pair road with pond", "mill", "pond", "draw road", "touch road", "road for me",
+          "bid road"
+        ],
+        "miss_text": "He sets a bean on Road and one on Rain. A tie. His toes curl round the rung like the feet of a bird asleep. 'Would you mind doing that last bit over?'",
+        "hint": "Both deeds pay for themselves. Which one pays for something else too?",
+        "success": "Three beans to his one. He slides off the stool. His feet hit the floor so hard the cup jumps. 'I get the road. You get the mill. Winner sits till beaten.' He points north to the fork. 'Mind you, the house only runs a game while the wheel turns.'"
+      },
+      {
+        "room": "bean_stakes_cut",
+        "question": "How can the new owner stop the wheel at the fork in the cut?",
+        "prompt": "Two gates hang from opposite ends of the beam. A pin runs through its middle. A stone sits in the mint end's iron cup. That gate is down. The mill end rides high, its cup empty. Water races under it. The stone has two good grips.",
+        "details": {
+          "beam": "It rocks on the pin. As one end goes down the other must rise.",
+          "pin": "Thick as your wrist. The beam turns on it with room to spare.",
+          "stone": "A round weight with two grips. Either cup would hold it snug.",
+          "weight": "It fits either cup. The end with the weight sinks.",
+          "grips": "Two hands have worn two warm spots in the cold iron.",
+          "cups": "One cup over each gate. The full one is low. The empty one is high.",
+          "cup": "The cup over the mill arm is empty. It has a round rust mark in the bottom.",
+          "empty cup": "A circle of rust the size of the stone. Two little gaps for your hands.",
+          "mill cup": "The high cup has held the stone before. You can see the ring.",
+          "mint cup": "The stone holds this end down and the mint gate shut.",
+          "gates": "Each gate is a solid slab. Water can only run under a raised gate.",
+          "gate": "One gate shuts the mint arm. The other hangs clear of the mill arm.",
+          "mill gate": "It hangs from the high end. A strip of light shows under its whole width.",
+          "mint gate": "It sits on the bed. On the far side a stem of mint grows through a lost brass key.",
+          "mill": "The wheel drives a thin belt that runs all the way back to the porch.",
+          "wheel": "A thin belt runs from the hub to a little brass bell under the stool. It rings once a turn.",
+          "mint": "A broad spillway, deep enough for all the pond can send. One stem grows through the bow of a key.",
+          "water": "It will run down either arm if it can get past the gate.",
+          "fork": "Both arms fall away at the same steep pitch. A toy copy sits on the bench to the west.",
+          "plank": "It runs the length of the beam. You can reach both cups from here.",
+          "under plank": "A brass bell wire runs back to the porch beside a thin leather belt.",
+          "key": "A small brass key with six teeth. A white root has gone through the hole in its head and come out green.",
+          "brass key": "A small brass key with six teeth. A white root has gone through the hole in its head and come out green.",
+          "lost key": "A small brass key with six teeth. A white root has gone through the hole in its head and come out green.",
+          "lost brass key": "A small brass key with six teeth. A white root has gone through the hole in its head and come out green.",
+          "teeth": "Each tooth is a different height. The tallest comes barely halfway up your thumb.",
+          "six teeth": "Each tooth is a different height. The tallest comes barely halfway up your thumb.",
+          "stem": "A broad spillway, deep enough for all the pond can send. One stem grows through the bow of a key.",
+          "mint stem": "A broad spillway, deep enough for all the pond can send. One stem grows through the bow of a key.",
+          "spillway": "A broad spillway, deep enough for all the pond can send. One stem grows through the bow of a key.",
+          "root": "A broad spillway, deep enough for all the pond can send. One stem grows through the bow of a key."
+        },
+        "answers": [
+          "stone", "weight", "move stone", "shift stone", "swap stone", "move weight",
+          "shift weight", "swap weight", "move stone to mill", "move stone to mill side",
+          "move stone to mill end", "move stone to mill cup", "move stone to other cup",
+          "move stone to empty cup", "move stone to high cup", "move stone to other side",
+          "move weight to mill", "move weight to mill side", "move weight to mill cup",
+          "move weight to other cup", "move weight to empty cup", "stone in mill cup",
+          "stone in empty cup", "stone in other cup", "stone to mill", "stone to mill cup",
+          "stone to empty cup", "stone to other cup", "weight in mill cup", "weight in empty cup",
+          "fill empty cup", "fill mill cup", "weigh down mill end", "weigh down mill side",
+          "lower mill end", "lower mill gate", "close mill gate", "shut mill gate",
+          "raise mint gate", "lift mint gate", "open mint gate", "open mint",
+          "tip beam toward mill", "tip beam to mill", "divert water to mint",
+          "divert water into mint", "send water to mint", "mill cup", "empty cup", "other cup",
+          "high cup", "move stone across", "transfer stone", "weight mill end", "tip beam",
+          "rock beam", "let water into mint", "flood mint", "stone on mill", "mill side",
+          "put stone in other cup", "move stone into empty cup", "put stone in empty cup",
+          "stone to mill side", "slide stone", "lift stone", "water mint", "move it to mill end",
+          "move it to mill", "mill end", "put it in mill cup", "move it into mill cup",
+          "put it in other cup", "move it to other end", "move it to other cup", "move it across",
+          "swap ends", "change ends", "slide it across", "swing it over", "put it on mill side",
+          "move it to mill side", "put it on mill end", "move it over", "put it in empty cup",
+          "lift it into empty cup", "tip it toward mill", "roll it over", "set stone in mill cup",
+          "shift stone to other side", "put stone on other side", "carry stone to mill side"
+        ],
+        "misses": [
+          "pin", "beam", "pull pin", "lift pin", "break pin", "cut beam", "break beam",
+          "stop wheel", "block wheel", "jam wheel", "turn wheel", "wheel", "close mint gate",
+          "lower mint gate", "shut mint gate", "open mill gate", "raise mill gate",
+          "lift mill gate", "mint cup", "move stone to mint", "move stone to mint cup",
+          "throw stone", "throw stone in water", "lift weight", "open gates", "close gates",
+          "shut gates", "dam fork", "turn water", "move it to mint", "move it to mint end",
+          "move it to mint side", "put it in mint cup", "put it on mint", "pull wool out",
+          "pull out wool", "pull wool", "tug wool", "pull braid", "tug braid", "pull out wad",
+          "pull wad", "pull out old wool", "pull old wool", "pull loose end",
+          "pull wool out of bell", "pull wad out", "pull wool from bell", "tug on wool",
+          "tug on braid", "tug on loose end", "ring bell", "ring brass bell", "pull bell wire"
+        ],
+        "miss_text": "The bell gives a thin, cross cry. The wheel goes on turning. It could call you back to your seat all night. Which end needs the weight?",
+        "hint": "On the bench to the west, the spoons turn for want of a stone on their side.",
+        "success": "The stone seats itself in the mill cup. The gate falls. A green smell fills your mouth. The bell under the stool gives half a ring. Between the porch legs you catch a flash of boots. Then another. He has found a much shorter mile. The steps north are clear."
+      }
+    ],
+    "after": "Water combs the mint flat. A line of wet prints cuts across all the bends in the road. At the back of each heel a little half moon of dust stays dry."
+  },
+  "artifact": {
+    "id": "bean_stakes_mill_deed",
+    "name": "Mill Deed",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bean_stakes_mill"},
+    "description": "The deed to a mill at rest. Keep it for metal scraps and two twists of plant fiber on the pad. Enough fiber for a vine rope. Or feed it once for 8 motes.",
+    "hint_sensory": "a fold of blue paper sewn shut with flax",
+    "notice_dc": -10,
+    "discovery_text": "The Mill Deed lies in the little scoop. On the back, in six hands, the last of the old bounds. From the pear to the place where we stood to be tall. The paper is dry. You could take it with you now.",
+    "keep_items": ["plant_fiber", "plant_fiber", "metal_scraps"],
+    "keep_effect": "You tease the flax out of the fold on the pad. Two twists of plant fiber. You can make a vine rope. The seal breaks up into metal scraps. On the back of each bit is a different man's ear.",
+    "mote_value": 8,
+    "feed_effect": "The ink lifts first. Six fence lines shrink to six dots. For a moment there is one big yard. Then the paper goes too. +8 motes."
+  }
+}
