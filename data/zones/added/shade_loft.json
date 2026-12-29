@@ -1,0 +1,817 @@
+{
+  "id": "shade_loft",
+  "name": "Shade Loft",
+  "trail": "Left behind",
+  "biome": "sunlit baggage hall",
+  "landing_clue": "The clock at Shade Loft has two hands and ten fingers.",
+  "aspect": {"text": "Shade Loft", "affinity": ["Notice"]},
+  "entry_room": "shade_loft_sill",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "metal_scraps"],
+  "grid": [
+    [0, 1, "shade_loft_bin"],
+    [1, 0, "shade_loft_booth"],
+    [1, 1, "shade_loft_counter"],
+    [1, 2, "shade_loft_rack"],
+    [2, 0, "shade_loft_school"],
+    [2, 1, "shade_loft_floor"],
+    [3, 1, "shade_loft_sill"]
+  ],
+  "rooms": [
+    {
+      "id": "shade_loft_sill",
+      "name": "The Long Sill",
+      "description": "The cut runs the length of a great glass hall. Over the gap a clock has lost its lower half. Both hands point straight up. The brass six is screwed to the sill for safekeeping. Something hops away on five toes. A row of little wet marks runs up the glass. The white floor lies north. The landing is south.",
+      "exits": {"north": "shade_loft_floor", "south": "skerry_landing"},
+      "features": [
+        {
+          "id": "shade_loft_sill_blue_dot",
+          "name": "Blue Dot",
+          "keywords": [
+            "i", "through i", "through the i", "through eye", "through the eye",
+            "through letter i", "through the letter i", "dot", "through dot", "through the dot",
+            "hole in dot", "in hole", "in the hole", "through hole in i", "through the hole in i",
+            "dot on i", "dot over i", "dot of i", "through dot on i", "through the dot on i",
+            "letter i", "in i", "in the i", "inside i", "inside the i", "i in pencil",
+            "through i in pencil", "through the i in pencil", "through pencil",
+            "through the pencil", "through punch", "through the punch", "through letter",
+            "through the letter", "through hole in dot", "through the hole in dot", "hole in i",
+            "in dot", "in the dot", "blue paper", "blue disc", "piece of card", "blue card",
+            "disc", "dot in pencil", "round bit", "round the bit", "under dot", "under the dot"
+          ],
+          "description": "The punch comes down. The man holds out his cap. Into it falls a bit of blue card, round as a pea. Through the hole you can see all the way to night."
+        },
+        {
+          "id": "shade_loft_sill_scratch",
+          "name": "Scratch",
+          "keywords": [
+            "glass", "toes", "five toes", "wing", "black wing", "sill", "on glass",
+            "on the glass", "scratches", "fine scratches", "glass sill", "wet marks",
+            "wet prints", "marks", "prints", "drops", "toes on glass", "up glass", "up the glass",
+            "five wet marks"
+          ],
+          "description": "Four fine scratches run down the glass. A fifth runs up the other side."
+        },
+        {
+          "id": "shade_loft_sill_half_clock",
+          "name": "Half Clock",
+          "keywords": ["clock", "face", "clock face", "hands", "clock hands", "gap", "cut"],
+          "description": "The cut went right through the nine. You can see a long way out through half a nine. Where the six should be you can see the floor."
+        },
+        {
+          "id": "shade_loft_sill_upper_half_of_nine",
+          "name": "Upper Half of Nine",
+          "keywords": [
+            "nine", "through nine", "through the nine", "through clock", "through the clock",
+            "through half clock", "through the half clock", "in nine", "in the nine", "in clock",
+            "in the clock", "through glass", "through the glass", "through gap",
+            "through the gap", "through half nine", "through the half nine", "half nine",
+            "through half of nine", "through the half of nine", "hole", "through hole",
+            "through the hole", "through old clock", "through the old clock", "through holes",
+            "through the holes", "nine oclock", "9", "through 9", "through the 9",
+            "yellow squares", "window", "steam", "clear spot"
+          ],
+          "description": "Far off, a row of yellow squares goes by. In one of them a small hand wipes a clear spot in the steam. You can just see the cuff. A pencil rolls the length of the sill and back."
+        },
+        {
+          "id": "shade_loft_sill_small_cuff",
+          "name": "Small Cuff",
+          "keywords": [
+            "cuff", "coat", "sleeve", "little hand", "small hand", "wrist", "buttons",
+            "blue buttons", "button", "two buttons", "blue button", "on cuff", "on the cuff",
+            "in window", "in the window", "through steam", "through the steam"
+          ],
+          "description": "Two blue glass buttons. One on each side of the wrist. Your hand comes up to the glass. Now you can see the cuff on this side too."
+        },
+        {
+          "id": "shade_loft_sill_my_cuff",
+          "name": "My Cuff",
+          "keywords": [
+            "my sleeve", "my wrist", "my coat", "my button", "my buttons", "other button",
+            "other side of glass", "this side", "this side of glass", "inside cuff",
+            "inside the cuff", "on this side", "my other hand", "under cuff", "under the cuff",
+            "white button", "back of wrist", "under wrist", "under the wrist",
+            "other side of wrist", "on my wrist", "under my cuff", "my white button",
+            "back of my wrist"
+          ],
+          "description": "One blue button. You turn your wrist over. The other one's white."
+        },
+        {
+          "id": "shade_loft_sill_hand_print",
+          "name": "Hand Print",
+          "keywords": [
+            "taps", "tap", "knock", "three quick taps", "knocks", "knuckle", "hand", "my hand",
+            "my hands", "my knuckles", "knuckles", "under floor", "under the floor", "my fingers",
+            "taps on glass", "handprint", "fist", "knuckle marks", "print", "other hand",
+            "other side", "three taps", "hand on glass"
+          ],
+          "description": "You fit your knuckles to the dents. Your hand is cold on one side. You can just feel a beat, a little faster than your own, from your side of the glass."
+        },
+        {
+          "id": "shade_loft_sill_pencil",
+          "name": "Pencil",
+          "keywords": [
+            "lead", "end of pencil", "rubber", "pencil case", "pencil box", "tiny ticket",
+            "ticket", "rubber end", "point", "train", "yellow train", "passing train",
+            "length of sill"
+          ],
+          "description": "A train drawn along the word pencil. The last car is on the rubber at the end. A man in a blue cap is coming down the train to punch a hole in the dot on the i."
+        },
+        {
+          "id": "shade_loft_sill_lower_half_of_six",
+          "name": "Lower Half of Six",
+          "keywords": [
+            "six", "6", "in six", "in the six", "through six", "through the six", "through 6",
+            "through the 6", "through half six", "through the half six", "through half of six",
+            "through the half of six", "half six", "half of six", "hole in six",
+            "through hole in six", "through the hole in six", "other hole", "through other hole",
+            "through the other hole", "on train", "on the train", "in train", "in the train",
+            "sixes", "last car", "ninth car", "ninth carriage", "carriage", "inside train",
+            "inside the train", "inside six", "inside the six"
+          ],
+          "description": "A train goes by full of people throwing rice. In one of the cars somebody taps a glass for quiet. A little brass screw rolls round the bottom."
+        },
+        {
+          "id": "shade_loft_sill_wedding_glass",
+          "name": "Wedding Glass",
+          "keywords": [
+            "in glass", "in the glass", "inside glass", "inside the glass", "through wine",
+            "through the wine", "in wine", "in the wine", "wine", "in wine glass",
+            "in the wine glass", "wine glass", "glass of wine", "bottom of glass", "in bottom",
+            "in the bottom", "in train window", "in the train window", "clarinet", "music",
+            "wedding", "people on train", "people", "people throwing rice", "rice on train",
+            "in car", "in the car", "inside car", "inside the car", "last train",
+            "window of train"
+          ],
+          "description": "Through the wine you can see a finger in the hole at the top of the nine. The wedding band takes a whole lake's worth of breath."
+        },
+        {
+          "id": "shade_loft_sill_brass_screw",
+          "name": "Brass Screw",
+          "keywords": [
+            "screw", "little brass screw", "head of screw", "slot", "slot in screw",
+            "screw in glass", "screw at bottom", "foot of six", "end of six", "turning screw",
+            "brass", "under six", "under the six", "loose screw", "finger in hole"
+          ],
+          "description": "Your nail just fits the slot. The screw comes loose. The six swings round to a nine. You see the screw go all the way down to a green lake. A grain of rice follows very slowly."
+        },
+        {
+          "id": "shade_loft_sill_last_grain",
+          "name": "Last Grain",
+          "keywords": [
+            "rice", "grain", "grain of rice", "last grain of rice", "fish", "lake", "green lake",
+            "into lake", "into the lake", "in lake", "in the lake", "down", "water",
+            "under water", "under the water", "through water", "through the water", "perch"
+          ],
+          "description": "From up here you can see all the way to the bottom. Under a cork, with its mouth wide open, a small fish is learning to keep very still."
+        },
+        {
+          "id": "shade_loft_sill_night_train",
+          "name": "Night Train",
+          "keywords": [
+            "night", "on other side", "on the other side", "other side of hole", "sky", "star",
+            "stars", "blue cap", "cap", "in cap", "in the cap", "in blue cap", "in the blue cap",
+            "in his cap", "man", "punch", "man in cap", "man in blue cap", "his cap",
+            "ticket man", "punch man", "under cap", "under the cap", "under blue cap",
+            "under the blue cap", "other train", "inside cap", "inside the cap", "punch hole",
+            "car with blue cap", "word night"
+          ],
+          "description": "He fits the blue dot to the i in night. The car lights up. Every seat but one is full. On the empty one a ticket lies face down."
+        },
+        {
+          "id": "shade_loft_sill_last_fare",
+          "name": "Last Fare",
+          "keywords": [
+            "back of ticket", "turn ticket over", "other side of ticket", "blue ticket",
+            "empty seat", "last ticket", "ticket on seat", "on seat", "on the seat", "last seat",
+            "seat", "face down", "fare", "back of last ticket", "under ticket",
+            "under the ticket", "both sides", "other side of card", "back of card", "on ticket",
+            "on the ticket", "writing on ticket", "on back", "on the back", "back of fare",
+            "seat on train", "last one", "empty one", "return ticket", "one seat", "one more",
+            "spare seat"
+          ],
+          "description": "Small print on the back. \"My shift ends at six. Come by at five to and I can walk you home.\" On the front, in big blue letters, ONE MORE."
+        },
+        {
+          "id": "shade_loft_sill_fishing_line",
+          "name": "Fishing Line",
+          "keywords": [
+            "red thread", "line", "line to raft", "string", "red line", "cork", "hook",
+            "under cork", "under the cork", "float", "fishing rod", "other end",
+            "other end of line", "raft", "pear tree", "mouth of fish"
+          ],
+          "description": "A fine red line runs from the cork to a raft under a pear tree. At the other end a wet hand has wound it twice round one finger."
+        },
+        {
+          "id": "shade_loft_sill_ink_watch",
+          "name": "Ink Watch",
+          "keywords": [
+            "finger", "one finger", "fingers", "wet hand", "wrist watch", "watch", "time",
+            "blue watch", "onion", "wet finger", "on wrist", "on the wrist", "back of hand",
+            "watch on wrist", "ink", "blue ink", "little white onion", "white onion"
+          ],
+          "description": "On the back of the hand someone has drawn a watch in blue ink. It's six o'clock. A little white onion rings six times."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_floor",
+      "name": "The White Floor",
+      "description": "A flock of shadows wheels over the white tile. Now and then one lands and folds up like a fan. A pair of brass heels is set in the tile. The lost property counter is north, a little school of light west and the cut sill south.",
+      "exits": {
+        "north": "shade_loft_counter",
+        "west": "shade_loft_school",
+        "south": "shade_loft_sill"
+      },
+      "features": [
+        {
+          "id": "shade_loft_floor_white_tile",
+          "name": "White Tile",
+          "keywords": ["tile", "tiles", "white floor", "wing", "wings", "flock", "shadows"],
+          "description": "In one tile a bare foot has left a print. Someone got all the way across the wet clay on tiptoe and then had to sneeze."
+        },
+        {
+          "id": "shade_loft_floor_clock_hand",
+          "name": "Clock Hand",
+          "keywords": [
+            "ticket", "white ticket", "plain ticket", "punch", "punched ticket", "card", "hole",
+            "ticket under heels", "under heels", "under the heels", "heels", "brass heels",
+            "big hand", "shadow of hand", "on floor", "on the floor", "under brass heels",
+            "under the brass heels", "slot under heel", "two slots", "one minute", "minute hand",
+            "ticket on floor", "printed heels"
+          ],
+          "description": "The hole is just big enough for the tip of the big hand. Once a minute it misses by a hair."
+        },
+        {
+          "id": "shade_loft_floor_yellow_square",
+          "name": "Yellow Square",
+          "keywords": [
+            "square", "square of yellow light", "square of light", "light", "yellow light",
+            "patch of light", "sunshine", "sun", "ray of light", "beam", "light at my feet",
+            "yellow", "yellow patch", "square at my feet", "window", "train", "seat"
+          ],
+          "description": "Every so often a square of yellow light slips across the tile. For the length of one window you have a seat on a train."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_school",
+      "name": "The School of Light",
+      "description": "A nail stands in a block of chalk. Two small mirrors catch the noon sun. In the low one the nail casts a spike as long as your arm. In the high one it casts a tack. Both start at the same small rust stain. A chalk line leads east to the white floor. A low door opens north.",
+      "items": ["crystal_shards"],
+      "exits": {"east": "shade_loft_floor", "north": "shade_loft_booth"},
+      "features": [
+        {
+          "id": "shade_loft_school_rust_stain",
+          "name": "Rust Stain",
+          "keywords": ["rust", "stain", "nail", "chalk", "block", "block of chalk", "mirrors"],
+          "description": "Round the foot of the nail a brown ring sinks deep into the chalk. Even at noon there is a bit of night down there."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_booth",
+      "name": "The Clerk's Booth",
+      "description": "Pencil marks climb the door frame. The first says MAY 4. So do the next ten, a year apart. The fresh nick down by your knee says MAY 5. Under the desk a footstool has worn four holes in the rug. The counter is east. The school is south.",
+      "exits": {"east": "shade_loft_counter", "south": "shade_loft_school"},
+      "features": [
+        {
+          "id": "shade_loft_booth_pencil_mark",
+          "name": "Pencil Mark",
+          "keywords": [
+            "mark", "marks", "pencil marks", "dates", "date", "nick", "fresh nick", "door",
+            "door frame", "may 4", "may 5"
+          ],
+          "description": "At the end of each line is a small flat roof with a curl of smoke. The last house up the frame has a long flight of steps down to the new one."
+        },
+        {
+          "id": "shade_loft_booth_footstool",
+          "name": "Footstool",
+          "keywords": [
+            "stool", "foot stool", "legs", "socks", "four legs", "rug", "under desk",
+            "under the desk", "holes", "four holes", "in rug", "in the rug"
+          ],
+          "description": "All four legs wear socks in chalk. One has come down round the ankle."
+        },
+        {
+          "id": "shade_loft_booth_white_shirt",
+          "name": "White Shirt",
+          "keywords": [
+            "shirt", "sleeve", "chair", "seat", "clerk", "pocket", "pockets", "breast pocket",
+            "chest", "clerk shirt", "his pocket", "his shirt", "her shirt", "shirt pocket",
+            "front pocket", "breast", "cuff", "his cuff", "clothes", "shirt on chair", "in chair",
+            "in the chair", "white cuff"
+          ],
+          "description": "A white shirt sits up straight in the chair. On the breast pocket someone has tried out a pencil by drawing a little coil of wire."
+        },
+        {
+          "id": "shade_loft_booth_pencil_coil",
+          "name": "Pencil Coil",
+          "keywords": [
+            "coil", "wire", "coil of wire", "drawing", "drawing of wire", "inside coil",
+            "inside the coil", "pencil line", "line", "pencil drawing", "little coil",
+            "little coil of wire", "end of wire", "lip", "other end of wire", "drawing on pocket"
+          ],
+          "description": "One end goes over the lip of the pocket. Inside, in the dark, it goes on for yards."
+        },
+        {
+          "id": "shade_loft_booth_iron_dog",
+          "name": "Iron Dog",
+          "keywords": [
+            "in pocket", "in the pocket", "in breast pocket", "in the breast pocket",
+            "inside pocket", "inside the pocket", "in pockets", "in the pockets", "in his pocket",
+            "in her pocket", "in shirt pocket", "in the shirt pocket", "inside breast pocket",
+            "inside the breast pocket", "inside shirt", "inside the shirt", "in shirt",
+            "in the shirt", "dog", "dish", "shavings", "other end", "in dark", "in the dark",
+            "dark", "pencil shavings", "end of coil", "dog dish", "small iron dog"
+          ],
+          "description": "A small iron dog is asleep at the end of it. His dish is full of pencil shavings."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_counter",
+      "name": "Lost Property",
+      "description": "A marble counter runs clear through the hall. A slot at knee height serves small claimants. Behind the bars to the north is a bin for things left on the counter. The booth is west, the ticket rack east and the white floor south.",
+      "exits": {
+        "west": "shade_loft_booth",
+        "east": "shade_loft_rack",
+        "south": "shade_loft_floor"
+      },
+      "locked_exits": {
+        "north": {
+          "target": "shade_loft_bin",
+          "condition": "solved:shade_loft",
+          "locked_desc": "A brass rod pins the bars to the floor. Its far end rests on the lip of the little slot.",
+          "open_text": "The rod rolls off the lip. The bars rise just high enough for you to duck under."
+        }
+      },
+      "features": [
+        {
+          "id": "shade_loft_counter_bar_end",
+          "name": "Bar End",
+          "keywords": [
+            "bar", "bars", "counter", "over counter", "over the counter", "under counter",
+            "under the counter", "under slot", "under the slot", "punch", "rod", "brass rod",
+            "tooth", "end of rod"
+          ],
+          "description": "Someone too short to work the punch has learned to do it with both feet. Two long scuff marks run up the bars."
+        },
+        {
+          "id": "shade_loft_counter_low_slot",
+          "name": "Low Slot",
+          "keywords": [
+            "in slot", "in the slot", "in low slot", "in the low slot", "slot", "inside slot",
+            "inside the slot", "through slot", "through the slot", "into slot", "into the slot",
+            "into low slot", "into the low slot", "slot at knee height", "in claim slot",
+            "in the claim slot", "small claimants", "sill", "elbows", "my elbows", "cups",
+            "two little cups", "knee height", "slot in counter", "ticket", "ticket slot",
+            "claim ticket", "slot for tickets", "ticket in slot", "card slot", "print of ticket"
+          ],
+          "description": "Just inside, the marble is worn into two little cups. Put your elbows in them and your chin comes to rest on the sill."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_rack",
+      "name": "The Ticket Rack",
+      "description": "In a row of glass pockets lie old claim tickets. Each has two heels at one end and a round hole at the other. A print shows a woman standing on the heels. A black dog has its nose through the hole. In the next print the dog leads her out. The counter lies west.",
+      "items": ["scattered_notes"],
+      "exits": {"west": "shade_loft_counter"},
+      "features": [
+        {
+          "id": "shade_loft_rack_dog_print",
+          "name": "Dog Print",
+          "keywords": [
+            "dog", "black dog", "print", "prints", "second print", "woman", "nose", "hole",
+            "tickets", "claim tickets"
+          ],
+          "description": "In the first print the woman has her eyes shut tight. In the next she has one eye open to see if the dog is looking."
+        },
+        {
+          "id": "shade_loft_rack_glass_pocket",
+          "name": "Glass Pocket",
+          "keywords": [
+            "rack", "ticket rack", "glass", "pockets", "glass pockets", "pocket", "last pocket",
+            "ticket", "in pocket", "in the pocket", "in glass pockets", "in the glass pockets",
+            "empty pocket"
+          ],
+          "description": "The last glass pocket is empty. Through it you can see a little girl on the other side of the rack looking through the first one."
+        },
+        {
+          "id": "shade_loft_rack_other_side",
+          "name": "Other Side",
+          "keywords": [
+            "girl", "little girl", "through glass", "through the glass", "through pocket",
+            "through the pocket", "through empty pocket", "through the empty pocket",
+            "through rack", "through the rack", "through last pocket", "through the last pocket",
+            "through it", "through glass pocket", "through the glass pocket",
+            "other side of rack"
+          ],
+          "description": "She makes a face at you. Something takes her by the hand and off she goes."
+        }
+      ]
+    },
+    {
+      "id": "shade_loft_bin",
+      "name": "Things Left on the Counter",
+      "description": "A deep zinc bin holds a tooth in a twist of paper, a wet comb and a hundred small disks of card. Through a slit in the zinc you can see the dark under the hall. Through the bars you see a fresh brass punch rise into place at the low slot. Its handles open. At the very edge of the slit a last shadow slips one finger out into the dark. The bars are south.",
+      "exits": {"south": "shade_loft_counter"},
+      "features": [
+        {
+          "id": "shade_loft_bin_slit",
+          "name": "Slit",
+          "keywords": [
+            "zinc", "dark", "finger", "shadow", "last shadow", "through slit", "through the slit",
+            "under hall", "under the hall"
+          ],
+          "description": "Your eyes take a little time. All down the long dark under the hall little hands hold books open for one another."
+        },
+        {
+          "id": "shade_loft_bin_open_book",
+          "name": "Open Book",
+          "keywords": [
+            "book", "books", "open books", "hands", "little hands", "in book", "in the book",
+            "little book", "books in dark", "in open book", "in the open book", "hands in dark"
+          ],
+          "description": "The nearest book is all but done. A thumb holds down a great thick wad of leaves and a little finger holds down the last page."
+        },
+        {
+          "id": "shade_loft_bin_page",
+          "name": "Page",
+          "keywords": [
+            "last page", "pages", "leaves", "little finger", "thumb", "foot of page", "last leaf",
+            "last line", "bottom of page", "on page", "on the page", "end of page",
+            "one last page", "line at foot", "question", "small type", "floor"
+          ],
+          "description": "At the foot of the page in very small type it says, \"Are you still there?\" Three quick taps come up through the floor."
+        },
+        {
+          "id": "shade_loft_bin_three_taps",
+          "name": "Three Taps",
+          "keywords": [
+            "taps", "tap", "knock", "three quick taps", "knocks", "knuckle", "hand", "my hand",
+            "my hands", "my knuckles", "knuckles", "under floor", "under the floor", "my fingers",
+            "taps on floor", "answer", "reply", "my reply", "my answer", "my fist", "fist",
+            "three taps on floor", "your hand", "my palm", "beat", "from below", "from the below",
+            "still here", "here", "still there", "floorboards", "reply to taps", "question mark",
+            "fingers", "back of hand", "thumb nail", "nail"
+          ],
+          "description": "Three more taps. These come from your side. Under the hall a hundred little hands turn the page."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Long Way to Your Hand",
+    "steps": [
+      {
+        "room": "shade_loft_floor",
+        "question": "Can you get a better light on the two hands?",
+        "prompt": "A black wing hops up on five toes. On the tile a long black arm reaches down to a short one. The hands are clasped. You feel quite safe. Both your hands are in your pockets. A low mirror sends the sun across your ankles. A high one hangs face down. Two cord loops hang within reach.",
+        "details": {
+          "heels": "Two black shapes start here. One runs out from your left heel. The other starts in the gap between your boots.",
+          "brass heels": "Under the arch of each heel is a thin slot just wide enough for card.",
+          "boots": "Four heels touch the floor here. Two of them lift when you stand on tiptoe.",
+          "feet": "Four heels touch the floor here. Two of them lift when you stand on tiptoe.",
+          "shoes": "Four heels touch the floor here. Two of them lift when you stand on tiptoe.",
+          "child": "At the far end of the short shade a small head bends over your hand. You can count the teeth of a comb in its hair.",
+          "head": "There are teeth in the hair. One long tooth, two short, one long.",
+          "comb": "It has the very same broken teeth as the comb in your back pocket.",
+          "hands": "The big hand has a tight grip on one finger of the little one.",
+          "hand": "The big hand has a tight grip on one finger of the little one.",
+          "pockets": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "in pockets": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "shadows": "The tall one is thin as a reed. The short one has a comb in its hair. Their hands meet halfway across a crack.",
+          "shadow": "The short one has your comb. The tall one has two loose ends of lace at its neck.",
+          "mirrors": "They take turns. A cord tips one face to the sun and turns the other away.",
+          "low mirror": "It sits no higher than a boot top. Its cord is taut.",
+          "high mirror": "It hangs a little to one side of the brass heels, almost straight overhead. Its cord hangs slack.",
+          "mirror": "One down by the floor, one up by the roof. Each has its own cord.",
+          "cord": "The slack loop goes to the high mirror. The tight one goes to the low mirror.",
+          "cords": "The slack loop goes to the high mirror. The tight one goes to the low mirror.",
+          "loops": "One loop is marked HIGH in blue thread. The other says LOW.",
+          "light": "The light runs so low that a loose thread can cast a hoop. A chalk line leads west.",
+          "flock": "A pair of shears opens high above you. On the tile a swallow forks its tail.",
+          "wing": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "black wing": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "wings": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "toes": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "five toes": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "bird": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "clock": "The hand that tells the hour is hung from a nail. There's a whole flat sun in its palm.",
+          "half clock": "The hand that tells the hour is hung from a nail. There's a whole flat sun in its palm.",
+          "long arm": "At the wrist a loose thread makes a loop big enough to put your head through.",
+          "long shadow": "At the wrist a loose thread makes a loop big enough to put your head through.",
+          "tall shadow": "At the wrist a loose thread makes a loop big enough to put your head through.",
+          "long black arm": "At the wrist a loose thread makes a loop big enough to put your head through.",
+          "short arm": "A comb sticks out of the back pocket. Yours has just those two teeth missing.",
+          "short shadow": "A comb sticks out of the back pocket. Yours has just those two teeth missing.",
+          "short one": "A comb sticks out of the back pocket. Yours has just those two teeth missing.",
+          "sun": "The light runs so low that a loose thread can cast a hoop. A chalk line leads west.",
+          "loop": "One loop is marked HIGH in blue thread. The other says LOW.",
+          "cord loops": "One loop is marked HIGH in blue thread. The other says LOW.",
+          "long one": "At the wrist a loose thread makes a loop big enough to put your head through.",
+          "in my pockets": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "in my pocket": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "in back pocket": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "back pocket": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "my pockets": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "pocket": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "my pocket": "A comb in the back one. Its teeth tick under your thumb. One long tooth, two short, one long.",
+          "teeth": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "comb teeth": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "teeth of comb": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "tooth": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "long tooth": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "short tooth": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "thumb": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "my thumb": "Your thumb comes back like a very small horse from the other end of the hall.",
+          "under thumb": "Your thumb comes back like a very small horse from the other end of the hall."
+        },
+        "answers": [
+          "high", "high one", "high mirror", "higher mirror", "top mirror", "upper mirror",
+          "high cord", "high loop", "slack cord", "slack loop", "pull high", "pull high one",
+          "pull high cord", "pull high loop", "pull high mirror", "pull cord for high mirror",
+          "pull cord on high mirror", "pull slack cord", "pull slack loop", "pull upper cord",
+          "tug high cord", "tug high loop", "tug slack cord", "turn high mirror",
+          "turn upper mirror", "tip high mirror", "tilt high mirror", "swivel high mirror",
+          "flip high mirror", "raise light", "change mirrors", "shine high mirror", "pull cord",
+          "turn mirror", "tilt mirror", "change light", "change angle", "move mirror",
+          "turn mirrors", "tip high one", "pull other cord", "pull blue loop", "light from above",
+          "light", "pull blue cord", "tip mirror", "turn high one", "shine light from above",
+          "tip upper mirror", "raise mirror", "pull high mirror cord", "turn high", "more light",
+          "pull loose cord", "bend mirror", "swing high mirror"
+        ],
+        "misses": [
+          "low", "low one", "low mirror", "low cord", "low loop", "tight cord", "pull low",
+          "pull low cord", "pull low loop", "pull tight cord", "turn low mirror",
+          "tilt low mirror", "tip low mirror", "short", "short one", "short shadow",
+          "small shadow", "little shadow", "child", "hold hands", "hold hand", "hold childs hand",
+          "reach for child", "touch child", "touch shadow", "tall one", "long one", "long shadow",
+          "tall shadow", "long arm", "tap arm", "tap long arm", "point at long arm",
+          "touch long arm", "short arm", "stand in heels", "stand in brass heels",
+          "stand in heel prints", "stand with heels together", "put feet in heels",
+          "stand on pair of heels", "stand where heels are", "put my feet in heels",
+          "step into heels", "step in heels", "put feet in brass heels", "stand in footprints"
+        ],
+        "miss_text": "You put a finger on the long arm. Your fingertip reaches clear across the hall and touches the clock. At this angle your whole hand could cover the sun.",
+        "hint": "How tall is the nail in the school west of here? It depends on which loop you like.",
+        "success": "The high mirror tips. The long arm dwindles to the length of a spoon. At your feet stands the shadow of a child with a loose thread at its cuff. It still has you by one finger. A white ticket slips halfway out of the low slot at the counter north."
+      },
+      {
+        "room": "shade_loft_counter",
+        "question": "How can the child get a hand through a solid claim ticket?",
+        "prompt": "Two printed heels stick out of the low slot. The ticket is caught fast. You give it a good tug. The whole counter comes an inch toward you. Farther in, a black fist beats under the card. A brass punch sits astride a faint ring round the fist. Its handles stand open.",
+        "details": {
+          "ticket": "There is a little stone stuck in the right heel. You could find its twin in the heel of your boot.",
+          "claim ticket": "There is a little stone stuck in the right heel. You could find its twin in the heel of your boot.",
+          "card": "A thin white card. Five fingers open like a fan inside the ring.",
+          "ring": "The jaw of the punch fits the ring to a hair.",
+          "bump": "A fist. Now a spread hand. Now a fist again.",
+          "hand": "It opens flat when you put your palm against the card. The card stays between you.",
+          "fist": "The thumb is tucked in. A fine round line runs all the way round the fist.",
+          "heels": "Full size, down to the little stone stuck in the tread of your right boot.",
+          "punch": "A brass tool like a bird's skull. Squeeze the two long bills and a round tooth bites through the card.",
+          "brass punch": "The jaw cuts a hole the size of a child's fist. A thin chain keeps it here.",
+          "jaw": "A hollow tooth. Inside it a tiny paper moon is wedged on edge.",
+          "chain": "It runs through a hole in the marble to the bin behind the bars.",
+          "slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "counter": "On the edge someone has carved a row of little circles. In each one a different hand waves.",
+          "child": "All you can see here is the hand under the card.",
+          "bars": "The chain of the punch runs under them.",
+          "handles": "One brass tooth takes a bite out of the card. The spring on the handles spits the card back out.",
+          "spring": "One brass tooth takes a bite out of the card. The spring on the handles spits the card back out.",
+          "tooth": "One brass tooth takes a bite out of the card. The spring on the handles spits the card back out.",
+          "in slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "low slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "in low slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "book": "A book no bigger than a stamp. On the left a man studies a watch. On the right the watch studies him.",
+          "little book": "A book no bigger than a stamp. On the left a man studies a watch. On the right the watch studies him.",
+          "under sill": "A book no bigger than a stamp. On the left a man studies a watch. On the right the watch studies him.",
+          "sill": "A book no bigger than a stamp. On the left a man studies a watch. On the right the watch studies him.",
+          "watch": "The watch has drawn a little man on its face. Both his hands point straight up.",
+          "pages": "The watch has drawn a little man on its face. Both his hands point straight up.",
+          "in book": "The watch has drawn a little man on its face. Both his hands point straight up.",
+          "page": "The watch has drawn a little man on its face. Both his hands point straight up.",
+          "inside slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "through slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "into slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "into low slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "slot at knee height": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "in claim slot": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill.",
+          "slot in counter": "A brass tooth pins the ticket to the sill. There's a spring under the handles. Down at this height you can see a book lying open under the sill."
+        },
+        "answers": [
+          "punch", "brass punch", "punch ticket", "punch claim ticket", "punch card",
+          "punch hole", "punch hole in ticket", "punch hole in card",
+          "punch hole in claim ticket", "punch ticket with punch",
+          "punch ticket with brass punch", "punch card with punch", "punch ring", "punch circle",
+          "punch around fist", "punch around hand", "punch over fist", "punch fist end",
+          "punch hand end", "punch far end", "punch other end", "cut hole", "cut hole in ticket",
+          "cut hole in card", "cut out ring", "make hole", "make hole in ticket", "squeeze punch",
+          "squeeze brass punch", "punch on ticket", "brass punch on ticket", "punch on card",
+          "brass punch on card", "ticket in punch", "put ticket in punch",
+          "slide ticket into punch", "fit punch to ring", "clip ticket", "press handles",
+          "close handles", "squeeze handles", "press punch", "free ticket", "release ticket",
+          "squeeze", "punch hole around fist", "punch out circle", "punch out ring",
+          "pull handles", "squeeze handles together", "close punch", "press down on punch",
+          "cut hand free", "press down"
+        ],
+        "misses": [
+          "punch heels", "punch heel", "punch feet", "punch heel end", "punch boots",
+          "tear ticket", "tear card", "fold ticket", "turn ticket", "turn ticket over",
+          "flip ticket", "lift ticket", "hold hand", "touch hand", "touch fist", "open hand",
+          "press hand", "knock", "knock back", "pull ticket", "tug ticket", "pull out ticket",
+          "pull card", "pull on ticket"
+        ],
+        "miss_text": "Three quick knocks. The card heaves against the brass tooth. Three more knocks, from the other side. The little fist has been shut in there with enough air for one good knock at a time.",
+        "hint": "The old tickets east of here have all lost the same small round piece.",
+        "success": "Click. A disk of card spins away. A small black hand comes through up to the wrist. The punch slips down its chain into the bin. The hand drags the ticket south onto the white floor, heels first."
+      },
+      {
+        "room": "shade_loft_floor",
+        "question": "Who should stand on the ticket to be led home?",
+        "prompt": "The punched ticket lies loose at your feet. A small hand sticks through the round hole at one end. At the other, two printed heels match the brass ones in the floor. A thin slot runs under each brass heel.",
+        "details": {
+          "ticket": "One end keeps curling up. The printed heels would lie flat under the two brass lips.",
+          "punched ticket": "The card is long enough to run from the brass heels to the tips of your fingers when you bend.",
+          "card": "The heel end has two little tabs. Each is as wide as a slot.",
+          "heels": "The printed pair and the brass pair match even to the nail heads. There is room for the card under the brass.",
+          "brass heels": "Two low brass lips. The slots open toward the hand.",
+          "printed heels": "Your right print still has a little white stone in it.",
+          "slots": "Thin as paper. Each has a bright scratch where a card has slid in and out.",
+          "slot": "A little brass mouth the width of one heel.",
+          "feet": "Your boots fit the printed heels. The child could stand in one of them with room to spare.",
+          "boots": "The stone in your right heel fits the white spot on the ticket.",
+          "hole": "The wrist turns freely. A finger crooks at you.",
+          "hand": "It has hold of the far end. The near end keeps lifting in the draft.",
+          "finger": "It crooks twice. The way you call a shy dog.",
+          "child": "Its feet are planted on the far side of the hole. It leans back with all its weight.",
+          "shadow": "Yours stoops over the loose end of the ticket.",
+          "shadows": "The flock has settled on the grout. A hundred black commas wait.",
+          "floor": "The tile is worn in two arcs just in front of the brass heels.",
+          "wing": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "black wing": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "wings": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "toes": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "five toes": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "bird": "It spreads four long black toes and one short thick one. For a moment you wear a very good glove. Then it takes off.",
+          "clock": "The hand that tells the hour is hung from a nail. There's a whole flat sun in its palm.",
+          "half clock": "The hand that tells the hour is hung from a nail. There's a whole flat sun in its palm."
+        },
+        "answers": [
+          "ticket", "heels", "ticket under heels", "ticket under brass heels",
+          "ticket under feet", "ticket under boots", "slide ticket", "slide ticket in",
+          "slide ticket into slots", "slide ticket into slot", "slide ticket in slots",
+          "slide ticket in slot", "slide ticket under heels", "slide ticket under brass heels",
+          "slide ticket under feet", "slip ticket under heels", "slip ticket into slots",
+          "insert ticket", "insert ticket in slots", "insert ticket into slots",
+          "insert ticket into slot", "fit ticket", "fit ticket into slots",
+          "fit ticket under heels", "tuck ticket under heels", "tuck ticket under brass heels",
+          "put ticket under heels", "put ticket under brass heels", "put ticket under my heels",
+          "put ticket under feet", "put ticket under my feet", "put ticket under boots",
+          "put ticket in slots", "put ticket into slots", "put ticket in slot",
+          "put ticket on floor", "lay ticket on floor", "lay ticket under heels", "line up heels",
+          "match heels", "align heels", "align ticket", "stand on ticket",
+          "stand on punched ticket", "stand on heels", "stand on printed heels", "stand on card",
+          "step on ticket", "step onto ticket", "step on heels", "step on printed heels",
+          "step on card", "put feet on ticket", "put my feet on ticket", "put heels on ticket",
+          "put boots on ticket", "me", "myself", "feet on ticket", "both feet on ticket",
+          "stand here", "stand in prints", "step into prints", "fit boots to heels",
+          "stand in heel prints", "stand on heel prints", "stand on prints",
+          "stand on brass heels", "step on prints", "stand on my heels", "you", "adult",
+          "stand in heels", "stand in brass heels", "stand with heels together",
+          "put feet in heels", "stand on pair of heels", "stand where heels are",
+          "put my feet in heels", "step into heels", "step in heels", "put feet in brass heels",
+          "stand in footprints"
+        ],
+        "misses": [
+          "child", "kid", "little one", "shadow", "childs shadow", "small shadow",
+          "put child on ticket", "put child on heels", "stand child on ticket", "stand on hole",
+          "step on hole", "hold hand", "hold childs hand", "reach for hand", "pull hand",
+          "pull child", "lift child", "lead child home", "claim child", "claim shadow",
+          "clasp hand", "catch hand", "hold hands", "reach out", "lead child"
+        ],
+        "miss_text": "You try to bring the child along. Both small feet dig in. The hand lets go just long enough to pat the empty heel prints twice. Once for each of your feet.",
+        "hint": "In the print at the rack, which end of the ticket does the dog get?",
+        "success": "You slip the ticket under the brass lips and plant both feet on it. The little hand closes round one of your fingers. One tug and your shadow steps clear of your boots. Off they go, the small one in front. A square of yellow light comes sliding up the floor from the sill south. It stops at your feet."
+      },
+      {
+        "room": "shade_loft_sill",
+        "question": "Back at the long sill, how can she tell there is someone at this end of the glass?",
+        "prompt": "A square of warm light lies across your knees. On the far side of the glass a small hand cups an ear. Three quick taps. The hand opens flat against the glass.",
+        "details": {
+          "ear": "The rim of it shines red. You can see the sun through it.",
+          "her ear": "The rim of it shines red. You can see the sun through it.",
+          "rim": "The rim of it shines red. You can see the sun through it.",
+          "ear on glass": "The rim of it shines red. You can see the sun through it.",
+          "hand": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "palm": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "glass": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "her hand": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "little hand": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "hand on glass": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "small hand": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "steam": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "print": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "handprint": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "palm print": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "spot": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "clear spot": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "against glass": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "her palm": "There's a little clear spot in the steam just wide enough for your knuckles.",
+          "my hand": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "my fist": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "my knuckles": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "my hands": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "knuckles": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "knuckle": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "fist": "Make a fist. There are four good hard knocks in a row across the back of it.",
+          "square": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "warm light": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "light": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "square of light": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "yellow light": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "knees": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "train": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "window": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "girl": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "other side of glass": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "her": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "child": "There is a seat beside her. The steam has been rubbed clear down to the sill. A foot in a white sock is tucked up on it.",
+          "taps": "One. Two. Three. A long wait. Then three more.",
+          "tap": "One. Two. Three. A long wait. Then three more.",
+          "three quick taps": "One. Two. Three. A long wait. Then three more.",
+          "knocks": "One. Two. Three. A long wait. Then three more.",
+          "three taps": "One. Two. Three. A long wait. Then three more.",
+          "knock": "One. Two. Three. A long wait. Then three more.",
+          "sound": "One. Two. Three. A long wait. Then three more."
+        },
+        "answers": [
+          "tap back", "tap", "tap on glass", "tap back on glass", "tap glass", "tap on window",
+          "tap window", "tap on sill", "tap once", "tap twice", "tap three times", "tap three",
+          "tap 3 times", "tap back three times", "tap three times back", "three taps",
+          "three quick taps", "three knocks", "3 taps", "3 knocks", "three", "tap tap tap",
+          "tap tap", "knock", "knock on glass", "knock on window", "knock back", "knock glass",
+          "knock back three times", "knock three times", "knock three", "knock once",
+          "knock twice", "knock knock", "knock knock knock", "rap", "rap glass", "rap on glass",
+          "rap back", "rap three times", "answer taps", "answer knock", "knuckles", "knuckle",
+          "make fist", "knock with knuckles", "tap with knuckles", "tap my knuckles",
+          "tap knuckles", "tap back with knuckles", "tap on steam", "tap three times on glass",
+          "tap at window", "tap three times on window", "tap back at her", "tap back on window",
+          "tap in reply", "return taps", "copy taps", "tap out three", "answer her", "answer",
+          "tap hand", "tap her hand", "tap palm", "tap on her hand", "reply", "rap on window",
+          "three little taps", "three times", "knock on glass three times",
+          "tap on glass three times", "tap glass three times", "tap three times on sill",
+          "tap knuckles on glass", "rap knuckles on glass", "tap back once", "tap back twice",
+          "tap on clear spot", "knock gently", "tap gently", "tap with finger",
+          "tap with my finger", "tap fingers", "tap with hand", "tap hand on glass", "tap wrist",
+          "clap three times", "tap on other side", "tap three times back on glass",
+          "tap back on glass three times", "tap three times in reply", "tap knuckles three times",
+          "tap at glass", "play three taps", "tap clear spot", "tap her fingers", "tap once more",
+          "tap on hand", "rap three times on glass", "knock on glass thrice",
+          "knock on window three times", "knock on glass with knuckles", "knock back on glass",
+          "knock on pane", "tap on pane", "put knuckles to glass", "press knuckles to glass",
+          "knock on sill", "answer with three taps", "send three taps", "send taps back",
+          "knock back three", "knock three times on glass", "tap with knuckles on glass",
+          "tap three quick taps", "tap 3", "tap 3 times on glass", "tap glass back"
+        ],
+        "misses": [
+          "wave", "wave back", "smile", "smile back", "nod", "nod back", "put hand on glass",
+          "press hand against glass", "put my hand on glass", "press my palm to glass",
+          "put palm on glass", "press hand to glass", "match hands", "touch glass", "touch hand",
+          "raise hand", "hold out hand", "open hand", "palm to palm", "listen", "wait", "yes",
+          "hello", "still here", "im here", "i'm here", "wave hand", "wave to her", "wave at her",
+          "press palm to glass", "wave hello", "show my hand", "show hand", "spread fingers",
+          "wave through glass", "wave my hand", "mouth yes", "lean against glass",
+          "press hand on glass", "put my hand against glass", "put both hands on glass",
+          "listen at glass", "cup my ear", "cup ear", "wave at child", "show palm",
+          "cup hand to ear", "touch palm", "wave my hand at her"
+        ],
+        "miss_text": "She waves back. Now there are two hands cupped round the ear.",
+        "hint": "She's got her ear to the glass. What did you hear?",
+        "success": "You tap back. At the first tap she shuts her eyes. At the second she smiles. At the third the train starts. From the counter two rooms north comes the long low roll of a brass rod."
+      }
+    ],
+    "after": "Through the glass you can see the white floor all the way to the counter. Once a minute the big hand comes down to try its luck with the hole in the ticket."
+  },
+  "artifact": {
+    "id": "shade_loft_punch",
+    "name": "Shade Punch",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "shade_loft_bin"},
+    "description": "A brass punch with a hollow tooth. Keep it for +1 to one craft roll at home each day. Feed it to the seed once for 8 motes.",
+    "hint_sensory": "the click of a brass tooth in the bin",
+    "notice_dc": -10,
+    "discovery_text": "A brass punch hangs by the last link of its chain. Out of the hollow tooth falls a little round picture of a palm. One open link holds the punch. You could lift it free.",
+    "keep_effect": "You bolt the punch to the edge of your workbench. The first hole you cut lets a dot of sun through onto your knee. You cut a second one to keep it company.",
+    "daily_bonus": {
+      "action": "craft",
+      "text": "The Shade Punch bites clean through both layers. The holes line up."
+    },
+    "mote_value": 8,
+    "feed_effect": "The seed closes a green tip round the punch. Eight bright disks fall through the leaves. For one long noon the shade under the seed is full of little round windows. +8 motes."
+  }
+}
