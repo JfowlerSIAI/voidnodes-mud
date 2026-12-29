@@ -1,0 +1,639 @@
+{
+  "id": "whisper_cliff",
+  "name": "Whisper Cliff",
+  "trail": "Next door",
+  "biome": "sea cliff",
+  "graft": {"cost": 40, "habitat": "sea cliff"},
+  "landing_clue": "Whisper Cliff takes a breath and a thousand white tails lift.",
+  "aspect": {"text": "Whisper Cliff", "affinity": ["Notice"]},
+  "entry_room": "whisper_cliff_stile",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "rope", "bone_needles"],
+  "grid": [
+    [0, 0, "whisper_cliff_gallery"],
+    [0, 1, "whisper_cliff_stile"],
+    [0, 2, "whisper_cliff_stair"],
+    [1, 2, "whisper_cliff_bend"],
+    [2, 2, "whisper_cliff_loft"],
+    [2, 1, "whisper_cliff_beach"],
+    [1, 1, "whisper_cliff_mending"]
+  ],
+  "rooms": [
+    {
+      "id": "whisper_cliff_stile",
+      "name": "The Top Step",
+      "description": "Somewhere below, a thousand birds are turning over in their sleep. The stone hums under your feet. East a rail goes over the edge. West a plank runs out above the birds. The path home starts here.",
+      "exits": {
+        "south": "skerry_landing",
+        "west": "whisper_cliff_gallery",
+        "east": "whisper_cliff_stair"
+      },
+      "features": [
+        {
+          "id": "whisper_cliff_stile_humming_stone",
+          "name": "Humming Stone",
+          "keywords": [
+            "stone", "top step", "step", "underfoot", "under feet", "under the feet", "heart",
+            "hearts", "under stone", "under the stone", "hum", "beat", "little hearts"
+          ],
+          "description": "A thousand little hearts beat fast and one big one goes about as slow as yours. When you run up the steps to try it again the big heart is going much faster."
+        },
+        {
+          "id": "whisper_cliff_stile_stone_ear",
+          "name": "Stone Ear",
+          "keywords": [
+            "birds", "bird", "ear", "in stone", "in the stone", "near ear", "near the ear",
+            "sleep", "dreams", "heart of bird"
+          ],
+          "description": "A child has cut a little ear in the stone. You put yours to it. You can hear the birds breathe in their sleep."
+        },
+        {
+          "id": "whisper_cliff_stile_white_feather",
+          "name": "White Feather",
+          "keywords": [
+            "feather", "feathers", "down", "little feather", "little white feather", "in ear",
+            "in the ear", "inside ear", "inside the ear", "curl", "curl of ear", "in stone ear",
+            "in the stone ear", "ear curl", "speck", "speck of blue", "blue", "sneeze", "root",
+            "white down", "blue feather", "in curl", "in the curl", "in curl of ear",
+            "in the curl of ear", "what fell", "under feather", "under the feather",
+            "base of feather", "quill", "bird call", "breeze", "wrong ear", "voice", "hello",
+            "under white feather", "under the white feather", "her voice", "sneezing",
+            "little voice", "tiny voice"
+          ],
+          "description": "A little white feather has caught in the curl of the stone ear. Right down at the root, where you have to part the down to see it, there's a speck of blue. While you have your head down there a very small voice says hello into the wrong ear."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_gallery",
+      "name": "The Plank",
+      "description": "From the far end of the plank you can see two deep cups worn in the top step by bare heels. Below you the cliff is cut clean through a street of little brick ovens. A bird backs out of each oven with a hot white egg tucked up behind one knee. Far out at sea a wave stands up. You can see right through it to the fish on the other side. The top step lies east.",
+      "exits": {"east": "whisper_cliff_stile"},
+      "features": [
+        {
+          "id": "whisper_cliff_gallery_brick_oven",
+          "name": "Brick Oven",
+          "keywords": [
+            "oven", "ovens", "brick ovens", "in oven", "in the oven", "inside oven",
+            "inside the oven", "window", "through window", "through the window", "round window",
+            "round the window", "bird", "egg", "knee", "in window", "in the window", "hot egg",
+            "behind oven", "behind the oven"
+          ],
+          "description": "A little round window in the back of each oven. Outside one, a bird with flour on both feet is looking in. On the glass is a print of a beak."
+        },
+        {
+          "id": "whisper_cliff_gallery_wave",
+          "name": "Wave",
+          "keywords": [
+            "sea", "fish", "through wave", "through the wave", "in wave", "in the wave",
+            "other side", "brown fish", "flat fish", "eyes", "eye", "lower eye"
+          ],
+          "description": "A flat brown fish has both eyes on the side that faces you. It shuts the lower one against the sun."
+        },
+        {
+          "id": "whisper_cliff_gallery_heel_cups",
+          "name": "Heel Cups",
+          "keywords": [
+            "cups", "bare heels", "heels", "heel", "deep cups", "top step", "on step",
+            "on the step", "in cups", "in the cups", "bare feet", "feet"
+          ],
+          "description": "In each cup is a bright bit of salt. A girl with her heels in the cups can make her feet shine for a whole flight of stairs."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_stair",
+      "name": "The White Stair",
+      "description": "The steps are narrow as the rungs of a ladder. Each has a little nest of salt. A rail of old iron runs from the top step west of here to the bend in the south.",
+      "exits": {"west": "whisper_cliff_stile", "south": "whisper_cliff_bend"},
+      "features": [
+        {
+          "id": "whisper_cliff_stair_salt_nest",
+          "name": "Salt Nest",
+          "keywords": [
+            "nest", "nests", "little nest", "in nest", "in the nest", "salt", "rail", "iron",
+            "old iron", "steps", "rail of old iron", "ladder", "rungs"
+          ],
+          "description": "In one nest sits a lump of iron. At the top it has gone red and split a little. There is a thin black curl coming up."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_bend",
+      "name": "The Long Way Round",
+      "description": "Here the stair turns its back on the sea. Nettles grow through the floor of a house. On the one wall left, a row of birds in blue chalk sit wing to wing. A small bare arm runs through the whole row like a branch. The stair climbs north. A low door leads south into a loft.",
+      "items": ["bone_needles"],
+      "exits": {"north": "whisper_cliff_stair", "south": "whisper_cliff_loft"},
+      "features": [
+        {
+          "id": "whisper_cliff_bend_chalk_bird",
+          "name": "Chalk Bird",
+          "keywords": [
+            "chalk", "blue chalk", "bird", "birds", "chalk birds", "wall", "drawing", "row",
+            "tail", "tail of bird", "breast", "strokes", "three strokes"
+          ],
+          "description": "Each bird has a good round breast and a tail of three quick strokes. Where the feet ought to be there are little holes in the wall."
+        },
+        {
+          "id": "whisper_cliff_bend_bare_arm",
+          "name": "Bare Arm",
+          "keywords": [
+            "arm", "little arm", "branch", "hand", "fingers", "elbow", "finger", "splinter",
+            "little finger", "sixth finger"
+          ],
+          "description": "The arm ends in a hand with five fingers spread wide. There's a sixth little finger where the chalk went round a splinter."
+        },
+        {
+          "id": "whisper_cliff_bend_pin_hole",
+          "name": "Pin Hole",
+          "keywords": [
+            "hole", "holes", "little holes", "pin holes", "feet", "bird feet", "in hole",
+            "in the hole", "in holes", "in the holes", "in pin holes", "in the pin holes",
+            "pencil", "blue pencil", "under feet", "under the feet", "tip"
+          ],
+          "description": "Deep in each hole is the broken tip of a blue pencil. Somebody drew the feet by standing on it."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_loft",
+      "name": "The Sleeve Loft",
+      "description": "Green nettle cloth hangs from the rafters in long soft tubes. On the floor a spool as big as a butter tub lies on its side. The bend is north. A slit in the west wall lets in a whole beach of light.",
+      "exits": {"north": "whisper_cliff_bend", "west": "whisper_cliff_beach"},
+      "features": [
+        {
+          "id": "whisper_cliff_loft_slit_in_the_wall",
+          "name": "Slit in the Wall",
+          "keywords": [
+            "slit", "wall", "west wall", "light", "beach", "through slit", "through the slit",
+            "through wall", "through the wall", "bottom of boards", "under porch",
+            "under the porch", "boards", "top", "under boards", "under the boards",
+            "slit in wall"
+          ],
+          "description": "You can see a long way up under the porch. On the bottom of every board someone has written TOP."
+        },
+        {
+          "id": "whisper_cliff_loft_sailor",
+          "name": "Sailor",
+          "keywords": [
+            "beard", "him", "hook", "man", "y", "last y", "tail of y", "in beard", "in the beard",
+            "yarn", "promise"
+          ],
+          "description": "He makes a little hook of the tail of every y. The last one has caught a bit of his beard."
+        },
+        {
+          "id": "whisper_cliff_loft_foot_marks",
+          "name": "Foot Marks",
+          "keywords": [
+            "girl", "child", "toes", "feet", "dust", "door", "in dust", "in the dust",
+            "dust at door", "footprints", "prints", "bare feet"
+          ],
+          "description": "Two small bare feet in the dust at the door. A long way off, two more."
+        },
+        {
+          "id": "whisper_cliff_loft_loose_strand",
+          "name": "Loose Strand",
+          "keywords": [
+            "thread", "white thread", "strand", "white strand", "loose thread", "end of thread",
+            "off spool", "off the spool", "spool", "on spool", "on the spool", "on floor",
+            "on the floor", "dark", "in dark", "in the dark", "knots", "knot", "old thread",
+            "painted thumb", "painted elbow", "arrow", "over thumb", "over the thumb", "thumb",
+            "elbow"
+          ],
+          "description": "The end of a word has fallen under the spool. You roll the spool to see. Eve. It was on its way to being Evening."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_beach",
+      "name": "The Foot of the Stair",
+      "description": "The tide comes up through the boards of a front porch. A tuft of silver fur has caught under the head of a nail by the door. The loft is east.",
+      "exits": {"east": "whisper_cliff_loft"},
+      "locked_exits": {
+        "north": {
+          "target": "whisper_cliff_mending",
+          "condition": "solved:whisper_cliff",
+          "locked_desc": "A dozen birds sit on the doorstep with their bills tucked in. One eye apiece stays open.",
+          "open_text": "Twelve birds step sideways. You go in under twelve warm chins."
+        }
+      },
+      "features": [
+        {
+          "id": "whisper_cliff_beach_silver_fur",
+          "name": "Silver Fur",
+          "keywords": [
+            "fur", "tuft", "tuft of fur", "under nail", "under the nail", "nail", "head of nail",
+            "board", "boards", "porch", "door", "tide", "in boards", "in the boards"
+          ],
+          "description": "The hairs run down through a crack in the wood. A drop of water is making its way UP them."
+        },
+        {
+          "id": "whisper_cliff_beach_last_mark",
+          "name": "Last Mark",
+          "keywords": [
+            "thirteenth", "thirteenth mark", "mark", "thirteen", "chin", "tiptoe", "tiptoes"
+          ],
+          "description": "Just the size of a chin. Someone stood here a long time on tiptoe."
+        },
+        {
+          "id": "whisper_cliff_beach_doorpost",
+          "name": "Doorpost",
+          "keywords": [
+            "girl", "child", "on door", "on the door", "pencil marks", "roof", "in door",
+            "in the door", "height", "marks", "sailor", "man", "swimmer", "her love"
+          ],
+          "description": "On the doorpost a row of pencil marks goes up by inches. The last one is on the underside of the roof."
+        },
+        {
+          "id": "whisper_cliff_beach_shut_foot",
+          "name": "Shut Foot",
+          "keywords": [
+            "birds", "bird", "hands", "in hands", "in the hands", "bill", "bills", "sleep",
+            "little ones", "blue bird", "wrist", "fingers"
+          ],
+          "description": "The little ones sleep with one foot shut tight round a dream of a finger."
+        },
+        {
+          "id": "whisper_cliff_beach_silver_mitts",
+          "name": "Silver Mitts",
+          "keywords": [
+            "skin", "coat", "seal", "seal skin", "sealskin", "him", "his skin", "his hands",
+            "dry seal skin", "dry skin", "love", "seal coat", "dark head", "boy", "head",
+            "man in coat", "skin on nail", "palms", "sand", "mitts", "cuffs"
+          ],
+          "description": "A few grains of sand fall out of one cuff. The smallest bird takes one for the road."
+        },
+        {
+          "id": "whisper_cliff_beach_wet_heads",
+          "name": "Wet Heads",
+          "keywords": [
+            "sea", "ocean", "waves", "in sea", "in the sea", "out to sea", "wet black heads",
+            "swell", "heads", "seals", "group", "dark heads", "shore", "in water", "in the water",
+            "water", "swimmers", "black heads", "far out", "out past post", "out past last post",
+            "out in swell", "past porch", "past the porch", "out to water", "past last post",
+            "past the last post", "row of heads", "in swell", "in the swell", "hair", "parting",
+            "out at sea", "other heads", "out over water"
+          ],
+          "description": "Far out in the swell a row of wet black heads goes up and down. One has a parting in the middle."
+        }
+      ]
+    },
+    {
+      "id": "whisper_cliff_mending",
+      "name": "In for Mending",
+      "description": "One end of the kitchen table sticks out over the cut. A row of little bills poke up past the edge to catch the crumbs. The near end is for work you can take home. A ball of very old green thread rolls a little way each time the sea comes in. The porch is south.",
+      "exits": {"south": "whisper_cliff_beach"},
+      "features": [
+        {
+          "id": "whisper_cliff_mending_table_edge",
+          "name": "Table Edge",
+          "keywords": [
+            "table", "kitchen table", "edge", "under table", "under the table", "under edge",
+            "under the edge", "crumbs", "bills", "bill", "little bill", "under kitchen table",
+            "under the kitchen table", "lip"
+          ],
+          "description": "Under the table a crust of bread hangs by a string. A little bill gives it a push each time it swings by."
+        },
+        {
+          "id": "whisper_cliff_mending_bread_string",
+          "name": "Bread String",
+          "keywords": [
+            "bread", "crust", "string", "knot", "crust of bread", "on string", "on the string",
+            "in table", "in the table", "hole in table", "blue cup", "cup", "in cup",
+            "in the cup", "tea", "handle", "on table", "on the table", "crumb", "bread crumb",
+            "crumb on string", "last crumb", "under crust", "under the crust"
+          ],
+          "description": "The string goes up through a hole in the table to the handle of a blue cup. The tea is going round and round."
+        },
+        {
+          "id": "whisper_cliff_mending_green_thread",
+          "name": "Green Thread",
+          "keywords": [
+            "thread", "ball", "ball of thread", "in ball", "in the ball", "inside ball",
+            "inside the ball", "in thread", "in the thread", "ball of green thread",
+            "old green thread", "very old green thread", "tail", "end", "in ball of thread",
+            "in the ball of thread", "loose end", "first inch", "green ball", "middle", "inch",
+            "tea stain"
+          ],
+          "description": "There's a good mile of it yet. In the middle of the ball, fast asleep with its tail in its mouth, is the first inch."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Other Sleeve",
+    "steps": [
+      {
+        "room": "whisper_cliff_stile",
+        "question": "What makes the stone hum at the top of Whisper Cliff?",
+        "prompt": "A child has cut a little ear in the stone. A white feather lies across it. Now and then the feather stands on end.",
+        "details": {
+          "feather": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "white feather": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "fat end": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "end": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "puff": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "air": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "under feather": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "under white feather": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "under it": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "end of feather": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "tip": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "quill": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "warm air": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "wind": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "breeze": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "down": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "plume": "It lifts at the fat end first. There's a little puff of warm air under it.",
+          "ear": "Just the size of yours. Even the little curl at the top.",
+          "little ear": "Just the size of yours. Even the little curl at the top.",
+          "stone ear": "Just the size of yours. Even the little curl at the top.",
+          "in ear": "Just the size of yours. Even the little curl at the top.",
+          "ear in stone": "Just the size of yours. Even the little curl at the top.",
+          "ear in rock": "Just the size of yours. Even the little curl at the top.",
+          "curl": "Just the size of yours. Even the little curl at the top.",
+          "little curl": "Just the size of yours. Even the little curl at the top.",
+          "my ear": "Just the size of yours. Even the little curl at the top.",
+          "ear hole": "Just the size of yours. Even the little curl at the top.",
+          "hole": "Just the size of yours. Even the little curl at the top.",
+          "child": "Just the size of yours. Even the little curl at the top.",
+          "shape": "Just the size of yours. Even the little curl at the top.",
+          "inside ear": "Just the size of yours. Even the little curl at the top.",
+          "behind ear": "Just the size of yours. Even the little curl at the top."
+        },
+        "answers": [
+          "listen", "listen to birds", "listen to stone", "listen to ear", "listen to rock",
+          "listen at ear", "listen to stone ear", "listen to step", "listen to cliff",
+          "listen to steps", "listen to ground", "listen at stone", "listen to hum",
+          "listen to it", "listen carefully", "listen closely", "listen for birds", "listen in",
+          "listen hard", "listen in ear", "listen with ear", "listen to feather", "hear", "ear",
+          "stone ear", "put ear to stone", "put ear to ear", "put my ear to ear",
+          "put my ear to stone", "press ear to stone", "press my ear to stone", "ear to stone",
+          "put ear against stone", "press ear against stone", "hold ear to stone",
+          "hold my ear to stone", "put ear to ground", "put my ear to ground",
+          "press ear to ground", "put ear on stone", "put my ear on stone", "ear to ear", "kneel",
+          "kneel down", "lie down", "lie flat", "bend down", "bend low", "lean down", "bend over",
+          "match ears", "lay ear on stone", "lean in", "press my ear against stone",
+          "press ear to ear", "put ear to stone ear", "put my ear to stone ear", "cup ear",
+          "hear birds", "listen under feather", "listen to hearts", "listen to heart",
+          "listen to bird", "put ear to cliff", "listen at stone ear", "lay my ear on stone",
+          "press ear to rock", "put ear to rock", "lie on stone", "birds", "birds breathing",
+          "breath", "breathing", "birds breath", "thousand birds", "heartbeats", "hearts"
+        ],
+        "misses": [
+          "blow", "blow on feather", "blow on it", "blow it", "blow feather", "blow it away",
+          "blow feather away", "blow into ear", "blow in ear", "blow on ear", "blow gently",
+          "whistle", "call", "sing", "sneeze", "whisper", "shout", "whisper in ear",
+          "whisper into ear", "hush", "shush", "puff", "hum", "wake birds", "call out",
+          "breathe out", "exhale", "sigh", "blow on stone", "whisper to birds", "whisper to ear",
+          "tickle ear", "blow white feather", "blow on white feather"
+        ],
+        "miss_text": "You blow the feather clean over the edge. A thousand birds draw breath. Back it comes.",
+        "hint": "What would you do if there were a whole sea inside a shell?",
+        "success": "You put your ear to the stone. A thousand birds breathe in. You breathe out. For a little while you take turns. Then one small bird gets it wrong and you both sneeze. East of you a white stair goes down over the edge."
+      },
+      {
+        "room": "whisper_cliff_stair",
+        "question": "How can you come down the white stair without a word or a broken egg?",
+        "prompt": "How do you get down a stair with an egg on every step? Ten bare toes in the salt point uphill. A girl in a green shift stands a step below you with a half-made coat over her arm. She puts a finger to her lips. All the birds turn their backs on her. A little white feather sticks out behind one knee.",
+        "details": {
+          "egg": "Pointed at one end. It rolls in a close little ring and comes back to your heel.",
+          "eggs": "Each egg comes just level with the back of your knee as you bend it for the next step.",
+          "nest": "Two bare heel marks on the seaward side. Not a toe in sight.",
+          "nests": "Two bare heel marks on the seaward side. Not a toe in sight.",
+          "salt": "In the salt you can make out all ten toes of a small foot and its mate, both pointing uphill.",
+          "steps": "The toes of the girl below you are almost under your heels.",
+          "step": "The toes of the girl below you are almost under your heels.",
+          "stair": "The toes of the girl below you are almost under your heels.",
+          "rail": "The underside is smooth from a long slide of thumbs.",
+          "iron": "The underside is smooth from a long slide of thumbs.",
+          "girl": "She faces you. Her feet are set to go down. A folded note sticks out of her belt.",
+          "shift": "Two strips torn from the hem make a belt. There's a folded note in it.",
+          "belt": "There's a folded note in it.",
+          "note": "\"I will come out of the sea when you have both sleeves.\" The letters are big and round as bubbles. Below it a wet thumb has left a whorl of fine scales.",
+          "folded note": "\"I will come out of the sea when you have both sleeves.\" The letters are big and round as bubbles. Below it a wet thumb has left a whorl of fine scales.",
+          "scales": "Each has a little hole at the root. Someone has sewn them to the paper one by one.",
+          "thumb": "Each scale has a little hole at the root. Someone has sewn them to the paper one by one.",
+          "feather": "The down is pressed flat in a little egg-shaped patch.",
+          "knee": "There's a hollow there just big enough for an egg.",
+          "knees": "There's a hollow there just big enough for an egg.",
+          "birds": "They face uphill. One takes a step down without turning round.",
+          "bird": "It faces uphill. It takes a step down without turning round.",
+          "coat": "A fine green coat with one long sleeve. The other armhole is full of loose ends.",
+          "sleeve": "It smells of nettles and the inside of a warm hand.",
+          "toes": "The heels went over the edge first.",
+          "footprints": "The heels went over the edge first.",
+          "heels": "The heels went over the edge first.",
+          "bare toes": "The heels went over the edge first.",
+          "bare heels": "The heels went over the edge first.",
+          "prints": "The heels went over the edge first.",
+          "in salt": "The heels went over the edge first.",
+          "cups": "The heels went over the edge first.",
+          "heel marks": "The heels went over the edge first.",
+          "foot prints": "The heels went over the edge first.",
+          "feet": "The heels went over the edge first.",
+          "steps behind me": "The heels went over the edge first."
+        },
+        "answers": [
+          "back", "backward", "backwards", "walk backward", "walk backwards",
+          "walk down backward", "walk down backwards", "walk backwards down stairs",
+          "walk backward down stairs", "walk backwards down stair", "back down",
+          "back down stairs", "back down stair", "back down steps", "step backward",
+          "step backwards", "step back", "step down backwards", "step down backward",
+          "climb down backwards", "climb down backward", "descend backwards", "descend backward",
+          "turn", "turn around", "turn round", "turn back", "face uphill", "face inland",
+          "heels first", "heel first", "back up", "walk heels first", "backwards in silence",
+          "walk backwards silently", "silently walk backwards", "back down ladder",
+          "face up stairs", "walk down heels first", "walk down stair backwards",
+          "walk down stairs backwards", "come down backwards", "turn around and back down",
+          "back to sea", "walk backwards down", "backwards down steps",
+          "walk down stair backward"
+        ],
+        "misses": [
+          "whisper", "speak", "sing", "call", "shout", "hello", "sorry", "hush", "whisper hello",
+          "whisper to girl", "whisper to birds", "speak to girl", "call to birds", "ask girl",
+          "quiet", "be quiet", "silence", "stay silent", "tiptoe", "tiptoe down", "walk",
+          "walk down", "walk forward", "step forward", "jump", "hop", "step over egg",
+          "step over eggs", "move egg", "move eggs", "lift egg", "lift eggs", "oh",
+          "whisper sorry", "whisper oh", "call out", "ask for help", "call to girl", "ask her",
+          "apologize", "cry out", "climb down", "touch egg", "face sea", "jump over eggs",
+          "slide down rail", "slide on rail", "slide down", "slide on railing",
+          "slide down railing", "sit on rail", "ride rail", "slide down handrail",
+          "slide down bannister", "slide down banister"
+        ],
+        "miss_text": "A little oh slips out of you. The whole cliff says oh. The girl runs up past you, hand over hand along the rail. She comes back with a fine white loop of it between her teeth. She turns to face uphill again.",
+        "hint": "From the plank west of the top step you can see how a bird leaves home with a full nest.",
+        "success": "You go down backward. The warm weight of an egg settles in the hollow of your knee. A bird steps onto the step you just left and takes her egg from you with both feet. The girl runs on ahead. South at the bend you see her duck through a low door."
+      },
+      {
+        "room": "whisper_cliff_loft",
+        "question": "How can you wind the long loose strand in the sleeve loft without tying your hands together?",
+        "prompt": "The girl has both hands in the coat, holding the other sleeve wide. A white strand runs out of its cuff, once round your thumb and off into the dark. A long red arrow on the spool points from a painted thumb to a painted elbow and back again.",
+        "details": {
+          "girl": "She keeps the sleeve open with both hands. Now and then she gives the loose end a little tug with her teeth.",
+          "coat": "The first sleeve is fine green nettle cloth. The other is all white loops. A good pull would draw them snug.",
+          "sleeve": "Each loose stitch runs through the next. As you draw in the slack the sleeve grows firm from the shoulder down.",
+          "other sleeve": "Each loose stitch runs through the next. As you draw in the slack the sleeve grows firm from the shoulder down.",
+          "sleeves": "One is firm and green. The other wants the slack drawn out of it.",
+          "cuff": "A bit of very old green thread holds the cuff together. Six little kinks in it, all in a row.",
+          "strand": "It's made of things said on the stair. A sailor's bit goes by under your thumb. \"Just till the bread is cool.\" There's a knot in it.",
+          "white strand": "It's made of things said on the stair. A sailor's bit goes by under your thumb. \"Just till the bread is cool.\" There's a knot in it.",
+          "thread": "It's made of things said on the stair. A sailor's bit goes by under your thumb. \"Just till the bread is cool.\" There's a knot in it.",
+          "yarn": "It's made of things said on the stair. A sailor's bit goes by under your thumb. \"Just till the bread is cool.\" There's a knot in it.",
+          "knot": "The sailor tied a crumb in here.",
+          "crumb": "Still soft in the middle.",
+          "spool": "It's nailed to the floor. On the end is a picture of a bent arm with a whole skein wound round it.",
+          "arrow": "Over the thumb, under the elbow, over the thumb. The hand in the picture is quite free to wave.",
+          "red arrow": "Over the thumb, under the elbow, over the thumb. The hand in the picture is quite free to wave.",
+          "thumb": "The first turn is snug. A bent elbow would put the next turn just in reach.",
+          "elbow": "Bend your arm and there's a good long span from thumb to elbow.",
+          "arm": "With your arm bent you could wind a long skein on it and still have a hand free.",
+          "hands": "One thumb has the start of a skein on it. The other hand is free.",
+          "dark": "A thousand small white loops run back into the sleeve.",
+          "in cuff": "A bit of very old green thread holds the cuff together. Six little kinks in it, all in a row.",
+          "under cuff": "A bit of very old green thread holds the cuff together. Six little kinks in it, all in a row.",
+          "green cuff": "A bit of very old green thread holds the cuff together. Six little kinks in it, all in a row.",
+          "inside cuff": "A bit of very old green thread holds the cuff together. Six little kinks in it, all in a row.",
+          "green thread": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "very old green thread": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "old green thread": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "kinks": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "six kinks": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "old thread": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "kink": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "six little kinks": "Between the kinks the thread has gone quite flat. It smells faintly of tea.",
+          "tea": "There's a little brown leaf caught in the twist. Uncurled, it's as big as your tongue.",
+          "in tea": "There's a little brown leaf caught in the twist. Uncurled, it's as big as your tongue.",
+          "brown leaf": "There's a little brown leaf caught in the twist. Uncurled, it's as big as your tongue.",
+          "twist": "There's a little brown leaf caught in the twist. Uncurled, it's as big as your tongue.",
+          "in twist": "There's a little brown leaf caught in the twist. Uncurled, it's as big as your tongue."
+        },
+        "answers": [
+          "elbow", "arm", "bent arm", "thumb and elbow", "thumb to elbow", "bend arm",
+          "bend elbow", "bend my arm", "bend my elbow", "wind", "wind strand", "wind thread",
+          "wind yarn", "wind skein", "wind on arm", "wind around arm", "wind round arm",
+          "wind on elbow", "wind around elbow", "wind round elbow", "wind thread around elbow",
+          "wind thread round elbow", "wind strand around elbow", "wind strand round elbow",
+          "wind yarn around elbow", "wind thread around arm", "wind thread round arm",
+          "wind strand around arm", "wind strand round arm", "wind yarn around arm",
+          "wind around thumb and elbow", "wind from thumb to elbow", "wind thumb to elbow",
+          "wrap around elbow", "wrap around arm", "wrap thread around elbow",
+          "wrap strand around elbow", "wrap yarn around elbow", "wrap thread around arm",
+          "wrap strand around arm", "wrap arm", "wrap elbow", "loop around elbow",
+          "loop thread around elbow", "loop strand around elbow", "loop around arm", "make skein",
+          "reel in", "reel in thread", "reel in strand",
+          "wind thread from thumb to elbow and back",
+          "wind thread from thumb to elbow and back again", "wind thread thumb to elbow and back",
+          "wind thread from thumb to elbow", "wind thread thumb to elbow",
+          "wind thread over thumb under elbow", "wind strand from thumb to elbow and back",
+          "wind it from thumb to elbow and back", "wind from thumb to elbow and back",
+          "wind from thumb to elbow and back again",
+          "wind strand from thumb to elbow and back again",
+          "wind thread over thumb and under elbow", "wind around thumb and under elbow",
+          "thumb to elbow and back again", "wind white strand from thumb to elbow and back",
+          "thumb elbow thumb", "over thumb under elbow over thumb",
+          "wind it round thumb and elbow", "wind strand round thumb and elbow",
+          "wrap strand around thumb and elbow", "wind strand around thumb and elbow"
+        ],
+        "misses": [
+          "spool", "turn spool", "spin spool", "wind spool", "wind on spool", "wind around spool",
+          "wind thread on spool", "wind strand on spool", "roll spool", "pull", "pull thread",
+          "pull strand", "pull yarn", "pull sleeve", "tug", "tug thread", "tug strand", "hand",
+          "hands", "thumb", "wind around hands", "wind on hands", "wrap hands", "tie", "tie knot",
+          "tie thread", "cut thread", "cut strand", "sew", "sew sleeve", "knit", "knit sleeve"
+        ],
+        "miss_text": "The slack comes in a rush. For a moment you have two white mittens joined at the tips. The girl bites through one small word to let you out. She taps the point of your elbow.",
+        "hint": "The spool is a picture book. You have a much smaller winding tool up your own sleeve.",
+        "success": "Round your thumb and under your elbow. At each turn a word goes home to its stitch. The last inch costs you a whole arm's length of I will. The girl slips the coat over her shoulders and runs west to the beach. The birds go after her on foot."
+      },
+      {
+        "room": "whisper_cliff_beach",
+        "question": "At the sea, what can the girl make of her two long sleeves for the birds?",
+        "prompt": "A man's dry seal skin hangs from the nail. Out past the last post a dark head bobs in the swell. The swimmer wades in. The girl holds out the coat to him. The birds crowd up to her bare wrists and fall back with a clatter of bills. She slips her arms into the sleeves again. A little blue bird chalks a line in the air from one cuff to the other.",
+        "details": {
+          "bird": "It makes two tries at a landing on a sleeve. Each time the arm hangs too steep. Each time she lifts her wings you get a good look at her white armpits.",
+          "blue bird": "It makes two tries at a landing on a sleeve. Each time the arm hangs too steep. Each time she lifts her wings you get a good look at her white armpits.",
+          "birds": "Their feet keep closing on thin air. They want a long level place to sit.",
+          "feet": "Four pink toes apiece. They curl tight round the least bit of a branch.",
+          "girl": "She has her arms at her sides. On her cheek is a blue chalk print of a little foot.",
+          "cheek": "Three toes forward and one back. An old friend has been here.",
+          "wrists": "A pale band on each wrist where a bird used to sit in the sun.",
+          "arms": "Held straight out to either side they'd just span the porch.",
+          "arm": "Held straight out it would reach the post.",
+          "sleeves": "Rough enough for little feet. Together they'd make one good long perch.",
+          "sleeve": "A fine branch if it grew out sideways.",
+          "cuff": "A tiny blue foot has caught in the last white loop and let go again.",
+          "cuffs": "They're a long way apart when she spreads her arms.",
+          "coat": "There's a small worn patch on each shoulder, just the size of a bird's breast.",
+          "line": "Straight across at shoulder height. The very line on the wall at the bend.",
+          "chalk": "The same blue as the birds on the wall at the bend.",
+          "swimmer": "He has both hands up to catch the first bird that falls.",
+          "man": "He has both hands up to catch the first bird that falls.",
+          "skin": "He left a little sand in the palms to keep them open.",
+          "porch": "Just wide enough for one girl with her arms wide open.",
+          "door": "There are twelve little dents in the top rail and a thirteenth in the middle, deep and round.",
+          "nail": "A few silver hairs. This nail has held the same coat for a good many years.",
+          "silver fur": "A few silver hairs. This nail has held the same coat for a good many years.",
+          "tuft": "A few silver hairs. This nail has held the same coat for a good many years.",
+          "fur": "A few silver hairs. This nail has held the same coat for a good many years.",
+          "seal skin": "He left a little sand in the palms to keep them open.",
+          "sealskin": "He left a little sand in the palms to keep them open.",
+          "dry seal skin": "He left a little sand in the palms to keep them open.",
+          "dry skin": "He left a little sand in the palms to keep them open.",
+          "mans skin": "He left a little sand in the palms to keep them open.",
+          "seal coat": "He left a little sand in the palms to keep them open.",
+          "his skin": "He left a little sand in the palms to keep them open.",
+          "skin on nail": "He left a little sand in the palms to keep them open."
+        },
+        "answers": [
+          "perch", "branch", "make perch", "make branch", "arms", "spread", "spread arms",
+          "spread her arms", "spread my arms", "spread both arms", "spread arms wide",
+          "spread sleeves", "spread wings", "open arms", "open her arms", "open my arms",
+          "open arms wide", "stretch arms", "stretch out arms", "stretch arms out",
+          "stretch out sleeves", "stretch sleeves", "stretch out her arms", "hold arms out",
+          "hold out arms", "hold out her arms", "hold arms wide", "hold out sleeves",
+          "hold sleeves out", "raise arms", "raise her arms", "raise both arms", "raise sleeves",
+          "lift arms", "lift her arms", "lift sleeves", "extend arms", "extend her arms",
+          "extend sleeves", "arms out", "arms wide", "arms out wide", "arms straight out",
+          "stand like tree", "be tree", "be branch", "be perch", "let birds perch",
+          "let birds land", "make perch for birds", "hold out both arms", "stretch both arms out",
+          "arms outstretched", "make roost", "roost", "perch for birds", "become perch",
+          "spread out arms", "reach both arms out", "hold both arms out",
+          "stretch out both sleeves", "stretch out both arms", "arms like branch", "arm",
+          "arms as perch", "make branch with arms", "make perch with arms",
+          "hold out arms like branch", "stretch her arms", "make perch with sleeves",
+          "perch on arms", "let birds perch on arms", "put arms out", "hold sleeves straight",
+          "perches", "bird perch"
+        ],
+        "misses": [
+          "hug", "hug birds", "hug girl", "hug swimmer", "embrace", "embrace birds",
+          "wrap arms around birds", "wave", "wave arms", "wave sleeves", "flap", "flap arms",
+          "flap wings", "fly", "call birds", "whistle", "sing", "whisper", "nest", "make nest",
+          "make wings", "wings", "coat", "shelter", "make shelter", "bridge", "make bridge"
+        ],
+        "miss_text": "The little blue bird tries to tuck the girl under one wing. It gets as far as her ear. They stand like that a while. Then it hops out on the level rail and looks along it at her.",
+        "hint": "At the bend someone drew a whole row of birds and the one branch they all liked best.",
+        "success": "She spreads her arms. The birds settle from wrist to wrist. The blue one takes the old spot against her cheek. When she steps out of the coat they stay right where they are. Her love gets into his skin and then into both sleeves. Through the open door north you see a spare Word Coat lying loose on the table. One cuff is out for you to take."
+      }
+    ],
+    "after": "The girl sits on the step with a bird asleep in each hand. Her love is trying to learn how to scratch twelve heads with ten fingers. The kitchen door stands open to the north."
+  },
+  "artifact": {
+    "id": "whisper_cliff_word_coat",
+    "name": "Word Coat",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "whisper_cliff_mending"},
+    "description": "A spare coat in for mending. There's a good deal of sleep left in the lining. Keep it for +1 to one healing roll at home each day, shared by all. Or feed it once for 8 motes.",
+    "hint_sensory": "a green cuff with a soft word caught in it",
+    "notice_dc": -10,
+    "discovery_text": "The spare Word Coat lies loose on the table within reach. A few stitches have come out under one arm. You can take the Word Coat home for mending.",
+    "daily_bonus": {
+      "action": "heal",
+      "text": "You slip a hand through the lining of the Word Coat and find a warm hand already there."
+    },
+    "mote_value": 8,
+    "feed_effect": "The seed draws out the last long stitch. All the things people meant to say on the way down fly up at once. For miles along the shore, heads turn at the sound of their own names. +8 motes.",
+    "keep_effect": "You lay the coat across the foot of the bed. A whole night's sleep unrolls from the hem. The Word Coat adds 1 to one healing roll at home each day."
+  }
+}
