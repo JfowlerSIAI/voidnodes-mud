@@ -1,0 +1,683 @@
+{
+  "id": "last_word",
+  "name": "Last Word",
+  "trail": "Next door",
+  "biome": "desert wash",
+  "graft": {"cost": 40, "habitat": "desert wash"},
+  "landing_clue": "Rain climbs the steps of Last Word in its stocking feet.",
+  "aspect": {"text": "Last Word", "affinity": ["Notice"]},
+  "entry_room": "last_word_porch",
+  "difficulty": "easy",
+  "scavenge_pool": ["luminous_moss", "resin", "torn_fabric"],
+  "grid": [
+    [0, 1, "last_word_cupboard"],
+    [1, 1, "last_word_table"],
+    [1, 2, "last_word_eaves"],
+    [2, 0, "last_word_hill"],
+    [2, 1, "last_word_porch"],
+    [2, 2, "last_word_kitchen"],
+    [3, 2, "last_word_wash"]
+  ],
+  "rooms": [
+    {
+      "id": "last_word_porch",
+      "name": "Nine Cords",
+      "description": "How do you get the last word away from a spider? Eight silk cords brush your ankles on their way north under the screen door. Each has a little knot in it. The ninth runs west up a hill. East in the kitchen the kids are banging about in the dark. Rain has brought the whole desert out to eat.",
+      "exits": {
+        "south": "skerry_landing",
+        "west": "last_word_hill",
+        "north": "last_word_table",
+        "east": "last_word_kitchen"
+      },
+      "features": [
+        {
+          "id": "last_word_porch_silk_cord",
+          "name": "Silk Cord",
+          "keywords": [
+            "cord", "cords", "silk", "silk cords", "eight cords", "eight silk cords", "knots",
+            "knot", "finger", "little finger", "knots in cord", "in dark", "in the dark",
+            "eight knots", "first knot"
+          ],
+          "description": "Each knot is just far enough from the next to go round a little finger. You could count to eight in the dark."
+        },
+        {
+          "id": "last_word_porch_screen_door",
+          "name": "Screen Door",
+          "keywords": [
+            "screen", "door", "mesh", "bottom of door", "wire", "fine wire", "square", "nose",
+            "paint", "wet paint", "foot of door", "through screen", "through the screen"
+          ],
+          "description": "Down at the foot of the door a square of fine wire has been bent out to make room for a nose. The paint is wet on both sides."
+        },
+        {
+          "id": "last_word_porch_ninth_cord",
+          "name": "Ninth Cord",
+          "keywords": [
+            "ninth", "last one", "ninth silk cord", "last cord", "hill", "west cord",
+            "other cord", "cord to hill", "ankle", "tug", "ninth one", "9th cord", "other one",
+            "west", "toward hill", "up hill", "up the hill", "cord going west", "along cord",
+            "along the cord", "end of cord", "silk cord to hill", "spare cord", "9th", "9",
+            "ninth knot", "along ninth cord", "along the ninth cord", "loop", "my finger",
+            "finger loop", "in loop", "in the loop", "through loop", "through the loop", "slack",
+            "two tugs", "other end", "on hill", "on the hill", "loop in silk", "little loop",
+            "far end", "other end of cord", "silk loop"
+          ],
+          "description": "There's a little loop in the silk just the size of your finger. You give the cord two little tugs. A long way off, somebody takes the slack out of it and holds on."
+        }
+      ]
+    },
+    {
+      "id": "last_word_hill",
+      "name": "The Far End of the Yard",
+      "description": "The ninth cord ends in a knot round Grandpa's field glasses. From here you can see where the cut took half the house. A red floor hangs out in the stars. Through the wrong end of the glasses the cut slips behind a fence post. There's the whole house. Look how far we've walked from it. The porch is east.",
+      "exits": {"east": "last_word_porch"},
+      "features": [
+        {
+          "id": "last_word_hill_fence_post",
+          "name": "Fence Post",
+          "keywords": [
+            "post", "fence", "behind post", "behind the post", "cut", "house", "through glasses",
+            "through the glasses", "field glasses", "glasses", "near side", "near the side",
+            "far side", "marks", "height", "rain", "cut marks", "other side", "marks on post"
+          ],
+          "description": "On the near side of the post the kids have cut marks to show how tall they are. On the far side Grandpa has cut one to show how high the rain came the night they were born."
+        },
+        {
+          "id": "last_word_hill_last_knot",
+          "name": "Last Knot",
+          "keywords": [
+            "cord", "ninth", "ninth cord", "silk cord", "knot", "knots", "end", "end of cord",
+            "under knot", "under the knot", "by glasses", "by the glasses", "line", "string",
+            "around glasses", "around the glasses", "twine", "rope", "last cord", "through knot",
+            "through the knot", "loop", "bow", "tug", "slack", "tension"
+          ],
+          "description": "Eight tidy turns. At the very end a good big loop. You slip a finger through. A little way down the hill the grass sits up."
+        }
+      ]
+    },
+    {
+      "id": "last_word_table",
+      "name": "The Head of the Table",
+      "description": "Grandpa sits with his good ear to the oilcloth. Since his eyes went bad the kids have had a plan to let him hear the whole yard eat at once. Eight little pie tins sit round a hole in the cloth. In the hole a spider in a white paper hat tells tales. South is the porch. East is the drip off the roof.",
+      "exits": {"south": "last_word_porch", "east": "last_word_eaves"},
+      "locked_exits": {
+        "north": {
+          "target": "last_word_cupboard",
+          "condition": "solved:last_word",
+          "locked_desc": "The cupboard has a little brass latch shaped like an ear. The spider gets to the end of a tale and shouts the last word into it. The latch snaps shut."
+        }
+      },
+      "features": [
+        {
+          "id": "last_word_table_paper_hat",
+          "name": "Paper Hat",
+          "keywords": [
+            "tale", "tales", "story", "stories", "last word", "end of tale", "hat", "brim",
+            "in hat", "in the hat", "on hat", "on the hat", "on brim", "on the brim", "print",
+            "small print", "mouse", "question"
+          ],
+          "description": "In very small print along the brim it says, What did the mouse do with the last minute of supper?"
+        },
+        {
+          "id": "last_word_table_eight_hands",
+          "name": "Eight Hands",
+          "keywords": [
+            "shoe", "shoes", "his shoe", "spiders shoe", "lace", "laces", "shoe lace", "shoelace",
+            "spider shoe", "shoe of spider", "inside shoe", "inside the shoe", "in shoe",
+            "in the shoe", "knot in shoe", "white shoe", "feet", "one shoe", "spiders feet",
+            "one foot", "his feet", "his foot", "feet of spider", "spiders foot"
+          ],
+          "description": "The spider laces his shoe up neat as you please. It's the sort of bow you have to tie with all eight hands."
+        },
+        {
+          "id": "last_word_table_hair_bow",
+          "name": "Hair Bow",
+          "keywords": [
+            "bow", "bow on shoe", "bow in lace", "bow on lace", "bow on top", "top of shoe",
+            "eight bows", "knots", "little bow", "under bow", "under the bow", "lace bow",
+            "little girls", "girls hair", "girls", "hair", "both girls", "two little girls"
+          ],
+          "description": "It's a good thing Grandpa used to do up two little girls' hair at once."
+        },
+        {
+          "id": "last_word_table_one_minute",
+          "name": "One Minute",
+          "keywords": [
+            "last minute", "minute", "answer", "answer to question", "end of supper",
+            "last minute of supper", "last bit", "mouse minute", "what mouse did",
+            "what did mouse do", "mouthful", "pocket", "pocket of mouse", "ear of corn",
+            "other minute"
+          ],
+          "description": "There's a warm spot on the paper where the mouse put his paw. The ink runs down one side. Where did he go in all that rain?"
+        },
+        {
+          "id": "last_word_table_long_way_round",
+          "name": "Long Way Round",
+          "keywords": [
+            "ninth cord", "ninth", "other cord", "spare cord", "other one", "ninth silk cord",
+            "last cord", "west cord", "9th cord", "9th", "empty hand", "under cloth",
+            "under the cloth", "under oilcloth", "under the oilcloth", "along cord",
+            "along the cord", "loop", "extra cord", "free cord"
+          ],
+          "description": "The ninth cord goes all the way round the table and out the door again. Someone has saved Grandpa a walk for a wet day."
+        },
+        {
+          "id": "last_word_table_rain_man",
+          "name": "Rain Man",
+          "keywords": [
+            "spider", "little spider", "storyteller", "story teller", "spider in hat",
+            "white spider", "man", "oilcloth", "cloth", "hole", "in hole", "in the hole", "rain",
+            "rain on table", "fingers", "fingertips", "ear", "good ear", "grandpa", "sound",
+            "voice", "tip of finger", "tips of fingers", "on oilcloth", "on the oilcloth",
+            "grandpa's ear", "grandpas ear", "spider in white hat"
+          ],
+          "description": "He does the rain with the tips of his fingers on the oilcloth. Under Grandpa's ear it's coming down in sheets."
+        }
+      ]
+    },
+    {
+      "id": "last_word_eaves",
+      "name": "A School for One Cricket",
+      "description": "Under a dry tile a kid with a comb is teaching a cricket the supper round. Chirp for the mice. Crunch for the toads. Gulp for the cricket. The kid can do all three, but by the time he gets to gulp the mice have quit. The table is west. A flour sack serves as a door to the kitchen south.",
+      "exits": {"west": "last_word_table", "south": "last_word_kitchen"},
+      "features": [
+        {
+          "id": "last_word_eaves_dry_tile",
+          "name": "Dry Tile",
+          "keywords": [
+            "tile", "under tile", "under the tile", "roof", "comb", "teeth", "cricket", "drawing",
+            "chalk", "on tile", "on the tile", "on roof", "on the roof", "kid", "big comb",
+            "on comb", "on the comb"
+          ],
+          "description": "The kid has drawn a comb on the tile in chalk. When he gets to a hard bit the cricket goes over to the big comb and walks it out."
+        }
+      ]
+    },
+    {
+      "id": "last_word_kitchen",
+      "name": "The Good Dishes",
+      "description": "A small girl on a stool is trying to get a tune out of the lid of a pot. The good dishes are the ones that make a noise when you bite them. There's a hole in the wall for sending supper through. North a kid plays the comb. The porch is west. Warm brown water races by to the south.",
+      "exits": {
+        "west": "last_word_porch",
+        "north": "last_word_eaves",
+        "south": "last_word_wash"
+      },
+      "features": [
+        {
+          "id": "last_word_kitchen_tin_chute",
+          "name": "Tin Chute",
+          "keywords": [
+            "chute", "in chute", "in the chute", "down chute", "down the chute", "hole",
+            "hole in wall", "wall", "mice", "steps", "flight", "tin", "through chute",
+            "through the chute", "in hole", "in the hole", "inside chute", "inside the chute"
+          ],
+          "description": "Halfway down the chute there's a little flight of steps cut in the tin. Just wide enough for two mice to go up arm in arm."
+        },
+        {
+          "id": "last_word_kitchen_pot_lid",
+          "name": "Pot Lid",
+          "keywords": [
+            "lid", "pot", "lid of pot", "under lid", "under the lid", "under pot lid",
+            "under the pot lid", "under pot", "under the pot", "in pot", "in the pot",
+            "inside pot", "inside the pot", "spoon", "tune", "girl", "stool", "little girl",
+            "girl on stool", "beans", "pot of beans", "singing", "music", "spoonful", "dishes",
+            "good dishes", "noise", "kids", "children"
+          ],
+          "description": "She taps out the first half of a tune with a spoon. Then she lifts the lid a crack and the beans play the rest."
+        }
+      ]
+    },
+    {
+      "id": "last_word_wash",
+      "name": "Six Months Deep",
+      "description": "A toad the size of a peach works one last foot out of the mud. All that time down there and the first thing she does is swallow a June bug. GULP. Three more heads pop up to see who got it. On the bank a mouse cracks a dry grain of corn. Three heads turn. The kitchen is north.",
+      "items": ["luminous_moss"],
+      "exits": {"north": "last_word_kitchen"},
+      "features": [
+        {
+          "id": "last_word_wash_mouse_track",
+          "name": "Mouse Track",
+          "keywords": [
+            "mouse", "mice", "track", "tracks", "mouse tracks", "bank", "mud", "last minute",
+            "minute", "steps", "footprints", "little tracks", "on bank", "on the bank", "sets",
+            "two sets", "tracks in mud"
+          ],
+          "description": "He walked his sister home. Two sets of tracks go up the bank to a hole under a root."
+        },
+        {
+          "id": "last_word_wash_root",
+          "name": "Root",
+          "keywords": [
+            "under root", "under the root", "hole", "in hole", "in the hole", "sister", "home",
+            "way back", "hole under root", "in root", "in the root", "under roots",
+            "under the roots", "roots", "on way back", "on the way back"
+          ],
+          "description": "Two sets come back down. She walked him home."
+        },
+        {
+          "id": "last_word_wash_mill_wheel",
+          "name": "Mill Wheel",
+          "keywords": [
+            "water", "river", "brown water", "river bank", "wheel", "fence", "far bank", "girl",
+            "spokes", "in water", "in the water", "in river", "in the river", "flood", "wash",
+            "in wash", "in the wash", "down wash", "down the wash", "up wash", "up the wash"
+          ],
+          "description": "A small brown river runs through the spokes of a wheel that used to be a fence. On the far bank a girl lifts her skirt to let it go by."
+        },
+        {
+          "id": "last_word_wash_sleepy_toad",
+          "name": "Sleepy Toad",
+          "keywords": [
+            "toad", "toads", "sleepy toads", "big toad", "first toad", "peach", "her hand",
+            "left hand", "fingers", "cheek", "her cheek", "face", "on cheek", "on the cheek",
+            "toad in mud", "three heads", "heads", "june bug", "bug", "gulp", "summer"
+          ],
+          "description": "For the first few minutes of summer you can count the four fingers of her left hand on her cheek."
+        }
+      ]
+    },
+    {
+      "id": "last_word_cupboard",
+      "name": "The Low Shelf",
+      "description": "The back of the cupboard went with the rest of the house. A line of ants comes up over the lip of the shelf from a very long way below. Each ant goes down again with one grain of sugar held out like a lamp. The table is south.",
+      "exits": {"south": "last_word_table"},
+      "features": [
+        {
+          "id": "last_word_cupboard_shelf_edge",
+          "name": "Shelf Edge",
+          "keywords": [
+            "shelf", "low shelf", "edge", "lip", "ants", "ant", "line of ants", "below",
+            "under shelf", "under the shelf", "below shelf", "below the shelf", "faces", "lights",
+            "little lights", "dark", "under lip", "under the lip", "light", "under edge",
+            "under the edge"
+          ],
+          "description": "Just under the lip two ants going opposite ways stop to feel each other's faces. All the way down into the dark the little lights come to a stop."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Eight Suppers",
+    "steps": [
+      {
+        "room": "last_word_kitchen",
+        "question": "What can the kids put in the four mice's tins to call the three toads to supper?",
+        "prompt": "The girl has bugs for three toads and a scrap of melon for one cricket. For the four mice she has a pot of soft corn and a sack of dry corn. She cups a hand to her ear. 'Which kind will carry all the way to the wash?' Eight little knots go by at the hole in the wall.",
+        "details": {
+          "girl": "She has a gap in her front teeth just the width of a grain of corn. She can shoot one clean across the room.",
+          "kids": "One has the dishes. One has the tune. Grandpa gets the best seat.",
+          "stool": "Four little pairs of teeth have tried the legs.",
+          "corn": "Same ears, same field. Half went in the pot. Half lay out on the hot tin roof.",
+          "grain": "You can split a dry one with a back tooth. It goes off like a cap.",
+          "grains": "You can split a dry one with a back tooth. It goes off like a cap.",
+          "dry corn": "One grain slips out of your fist. It hits the floor hard enough to wake the dog next door. Next door is gone.",
+          "sack": "The dry grains rattle like hail. A folded note is sewn to the seam.",
+          "in sack": "Hard yellow corn. A folded note is sewn to the seam.",
+          "seam": "A folded note is sewn on here with one long white hair.",
+          "note": "\"If he says he can still see the bats, let him.\" Big flat letters, each on a pair of feet. On the back there's a sum.",
+          "folded note": "\"If he says he can still see the bats, let him.\" Big flat letters, each on a pair of feet. On the back there's a sum.",
+          "back": "The sum is in a fine old hand. Four mice plus three toads plus one cricket plus two kids. Ten. Under that, in very small print, it says eleven.",
+          "back of note": "The sum is in a fine old hand. Four mice plus three toads plus one cricket plus two kids. Ten. Under that, in very small print, it says eleven.",
+          "sum": "The sum is in a fine old hand. Four mice plus three toads plus one cricket plus two kids. Ten. Under that, in very small print, it says eleven.",
+          "eleven": "There's a tiny wet nose print where the old man tried to rub out the dog.",
+          "dog": "One end of a wet tail comes out from under the stove to beat the floor.",
+          "pot": "The corn has cooked down to a sweet yellow mush. Even the spoon goes in without a sound.",
+          "in pot": "There's a pat of butter going under for the third time.",
+          "soft corn": "You could eat it in church.",
+          "mice": "Four small noses at the hole. Eight good sharp teeth below them.",
+          "mouse": "A little brown mill for grinding grain.",
+          "toad": "Out in the wash a toad sits up each time a dry twig snaps.",
+          "toads": "Out in the wash three toads sit up each time a dry twig snaps.",
+          "bugs": "Six legs apiece and all of them busy.",
+          "cricket": "The girl has set aside the bit of melon with the most pink on it. 'He'll play right through his supper if we can get him started.'",
+          "melon": "A pink moon with one black eye.",
+          "hole": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "tins": "Four have a little mouse scratched in the bottom.",
+          "pie tins": "Four have a little mouse scratched in the bottom.",
+          "dishes": "Four have a little mouse scratched in the bottom.",
+          "wash": "Something down there keeps gulping.",
+          "cords": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "silk": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "eight cords": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "eight little knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "hole in wall": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "cord": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "little knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "silk cords": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "eight silk cords": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "ninth": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "other cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "last cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth knot": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth string": "Grandpa tied that one himself. Some days he likes to walk up the hill alone."
+        },
+        "answers": [
+          "dry", "dry corn", "hard", "hard corn", "dry grain", "dry grains", "dry grain of corn",
+          "dry ears", "dry kernels", "kernels", "crunchy", "crunchy corn", "sack", "sack of corn",
+          "sack of dry corn", "corn from sack", "corn in sack", "corn from roof", "uncooked corn",
+          "raw corn", "yellow corn", "dry one", "dry ones", "choose dry", "choose dry corn",
+          "point to sack", "point at sack", "point to dry corn", "point at dry corn",
+          "serve dry corn", "dry corn for mice", "dry corn in tins", "put dry corn in tins",
+          "put dry corn in pie tins", "put dry corn in dishes", "put dry corn in mouse tins",
+          "fill tins with dry corn", "fill dishes with dry corn", "pour dry corn",
+          "pour dry corn in tins", "pour dry corn into tins", "send dry corn",
+          "send dry corn through hole", "slide dry corn through hole"
+        ],
+        "misses": [
+          "soft", "soft corn", "wet corn", "cooked corn", "mush", "corn mush", "pot",
+          "pot of corn", "pot of soft corn", "corn from pot", "corn in pot", "choose soft corn",
+          "point at pot", "point to pot", "serve soft corn", "put soft corn in tins", "corn",
+          "both", "bugs", "melon", "cheese", "ring bell", "bang tins", "clap", "crunch",
+          "mix both", "mix them", "mix corn", "half and half", "mix dry and soft",
+          "mix them together", "mix", "mix two", "both kinds", "mixed corn",
+          "mix soft and dry corn"
+        ],
+        "miss_text": "The mush puts a little yellow mitten on each grain of corn. A mouse picks one out of his teeth and turns it right side out. Out in the wash three toads go on facing the wrong way.",
+        "hint": "One sort of corn has a little thunder left in it.",
+        "success": "Four tins of dry corn go down the chute. Three of bugs. One of melon. Eight little hands pop out of the hole to tie a silk cord to each tin. From the table off the north end of the porch comes the start of a tale."
+      },
+      {
+        "room": "last_word_table",
+        "question": "At the table, how can one mouth start a supper that will keep all eight of the spider's hands full?",
+        "prompt": "'Once the rain came to our door with a sack on its back.' The spider has a bell. As long as he has one hand free he can ring for supper and finish the tale himself. Four mice wait for a chirp. Three toads wait for a crunch. One cricket waits for a gulp. The mice have the only food that makes a noise.",
+        "details": {
+          "spider": "He holds seven cords and rings the bell with his eighth hand. A tin slips away. He catches it, lets go of another and rings again. He has done this for years.",
+          "hands": "One hand to a cord when a guest pulls. Any hand at all will do for the bell.",
+          "hand": "One hand to a cord when a guest pulls. Any hand at all will do for the bell.",
+          "cord": "Fine as silk. Each guest has to tug a tin across the cloth to get at supper.",
+          "cords": "Eight cords, eight tins. Each guest has to tug a tin across the cloth to get at supper.",
+          "silk": "The silk runs from the spider's hands to the rims of the tins.",
+          "bell": "A little brass skirt with a tongue in it. A strand of black hair on the tongue. He must sleep with it.",
+          "hat": "A paper hat folded out of the end of a tale. All you can see is the tail of a very large Y.",
+          "paper hat": "A paper hat folded out of the end of a tale. All you can see is the tail of a very large Y.",
+          "hole": "The spider has a whole set of false mustaches down there for the parts of kings.",
+          "table": "Eight grooves worn in the cloth like the spokes of a wheel. Each ends at a hungry mouth.",
+          "oilcloth": "Eight grooves worn in the cloth like the spokes of a wheel. Each ends at a hungry mouth.",
+          "tins": "Four of hard corn. Three of bugs. One of soft pink melon.",
+          "tin": "There's a wet little hand on the rim. A mouse is ready to pull.",
+          "pie tins": "Four of hard corn. Three of bugs. One of soft pink melon.",
+          "food": "Only the mice can make a crunch here. The toads swallow their bugs whole.",
+          "corn": "All it needs is teeth.",
+          "mice": "One chirp and they'll pull for all they're worth. Then you'll hear corn crack.",
+          "mouse": "One chirp and he'll pull for all he's worth. Then you'll hear corn crack.",
+          "toads": "A crunch will start them gulping. They have their backs to the cricket. He can't see them eat.",
+          "toad": "She'll gulp a bug at the first crunch. She's got her back to the cricket.",
+          "cricket": "He can chirp with his wings and eat with his mouth. But he's waiting to hear a real wet gulp.",
+          "wings": "One has a file on it. One has a little row of teeth. A dry high note when he rubs them.",
+          "melon": "No work for the teeth here. The cricket can play as he eats.",
+          "bugs": "The bugs are holding quite still in hopes this will all blow over.",
+          "grandpa": "He taps out the round on the cloth. Four quick taps. Three slow ones. One long scrape of a nail.",
+          "ear": "A drop of rain sits in the cup of it. Every little tap makes rings.",
+          "rain": "In the tale the rain has been on the road six months. It has worn its shoes down to two wet laces.",
+          "sack": "The spider has yet to say what's in it.",
+          "door": "There's a brass ear on the cupboard door north of the table.",
+          "cupboard": "There's a brass ear on the cupboard door north of the table.",
+          "round": "The mice can call the toads. The toads can call the cricket. The cricket can keep the mice at it. Who has to be first to get a full turn out of one breath?",
+          "knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "eight knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "knot": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "little knots": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "bows": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "bow": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "in knot": "The knots are little bows. One good tug and a guest can go home with a piece of string.",
+          "ninth": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "other cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "last cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth knot": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth string": "Grandpa tied that one himself. Some days he likes to walk up the hill alone."
+        },
+        "answers": [
+          "chirp", "chirp chirp", "chirrup", "chirrrp", "cheep", "chirr", "cricket",
+          "cricket chirp", "cricket sound", "cricket noise", "chirping", "chirp like cricket",
+          "chirp like crickets", "chirp for mice", "chirp to mice", "chirp at mice",
+          "chirp for mouse", "chirp at mouse", "chirp for four mice", "chirp first",
+          "start with chirp", "start with mice", "call mice", "call mouse", "call four mice",
+          "make chirp", "make cricket sound", "make cricket noise", "make chirping sound",
+          "sound like cricket", "imitate cricket", "mimic cricket", "copy cricket", "do cricket",
+          "sing like cricket", "whistle", "whistle like cricket", "whistle for mice",
+          "sing chirp", "rub wings", "play comb", "comb"
+        ],
+        "misses": [
+          "crunch", "crack", "crack corn", "crunch corn", "crunch like mouse", "crunch for toads",
+          "call toads", "gulp", "gulp gulp", "gulp like toad", "gulp for cricket", "call cricket",
+          "chirp crunch gulp", "clap", "clap hands", "sing", "ring", "ring bell", "bell",
+          "steal bell", "hold bell", "pull cords", "pull all cords", "tie cords",
+          "tie cords together", "tie hands", "hold hands", "all at once", "bang tins", "mice",
+          "toads", "mouse", "toad"
+        ],
+        "miss_text": "For a breath seven tins slide at once. With one small pinkie the spider rings up a fine fat ending. 'And the rain brought MORE RAIN.' Grandpa sighs. 'That's the third time this week.' Back to the start. The four mice prick up their ears.",
+        "hint": "Spend your one breath on the biggest table of guests. They'll pay for the next sound with their teeth.",
+        "success": "You chirp. Four mice haul on four tins. CRUNCH. Three toads haul on three more. GULP. The cricket takes the eighth tin and strikes up with his wings. Round it goes without you. The spider tries to ring his bell with his hat. Grandpa sets an old wood block between you. 'Now then. What did the rain bring in its sack? Three sides left. Whisper it to me.'"
+      },
+      {
+        "room": "last_word_table",
+        "question": "Which of the three pictures on Grandpa's block ends the tale?",
+        "prompt": "Grandpa bends his good ear to you. 'Just you and me now. What came out of that sack?' On three sides of an old block, worn smooth by thumbs, are a peach, a roof and a small open hand.",
+        "details": {
+          "sack": "Three good lumps in it. One might wave back.",
+          "in sack": "Three good lumps in it. One might wave back.",
+          "rain": "It stands on the mat in its stocking feet. It has come such a long way to give us this.",
+          "grandpa": "He has taken his ear off the table. It's turned to you now.",
+          "ear": "For once the brass ear on the cupboard and the old man's ear point the same way.",
+          "cupboard": "The latch is cocked like an ear. It wants a word it hasn't heard from the spider.",
+          "latch": "The latch is cocked like an ear. It wants a word it hasn't heard from the spider.",
+          "peach": "There's a little door in the hard stone at the heart of the peach.",
+          "dog": "Somebody under the stove has heard his name.",
+          "roof": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "spider": "He's trying to get a foot out of a shoe. He ought to have thought of that sooner.",
+          "hat": "The last word of some other tale, folded up small.",
+          "bell": "You can see your mouth in the brass. It looks very big.",
+          "hands": "All eight shut tight. His cuffs are coming off.",
+          "cords": "Eight straight white lines. A drop of rain slides out along each one.",
+          "tins": "They go round a little with each tug. The whole table is winding up like a watch.",
+          "mice": "Still at it. The corn is good.",
+          "toads": "They have got down to the last six legs.",
+          "cricket": "He plays a little louder to cover the sound of the spider getting his breath.",
+          "table": "A wet ring on the cloth marks a place for one more tin.",
+          "word": "Grandpa tries a few on his tongue. 'Bread. Thunder. A sister.' He likes them all.",
+          "ninth": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "other cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "last cord": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth knot": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "ninth string": "Grandpa tied that one himself. Some days he likes to walk up the hill alone.",
+          "block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "wood block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "wooden block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "old block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "old wood block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "sides": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "pictures": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "three pictures": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "marks": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "three sides": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "other sides": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "other three sides": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "on block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "pictures on block": "A peach for the belly. A roof for the house. A spare hand for whoever needs one. The other three sides have been chewed clean. A row of tiny marks runs along the bottom.",
+          "fruit": "There's a little door in the hard stone at the heart of the peach.",
+          "picture of peach": "There's a little door in the hard stone at the heart of the peach.",
+          "in peach": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "on peach": "There's a little door in the hard stone at the heart of the peach.",
+          "stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "pit": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "little door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "in stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "peach pit": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "peach stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "in pit": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "through door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside peach": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "behind door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "on roof": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "tin roof": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "red roof": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "tin": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "beds": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "red tin": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "rain on roof": "One slope is red tin. On the other a child has cut nine little beds for the rain. In a child's hand along the gutter it says, I hope it rains again tomorrow so we can sit like this.",
+          "hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "open hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "spare hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "small hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "little hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "small open hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "fingers": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "palm": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "in hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "extra hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "fingers on hand": "Five fingers. Grandpa lays his thumb over two of them. 'There. His size.'",
+          "thumb": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "thumbs": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "grandpas thumb": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "grandpa's thumb": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "print": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "thumb print": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "hollow": "The print of Grandpa's thumb fits a hollow in the wood. So does yours, with room to grow.",
+          "bag": "Three good lumps in it. One might wave back.",
+          "in bag": "Three good lumps in it. One might wave back.",
+          "inside sack": "Three good lumps in it. One might wave back.",
+          "under block": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "bottom of block": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "bottom": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "row": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "tiny marks": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "notches": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "under wood block": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "under wooden block": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "other side": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "notch": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "row of marks": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "on bottom": "Forty little nicks, all made with the same knife. 'One for each thing we brought home,' he says. 'I can still hear them rattle.'",
+          "things": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "gifts": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "rattle": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "knife": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "nicks": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "little nicks": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "things we brought home": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "forty nicks": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "forty little nicks": "He cups a hand to his ear. 'You can whisper me the name of one of those too.'",
+          "gutter": "I hope it rains again tomorrow so we can sit like this.",
+          "in gutter": "I hope it rains again tomorrow so we can sit like this.",
+          "along gutter": "I hope it rains again tomorrow so we can sit like this.",
+          "writing": "I hope it rains again tomorrow so we can sit like this.",
+          "writing on roof": "I hope it rains again tomorrow so we can sit like this.",
+          "inside peach stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside pit": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "open door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside little door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "behind little door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "behind door in peach": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "in peach stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside orchard": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "door in stone": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "door in peach": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "inside door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "in little door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "past door": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up.",
+          "orchard": "Inside, in a bed of pink wool, a whole orchard lies with its knees drawn up."
+        },
+        "answers": [
+          "peach", "roof", "hand", "spare hand", "extra hand", "helping hand", "open hand",
+          "small open hand", "ninth hand", "hand for spider", "my hand", "spare hand for spider",
+          "another hand", "one more hand", "third", "third picture", "new roof", "whole new roof",
+          "red roof", "tin roof", "red tin roof", "peaches", "fruit", "wet peach", "peach stone",
+          "peach tree", "peach pit", "stone", "tree", "wet hand", "little hand", "hands",
+          "fingers", "glove", "arm", "paw", "wave", "wave hand", "ninth leg", "spare arm", "leg",
+          "dog", "wet dog", "sister", "rain", "nothing", "snow", "hill", "boots", "stocking feet",
+          "pair of boots", "kitchen", "bread", "thunder", "eye", "home", "love", "moon", "seed",
+          "light", "grandma", "supper", "supper tin", "lantern", "friend", "worm", "word",
+          "last word", "it was dog", "tell grandpa dog", "rain brought dog", "whisper dog",
+          "hand for him", "spare hand for him", "tap hand", "lend hand", "lend him hand", "lap",
+          "spare pair of hands", "choose peach", "choose roof", "choose hand",
+          "choose spare hand", "choose open hand", "choose new roof", "choose small open hand",
+          "point to peach", "point to roof", "point to hand", "point to spare hand",
+          "point to open hand", "point to new roof", "point to small open hand", "point at peach",
+          "point at roof", "point at hand", "point at spare hand", "point at open hand",
+          "point at new roof", "point at small open hand", "touch peach", "touch roof",
+          "touch hand", "touch spare hand", "touch open hand", "touch new roof",
+          "touch small open hand", "turn to peach", "turn to roof", "turn to hand",
+          "turn to spare hand", "turn to open hand", "turn to new roof",
+          "turn to small open hand", "whisper peach", "whisper roof", "whisper hand",
+          "whisper spare hand", "whisper open hand", "whisper new roof",
+          "whisper small open hand", "whisper to grandpa peach", "whisper to grandpa roof",
+          "whisper to grandpa hand", "whisper to grandpa spare hand",
+          "whisper to grandpa open hand", "whisper to grandpa new roof",
+          "whisper to grandpa small open hand", "show grandpa peach", "show grandpa roof",
+          "show grandpa hand", "show grandpa spare hand", "tell grandpa peach",
+          "tell grandpa roof", "tell grandpa hand", "tell grandpa spare hand", "name peach",
+          "name roof", "name hand", "name spare hand", "tap peach", "tap roof", "tap spare hand",
+          "it was peach", "it was roof", "it was hand", "it was spare hand", "rain brought peach",
+          "rain brought roof", "rain brought hand", "rain brought spare hand",
+          "rain brought us peach", "rain brought us roof", "rain brought us hand",
+          "rain brought us spare hand", "thaw nail", "whisper thaw nail", "cape clip",
+          "whisper cape clip", "sunday yard", "whisper sunday yard", "shade punch",
+          "whisper shade punch", "thunder pin", "whisper thunder pin", "mill deed",
+          "whisper mill deed", "gilt cuff", "whisper gilt cuff", "duck strainer",
+          "whisper duck strainer", "must shell", "whisper must shell", "lap strap",
+          "whisper lap strap", "pear mold", "whisper pear mold", "hen lens", "whisper hen lens",
+          "rent pan", "whisper rent pan", "pay pin", "whisper pay pin", "belt sole",
+          "whisper belt sole", "splinter key", "whisper splinter key", "fare wheel",
+          "whisper fare wheel", "pocket mill", "whisper pocket mill", "depth bob",
+          "whisper depth bob", "sauce boat", "whisper sauce boat", "scout comb",
+          "whisper scout comb", "glass speck", "whisper glass speck", "gold cocoon",
+          "whisper gold cocoon", "blue handle", "whisper blue handle", "root shears",
+          "whisper root shears", "pocket log", "whisper pocket log", "salt chime",
+          "whisper salt chime", "bread fan", "whisper bread fan", "whisper down chart",
+          "hill thimble", "whisper hill thimble", "ink spur", "whisper ink spur", "proof block",
+          "whisper proof block", "gate bell", "whisper gate bell", "moon peg", "whisper moon peg",
+          "palm stage", "whisper palm stage", "sash hook", "whisper sash hook", "salt seam",
+          "whisper salt seam", "word coat", "whisper word coat", "hill loop", "whisper hill loop",
+          "whisper supper tin", "first", "first picture", "second", "second picture",
+          "last picture", "third side", "small hand", "hand picture", "half roof",
+          "whisper small hand", "whisper another hand", "whisper extra hand", "picture of hand",
+          "picture of roof", "picture of peach", "picture of open hand", "that hand", "one hand",
+          "hand for spider to use", "whisper hand to grandpa", "whisper peach to grandpa",
+          "whisper roof to grandpa", "whisper spare hand to grandpa", "rain again tomorrow",
+          "sit like this", "let it rain", "rain again", "more time", "one more night",
+          "another supper", "love you", "whisper i love you",
+          "whisper i hope it rains again tomorrow",
+          "whisper i hope it rains again tomorrow so we can sit like this", "whisper water",
+          "water", "whisper rain", "whisper more rain", "whisper water to grandpa",
+          "whisper more rain to grandpa", "whisper rain to grandpa", "whisper water in his ear",
+          "whisper rain in his ear"
+        ],
+        "misses": [
+          "more rain", "ring bell", "ring", "steal bell", "steal word", "steal last word",
+          "finish story", "finish tale", "tell story", "tell tale", "open sack", "open cupboard",
+          "wait", "listen", "anything", "something", "everything", "nothing else", "all",
+          "all three", "all of them", "other side", "turn block", "flip block", "roll block",
+          "show block", "turn block over", "chewed side", "blank side", "whisper in his ear",
+          "whisper in ear", "whisper to grandpa", "whisper", "cup hand", "whisper to him",
+          "open hand over block", "tell him", "whisper in grandpas ear",
+          "whisper in his good ear"
+        ],
+        "miss_text": "Grandpa turns the block a quarter turn under your chin. 'Well, here's one we haven't tried.'",
+        "hint": "There's a fellow at the table who could use a spare hand.",
+        "success": "Grandpa shuts his hand over yours. For a moment the two of you know something the spider doesn't. Then Grandpa whispers it into a pie tin and crimps the lid with his thumbs. The brass ear lifts. Just north in the open cupboard sits the Supper Tin, loose on the low shelf, one bright rim out for you to take."
+      }
+    ],
+    "after": "The spider has got his shoe off at last. Grandpa is filling it with soft corn. Out under the eaves the kids try to teach a cricket the last word of a tale. The cupboard stands open to the north."
+  },
+  "artifact": {
+    "id": "last_word_tin",
+    "name": "Supper Tin",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "last_word_cupboard"},
+    "description": "Your last word rolls about under the lid. Keep it for preserved food and luminous moss on the pad. Or feed it once for 7 motes.",
+    "hint_sensory": "a tin with a little dent for each thumb",
+    "notice_dc": -10,
+    "discovery_text": "The Supper Tin tips into the cup of your hand. It's light enough to take along.",
+    "keep_items": ["preserved_food", "luminous_moss"],
+    "keep_effect": "You open the tin on the pad. Preserved food for a late supper. A pad of luminous moss to see it by. Under the lid, in eight small sets of teeth, somebody has punched a sky full of stars.",
+    "mote_value": 7,
+    "feed_effect": "The seed swallows the tin. For a long while nothing. Then a small voice deep under your feet starts a tale about the time the rain came to the door. You get to sit and eat and find out how it ends. +7 motes."
+  }
+}
