@@ -1,0 +1,543 @@
+{
+  "id": "red_foot",
+  "name": "Red Foot",
+  "trail": "Far shores",
+  "biome": "harbor on the wing",
+  "landing_clue": "Red Foot winks twice and a thousand white birds turn over in bed.",
+  "aspect": {"text": "Red Foot", "affinity": ["Notice"]},
+  "entry_room": "red_foot_cut",
+  "difficulty": "medium",
+  "scavenge_pool": ["rope", "wire", "torn_fabric", "coral_fragments"],
+  "grid": [
+    [3, 0, "red_foot_cut"],
+    [3, 1, "red_foot_basin"],
+    [2, 0, "red_foot_school"],
+    [2, 1, "red_foot_down"],
+    [1, 1, "red_foot_rim"],
+    [1, 2, "red_foot_wind"],
+    [0, 1, "red_foot_light"]
+  ],
+  "rooms": [
+    {
+      "id": "red_foot_cut",
+      "name": "The Harbor Mouth",
+      "description": "Here the sea was cut off with a sharp knife. A fish swims up to the cut, puts its lips through into the air and drinks. Two bright beads slip out under its chin. It swims away upside down. A strip of sea runs east between two walls of salt. North, where the town ought to be, a great flock of birds flies round and round at the height of your knees. South is the skerry.",
+      "exits": {
+        "south": "skerry_landing",
+        "east": "red_foot_basin",
+        "north": "red_foot_school"
+      },
+      "features": [
+        {
+          "id": "red_foot_cut_silver_fish",
+          "name": "Silver Fish",
+          "keywords": [
+            "fish", "lips", "chin", "mouth", "in mouth", "in the mouth", "roof of mouth", "steps",
+            "into mouth", "into the mouth", "pink roof"
+          ],
+          "description": "From this side of the cut you can see right into the fish's mouth. The roof of it is pink and has little steps up the back."
+        },
+        {
+          "id": "red_foot_cut_cut_edge",
+          "name": "Cut Edge",
+          "keywords": [
+            "cut", "edge", "sea", "water", "end of sea", "knife", "wave", "in wave",
+            "in the wave", "drawer", "sand"
+          ],
+          "description": "Halfway down the cut a wave sticks out like a drawer left open. There is sand in the bottom of it."
+        },
+        {
+          "id": "red_foot_cut_bright_beads",
+          "name": "Bright Beads",
+          "keywords": [
+            "beads", "two bright beads", "two beads", "bubbles", "bubble", "under chin",
+            "under the chin", "under its chin", "in bead", "in the bead", "in beads",
+            "in the beads", "other side"
+          ],
+          "description": "Each holds a little round view of the harbor. In one you can see the back of your own head."
+        },
+        {
+          "id": "red_foot_cut_flock",
+          "name": "Flock",
+          "keywords": [
+            "birds", "flock of birds", "great flock", "backs", "heads", "on backs",
+            "on the backs", "knees", "town", "strip of birds"
+          ],
+          "description": "A child could walk straight out on those backs. Here and there a head comes up to see if one is coming."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_basin",
+      "name": "The Last Slip",
+      "description": "A deep pool of sea lies open to the sky. Little silver fish work the shade of the salt wall. On its soft white top a bird stands at ease in two round cups. Out at the windy end her mate digs in with all six front toes. Two little forks point into the wind. Under the lip of the wall, well below the water line, are two more cups. The harbor mouth is west.",
+      "resources": {"fish_water": "wild"},
+      "items": ["rope"],
+      "exits": {"west": "red_foot_cut"},
+      "features": [
+        {
+          "id": "red_foot_basin_salt_wall",
+          "name": "Salt Wall",
+          "keywords": [
+            "wall", "salt", "lip", "under lip", "under the lip", "under wall", "under the wall",
+            "cups", "two more cups", "water line"
+          ],
+          "description": "You put your face in the water. Out of each of the two deep cups runs a long thin groove, just far enough apart for a pair of legs."
+        },
+        {
+          "id": "red_foot_basin_groove",
+          "name": "Groove",
+          "keywords": [
+            "grooves", "thin groove", "legs", "bottom of pool", "groove in salt",
+            "grooves in salt", "heel", "heels", "print", "footprint", "footprints", "star",
+            "tack"
+          ],
+          "description": "At the far end of each groove the salt has grown round the print of a bare heel. One heel has a little star in it where somebody once stepped on a tack."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_school",
+      "name": "The School of Sleep",
+      "description": "The floor gives under your feet. A hundred white birds fly breast to back. On each broad back a second bird sleeps. Every so often a pair rolls over in the air and the one below gets a turn on top. South is the cut. A long white swell of backs runs east.",
+      "exits": {"south": "red_foot_cut", "east": "red_foot_down"},
+      "features": [
+        {
+          "id": "red_foot_school_white_floor",
+          "name": "White Floor",
+          "keywords": [
+            "floor", "underfoot", "under feet", "under the feet", "backs", "back", "under floor",
+            "under the floor", "bill", "orange bill", "lace", "loose lace", "shoes",
+            "between shoes", "between the shoes"
+          ],
+          "description": "A long orange bill pokes up between your shoes. It draws one loose lace in out of the wind."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_down",
+      "name": "The Chart Room",
+      "description": "Here the watch has just changed. The new backs are full of warm dents where feet have been. One by one the dents fill up with down. High overhead a flight of birds bound for the south is breaking up for the night. One by one they let their feet down. Far off a red light winks through a hole in the flock. West is the school. North is the thin edge of the flight.",
+      "exits": {"west": "red_foot_school", "north": "red_foot_rim"},
+      "features": [
+        {
+          "id": "red_foot_down_bed_of_down",
+          "name": "Bed of Down",
+          "keywords": [
+            "down", "dents", "dent", "in dent", "in the dent", "backs", "feet", "flight", "birds",
+            "birds overhead", "flock", "fluff", "in down", "beds", "bed", "chick", "chicks",
+            "young bird", "baby", "baby bird", "bill", "little bird"
+          ],
+          "description": "A chick asleep in the dent left by one big toe. Its bill opens wide each time the wind comes through."
+        },
+        {
+          "id": "red_foot_down_red_light",
+          "name": "Red Light",
+          "keywords": [
+            "light", "red lamp", "lamp", "through flock", "through the flock", "hole",
+            "hole in flock", "through hole", "through the hole", "north light", "collar", "neck"
+          ],
+          "description": "Every so often the red light goes clear out. Then a long white neck comes out of its collar and the light comes on again."
+        },
+        {
+          "id": "red_foot_down_sleeve_marks",
+          "name": "Sleeve Marks",
+          "keywords": [
+            "sleeve", "sleeves", "marks", "arms", "in marks", "in the marks", "elbows", "elbow",
+            "long marks", "arm", "arm marks", "two long sleeve marks", "two marks", "elbow marks",
+            "holes for elbows", "two sleeve marks", "elbow holes", "my arms", "both arms",
+            "arm holes", "two holes"
+          ],
+          "description": "You lie back and fit your arms into the marks. Your elbows come down in two lovely soft holes. There is a good deal of sleeve left over."
+        },
+        {
+          "id": "red_foot_down_soft_cuffs",
+          "name": "Soft Cuffs",
+          "keywords": [
+            "cuffs", "cuff", "in sleeves", "in the sleeves", "inside sleeves",
+            "inside the sleeves", "inside sleeve", "inside the sleeve", "in sleeve",
+            "in the sleeve", "nest", "in marks of sleeves", "in the marks of sleeves", "far end",
+            "end of sleeve", "in nest", "in the nest", "little nest", "my fingers", "finger tips",
+            "white down", "fingers"
+          ],
+          "description": "Far down each sleeve a nest of white down is still going up and down. You can feel it with the tips of your fingers."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_rim",
+      "name": "The Outer Wing",
+      "description": "One rank of birds holds the rim of the harbor against the wind. Beyond their wing tips the dark goes all the way down. North, a little red lamp swings on the far side of a gap. A loose end of the rank curls east like a finger. The thick white beds lie south.",
+      "exits": {"south": "red_foot_down", "east": "red_foot_wind"},
+      "locked_exits": {
+        "north": {
+          "target": "red_foot_light",
+          "condition": "solved:red_foot",
+          "locked_desc": "There is a whole wing beat of bare air between you and the light. The birds on this side have their hands full.",
+          "open_text": "For one long beat a row of warm backs rises under your soles. The lamp smells of hot pennies."
+        }
+      },
+      "features": [
+        {
+          "id": "red_foot_rim_last_feather",
+          "name": "Last Feather",
+          "keywords": [
+            "wing", "wing tips", "wings", "bird", "birds", "rank", "gap", "end", "edge", "finger",
+            "loose end", "tip", "flight", "flock"
+          ],
+          "description": "A small feather leans out over the edge. A drop of water walks along the shaft, takes one look and walks back."
+        },
+        {
+          "id": "red_foot_rim_little_red_foot",
+          "name": "Little Red Foot",
+          "keywords": [
+            "foot", "feet", "red foot", "red feet", "toes", "legs", "small foot",
+            "small red foot", "thumb", "my thumb", "on thumb", "on the thumb", "around thumb",
+            "around the thumb", "bird foot", "sleeper", "my hand", "her foot", "foot on thumb",
+            "bird on shoulder", "tiny foot", "on my thumb", "bird on my thumb", "piece of sky",
+            "piece", "little piece", "blue sky", "nail", "spare foot", "piece of the sky",
+            "sky in toes", "between toes", "between the toes", "little foot", "in toes",
+            "in the toes", "breast", "white breast", "claw", "claws", "curled toes",
+            "what she holds", "bit of sky", "sky", "under red foot", "under the red foot"
+          ],
+          "description": "Out of a warm white breast sticks one small red foot. Three toes curl round a piece of the sky about the size of your thumb. While she sleeps she lets the fourth toe rest."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_wind",
+      "name": "The End of the Line",
+      "description": "The last bird has one wing out in the gale. A long sweep lifts her so high that the feet asleep on her back slip off. She ducks under them. Now her wing goes like a heart in a shirt. Short strokes, close to the ribs. The feet settle. West along the line is the gap.",
+      "exits": {"west": "red_foot_rim"},
+      "features": [
+        {
+          "id": "red_foot_wind_wing_tip",
+          "name": "Wing Tip",
+          "keywords": [
+            "wing", "tip", "last bird", "bird", "feathers", "gale", "feather", "split feather",
+            "hands", "halves", "long feather", "wing tips"
+          ],
+          "description": "At the very tip one long feather has split down the middle. The two halves clap like a little pair of hands."
+        },
+        {
+          "id": "red_foot_wind_red_fan",
+          "name": "Red Fan",
+          "keywords": [
+            "lamp", "light", "red lamp", "red light", "tail", "bird tail", "her tail", "palm",
+            "palm of hand", "fan", "on hand", "on the hand", "in palm", "in the palm",
+            "through tail", "through the tail", "tail feathers"
+          ],
+          "description": "The lamp shines through the last bird's tail. A little red fan opens and shuts on the palm of your hand."
+        }
+      ]
+    },
+    {
+      "id": "red_foot_light",
+      "name": "The Lookout",
+      "description": "The lamp hangs from the bent neck of an old white bird. Under her sits a man in a blue coat, sound asleep, his arms out straight. His sleeves beat a little against the wind. Where the rocks used to be, eight small fish hang head up in the dark. The way south lies over a row of backs.",
+      "exits": {"south": "red_foot_rim"},
+      "features": [
+        {
+          "id": "red_foot_light_blue_coat",
+          "name": "Blue Coat",
+          "keywords": [
+            "man", "lookout", "coat", "sleeves", "arms", "under coat", "under the coat", "feet"
+          ],
+          "description": "His coat is buttoned up wrong all the way down. One bare foot sticks out of the long side."
+        },
+        {
+          "id": "red_foot_light_bare_foot",
+          "name": "Bare Foot",
+          "keywords": [
+            "foot", "heel", "toes", "sole", "bottom of foot", "star", "white star", "in star",
+            "in the star", "skin", "grain", "salt", "grain of salt"
+          ],
+          "description": "In the thick skin of his heel is a little white star. A grain of salt still sits in the middle of it."
+        },
+        {
+          "id": "red_foot_light_red_lamp",
+          "name": "Red Lamp",
+          "keywords": [
+            "lamp", "light", "red light", "glass", "fish", "eight fish", "rocks", "dark"
+          ],
+          "description": "Each time the lamp swings out, eight long shadows fall across the glass. For a blink the rocks are back."
+        },
+        {
+          "id": "red_foot_light_blue_knee",
+          "name": "Blue Knee",
+          "keywords": [
+            "knee", "knees", "his knee", "coat knee", "blue wool", "his knees", "square on knee",
+            "square of wool", "wool", "knee of pants", "patch on knee", "his blue knee"
+          ],
+          "description": "The wool on his knee is worn smooth in a square. In the middle of the square, in very small stitches, are the words DEPTH AT HIGH TIDE."
+        },
+        {
+          "id": "red_foot_light_soundings",
+          "name": "Soundings",
+          "keywords": [
+            "stitches", "depth", "small stitches", "words", "high tide", "depth at high tide",
+            "how deep", "under knee", "under the knee", "tiny stitches", "measurement", "men",
+            "standing men", "very small stitches", "stitched words", "back of chart",
+            "writing on knee"
+          ],
+          "description": "One man standing on another man's shoulders. The top man has his nose just out of the water."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Turn on the Bottom",
+    "steps": [
+      {
+        "room": "red_foot_school",
+        "question": "At the school, what can a tired foot curl around?",
+        "prompt": "One bird still flies with both eyes shut. You hold out your hand, fingers shut tight together. A small red foot runs along the row of knuckles, trying to spread them. Three toes reach down on one side. One on the other.",
+        "details": {
+          "bird": "Her head is tucked under a wing. The other wing has to do the work of two.",
+          "birds": "Each sleeping bird has one foot locked round a little roll of feathers on the back below.",
+          "foot": "The toes make a ring just big enough to slip a finger through.",
+          "red foot": "The toes make a ring just big enough to slip a finger through.",
+          "feet": "The sleepers hang on by one foot each. The spare foot goes up into the warm.",
+          "toes": "Three on one side, one on the other. They shut like the jaws of a little pair of pliers.",
+          "fourth toe": "A fine blue thread has caught round the nail.",
+          "toe": "A fine blue thread has caught round the nail.",
+          "thread": "It trails up into a small brass bell on the bird's ankle. The thread is tied to the tongue.",
+          "blue thread": "It trails up into a small brass bell on the bird's ankle. The thread is tied to the tongue.",
+          "bell": "The tongue has been sewn into a little blue sock.",
+          "brass bell": "The tongue has been sewn into a little blue sock.",
+          "tongue": "The tongue has been sewn into a little blue sock.",
+          "sock": "There is a heel in it. Somebody turned that heel on needles as thin as eyelashes.",
+          "blue sock": "There is a heel in it. Somebody turned that heel on needles as thin as eyelashes.",
+          "palm": "Too wide. The foot keeps finding the little rise at the base of your thumb.",
+          "hand": "Your fingers stick out like five bare twigs.",
+          "thumb": "Just the right girth. You can feel a nail tick against the ball of it.",
+          "finger": "A good stout perch, if you can bear the weight.",
+          "fingers": "Five bare twigs. One will do.",
+          "wing": "The tips of the long feathers are worn clear as glass.",
+          "wings": "One wing makes a pillow. The other beats a hole in the air.",
+          "row": "A foot steps into the space between two fingers. Her weight is just enough to part them.",
+          "gap": "A foot steps into the space between two fingers. Her weight is just enough to part them.",
+          "gaps": "A foot steps into the space between two fingers. Her weight is just enough to part them.",
+          "knuckles": "A foot steps into the space between two fingers. Her weight is just enough to part them.",
+          "row of knuckles": "A foot steps into the space between two fingers. Her weight is just enough to part them."
+        },
+        "answers": [
+          "thumb", "my thumb", "finger", "my finger", "fingers", "index finger", "little finger",
+          "hold out thumb", "hold out my thumb", "hold out finger", "hold out my finger",
+          "hold out fingers", "extend thumb", "extend finger", "stick out thumb",
+          "stick out finger", "raise thumb", "raise finger", "lift thumb", "lift finger",
+          "perch on thumb", "perch on finger", "slip finger through", "slip finger through toes",
+          "slip thumb through", "slip thumb through toes", "slide finger under foot",
+          "slide thumb under foot", "hold foot with thumb", "hold foot with finger",
+          "thumb under foot", "finger under foot", "let bird perch on finger",
+          "let bird perch on thumb", "hold out one finger", "hold up finger", "hold up thumb",
+          "stick finger out", "stick thumb out", "spread fingers", "bend finger", "hook finger",
+          "make perch", "hold finger out", "put out finger", "stick out one finger",
+          "make perch with finger", "hold out my hand", "hold out hand", "raise one finger",
+          "stick up one finger", "close fingers", "one finger", "finger as perch", "point finger"
+        ],
+        "misses": [
+          "palm", "open palm", "hand", "hands", "my hand", "hold out palm", "open hand",
+          "open palm wide", "cup hand", "cup hands", "hold foot", "hold red foot", "catch foot",
+          "hold bird", "catch bird", "lift bird", "arm", "wrist", "fist", "make fist",
+          "wake bird"
+        ],
+        "miss_text": "You get the whole bird in your hands. She weighs less than a pear. In a fright she opens both wings and weighs as much as a door in a gale. The foot comes back, still hunting for a perch.",
+        "hint": "A branch would do. You have five little ones at the end of your arm.",
+        "success": "The foot locks. Your elbow sinks a good six inches. For the first time in how many miles, both wings fold. East in the chart room the other birds are leaving you a map of where to carry her."
+      },
+      {
+        "room": "red_foot_down",
+        "question": "Which bed would you lay her in for a quiet ride north to the rim?",
+        "prompt": "Two beds of down for the ride north. Pairs of round cups dent the one on the left. The one on the right is full of little forks, all pointing the same way. The bird on your hand has let her head fall back. You can see right up her nose.",
+        "details": {
+          "map": "Each mark is the bed of a foot. Both trails reach the rim. One runs in the lee of the other.",
+          "chart": "Each mark is the bed of a foot. Both trails reach the rim. One runs in the lee of the other.",
+          "dents": "You lay the back of your free hand in the dents. Warm at the bottom of the cups. Cold to the roots of the down in the forks.",
+          "dent": "Deep in the down a few pink scales from a bird's foot still cling together.",
+          "down": "The fine hairs stand straight up in the cups. In the forks they lie flat and stream behind you.",
+          "trails": "The two trails run side by side, a high bank of folded wings between them.",
+          "left": "At the bottom of each cup is a round print of the soft pad of a foot.",
+          "left trail": "At the bottom of each cup is a round print of the soft pad of a foot.",
+          "cups": "Soft round heels sank deep here. In one cup a clear drop of water stands without a shake.",
+          "cup": "A clear drop of water stands in it without a shake.",
+          "round cups": "Soft round heels sank deep here. In one cup a clear drop of water stands without a shake.",
+          "in cups": "In the very bottom of one sits a drop of sea with a speck of green weed in it.",
+          "right": "Three long cuts to each fork. A claw has gone clean through a quill.",
+          "right trail": "Three long cuts to each fork. A claw has gone clean through a quill.",
+          "fork": "Three toes dug in hard enough to split a quill.",
+          "forks": "The long front toes raked these lines. The heels hardly touched.",
+          "little forks": "The long front toes raked these lines. The heels hardly touched.",
+          "bird": "A bead of salt grows at the end of her bill. With each breath it goes in and out of sight.",
+          "nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "light": "It dips twice, rests, dips twice again. A very odd way for a tower to stand still.",
+          "red light": "It dips twice, rests, dips twice again. A very odd way for a tower to stand still.",
+          "drop": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "water": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "drop of water": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "drop of sea": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "sea": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "in drop": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "in water": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "in drop of water": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "in drop of sea": "A fish no bigger than a comma swims up to the skin of the drop. Out come two lips.",
+          "fish": "It drinks a mouthful of air. Two little bubbles slip out under its gills and lodge against its belly.",
+          "little fish": "It drinks a mouthful of air. Two little bubbles slip out under its gills and lodge against its belly.",
+          "tiny fish": "It drinks a mouthful of air. Two little bubbles slip out under its gills and lodge against its belly.",
+          "comma": "It drinks a mouthful of air. Two little bubbles slip out under its gills and lodge against its belly.",
+          "fish in drop": "It drinks a mouthful of air. Two little bubbles slip out under its gills and lodge against its belly.",
+          "bubbles": "Two round cups. The fish rolls over and rests its weight on them.",
+          "belly": "Two round cups. The fish rolls over and rests its weight on them.",
+          "gills": "Two round cups. The fish rolls over and rests its weight on them.",
+          "two bubbles": "Two round cups. The fish rolls over and rests its weight on them.",
+          "cups under fish": "Two round cups. The fish rolls over and rests its weight on them.",
+          "up her nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "her nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up its nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up bird's nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "nostril": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "nostrils": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "in nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "in her nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up her bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "in bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "holes in bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "yellow bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "her nostrils": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "two holes": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "her bill": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "her beak": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up beak": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up her beak": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "into nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "up bird nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "its nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "bird nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "bird's nose": "Two neat holes in a yellow bill. A little salt whistle on the way out.",
+          "bed": "The two beds run side by side, a high bank of folded wings between them.",
+          "beds": "The two beds run side by side, a high bank of folded wings between them.",
+          "two beds": "The two beds run side by side, a high bank of folded wings between them.",
+          "bed of down": "The two beds run side by side, a high bank of folded wings between them.",
+          "beds of down": "The two beds run side by side, a high bank of folded wings between them.",
+          "bank": "The two beds run side by side, a high bank of folded wings between them.",
+          "between beds": "The two beds run side by side, a high bank of folded wings between them.",
+          "left bed": "At the bottom of each cup is a round print of the soft pad of a foot.",
+          "bed on left": "At the bottom of each cup is a round print of the soft pad of a foot.",
+          "right bed": "Three long cuts to each fork. A claw has gone clean through a quill.",
+          "bed on right": "Three long cuts to each fork. A claw has gone clean through a quill."
+        },
+        "answers": [
+          "left", "left trail", "left path", "left side", "left route", "left hand trail", "cup",
+          "cups", "round cups", "round cup", "pairs of cups", "pairs of round cups",
+          "round dents", "round prints", "round", "cup trail", "trail of cups",
+          "trail of round cups", "warm dents", "lee", "choose left", "choose left trail",
+          "choose cups", "choose round cups", "walk left", "walk left trail", "walk on left",
+          "walk on cups", "walk through cups", "step left", "step in cups", "step into cups",
+          "step on cups", "fly left", "fly over cups", "carry bird left", "carry her left",
+          "carry bird along left trail", "point left", "point to cups", "put bird in cups",
+          "put bird in cup", "put bird on left", "put her in cups", "put her in cup",
+          "put her on left", "lay bird in cups", "lay bird in cup", "lay bird on left",
+          "lay her in cups", "lay her in cup", "lay her on left", "lower bird in cups",
+          "lower bird in cup", "lower bird on left", "lower her in cups", "lower her in cup",
+          "lower her on left", "nestle bird in cups", "nestle her in cups",
+          "put bird in round cups", "lay in cups", "left bed", "bed on left", "cup bed",
+          "bed of cups", "cups on left", "left cups", "lay her in left bed",
+          "put her in left bed", "lay bird in left bed", "choose left bed",
+          "lay her in bed of cups", "lay her in round cups", "put her in round cups"
+        ],
+        "misses": [
+          "right", "right trail", "right path", "right side", "right route", "right hand trail",
+          "fork", "forks", "little forks", "fork trail", "trail of forks",
+          "trail of little forks", "cold dents", "choose right", "choose right trail",
+          "choose forks", "choose little forks", "walk right", "walk right trail",
+          "walk on right", "walk on forks", "walk through forks", "step right", "step in forks",
+          "step into forks", "step on forks", "fly right", "fly over forks", "carry bird right",
+          "carry her right", "point right", "point to forks", "put bird in forks",
+          "put bird on right", "put her in forks", "put her on right", "lay bird in forks",
+          "lay bird on right", "lay her in forks", "lay her on right", "lower bird in forks",
+          "lower bird on right", "lower her in forks", "lower her on right", "right bed",
+          "bed on right", "fork bed", "bed of forks", "forks on right", "right forks",
+          "lay her in right bed", "put her in right bed", "lay bird in right bed",
+          "choose right bed", "lay her in bed of forks"
+        ],
+        "miss_text": "A gust parts every feather on her breast. For an instant you see the small bare stove that keeps a bird hot. You tuck her back in the lee. Those long toes had to dig in for dear life.",
+        "hint": "There are prints like these on the salt by the fishing pool. Where could a bird afford to stand flat on her heels?",
+        "success": "You sound the cups with your knuckles. She turns her head twice against your thumb and gets it just right. From cup to cup you carry her. The last is as big as a man's back. Two long sleeve marks run out of it to either side. At the rim to the north a whole rank of wings is waiting for relief."
+      },
+      {
+        "room": "red_foot_rim",
+        "question": "At the outer wing, what stroke will hold a bed level in the wind?",
+        "prompt": "The birds make room for you in the line. Your free arm is out in the wind. Each time you start to lift it the little red foot grips harder. Across the gap two blue sleeves beat away under the lamp. There is a cry from the end of the line to the east.",
+        "details": {
+          "arm": "With your elbow out, the wind gets under your whole arm and lifts your heels. With it tucked in you can feel the weight come back.",
+          "free arm": "With your elbow out, the wind gets under your whole arm and lifts your heels. With it tucked in you can feel the weight come back.",
+          "elbow": "It fits snug against your ribs. There is still plenty of play below it.",
+          "wind": "It comes up from under you. All the lift you could want and a little too much.",
+          "foot": "The toes ease their hold each time your hand comes level with your heart.",
+          "red foot": "The toes ease their hold each time your hand comes level with your heart.",
+          "bird": "She has gone quite limp. Even her bill hangs open.",
+          "birds": "The birds here keep their upper wings close to their sides. Only the tips blur.",
+          "wing": "A long white bone stays still against the ribs. The joint below it works like mad.",
+          "wings": "The tips beat fast enough to hum. The backs stay as level as a sill.",
+          "line": "At the east end one bird tries her wing in the full force of the wind.",
+          "gap": "The birds on either side are just one back short of a bridge.",
+          "sleeves": "Blue wool worn through at both elbows. The cuffs make quick little trips from waist to ribs and back.",
+          "blue sleeves": "Blue wool worn through at both elbows. The cuffs make quick little trips from waist to ribs and back.",
+          "lamp": "A white head bends over the glass. A long bill picks a moth out of the vent.",
+          "light": "A white head bends over the glass. A long bill picks a moth out of the vent.",
+          "cry": "It comes twice, very close together. Then a long soft breath.",
+          "ribs": "Your heart is going fast. You can feel a second heart going twice as fast against your wrist."
+        },
+        "answers": [
+          "short", "short stroke", "short strokes", "short beat", "short beats",
+          "short wing beats", "short wingbeats", "short quick strokes", "quick short strokes",
+          "short fast strokes", "fast short strokes", "quick strokes", "small strokes",
+          "small stroke", "little strokes", "little beats", "short flaps", "small flaps",
+          "quick flaps", "flap short", "flap fast", "flap quickly", "flap gently",
+          "flap in short strokes", "flap with short strokes", "flap arm in short strokes",
+          "flap arm quickly", "beat fast", "beat quickly", "beat short", "beat in short strokes",
+          "beat arm in short strokes", "beat arm quickly", "beat close to ribs", "stroke short",
+          "stroke quickly", "make short strokes", "try short strokes",
+          "short strokes close to ribs", "close to ribs", "tuck elbow", "tuck in elbow",
+          "tuck elbow in", "hold elbow close", "hold elbow against ribs", "bend elbow",
+          "tuck arm", "tuck arm in", "tuck in arm", "flutter", "flutter arm", "paddle",
+          "paddle fast", "flap little", "little flap", "flap bit", "small flap", "little flaps",
+          "short flap", "flap lightly"
+        ],
+        "misses": [
+          "long", "long stroke", "long strokes", "long beat", "long beats", "long sweep",
+          "long sweeps", "wide stroke", "wide strokes", "big stroke", "big strokes",
+          "slow stroke", "slow strokes", "full stroke", "full strokes", "strong stroke",
+          "strong strokes", "sweep", "sweep arm", "spread arms", "stretch arm", "lift arm",
+          "raise arm", "flap", "flap arm", "flap arms", "flap wings", "flap hard", "flap slowly",
+          "beat", "beat arm", "beat wings", "beat hard", "beat slowly", "fly", "glide", "jump",
+          "leap", "hold still"
+        ],
+        "miss_text": "Your hand shoots up. The bird stays where she was. For one awful beat she hangs by a toe like a wet sock on a line. You get your hand back under her. Try for less height. The last bird out east has the trick of it.",
+        "hint": "How far does a heart travel in a shirt?",
+        "success": "A quick beat under the ribs. Another. Your hand holds steady. The red foot opens in sleep and a second bird steps onto your shoulder. You are the ground. The line bows round to meet the light. North at the lookout, on a blue knee, lies a loose white square. You can take the Down Chart when you get there."
+      }
+    ],
+    "after": "A small red foot finds your thumb in the dark. Toward dawn it tightens. Two wings open under your arms. For a little while you can let your head go as heavy as you like. When you wake you can just see their light to the north."
+  },
+  "artifact": {
+    "id": "red_foot_down_chart",
+    "name": "Down Chart",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "red_foot_light"},
+    "description": "A square of warm down. The dents show where the wind lets the sea lie still. Keep it for +1 to one fishing roll each day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a square of down with a little sea caught in its folds",
+    "notice_dc": -10,
+    "discovery_text": "The lookout opens one eye. He folds the Down Chart along the deep crease left by his spine and sets it loose on his knee, right under your hand. You can take the Down Chart.",
+    "daily_bonus": {
+      "action": "fish",
+      "text": "A cup in the Down Chart shows you a patch of still water. Your line drops straight down."
+    },
+    "keep_effect": "You roll the chart up for the next fishing trip. In the morning you have to roll it up again. Two fresh dents in the down are still warm. The Down Chart adds 1 to one fishing roll a day.",
+    "mote_value": 7,
+    "feed_effect": "The seed blows the down out over the dark. For a long way off you can see the red light coming in to port. Then it goes out. The lookout can put his arms down now. +7 motes."
+  }
+}
