@@ -1,0 +1,567 @@
+{
+  "id": "atlas_tide",
+  "name": "Atlas Tide",
+  "trail": "Left behind",
+  "biome": "salt marsh on paper",
+  "landing_clue": "Atlas Tide is on the rise. One by one the page numbers go under.",
+  "aspect": {"text": "Atlas Tide", "affinity": ["Notice"]},
+  "entry_room": "atlas_tide_steps",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "rope", "metal_scraps"],
+  "grid": [
+    [0, 2, "atlas_tide_cape"],
+    [1, 1, "atlas_tide_loft"],
+    [1, 2, "atlas_tide_press"],
+    [2, 0, "atlas_tide_gauge"],
+    [2, 1, "atlas_tide_well"],
+    [2, 2, "atlas_tide_quay"],
+    [3, 1, "atlas_tide_steps"]
+  ],
+  "rooms": [
+    {
+      "id": "atlas_tide_steps",
+      "name": "The Thumb Steps",
+      "description": "Half a book shop hangs over the dark. The cut runs through a pot of resin. One gold thread still holds the shop up. A lump has set on the step below. In it a fly the size of a pinhead hangs by both wings from a line of wash. A huge atlas lies open at the sea. Thumb steps lead north to a well. South lies the skerry.",
+      "exits": {"south": "skerry_landing", "north": "atlas_tide_well"},
+      "items": ["resin"],
+      "features": [
+        {
+          "id": "atlas_tide_steps_fly_print",
+          "name": "Fly Print",
+          "keywords": [
+            "fly", "print", "wings", "wing", "line of wash", "wash", "trapped fly", "little fly",
+            "cloth", "shirt", "in lump", "in the lump"
+          ],
+          "description": "On the step under the lump is a print of six little feet. Two have walked a bit."
+        },
+        {
+          "id": "atlas_tide_steps_half_pot",
+          "name": "Half Pot",
+          "keywords": ["glue", "pot", "pot of resin", "thread", "gold thread"],
+          "description": "One end of the gold thread is stuck to the lip of the pot. The other goes twice round a nail and ends in a neat little bow."
+        },
+        {
+          "id": "atlas_tide_steps_thumb_mark",
+          "name": "Thumb Mark",
+          "keywords": ["thumb", "step", "steps", "thumb steps"],
+          "description": "In the whorls of a great thumb mark a cart has gone round and round. At last the wheel tracks cut straight across."
+        },
+        {
+          "id": "atlas_tide_steps_chalk_ship",
+          "name": "Chalk Ship",
+          "keywords": [
+            "under step", "under the step", "under steps", "under the steps", "under thumb steps",
+            "under the thumb steps", "under fly", "under the fly", "underside", "dots", "ship",
+            "chalk", "under lump", "under the lump", "plank"
+          ],
+          "description": "A ship in chalk. Two rows of little dots go up the plank."
+        },
+        {
+          "id": "atlas_tide_steps_open_sea",
+          "name": "Open Sea",
+          "keywords": [
+            "atlas", "huge atlas", "open atlas", "book", "sea", "open book", "water", "page",
+            "pages", "edge of page", "sea in book", "map", "big book", "between pages",
+            "between the pages"
+          ],
+          "description": "A ferry runs from one page to the other. Halfway across, the sea goes down so steeply you can see the top of the man's head."
+        },
+        {
+          "id": "atlas_tide_steps_ferry",
+          "name": "Ferry",
+          "keywords": [
+            "man", "head", "hair", "ferryman", "coast", "top of his head", "top of head",
+            "top of man", "boat", "ferry man", "his head", "his hair", "man on ferry",
+            "line of hair"
+          ],
+          "description": "He has a good head of hair all round the coast."
+        },
+        {
+          "id": "atlas_tide_steps_wooden_peg",
+          "name": "Wooden Peg",
+          "keywords": [
+            "in resin", "in the resin", "in pot", "in the pot", "in glue", "in the glue",
+            "in pot of resin", "in the pot of resin", "in drop", "in the drop", "in gold thread",
+            "in the gold thread", "inside resin", "inside the resin", "inside lump",
+            "inside the lump", "line", "peg", "pegs", "other peg", "on far side",
+            "on the far side", "other side of fly", "behind fly", "behind the fly",
+            "behind wings", "behind the wings", "past fly", "past the fly", "drying line",
+            "clothesline", "through resin", "through the resin", "washing line",
+            "far side of fly"
+          ],
+          "description": "On the far side of the fly a wooden peg stands open. Someone has gone to fetch the other one."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_well",
+      "name": "The Tide Well",
+      "description": "A round hole goes clear through the maps. Far down in it a whale comes up for air in a lake the size of a dime. A brass pipe runs west to a gauge. East is the dock. A ladder leads north to the loft. The thumb steps lie south.",
+      "exits": {
+        "south": "atlas_tide_steps",
+        "west": "atlas_tide_gauge",
+        "east": "atlas_tide_quay",
+        "north": "atlas_tide_loft"
+      },
+      "features": [
+        {
+          "id": "atlas_tide_well_cut_edge",
+          "name": "Cut Edge",
+          "keywords": [
+            "edge", "maps", "pages", "side of well", "wall of well", "down well", "down the well",
+            "bottom"
+          ],
+          "description": "A red stitch goes in and out of the wall of the well. It goes right through the bottom of the sea and comes out in a knot."
+        },
+        {
+          "id": "atlas_tide_well_brass_foot",
+          "name": "Brass Foot",
+          "keywords": [
+            "gull", "foot", "under gull", "under the gull", "under bird", "under the bird",
+            "sole", "under foot", "under the foot", "raised foot", "on foot", "on the foot",
+            "under raised foot", "under the raised foot", "gull foot"
+          ],
+          "description": "On the sole of its raised foot is a map of the sea at low tide."
+        },
+        {
+          "id": "atlas_tide_well_whale",
+          "name": "Whale",
+          "keywords": [
+            "lake", "dime", "breath", "bubbles", "air", "in lake", "in the lake", "water",
+            "in well", "in the well", "under water", "under the water", "in maps", "in the maps",
+            "whale in lake"
+          ],
+          "description": "She comes up under a patch of very small print. For as long as she holds her breath you can read it."
+        },
+        {
+          "id": "atlas_tide_well_small_print",
+          "name": "Small Print",
+          "keywords": [
+            "very small print", "patch", "words", "line", "type", "on whale", "on the whale",
+            "in lake below", "in the lake below", "fine print", "small type", "writing"
+          ],
+          "description": "The girl has gone to sea."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_gauge",
+      "name": "The Salt Line",
+      "description": "Two little ships ride on a gauge. Low tide. A gull walks under the ship stuck on a nail. High tide. An eel swims under the ship that cleared the reef. The pipe runs east to the well.",
+      "items": ["metal_scraps"],
+      "exits": {"east": "atlas_tide_well"},
+      "features": [
+        {
+          "id": "atlas_tide_gauge_tide_gauge",
+          "name": "Tide Gauge",
+          "keywords": [
+            "gauge", "ships", "ship", "little ships", "under ships", "under the ships", "nail"
+          ],
+          "description": "On the deck of each ship the same man leans over the side with a long pole. On the low ship the pole has knocked his cap off."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_quay",
+      "name": "The End of the Pier",
+      "description": "A strip of wood sticks out from the cut edge of the map. The last board has been sawn clean through a wet footprint. A sea lane runs north to the press. West is the well.",
+      "exits": {"west": "atlas_tide_well", "north": "atlas_tide_press"},
+      "features": [
+        {
+          "id": "atlas_tide_quay_wet_print",
+          "name": "Wet Print",
+          "keywords": [
+            "print", "dock", "pier", "plank", "foot", "toes", "board", "last board",
+            "wet footprint", "footprint"
+          ],
+          "description": "Four little toes at the edge of the dock. A big toe turns up every time a wave comes in."
+        },
+        {
+          "id": "atlas_tide_quay_nail_head",
+          "name": "Nail Head",
+          "keywords": [
+            "nails", "spike", "spikes", "black spikes", "reef", "nail", "under boat",
+            "under the boat", "under ship", "under the ship", "tops of nails", "knees",
+            "nail heads"
+          ],
+          "description": "Each nail has a little green skirt. When a wave goes by you can see its knees."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_loft",
+      "name": "The Drying Loft",
+      "description": "A small map hangs upside down by two pegs. In a drop of ink on the map a man stands at ease on the ceiling. His hat has come off. A bit of torn fabric from the brim curls up at your feet. East is the press. The ladder goes south to the well.",
+      "items": ["torn_fabric"],
+      "exits": {"south": "atlas_tide_well", "east": "atlas_tide_press"},
+      "features": [
+        {
+          "id": "atlas_tide_loft_ink_drop",
+          "name": "Ink Drop",
+          "keywords": [
+            "drop", "ink", "drop of ink", "in drop", "in the drop", "man", "map", "small map",
+            "ceiling", "elbows"
+          ],
+          "description": "The man has his hands in his pockets. From each elbow hangs a drop of ink."
+        },
+        {
+          "id": "atlas_tide_loft_hat_mark",
+          "name": "Hat Mark",
+          "keywords": ["hat", "brim", "mark", "floor"],
+          "description": "A black ring on the boards, big enough to put your little finger in. A much smaller ring where the man's head went."
+        },
+        {
+          "id": "atlas_tide_loft_lining",
+          "name": "Lining",
+          "keywords": [
+            "pocket", "pockets", "in pocket", "in the pocket", "in pockets", "in the pockets",
+            "in his pockets", "in his pocket", "hands", "fingers", "his pockets", "his pocket",
+            "his hands", "inside pocket", "inside the pocket", "inside pockets",
+            "inside the pockets", "inside his pockets", "left pocket", "right pocket",
+            "two fingers", "coat pocket"
+          ],
+          "description": "Between two fingers you can just see the spine of a very small book. A Pocket Atlas of Pockets."
+        },
+        {
+          "id": "atlas_tide_loft_pocket_atlas",
+          "name": "Pocket Atlas",
+          "keywords": [
+            "book", "small book", "very small book", "atlas of pockets",
+            "pocket atlas of pockets", "in book", "in the book", "in atlas", "in the atlas",
+            "in pocket atlas", "in the pocket atlas", "atlas", "spine", "spine of book",
+            "map of pocket", "map of pockets", "pages", "map of left pocket", "next page",
+            "other pocket", "map of right shoe"
+          ],
+          "description": "The map of the left pocket takes up two pages. A dotted line leads through a hole to the map of the right shoe."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_press",
+      "name": "The Great Press",
+      "description": "Here the atlas swings on its pins like a spit. A deep crease runs out to sea. Overhead, eight pairs of bare footprints cross the ceiling to a long brass rail. The loft lies west. The dock lies south.",
+      "exits": {"west": "atlas_tide_loft", "south": "atlas_tide_quay"},
+      "locked_exits": {
+        "north": {
+          "target": "atlas_tide_cape",
+          "condition": "solved:atlas_tide",
+          "locked_desc": "The edge of a stiff page seals the way north. Its top edge is tucked behind the rail. Eight pairs of grips shine on the rail, all out of reach.",
+          "open_text": "You step through the gap. For a yard or two the ground is still warm from the press."
+        }
+      },
+      "features": [
+        {
+          "id": "atlas_tide_press_brass_rail",
+          "name": "Brass Rail",
+          "keywords": [
+            "rail", "brass", "ceiling", "footprints", "grips", "hand holds", "press", "overhead",
+            "page", "crease"
+          ],
+          "description": "At one end of the rail a pair of small hand marks in salt. The thumbs are on the wrong side for hanging on."
+        }
+      ]
+    },
+    {
+      "id": "atlas_tide_cape",
+      "name": "The Other Side",
+      "description": "A low green cape noses out of a bank of white paper. At the tip is a house with a line of wash. One small gap in the wash, two pegs close together. The coast ends in a clean cut just past the house. South is the press.",
+      "exits": {"south": "atlas_tide_press"},
+      "features": [
+        {
+          "id": "atlas_tide_cape_wash_line",
+          "name": "Wash Line",
+          "keywords": [
+            "wash", "line", "line of wash", "pegs", "peg", "gap", "in gap", "in the gap", "house"
+          ],
+          "description": "A long row of shirts, each pinned up by the tail. In the gap the line has been let down a good six inches on a loop of red thread."
+        },
+        {
+          "id": "atlas_tide_cape_shirt_seam",
+          "name": "Shirt Seam",
+          "keywords": [
+            "shirt", "shirts", "seam", "stitch", "stitches", "thread", "red thread", "loop",
+            "in shirt", "in the shirt", "inside shirt", "inside the shirt", "letters", "names",
+            "ports"
+          ],
+          "description": "One shirt has been turned inside out. Down the seam in small blue type run the names of all the ports."
+        },
+        {
+          "id": "atlas_tide_cape_paper_cliff",
+          "name": "Paper Cliff",
+          "keywords": [
+            "cut", "edge", "over edge", "over the edge", "down", "over cut", "over the cut",
+            "clean cut", "cliff", "cut edge", "side", "other side", "down cliff",
+            "down the cliff", "over cliff", "over the cliff", "paper", "white paper", "pages",
+            "page", "cliff face", "past house", "past the house", "bank", "end of coast", "coast",
+            "over side", "over the side"
+          ],
+          "description": "It's a long white cliff, one page to a step. Three steps down there's a ball with a wet nose print on it."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "All Hands",
+    "steps": [
+      {
+        "room": "atlas_tide_well",
+        "question": "Which spoke can lift the boat off the reef?",
+        "prompt": "East of you a boat with eight men sits high and dry on black spikes. The tide wheel has two spokes, a long one with an eel on it and a short one with a gull. An iron weight slides from one to the other. It hangs under the gull.",
+        "details": {
+          "well": "Each turn of the wheel winds a little more sea onto a drum or lets it out again.",
+          "in well": "A roll of blue silk goes down into the dark. The loose end is wet.",
+          "hole": "A roll of blue silk goes down into the dark. The loose end is wet.",
+          "wheel": "The heavy spoke sinks. A small brass ship on the rim shows what the sea will do.",
+          "low": "The sea is wound up tight on the drum.",
+          "low tide": "The sea is wound up tight on the drum.",
+          "high": "A band of salt on the wall. It's higher than the sharp tips of the nails.",
+          "high tide": "A band of salt on the wall. It's higher than the sharp tips of the nails.",
+          "tide": "The water falls short of the white salt line by the height of a nail.",
+          "water": "The water falls short of the white salt line by the height of a nail.",
+          "boat": "Her keel rests on the heads of three stout nails. She has a sail but no oars.",
+          "sailors": "All eight lean over one side. Now all eight try the other side. The boat stays put.",
+          "men": "All eight lean over one side. Now all eight try the other side. The boat stays put.",
+          "reef": "The tips just break the skin of the sea.",
+          "spikes": "Square iron nails. A line of salt rings each one near the tip.",
+          "nails": "Square iron nails. A line of salt rings each one near the tip.",
+          "pipe": "A tide gauge ticks at the far end, west of here.",
+          "whale": "She takes in a whole sky of air. A bubble the size of a pea comes up.",
+          "tide wheel": "The heavy spoke sinks. A small brass ship on the rim shows what the sea will do.",
+          "spokes": "The heavy spoke sinks. A small brass ship on the rim shows what the sea will do.",
+          "spoke": "The heavy spoke sinks. A small brass ship on the rim shows what the sea will do.",
+          "ship": "The gull is down. The ship sits on a nail.",
+          "brass ship": "The gull is down. The ship sits on a nail.",
+          "weight": "A ring of iron. It slides over the hub and out along either spoke.",
+          "iron weight": "A ring of iron. It slides over the hub and out along either spoke.",
+          "ring": "A ring of iron. It slides over the hub and out along either spoke.",
+          "eel": "A nail sticks up through the water just short of its tail.",
+          "long spoke": "A nail sticks up through the water just short of its tail.",
+          "eel spoke": "A nail sticks up through the water just short of its tail.",
+          "gull": "It has one foot up. Even a brass gull knows better than to tread on a nail.",
+          "bird": "It has one foot up. Even a brass gull knows better than to tread on a nail.",
+          "short spoke": "It has one foot up. Even a brass gull knows better than to tread on a nail.",
+          "gull spoke": "It has one foot up. Even a brass gull knows better than to tread on a nail.",
+          "crew": "All eight lean over one side. Now all eight try the other side. The boat stays put.",
+          "atlas": "Here the edge of the world is thumbed quite brown. Half a palm print covers a bay.",
+          "map": "Here the edge of the world is thumbed quite brown. Half a palm print covers a bay.",
+          "book": "Here the edge of the world is thumbed quite brown. Half a palm print covers a bay.",
+          "fly": "It has one wing free of its peg. Both are stuck fast in the resin. The little peg has caught in the wash.",
+          "resin": "It has one wing free of its peg. Both are stuck fast in the resin. The little peg has caught in the wash.",
+          "wash": "It has one wing free of its peg. Both are stuck fast in the resin. The little peg has caught in the wash.",
+          "line of wash": "It has one wing free of its peg. Both are stuck fast in the resin. The little peg has caught in the wash."
+        },
+        "answers": [
+          "eel", "long", "long one", "long spoke", "eel spoke", "longer spoke", "longer one",
+          "weight on eel", "weight on long spoke", "weight to eel", "weight to long spoke",
+          "move weight", "slide weight", "shift weight", "move weight to other spoke",
+          "slide weight to other spoke", "turn wheel to eel", "turn wheel to long spoke",
+          "turn to eel", "turn eel", "push eel down", "push long spoke down", "weigh down eel",
+          "pull long spoke", "pull eel", "weight on eel spoke", "lower eel", "pull eel down",
+          "slide to eel", "move to eel", "slide to long spoke", "move to long spoke", "lift gull",
+          "move weight onto eel", "move weight to eel", "move weight on eel",
+          "move weight onto long spoke", "move weight to long spoke", "move weight on long spoke",
+          "move weight onto eel spoke", "move weight to eel spoke", "move weight on eel spoke",
+          "slide weight onto eel", "slide weight to eel", "slide weight on eel",
+          "slide weight onto long spoke", "slide weight to long spoke",
+          "slide weight on long spoke", "slide weight onto eel spoke",
+          "slide weight to eel spoke", "slide weight on eel spoke", "push weight onto eel",
+          "push weight to eel", "push weight on eel", "push weight onto long spoke",
+          "push weight to long spoke", "push weight on long spoke", "push weight onto eel spoke",
+          "push weight to eel spoke", "push weight on eel spoke", "shift weight onto eel",
+          "shift weight to eel", "shift weight on eel", "shift weight onto long spoke",
+          "shift weight to long spoke", "shift weight on long spoke",
+          "shift weight onto eel spoke", "shift weight to eel spoke", "shift weight on eel spoke",
+          "put weight onto eel", "put weight to eel", "put weight on eel",
+          "put weight onto long spoke", "put weight to long spoke", "put weight on long spoke",
+          "put weight onto eel spoke", "put weight to eel spoke", "put weight on eel spoke"
+        ],
+        "misses": [
+          "turn wheel", "turn tide wheel", "wheel", "high", "high tide", "raise tide",
+          "raise water", "raise sea", "gull", "bird", "short", "short spoke", "short one",
+          "gull spoke", "shorter spoke", "weight on gull", "weight to gull",
+          "move weight to gull", "slide weight to gull", "push gull down", "turn wheel to gull",
+          "turn wheel to high", "turn wheel to high tide", "raise wheel", "move wheel",
+          "low tide", "low", "turn dial", "raise boat", "push boat", "pull gull",
+          "pull short spoke", "lift eel", "turn page", "flip atlas", "pull pin"
+        ],
+        "miss_text": "You get the sea up to the cook's knees. Then the weight swings back under the gull. The cook has had just time to wash one knee.",
+        "hint": "Which ship at the gauge can sail? Look just under it.",
+        "success": "The long spoke sinks. Blue silk pours off the drum. Out east the boat lifts free and bumps the dock. Eight heads tip back to see why the sail hangs limp."
+      },
+      {
+        "room": "atlas_tide_quay",
+        "question": "What wind can you give the boat at the dock to send it north to the press?",
+        "prompt": "The boat floats at your knees. Its bow points north. A square white sail hangs slack, close enough to kiss. A little shirt in the rigging hangs just as still. All eight sailors have their cheeks puffed out.",
+        "details": {
+          "boat": "No oars. The stern is just under your chin. Beyond the bow a dock juts out from the press.",
+          "in boat": "Eight sailors, a coil of line and a pot with a lid tied on. No room for you.",
+          "bow": "It points straight up the lane to the press.",
+          "stern": "From here your breath warms the back of the sail.",
+          "sail": "At each breath you take the cloth draws in a bit, then swells.",
+          "white sail": "At each breath you take the cloth draws in a bit, then swells.",
+          "sails": "One square of cloth. Even a sigh puts a curve in it.",
+          "shirt": "Both short sleeves are sewn shut at the ends. The neck bears a salt stain in the shape of a small chin.",
+          "little shirt": "Both short sleeves are sewn shut at the ends. The neck bears a salt stain in the shape of a small chin.",
+          "sleeves": "Neat little rows of blue stitches. No hand could get through.",
+          "rigging": "Two tiny pegs hold the shirt by the tail. It would make a fair flag in a wind.",
+          "pegs": "Each has a small tooth mark. The same tooth twice.",
+          "sailors": "They blow at the sail from inside the boat. Their hats go over the side.",
+          "men": "They blow at the sail from inside the boat. Their hats go over the side.",
+          "cheeks": "Round as plums. One man has to hold his nose.",
+          "wind": "There is just the warm bit of air between your lips and the sail.",
+          "lane": "A straight run north, if only the sail would fill.",
+          "press": "Eight short ropes hang down from the dock. Each ends in a loop for a foot.",
+          "water": "Eight hats drift past in a fine straight line.",
+          "dock": "The four small toes are still here. Beyond the cut there's just room on the boat for the big one.",
+          "pier": "The four small toes are still here. Beyond the cut there's just room on the boat for the big one.",
+          "board": "The four small toes are still here. Beyond the cut there's just room on the boat for the big one.",
+          "footprint": "The four small toes are still here. Beyond the cut there's just room on the boat for the big one."
+        },
+        "answers": [
+          "blow", "blow hard", "blow gently", "blow north", "blow wind", "blow air",
+          "blow on sail", "blow at sail", "blow into sail", "blow in sail", "blow sail",
+          "blow on sails", "blow into sails", "blow sails", "blow on white sail",
+          "blow into white sail", "blow on boat", "blow boat", "blow boat north", "blow on shirt",
+          "blow on little shirt", "blow on rigging", "blow on it", "blow into it", "breath",
+          "my breath", "breathe", "breathe out", "breathe on sail", "breathe into sail",
+          "breathe on boat", "exhale", "exhale on sail", "exhale into sail", "puff", "puff air",
+          "puff on sail", "puff into sail", "puff up cheeks", "huff", "huff and puff", "sigh",
+          "whistle"
+        ],
+        "misses": [
+          "kiss", "kiss sail", "kiss boat", "kiss shirt", "suck", "suck in air", "breathe in",
+          "inhale", "row", "row boat", "paddle", "push", "push boat", "wave", "wave arms",
+          "fan sail", "wind", "sail", "sail north", "sit", "sit on pier", "sit down",
+          "sit on board"
+        ],
+        "miss_text": "The boat noses in under your lip. A man plants a small red flag in the cleft of your chin. The sail stirs as you try to keep a straight face.",
+        "hint": "The crew has the right idea. It takes a ninth mouth, off the boat.",
+        "success": "The sail fills. The little shirt throws out both arms. In one long breath you send the boat north to the press. Eight men climb out and stand under the rail with their hands up."
+      },
+      {
+        "room": "atlas_tide_press",
+        "question": "How many hands does the rail at the press need for one turn of the page?",
+        "prompt": "Eight sailors wait on the map. High above them the rail has eight pairs of grips. A brass dial on the near pin counts hands, from one to twenty. A small pin holds the book still till the count is right.",
+        "details": {
+          "dial": "One notch per hand. The notches go all the way around the pin.",
+          "brass dial": "One notch per hand. The notches go all the way around the pin.",
+          "pin": "A catch links the dial to the axle of the book.",
+          "pins": "The big pins bear the weight of the book. The small one locks it in place.",
+          "small pin": "It fits a hole in the axle. The dial draws it out.",
+          "rail": "Eight places to stand. At each place a grip for a left hand and one for a right.",
+          "grips": "Each has the print of a palm worn into the brass.",
+          "grip": "Just wide enough for one small palm.",
+          "pairs": "One left, one right, all the way along.",
+          "hands": "Each man holds up two. Even the cook has put his pot down.",
+          "sailors": "Eight men. All have both hands free.",
+          "men": "Eight men. All have both hands free.",
+          "footprints": "Eight pairs of feet on the ceiling. The big toes point to the rail.",
+          "ceiling": "The last prints are set wide apart, as if for a good hard heave.",
+          "page": "Thick as a door. Its top lip hooks over the rail.",
+          "map": "The men stand on the ink right down to the last toe.",
+          "book": "The whole atlas could spin on those pins if the catch were free.",
+          "atlas": "The whole atlas could spin on those pins if the catch were free.",
+          "under dial": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop.",
+          "under brass dial": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop.",
+          "under rim": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop."
+        },
+        "answers": [
+          "16", "sixteen", "16 hands", "sixteen hands", "all sixteen", "all 16",
+          "all sixteen hands", "all 16 hands", "eight pairs", "8 pairs", "eight pairs of hands",
+          "8 pairs of hands", "dial 16", "dial sixteen", "set 16", "set sixteen", "set dial 16",
+          "set dial sixteen", "set dial to 16", "set dial to sixteen", "set dial to 16 hands",
+          "set dial to sixteen hands", "turn dial to 16", "turn dial to sixteen", "turn to 16",
+          "turn to sixteen", "set to 16", "set to sixteen"
+        ],
+        "misses": [
+          "one", "1", "two", "2", "eight", "8", "eight hands", "8 hands", "eight sailors",
+          "8 sailors", "eight men", "8 men", "nine", "9", "ten", "10", "seventeen", "17",
+          "eighteen", "18", "18 hands", "eighteen hands", "twenty", "20", "set dial to 8",
+          "set dial to eight", "turn dial to 8", "turn dial to eight", "dial eight", "dial 8",
+          "turn dial", "turn page", "turn book", "turn book upside down", "flip book", "pull pin",
+          "pull out pin", "pull small pin", "push pin", "turn atlas", "flip atlas",
+          "turn atlas upside down", "lift pin", "pull brass pin", "count hands",
+          "count all hands", "all hands"
+        ],
+        "miss_text": "The pin bites. A small brass hand pops out of the dial and raps you on the knuckle. The crew hold up their hands for a fresh count.",
+        "hint": "A sailor earns his pay twice on this dial. Your own hands are busy with the book.",
+        "success": "At sixteen the catch flies out. The whole atlas rocks on its pins. Eight men rock with it, their feet fast to the ink. The grips are still a full book's width above their heads."
+      },
+      {
+        "room": "atlas_tide_press",
+        "question": "How can the eight sailors on the atlas reach the rail on the ceiling?",
+        "prompt": "The atlas lies flat on its pins, crew on top. The pins run from the head of the book to the foot. A light push on the rim tips the whole book. The men stick to the ink even on a steep slant. The ceiling is just one book's width away.",
+        "details": {
+          "atlas": "The axle lies along the spine. The far edge can swing up in a great half circle and lie flat against the ceiling.",
+          "book": "The axle lies along the spine. The far edge can swing up in a great half circle and lie flat against the ceiling.",
+          "rim": "A worn spot fits your thumb. Half a turn would bring the map face down against the ceiling at the top of its swing.",
+          "pins": "They turn freely now. A stop on the far side marks half a turn.",
+          "pin": "The brass is worn smooth for half a turn.",
+          "spine": "A stout hinge runs the full length of it.",
+          "axle": "A half turn takes the crew from the floor to the roof.",
+          "crew": "The men cling to their own patch of ink as if it were the whole world.",
+          "men": "One stands on his head to get a better view of the ceiling. His feet come right back to the ink.",
+          "sailors": "One stands on his head to get a better view of the ceiling. His feet come right back to the ink.",
+          "feet": "Blue soles. Each man has a little bit of sea stuck to him.",
+          "ink": "It holds fast to the soles of their feet. A man's hat falls off at the least tilt.",
+          "rail": "It runs across the ceiling just where the men would stand if the atlas were upside down.",
+          "grips": "One for each hand. The fingers need to come at them from the ceiling.",
+          "ceiling": "Eight pairs of prints, blue as the ink under the sailors' feet.",
+          "footprints": "A small toe is missing from the last print on the left. The cook is short one small toe.",
+          "page": "The lip of the page hooks over the rail. It takes all those hands to lift it free.",
+          "map": "Sea and crew go where the book goes. Only the hats fall off.",
+          "crease": "It runs from the foot of the page to a spot just under the cook's bare heel.",
+          "hats": "All eight have washed up in the gutter of the book. One has a nest in it.",
+          "under dial": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop.",
+          "under brass dial": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop.",
+          "under rim": "In very small type, a map of the shop. In the shop, a book. You can just make out the shop."
+        },
+        "answers": [
+          "flip", "flip it", "flip book", "flip atlas", "flip map", "flip book over",
+          "flip atlas over", "flip over book", "flip over atlas", "flip book upside down",
+          "flip atlas upside down", "turn book", "turn atlas", "turn map", "turn it",
+          "turn it over", "turn over", "turn book over", "turn atlas over", "turn map over",
+          "turn over book", "turn over atlas", "turn upside down", "turn it upside down",
+          "turn book upside down", "turn whole book upside down", "turn atlas upside down",
+          "turn map upside down", "book upside down", "atlas upside down", "upside down",
+          "invert", "invert book", "invert atlas", "invert map", "rotate book", "rotate atlas",
+          "rotate book 180 degrees", "rotate atlas 180 degrees", "half turn",
+          "turn book half turn", "turn atlas half turn", "tip book", "tip atlas", "tip book over",
+          "tip atlas over", "tilt book", "tilt atlas", "push rim", "push on rim", "push book",
+          "push atlas", "spin book", "spin atlas", "swing book", "swing atlas", "lift rim",
+          "lift book", "lift atlas", "roll book over", "roll atlas over", "stand book on head",
+          "stand book on its head", "stand atlas on its head"
+        ],
+        "misses": [
+          "turn page", "turn leaf", "flip page", "lift page", "push page", "pull page",
+          "turn pages", "jump", "jump up", "reach", "reach rail", "pull rail", "lift sailors",
+          "lift men", "throw sailors", "throw men", "climb", "climb rail", "stand on head",
+          "stand on my head", "stand on shoulders", "stack sailors", "stack men", "make ladder",
+          "ladder", "rope", "blow", "blow on sailors"
+        ],
+        "miss_text": "The men try a tall thin tower of men. The bottom man sneezes. For one fine moment the cook is alone at the top. Then the ink gets him back by the feet.",
+        "hint": "The little man in the loft can walk on the ceiling. Which way up is his map?",
+        "success": "You turn the whole atlas upside down. Eight men step out on the ceiling. Sixteen hands take hold. There is a grunt, a long soft rush of woods and towns and rain, and the page turns. A green cape lies open to the north."
+      }
+    ],
+    "after": "The men have gone down to the boat. A thin blue tide runs along the crease. At its head the cook's small toe has left a dry spot. The way north stands open."
+  },
+  "artifact": {
+    "id": "atlas_tide_cape_clip",
+    "name": "Cape Clip",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "atlas_tide_cape"},
+    "description": "A brass clip with a bite of sea in its jaws. Keep it for +1 to one upgrade roll at home each day. Or feed it to the seed for 7 motes.",
+    "hint_sensory": "a brass tooth glinting under the tip of the cape",
+    "notice_dc": -10,
+    "discovery_text": "The house stands on good green rock. At your feet the Cape Clip has come loose from a scrap of white paper. Its jaws still grip the word Sea.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "The Cape Clip holds the two edges flush. You have both hands free."
+    },
+    "keep_effect": "You clamp the clip to the edge of your bench at home. A thin green coast grows along the grain. When you work late, a light comes on in the house at the tip.",
+    "mote_value": 7,
+    "feed_effect": "The jaws open. Out of one small word comes a whole salt sea. Far out on it a little shirt goes by under full sail. +7 motes."
+  }
+}
