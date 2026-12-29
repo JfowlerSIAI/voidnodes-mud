@@ -46,7 +46,7 @@ class MysteryTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("apple slope", self.play("look"))
+                self.assertIn("apple slope", self.play("zones all"))
                 self.assertNotIn("red trail", self.play("quests"))
                 self.play("seek apple slope/north")
                 self.assertIn("red trail", self.play("quests"))

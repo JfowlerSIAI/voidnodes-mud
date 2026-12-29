@@ -40,7 +40,7 @@ class FerryTests(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self):
-        self.assertIn("ferry bell", self.play("look"))
+        self.assertIn("ferry bell", self.play("zones all"))
         self.play("seek ferry bell", "north", "south", "east", "down")
         self.assertEqual(self.game.current_room().id, "ferry_hold")
         for cmd in ("map", "map last ferry", "map all"):

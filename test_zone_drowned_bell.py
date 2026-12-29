@@ -46,7 +46,7 @@ class DrownedBellTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("drowned bell", self.play("look"))
+                self.assertIn("drowned bell", self.play("zones all"))
                 self.assertNotIn("down in the blue", self.play("quests"))
                 self.play("seek drowned bell")
                 self.assertEqual(self.game.current_room().id, "drowned_bell_dock")

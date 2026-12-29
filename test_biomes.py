@@ -53,7 +53,7 @@ class BiomeTrips(unittest.TestCase):
     def trip(self, route, choice, check_gate=True):
         clue, approach, door, detour, find, back, value = route
         key = clue.replace(" ", "_")
-        self.assertIn(clue, self.play("look"))
+        self.assertIn(clue, self.play("zones all"))
         self.play("seek " + clue)
         self.assertEqual(self.g.current_room().zone, key)
         self.assertIn(clue, self.play("map"))

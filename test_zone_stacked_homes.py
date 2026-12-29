@@ -46,7 +46,7 @@ class StackedHomesTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("stacked homes", self.play("look"))
+                self.assertIn("stacked homes", self.play("zones all"))
                 self.assertNotIn("water on the roof", self.play("quests"))
                 self.play("seek stacked homes/north")
                 self.assertEqual(self.game.current_room().id, "stacked_homes_lift")

@@ -45,7 +45,7 @@ class SilkSchoolTrips(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self, tickle="tickle man", greeting="stick my tongue out"):
-        self.assertIn("silk school", self.play("look"))
+        self.assertIn("silk school", self.play("zones all"))
         self.assertIn("white milk", self.play("seek Silk School"))
         self.assertIn("twelve different hands", self.play("look sign"))
         self.assertIn("no class till", self.play("look"))

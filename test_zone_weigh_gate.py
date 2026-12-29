@@ -46,7 +46,7 @@ class WeighGateTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("weigh gate", self.play("look"))
+                self.assertIn("weigh gate", self.play("zones all"))
                 self.assertNotIn("a weight too much", self.play("quests"))
                 self.play("seek weigh gate/north")
                 self.assertEqual(self.game.current_room().id, "weigh_gate_scale")

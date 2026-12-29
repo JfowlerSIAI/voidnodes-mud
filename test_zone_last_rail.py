@@ -46,7 +46,7 @@ class LastRailTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("last rail", self.play("look"))
+                self.assertIn("last rail", self.play("zones all"))
                 self.assertNotIn("for the sick", self.play("quests"))
                 self.play("seek last rail/north")
                 self.assertEqual(self.game.current_room().id, "last_rail_freight")

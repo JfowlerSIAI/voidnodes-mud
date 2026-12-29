@@ -437,7 +437,9 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
             elif current_room:
                 current_room.discover()
                 display.display_room(current_room, self.game_context())
-                if step != "handoff" and "sevarik" in current_room.npcs:
+                if step == "handoff":
+                    tutorial.show_handoff(self)
+                elif "sevarik" in current_room.npcs:
                     tutorial._show_sevarik_encounter(self)
         else:
             # Ensure inactive agent is placed on the skerry

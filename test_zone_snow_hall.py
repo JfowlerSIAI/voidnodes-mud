@@ -47,7 +47,7 @@ class SnowHallTrips(unittest.TestCase):
 
     def retrieve(self, turn="TURN THE BOOTS ROUND"):
         self.assertEqual(self.game.state["zone_artifacts"]["snow_hall"], NAIL)
-        self.assertIn("snow hall", self.play("look"))
+        self.assertIn("snow hall", self.play("zones all"))
         self.assertNotIn(TITLE, self.play("quests"))
         fare = self.game.seed.motes
         self.play("seek snow hall")

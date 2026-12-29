@@ -46,7 +46,7 @@ class BellCourtTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("bell court", self.play("look"))
+                self.assertIn("bell court", self.play("zones all"))
                 self.assertNotIn("one voice each", self.play("quests"))
                 self.play("seek bell court/north")
                 self.assertEqual(self.game.current_room().id, "bell_court_square")

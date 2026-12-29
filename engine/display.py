@@ -1,5 +1,7 @@
 """Display system — ANSI-colored text output for the MUD."""
 
+import re
+import shutil
 import sys
 
 from models.world_seed import MATURATION_THRESHOLD
@@ -44,19 +46,38 @@ def ensure_utf8_console():
                 pass
 
 
+_COLOR = re.compile(r"\x1b\[[0-9;]*m")
+
+
+def prose(text):
+    """Leave a gutter on both sides. Colour codes take no space."""
+    width = min(72, max(20, shutil.get_terminal_size().columns - 4))
+    for paragraph in text.split("\n"):
+        line = []
+        used = 0
+        for word in paragraph.split():
+            size = len(_COLOR.sub("", word))
+            if line and used + size + 1 > width:
+                print("  " + " ".join(line))
+                line, used = [], 0
+            used += size + bool(line)
+            line.append(word)
+        print("  " + " ".join(line) if line else "")
+
+
 def narrate(text):
     """White narration text."""
-    print(f"{WHITE}{text}{RESET}")
+    prose(f"{WHITE}{text}{RESET}")
 
 
 def room_name(name):
     """Cyan bold room name."""
-    print(f"\n{BOLD}{BRIGHT_CYAN}═══ {name} ═══{RESET}")
+    print(f"\n  {BOLD}{BRIGHT_CYAN}═══ {name} ═══{RESET}")
 
 
 def room_desc(text):
     """White room description."""
-    print(f"{WHITE}{text}{RESET}")
+    prose(f"{WHITE}{text}{RESET}")
 
 
 def npc_name(name):
@@ -66,7 +87,7 @@ def npc_name(name):
 
 def npc_speak(name, text):
     """Attributed NPC dialogue."""
-    print(f"{BRIGHT_CYAN}{name}:{RESET} {WHITE}'{text}'{RESET}")
+    prose(f"{BRIGHT_CYAN}{name}:{RESET} {WHITE}'{text}'{RESET}")
 
 
 def item_name(name):
@@ -88,7 +109,7 @@ def aspect_text(aspect):
 
 def seed_speak(text):
     """Green text for world seed communication."""
-    print(f"{BRIGHT_GREEN}  ✧ {text}{RESET}")
+    prose(f"{BRIGHT_GREEN}✧ {text}{RESET}")
 
 
 def success(text):
@@ -118,7 +139,7 @@ def header(text):
 
 def divider():
     """Print a divider line."""
-    print(f"{DIM}{'─' * 50}{RESET}")
+    print(f"  {DIM}{'─' * 50}{RESET}")
 
 
 def display_room(room, game_state):
@@ -147,16 +168,7 @@ def display_room(room, game_state):
         elif room.id == link["entry"]:
             narrate(f"Home lies {link['back']}. The path is joined.")
     if room.id == "skerry_landing":
-        groups = {}
-        for key, zone in game_state.get("zones", {}).items():
-            if key in game_state.get("grafted_zones", {}):
-                continue
-            if zone.get("trail"):
-                groups.setdefault(zone["trail"], []).append(zone["name"])
-            elif zone.get("landing_clue"):
-                narrate(zone["landing_clue"])
-        for trail, names in groups.items():
-            narrate(trail + " — " + ", ".join(sorted(names)))
+        narrate("SEEK a light by its words. ZONES lists the paths in small groups.")
         feather = game_state.get("artifacts_status", {}).get("wax_feather")
         if feather == "kept":
             narrate("A white feather hangs by the fire. A bead of wax shines on its tip.")
@@ -172,8 +184,9 @@ def display_room(room, game_state):
             all_aspects.append(zone_aspect)
         all_aspects.extend(room.aspects)
         if all_aspects:
-            aspects = ", ".join(aspect_text(a) for a in all_aspects)
-            print(f"  Aspects: {aspects}")
+            for index, aspect in enumerate(all_aspects):
+                label = "Aspects:" if index == 0 else "•"
+                prose(f"{label} {aspect_text(aspect)}")
 
     if room.items:
         items = game_state.get("items_db", {})

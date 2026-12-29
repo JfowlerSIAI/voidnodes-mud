@@ -59,6 +59,17 @@ class ExamineMixin:
 
         if not args:
             display.display_room(room, self.game_context())
+            if self.state["current_phase"] == "prologue":
+                from engine import tutorial
+                if self.state.get("tutorial_step") == "handoff":
+                    tutorial.show_handoff(self)
+                elif self.state.get("bonded_with_seed") and not self.state.get("aspects_seen"):
+                    self.state["aspects_seen"] = True
+                    print()
+                    display.narrate("Aspects are traits of a place or a person.")
+                    display.narrate("ASPECTS lists them. INVOKE one for 1 fate point.")
+                    display.narrate("Your next roll gets +2 for a skill on its list, or +1 for others.")
+                    display.narrate("No list? Any skill gets +2.")
             return
 
         self._examine_target(" ".join(args))

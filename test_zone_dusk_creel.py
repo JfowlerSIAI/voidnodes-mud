@@ -45,7 +45,7 @@ class DuskCreelTrips(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self, last_move):
-        self.assertIn("dusk creel", self.play("look"))
+        self.assertIn("dusk creel", self.play("zones all"))
         graft = self.game.state["zones"][ZONE]["graft"]
         self.assertEqual(graft["cost"], 40)
         self.assertTrue(graft["needs_pond"])

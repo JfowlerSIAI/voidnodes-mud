@@ -123,14 +123,18 @@ class MovementMixin:
             return "A beacon shines here."
         return self._entry_block(zone_id) or "You can set a beacon here."
 
-    def _show_landing_pad_destinations(self, room):
+    def cmd_zones(self, args):
+        room = self.current_room()
+        if not room or room.id != "skerry_landing":
+            display.info("You can see the paths from the landing pad.")
+            return
+        self._show_landing_pad_destinations(room, page=" ".join(args) or "1")
+
+    def _show_landing_pad_destinations(self, room, page="1"):
         """Show available void destinations from the landing pad."""
         if self.state["current_phase"] != "explorer":
+            display.info("The explorer can see the paths.")
             return
-        # Guard against showing twice in the same turn
-        if getattr(self, "_destinations_shown_this_turn", False):
-            return
-        self._destinations_shown_this_turn = True
         crossings = self._get_void_crossings(room)
         if not crossings:
             return
@@ -146,6 +150,29 @@ class MovementMixin:
             destinations.append((target.zone, aspect, depleted))
         if not destinations:
             return
+        if room.id == "skerry_landing":
+            pages = (len(destinations) + 4) // 5
+            if page != "all":
+                if not page.isdecimal() or len(page) > 5 or not 1 <= int(page) <= pages:
+                    display.info(f"Pick a page from 1 to {pages}.")
+                    return
+                number = int(page)
+                destinations = destinations[5 * (number - 1):5 * number]
+                display.header(f"  Paths · {number} of {pages}")
+            for key, aspect, spent in destinations:
+                zone = self.state["zones"][key]
+                name = zone["name"]
+                trail = zone.get("trail")
+                label = f"{name} · {trail}" if trail else name
+                display.prose(display.aspect_text(label))
+                display.narrate(zone.get("landing_clue") or aspect)
+                if spent:
+                    display.prose(f"(cleared • {self._entry_note(key)})")
+            display.prose(f"SEEK a name. It costs 1 mote to go. Home is free. You have {self.seed.motes}.")
+            if page != "all" and number < pages:
+                display.prose(f"More paths: ZONES {number + 1}")
+            return
+
         print()
         display.seed_speak("I sense nodes in the void...")
         for zone_id, aspect, depleted in destinations:
@@ -185,6 +212,9 @@ class MovementMixin:
             return None, None
 
         if room.id == "skerry_landing":
+            for direction, target in crossings.items():
+                if query == self._get_zone_display_name(target.zone).lower():
+                    return direction, target
             clue = query.removeprefix("the ")
             for direction, target in crossings.items():
                 if clue in LANDING_CLUES.get(target.zone, ()):
