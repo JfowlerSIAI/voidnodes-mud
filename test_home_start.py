@@ -71,12 +71,12 @@ class HomeStartTests(unittest.TestCase):
         before = self.g.explorer.inventory.copy()
         for command in ("take roots", "get the root wall"):
             reply = self.play(command).lower()
-            self.assertIn("look at the roots", reply)
+            self.assertIn("look at roots", reply)
             self.assertNotIn("probe", reply)
             self.reload()
-            self.assertIn("interwoven", self.play("look at the roots"))
+            self.assertIn("interwoven", self.play("LOOK AT ROOTS"))
             self.assertEqual(self.g.explorer.inventory, before)
-        self.assertNotIn("look at the roots", self.play("take boots").lower())
+        self.assertNotIn("look at roots", self.play("take boots").lower())
 
     def test_object_words_are_local_to_the_action(self):
         for line in ("put feather", "set feather", "put feather in pack", "lay rope"):
