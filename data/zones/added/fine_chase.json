@@ -1,0 +1,630 @@
+{
+  "id": "fine_chase",
+  "name": "Fine Chase",
+  "trail": "In print",
+  "biome": "ink and oak scrub",
+  "landing_clue": "A doe has one foot out of the Fine Chase and three still in the book.",
+  "aspect": {"text": "Fine Chase", "affinity": ["Notice"]},
+  "entry_room": "fine_chase_cut",
+  "difficulty": "easy",
+  "scavenge_pool": ["hide", "bone_needles", "torn_fabric"],
+  "grid": [
+    [0, 2, "fine_chase_oak"],
+    [0, 3, "fine_chase_saddle"],
+    [0, 4, "fine_chase_end"],
+    [0, 5, "fine_chase_white"],
+    [1, 0, "fine_chase_skin"],
+    [1, 1, "fine_chase_cut"],
+    [1, 2, "fine_chase_drum"],
+    [1, 4, "fine_chase_foot"]
+  ],
+  "rooms": [
+    {
+      "id": "fine_chase_cut",
+      "name": "The Scissor Cut",
+      "description": "Someone cut the hunt off the side of a page. Half a little red sun goes down in the cut. The other half must still be in the book. West lies a heap of coats. East the paper swells up tight and round. The landing lies south.",
+      "exits": {
+        "west": "fine_chase_skin",
+        "east": "fine_chase_drum",
+        "south": "skerry_landing"
+      },
+      "features": [
+        {
+          "id": "fine_chase_cut_half_sun",
+          "name": "Half Sun",
+          "keywords": [
+            "sun", "red sun", "half", "other half", "cut", "edge", "page", "through sun",
+            "through the sun", "middle", "through cut", "through the cut", "morning",
+            "through page", "through the page"
+          ],
+          "description": "Right through the middle of the sun you can see how thick a page is. In there it's still early in the morning."
+        },
+        {
+          "id": "fine_chase_cut_forefinger",
+          "name": "Forefinger",
+          "keywords": [
+            "book", "in book", "in the book", "fingers", "finger", "girl", "nail", "side of page",
+            "in page", "in the page", "her hand", "under page", "under the page"
+          ],
+          "description": "A girl has her finger in the book to keep her place. From here you can see the pink of her nail."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_skin",
+      "name": "The Heap of Coats",
+      "description": "The pocket of a red coat has turned inside out. On the white lining a field mouse has had six pink pups. Five sleep in the fingers of a glove. The sixth sleeps in the warm hollow under the big mouse's chin. The cut lies east.",
+      "items": ["hide"],
+      "exits": {"east": "fine_chase_cut"},
+      "features": [
+        {
+          "id": "fine_chase_skin_coat_pocket",
+          "name": "Coat Pocket",
+          "keywords": [
+            "coats", "coat", "red coat", "heap", "heap of coats", "pocket", "pockets",
+            "in pocket", "in the pocket", "in pockets", "in the pockets", "lining", "stitches",
+            "hair", "under coat", "under the coat", "in coat", "in the coat", "white lining"
+          ],
+          "description": "All the way round the white lining runs a row of little blue stitches. At the foot of each stitch the mouse has tied a bit of hair to keep the cold out."
+        },
+        {
+          "id": "fine_chase_skin_glove",
+          "name": "Glove",
+          "keywords": [
+            "in glove", "in the glove", "fingers", "thumb", "mouse", "pups", "pup",
+            "pup in thumb", "nose", "in thumb", "in the thumb", "thumb of glove"
+          ],
+          "description": "The pup in the thumb has twice as much room as the rest. He's asleep folded in half with his nose up his own bottom."
+        },
+        {
+          "id": "fine_chase_skin_sixth_pup",
+          "name": "Sixth Pup",
+          "keywords": [
+            "sixth", "under chin", "under the chin", "chin", "under her chin", "mothers chin",
+            "mother", "under mothers chin", "under the mothers chin", "pup under chin",
+            "sixth mouse", "last mouse", "under mouse", "under the mouse", "hollow", "pink pup",
+            "pup under her chin", "last pup", "mother mouse", "under big mouse",
+            "under the big mouse", "spot", "white spot"
+          ],
+          "description": "His mother has a white spot under her chin. In his sleep he's got hold of one white hair with both hands. There's a knot in it a little way up."
+        },
+        {
+          "id": "fine_chase_skin_white_hair",
+          "name": "White Hair",
+          "keywords": [
+            "knot", "knots", "one hair", "top knot", "hair under chin", "top one", "knot in hair",
+            "one white hair", "one knot", "more knots", "in hair", "in the hair", "white hairs"
+          ],
+          "description": "Five more knots, all the way up to her chin. The top one is quite worn smooth."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_drum",
+      "name": "The Paper Drum",
+      "description": "A bubble in the page makes a drum as wide as a pond. Half a red sun shines in the skin. Across the skin to the north an oak has one long root laid on the drum like a stick. A boy high up in the oak draws breath enough to lift the hair on your arms. The cut lies west.",
+      "exits": {"west": "fine_chase_cut"},
+      "locked_exits": {
+        "north": {
+          "target": "fine_chase_oak",
+          "condition": "carry:hide",
+          "locked_desc": "One step and the drum kicks you back up in the air. You need a soft piece of hide to sit on and slide. There's a heap of coats west of the cut.",
+          "open_text": "You sit on the hide and scoot. A long low note comes out of the drum. At the far bank a very old toad comes out too. He'd been holding it in. The paper sinks flat. You tuck the hide back in your pack."
+        }
+      },
+      "features": [
+        {
+          "id": "fine_chase_drum_oak_root",
+          "name": "Oak Root",
+          "keywords": [
+            "root", "long root", "oak", "tree", "stick", "under root", "under the root", "drum",
+            "skin", "paper", "sun", "white hairs", "root hairs", "hairs", "hair", "white hair"
+          ],
+          "description": "Where the root lies on the paper, fine white hairs have come up out of the paper to meet it. It's hard to tell which end of a hair grew first."
+        },
+        {
+          "id": "fine_chase_drum_trouser_leg",
+          "name": "Trouser Leg",
+          "keywords": [
+            "boy", "leg", "pants", "patch", "leaves", "through leaves", "through the leaves",
+            "inside leg", "inside the leg", "in tree", "in the tree", "in oak", "in the oak",
+            "through branches", "through the branches"
+          ],
+          "description": "Through the leaves you can see straight up the leg of his pants. He's got a patch on the inside too."
+        },
+        {
+          "id": "fine_chase_drum_caught_breath",
+          "name": "Caught Breath",
+          "keywords": [
+            "cry", "yell", "shout", "call", "breath", "mouth", "his mouth", "voice", "sound",
+            "breath of boy", "boy's breath", "boy's cry", "throat", "air", "boy in tree",
+            "boy in oak"
+          ],
+          "description": "His throat goes up and down. The skin under your foot goes with it. Even your two ears are coming up on tiptoe."
+        },
+        {
+          "id": "fine_chase_drum_red_cap",
+          "name": "Red Cap",
+          "keywords": [
+            "cap", "flea", "little rider", "rider", "grasshopper", "grass hopper", "red hat",
+            "hat", "mount", "back legs", "knees", "legs", "horse", "in cap", "in the cap",
+            "under cap", "under the cap", "in red cap", "in the red cap", "six knees", "in hat",
+            "in the hat", "red rider"
+          ],
+          "description": "In the crown of the cap a soft patch is worn in the shape of two small knees. He has had to ride it before."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_oak",
+      "name": "The Boy's Oak",
+      "description": "A boy sits up an oak in a fork worn white by the seat of his pants. Below him a dozen men sit so close in the saddle that one man's whip is the next man's mustache. A gray mare brings up the rear to the east. Under your heel the long root rests on the drum. The paper drum lies south.",
+      "exits": {"south": "fine_chase_drum", "east": "fine_chase_saddle"},
+      "features": [
+        {
+          "id": "fine_chase_oak_fork",
+          "name": "Fork",
+          "keywords": [
+            "in fork", "in the fork", "boy", "pants", "seat", "cry", "question", "question mark",
+            "oak", "tree", "bark", "on seat", "on the seat", "seat of fork", "ink", "brown ink",
+            "words", "writing"
+          ],
+          "description": "On the white seat of the fork the boy has written in brown ink, WAS THIS PAGE EVER AN OAK?"
+        },
+        {
+          "id": "fine_chase_oak_whip_end",
+          "name": "Whip End",
+          "keywords": [
+            "men", "man", "riders", "whip", "mustache", "moustache", "whiskers", "tip", "wax",
+            "end of whip"
+          ],
+          "description": "He's waxed the end of it. The man behind him has had a terrible time getting it to crack."
+        },
+        {
+          "id": "fine_chase_oak_horse_on_the_bark",
+          "name": "Horse on the Bark",
+          "keywords": [
+            "horse", "horse on bark", "on bark", "on the bark", "drawing", "mane", "in mane",
+            "in the mane", "drawn horse", "head", "tail", "tail of horse", "horse tail",
+            "horse on tree", "fly", "hair", "hairs", "in tree", "in the tree", "under mane",
+            "under the mane"
+          ],
+          "description": "The boy has drawn the horse from head to tail, a bit more each spring. At the tail he can do each hair. Up here among the leaves he has just begun a fly."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_saddle",
+      "name": "The Last Saddle",
+      "description": "An old gray mare stands with her left eye to the oak in the west. Her right eye faces east, where the last few words run out to the edge of the page. A pair of very short stirrups hangs from an empty saddle.",
+      "exits": {"west": "fine_chase_oak", "east": "fine_chase_end"},
+      "features": [
+        {
+          "id": "fine_chase_saddle_left_stirrup",
+          "name": "Left Stirrup",
+          "keywords": [
+            "stirrup", "stirrups", "in stirrup", "in the stirrup", "saddle", "boot", "nail",
+            "nails", "heads", "print", "sole", "small boot", "iron"
+          ],
+          "description": "In the iron there's a print of the sole of a small boot, right down to the heads of the nails. One nail has walked a long way on its side."
+        },
+        {
+          "id": "fine_chase_saddle_folded_note",
+          "name": "Folded Note",
+          "keywords": [
+            "note", "paper", "letter", "in saddle", "in the saddle", "under saddle",
+            "under the saddle", "under seat", "under the seat", "under stirrup",
+            "under the stirrup", "in note", "in the note", "promise", "hand", "writing",
+            "stirrup note", "saddle note", "back of note"
+          ],
+          "description": "In a round hand, WHEN I AM BIG ENOUGH I WILL WALK AND YOU CAN RIDE."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_end",
+      "name": "The Last Few Words",
+      "description": "Twelve sets of hoofprints run along the tops of the words AND SO THEY RODE AFTER HER. At the very lip of the cut the R has one long leg out over the dark. West lies the last saddle. A strip of print curls under to the south. East there's a sliver of white.",
+      "exits": {"west": "fine_chase_saddle", "south": "fine_chase_foot"},
+      "locked_exits": {
+        "east": {
+          "target": "fine_chase_white",
+          "condition": "solved:fine_chase",
+          "locked_desc": "The men come round again at a gallop. The last few words have no end. There's no getting a foot in."
+        }
+      },
+      "features": [
+        {
+          "id": "fine_chase_end_long_leg",
+          "name": "Letter R",
+          "keywords": [
+            "leg", "r", "her", "last letter", "last word", "over edge", "over the edge",
+            "under leg", "under the leg", "under r", "under the r", "moth", "little white moth",
+            "white moth", "feet", "foot", "under long leg", "under the long leg", "long leg of r"
+          ],
+          "description": "On the underside of the long leg of the R a little white moth hangs by one foot. There are five more feet tucked up in her fur."
+        },
+        {
+          "id": "fine_chase_end_rain_pool",
+          "name": "Rain Pool",
+          "keywords": [
+            "words", "print", "line", "and so they rode after her", "so", "in so", "in the so",
+            "tops", "ink", "hoofprints", "men", "rain", "riders", "o"
+          ],
+          "description": "The O in SO is full of rain. A little wind goes over it."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_foot",
+      "name": "The Turn of the Page",
+      "description": "Here's the tail of a line from the other side. AND SO THEY WENT TO BED. A fat black dot sits snug against the D. Half a mile past it a man in a nightshirt picks blackberries into his hat. Through the straw come little purple beads of juice. The hunt lies north.",
+      "exits": {"north": "fine_chase_end"},
+      "features": [
+        {
+          "id": "fine_chase_foot_straw_hat",
+          "name": "Straw Hat",
+          "keywords": [
+            "hat", "straw", "in hat", "in the hat", "man", "nightshirt", "berries",
+            "blackberries", "juice", "beads", "thorns", "purple beads", "purple ear", "ear",
+            "in straw hat", "in the straw hat"
+          ],
+          "description": "Every so often he needs both hands to part the thorns and puts his hat back on. He's got one splendid purple ear."
+        },
+        {
+          "id": "fine_chase_foot_wet_dot",
+          "name": "Wet Dot",
+          "keywords": [
+            "dot", "print", "black dot", "black", "in dot", "in the dot", "ink", "spot", "mark",
+            "thumbprint", "thumb"
+          ],
+          "description": "There's a thumbprint in the black. A girl shut the book before the ink was dry and went out to play."
+        }
+      ]
+    },
+    {
+      "id": "fine_chase_white",
+      "name": "Room to Spare",
+      "description": "Quite a bit of white once you get out here. A doe goes about on it making pairs of small black leaves. She stops to do one very well. Back west, at the cut, twelve men sit on twelve horses with no idea where to go.",
+      "exits": {"west": "fine_chase_end"},
+      "features": [
+        {
+          "id": "fine_chase_white_pair_of_leaves",
+          "name": "Pair of Leaves",
+          "keywords": [
+            "leaves", "leaf", "black leaves", "pair", "doe", "feet", "hoof", "hoofprints",
+            "prints", "tracks", "tips", "between leaves", "between the leaves", "between tips",
+            "between the tips", "acorn", "white acorn"
+          ],
+          "description": "In one pair of leaves she's got the two tips to touch. Between them stands a little white acorn."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Fine Day for It",
+    "steps": [
+      {
+        "room": "fine_chase_drum",
+        "question": "What's the little rider waiting for at the paper drum?",
+        "prompt": "A flea in a red cap sits astride a grasshopper. Both have their eyes on you. Across the white skin runs a thin black line. Six bent knees are drawn up tight behind it. The tip of the oak root is just under your boot.",
+        "details": {
+          "rider": "He's got his cap off now. He's holding it over one ear.",
+          "flea": "He's got his cap off now. He's holding it over one ear.",
+          "small rider": "He's got his cap off now. He's holding it over one ear.",
+          "little rider": "He's got his cap off now. He's holding it over one ear.",
+          "red cap": "He's got his cap off now. He's holding it over one ear.",
+          "hat": "He's got his cap off now. He's holding it over one ear.",
+          "cap": "He's got his cap off now. He's holding it over one ear.",
+          "his cap": "He's got his cap off now. He's holding it over one ear.",
+          "stirrups": "He's got his cap off now. He's holding it over one ear.",
+          "ear": "He's got his cap off now. He's holding it over one ear.",
+          "rider in red cap": "He's got his cap off now. He's holding it over one ear.",
+          "jockey": "He's got his cap off now. He's holding it over one ear.",
+          "man": "He's got his cap off now. He's holding it over one ear.",
+          "rider on grasshopper": "He's got his cap off now. He's holding it over one ear.",
+          "line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "in line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "black line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "thin line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "thin black line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "across line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "over line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "start": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "mark": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "starting line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "o": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "writing": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "far side": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "far side of line": "On the far side of the line is a flag so small the needle that made it is still stuck through it.",
+          "legs": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "knees": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "six knees": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "bent knees": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "six bent knees": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "hopper": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "green legs": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "horse": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "eyes": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "grasshopper": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "insect": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "bug": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "under flea": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "under cap": "His long back legs are up by his ears. He rubs them together and you feel the skin twitch under your foot.",
+          "boot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "my boot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "my foot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "foot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "feet": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "tip": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "tip of root": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "under boot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "under my boot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "underfoot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "under foot": "As you lift your boot the long stick comes up with it. A speck of gum.",
+          "tip of oak root": "As you lift your boot the long stick comes up with it. A speck of gum."
+        },
+        "answers": [
+          "beat drum", "hit drum", "tap drum", "tap on drum", "beat on drum", "whack drum",
+          "strike drum", "bang drum", "bang on drum", "pound drum", "beat paper drum",
+          "hit paper drum", "beat", "tap", "hit it", "beat it", "hit drum with stick",
+          "hit drum with root", "beat drum with stick", "beat drum with root", "play drum",
+          "boom", "bang", "drum", "drum roll", "drumroll", "tap stick", "tap root",
+          "tap oak root", "kick root", "kick stick", "kick drum", "kick oak root", "stamp",
+          "stamp foot", "stamp feet", "stamp my foot", "stamp on root", "stamp on drum",
+          "stamp on oak root", "step on root", "stomp", "stomp foot", "stomp on root",
+          "stomp on drum", "jump", "jump on root", "jump on drum", "bounce", "thump",
+          "thump drum", "thump root", "press root", "lift root", "whack root", "flick root",
+          "tap foot", "tap my foot", "beat skin", "strike skin", "hit skin", "kick",
+          "kick drum with boot", "bang root on drum", "bang stick", "thud", "thump on drum",
+          "hit root", "swing root", "drum with root", "smack drum", "sound drum", "start drum",
+          "tap boot", "play", "tap skin"
+        ],
+        "misses": [
+          "shout go", "shout", "shout start", "shout to flea", "call go", "yell go", "call",
+          "yell", "cheer", "start", "race", "start race", "wave", "wave cap", "wave flag",
+          "wave red cap", "wave hand", "shout at flea", "tell him to go", "cry go", "sing",
+          "whistle", "scream", "shout go at flea", "cry out", "ready set go", "on your mark",
+          "set", "signal", "shout now", "come on", "shout ready set go", "call out"
+        ],
+        "miss_text": "You shout. The flea stands up in his stirrups and shouts it back. A fine big voice for a fellow with so little room for lungs. Neither of you can hear the other.",
+        "hint": "That's a good big stick you've got one foot on.",
+        "success": "BOOM. The grasshopper goes off like a shot. For one long green inch the flea rides him. Then the flea rides his own red cap. High up in the oak to the north a boy opens his mouth to cheer."
+      },
+      {
+        "room": "fine_chase_oak",
+        "question": "How could the boy's cry in the oak turn into a question?",
+        "prompt": "The boy's mouth is wide open. Out comes a great straight stroke of a cry with a dot at its foot. The men rise in their stirrups. Far ahead a doe has put one foot down and has yet to put down the next. The top of the stroke is still soft.",
+        "details": {
+          "boy": "He has both hands wound in the mane of a horse drawn on the bark.",
+          "mouth": "There's a gap just big enough for your finger.",
+          "boy's mouth": "There's a gap just big enough for your finger.",
+          "teeth": "One new tooth. A good square edge on it.",
+          "cry": "It's an exclamation point. The top bends in the wind like a wet reed.",
+          "stroke": "It's an exclamation point. The top bends in the wind like a wet reed.",
+          "top": "It would curl quite nicely round a finger.",
+          "top of stroke": "It would curl quite nicely round a finger.",
+          "dot": "A round black drop. It hangs a little way below the stroke.",
+          "point": "Straight up for a shout. A crook at the top for a question.",
+          "exclamation point": "Straight up for a shout. A crook at the top for a question.",
+          "doe": "You can see daylight under three of her feet.",
+          "men": "Every last one has his mouth open too. Nothing has come out yet.",
+          "oak": "Up in the fork a horse has been drawn on the bark.",
+          "tree": "Up in the fork a horse has been drawn on the bark.",
+          "bark": "A horse in brown ink. The nose is down by the roots. The tail is up among the acorns.",
+          "horse": "The head is the work of a very small boy. Each spring he's done a bit more. By the time he got to the tail he could draw each hair.",
+          "drawing": "The head is the work of a very small boy. Each spring he's done a bit more. By the time he got to the tail he could draw each hair.",
+          "mane": "Little loops of brown ink. A fine long hair is sewn through the last one.",
+          "hair": "It's gray. At the far end there's a knot tied round a milk tooth.",
+          "tooth": "A little hollow cup. A wren has had a drink of rain out of it.",
+          "tail": "Up here among the leaves he's just begun a fly.",
+          "sun": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "other half of sun": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "red sun": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "half sun": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "half": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "other half": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "drum": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "paper drum": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "other half of red sun": "Here's the other half of the sun. It shines in a great gold eye just level with the skin of the drum.",
+          "eye": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "gold eye": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "toad": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "old toad": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "in eye": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "in gold eye": "The old toad is still here. With each beat of the root his lower lid comes up a little farther.",
+          "root": "With each dip of the root the top of the stroke bends a little.",
+          "long root": "With each dip of the root the top of the stroke bends a little.",
+          "beat": "With each dip of the root the top of the stroke bends a little.",
+          "under heel": "With each dip of the root the top of the stroke bends a little.",
+          "under my heel": "With each dip of the root the top of the stroke bends a little.",
+          "stick": "With each dip of the root the top of the stroke bends a little."
+        },
+        "answers": [
+          "bend", "bend cry", "bend stroke", "bend top", "bend top of cry", "bend top of stroke",
+          "bend point", "bend exclamation point", "bend exclamation mark", "bend it", "curl",
+          "curl cry", "curl stroke", "curl top", "curl top of cry", "curl top of stroke",
+          "curl it", "curl cry around finger", "curl stroke around finger",
+          "curl top around finger", "hook", "hook cry", "hook stroke", "hook top", "curve cry",
+          "curve stroke", "curve top", "question", "question mark", "make question",
+          "make question mark", "draw question mark", "turn cry into question",
+          "turn cry into question mark", "turn it into question mark", "beat drum",
+          "beat on drum", "tap drum", "tap root", "tap on drum", "tap on root", "drum",
+          "drum on root", "strike drum", "hit drum", "play drum", "kick root", "step on root",
+          "stamp on root", "stamp", "beat root", "tap root on drum", "play paper drum",
+          "beat paper drum", "beat on paper drum", "hit paper drum", "step on drum", "tap",
+          "drum with root", "stamp foot", "tap foot", "drum on drum", "bend into question mark",
+          "bend it into question mark", "bend shout into question mark", "bend into hook",
+          "bend into question", "bend shout into question", "curl into question mark",
+          "make it into question mark", "curl into hook", "curl it into question mark",
+          "curl into question", "make hook with top", "bend to question mark",
+          "bend straight stroke into question mark", "bend top into question mark",
+          "put hook on it", "turn shout into question mark", "bend top into hook",
+          "bend it into hook", "bend top of stroke into hook", "bend top of cry into hook",
+          "bend point into hook", "bend stroke into hook", "curve it into hook",
+          "hook top of cry", "turn it into question", "bend top over", "bend top round",
+          "curl top into hook", "make hook", "hook top of stroke", "bend top like hook",
+          "change it to question mark"
+        ],
+        "misses": [
+          "finger", "mouth", "finger in mouth", "finger in his mouth", "finger in boys mouth",
+          "finger in boy's mouth", "put finger in mouth", "put finger in his mouth",
+          "put finger in boy's mouth", "put finger in boys mouth", "put my finger in mouth",
+          "put my finger in his mouth", "put my finger in boy's mouth", "stick finger in mouth",
+          "stick finger in his mouth", "stick finger in boy's mouth",
+          "stick my finger in his mouth", "cover mouth", "cover his mouth", "cover boy's mouth",
+          "shut mouth", "shut his mouth", "stop cry", "stop boy", "hush", "hush boy", "shush boy",
+          "silence boy", "plug mouth", "touch mouth", "touch boy", "pinch lips", "erase dot",
+          "erase point", "rub out dot", "rub dot out", "wipe off dot", "rub dot", "lift dot",
+          "scrub out dot", "erase stroke", "erase line", "erase shout", "erase cry", "erase mark"
+        ],
+        "miss_text": "Whatever you do with your finger, he's quicker. He bites you. For a long time afterward you have a little door in the pad of your finger. The cry goes on coming out. Its soft tip curls round your sore finger and springs straight again.",
+        "hint": "The dot is good for either mark. It's the top of a shout that needs a bend.",
+        "success": "The cry curls into a great big hook of a question. The root gives one last tap. All down the hill the men turn in their saddles to see what the boy wants to know. In the hush you hear the old mare east of the oak draw one long breath through a single nostril. The dot rolls that way."
+      },
+      {
+        "room": "fine_chase_saddle",
+        "question": "Who might see the way out if she had one more small black dot?",
+        "prompt": "The dot rests in the cup of a stirrup. The boy leans out of the oak for it. The mare turns her blind side to you. In the white of her eye there's a small round dent. Far off the doe stands on one foot. You have all day.",
+        "details": {
+          "dot": "Just the size of the black in the mare's good eye. It rolls at the least touch.",
+          "stirrup": "A little iron cup with a lip worn thin by a small left boot.",
+          "stirrups": "The right one is a good inch longer than the left.",
+          "cup": "There's room to slip a finger under the dot.",
+          "mare": "One eye on the boy. One white eye on the cut.",
+          "horse": "One eye on the boy. One white eye on the cut.",
+          "eye": "A small round hollow in the white. The lashes twitch.",
+          "eyes": "A round black dot in one. Room for its twin in the other.",
+          "blind eye": "A small round hollow in the white. The lashes twitch.",
+          "mare's eye": "A small round hollow in the white. The lashes twitch.",
+          "good eye": "Deep in the little black dot a boy rides a horse at a walk.",
+          "white": "A small round hollow in the white. The lashes twitch.",
+          "dent": "A dot would fit to a hair.",
+          "boy": "He's holding out his tongue. He has an answer all ready.",
+          "tongue": "Quite black at the tip. He's been at the ink again.",
+          "doe": "She has two good eyes. Both are on the last word.",
+          "saddle": "Under the skirt is a folded note.",
+          "under saddle": "Under the skirt is a folded note.",
+          "skirt": "There's a folded note tucked under it.",
+          "under skirt": "There's a folded note tucked under it.",
+          "note": "In a round hand, WHEN I AM BIG ENOUGH I WILL WALK AND YOU CAN RIDE.",
+          "folded note": "In a round hand, WHEN I AM BIG ENOUGH I WILL WALK AND YOU CAN RIDE."
+        },
+        "answers": [
+          "mare", "horse", "old mare", "gray mare", "eye", "blind eye", "white eye", "mare's eye",
+          "mares eye", "mare's blind eye", "horse's eye", "dent", "dot eye", "dot blind eye",
+          "dot mare", "dot mare's eye", "dot mares eye", "dot in eye", "dot in blind eye",
+          "dot in mare's eye", "dot in mares eye", "dot in her eye", "dot in dent",
+          "put dot in eye", "put dot in blind eye", "put dot in white eye", "put dot in her eye",
+          "put dot in her blind eye", "put dot in mare's eye", "put dot in mares eye",
+          "put dot in mare's blind eye", "put dot in horse's eye", "put dot in dent",
+          "fit dot in eye", "fit dot in dent", "press dot into eye", "press dot into dent",
+          "touch eye", "touch blind eye", "show mare", "ask mare", "ask horse", "let mare answer",
+          "let horse answer", "roll dot into eye", "roll dot into blind eye",
+          "roll dot into her eye", "roll dot into her blind eye", "roll dot into dent",
+          "roll dot to mare", "roll dot into mares eye", "roll dot into eye of mare",
+          "roll it into eye", "roll dot into white", "roll dot to eye", "roll dot into right eye",
+          "roll dot to horse"
+        ],
+        "misses": [
+          "boy", "tongue", "boy's tongue", "ask boy", "let boy answer", "dot to boy",
+          "put dot in mouth", "put dot in his mouth", "put dot in boy's mouth",
+          "put dot on tongue", "put dot on his tongue", "put dot on boy's tongue",
+          "dot on tongue", "dot on his tongue", "dot on boy's tongue", "roll dot to boy",
+          "toss dot to boy", "hand dot to boy", "show boy", "doe", "ask doe", "let doe answer"
+        ],
+        "miss_text": "Quick as a frog the boy has it on his tongue. His answer is a very small, very good likeness of a blackbird singing. Even the doe turns an ear. The last note falls back in the stirrup. The mare blinks her one good eye.",
+        "hint": "A little black pupil could look out through that dent.",
+        "success": "The old mare sees you twice. She gives a start of pure delight. Then she looks east along the line of print, shuts one eye and sights down it like a gun. A wink sends the dot skipping east to the last few words."
+      },
+      {
+        "room": "fine_chase_end",
+        "question": "Where can the doe put a period to the chase and still have room to walk?",
+        "prompt": "The doe holds a split hoof over the loose dot. Along AND SO THEY RODE AFTER HER the paper is deep in hoofprints. A second set starts at the A of AFTER. Past the R of HER the paper is clean.",
+        "details": {
+          "doe": "Her nose is over the white. Her hind legs are still in the story.",
+          "hoof": "Two fine points. She's ready to press the dot flat wherever it comes to rest.",
+          "foot": "Two fine points. She's ready to press the dot flat wherever it comes to rest.",
+          "feet": "The back two are tucked up under her like a pair of gloves.",
+          "dot": "Still wet enough to stick. Once she stamps it down it will be a period.",
+          "period": "One press of her hoof and the sentence will end there for good.",
+          "words": "AND SO THEY RODE AFTER HER. There's a space after each word. There's no ink in the space after HER.",
+          "line": "A whole hunt in six words. No period yet.",
+          "print": "AND SO THEY RODE AFTER HER. The last R is right at the cut.",
+          "sentence": "AND SO THEY RODE AFTER HER. The last R is right at the cut.",
+          "her": "A hair past the R there's a hollow just the size of the dot.",
+          "r": "The leg sticks out like a diving board. Just past it there's room for a period.",
+          "last word": "HER. A hair past the R there's a hollow just the size of the dot.",
+          "after": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "end": "Just past HER the paper is soft enough to take a print.",
+          "edge": "The cut goes clean through the red sun. Out here you can see the little hole the scissors made when they shut.",
+          "cut": "The cut goes clean through the red sun. Out here you can see the little hole the scissors made when they shut.",
+          "white": "No tracks at all. Plenty of room for a first step.",
+          "boy": "He has drawn his knees up under his chin. You could put a nest in the crook of his question.",
+          "mare": "The old mare is counting the words with her nose. At six she stops.",
+          "men": "One has begun to grow a real mustache in the time it's taken to get an answer.",
+          "hoofprints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "hoof prints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "prints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "tracks": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "second set": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "after her": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "second set of prints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "second set of hoofprints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "second set of hoof prints": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "print of hoof": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "horses": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER.",
+          "rode": "Here the horses have spun round on their hind feet. The front feet come down hard on AFTER HER."
+        },
+        "answers": [
+          "her", "after her", "after r", "after last word", "after last letter", "after words",
+          "after sentence", "past her", "past r", "end", "at end", "end of line",
+          "end of sentence", "end of words", "end of chase", "period", "full stop",
+          "dot after her", "dot after r", "dot at end", "dot at end of line",
+          "dot at end of sentence", "period after her", "period after r", "period at end",
+          "period at end of sentence", "put dot after her", "put dot after r", "put dot past her",
+          "put dot past r", "put dot after last word", "put dot after words", "put dot at end",
+          "put dot at end of line", "put dot at end of sentence", "put period after her",
+          "put period after r", "put period at end", "put period at end of sentence",
+          "roll dot after her", "roll dot past her", "roll dot past r", "roll dot to end",
+          "roll dot to end of line", "roll dot to end of sentence", "move dot after her",
+          "move dot past her", "move dot to end", "stamp dot after her", "stamp period after her",
+          "stamp dot at end", "end sentence", "finish sentence", "finish line", "let doe answer",
+          "doe"
+        ],
+        "misses": [
+          "and", "so", "they", "rode", "after rode", "after they", "after so", "after and",
+          "before her", "before after", "between rode and after", "dot after rode",
+          "period after rode", "put dot after rode", "put period after rode",
+          "roll dot after rode", "put dot before her", "put dot before after",
+          "put dot between rode and after", "start", "middle", "boy", "mare", "ask boy",
+          "ask mare", "end it after rode", "stop after rode", "dot before after",
+          "period before after", "put period before after", "and so they rode", "end after rode",
+          "finish after rode", "stamp after rode", "after word rode",
+          "period between rode and after", "put period between rode and after",
+          "put dot after they", "period after they", "put period after they", "before rode",
+          "separate rode and after", "stop at rode", "split sentence", "after r in rode"
+        ],
+        "miss_text": "AND SO THEY RODE. The men slow to a walk. Then the two words left over ring out like an order. AFTER HER! One man gets back on backward in his haste. The doe kicks the dot loose.",
+        "hint": "On the curl of page to the south somebody got to go on walking after his sentence was over.",
+        "success": "The doe puts her foot down just past HER. That's how far the men rode. She walks on. In the white to the east a little black spur slips off her heel and lands on its side. The Ink Spur lies loose there, close enough to take."
+      }
+    ],
+    "after": "Grass has grown up between the words. The boy's question is still up in the oak. A pair of blackbirds has moved in. East lies the white where the doe shed the Ink Spur."
+  },
+  "artifact": {
+    "id": "fine_chase_ink_spur",
+    "name": "Ink Spur",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "fine_chase_white"},
+    "description": "A little black spur with a wheel of white points. Keep it for one set of bone needles and a piece of hide at home. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a little wheel of white points ticking in the grass",
+    "notice_dc": -10,
+    "discovery_text": "The Ink Spur lies loose in a fresh hoofprint by your toe. You can take the Ink Spur home.",
+    "keep_items": ["bone_needles", "hide"],
+    "keep_effect": "The wheel comes apart in your hand. Bone needles, each with an eye already threaded. A little roll of hide slips off the shank. On the landing pad it opens out. The print of a little paw shows in the fold.",
+    "mote_value": 7,
+    "feed_effect": "The seed swallows the spur. For a while you can hear a horse at full tilt under the ground. Then the sound breaks into seven little birds and goes up. +7 motes."
+  }
+}
