@@ -104,9 +104,9 @@ class DiscoveryTests(unittest.TestCase):
                 save.save_game(before)
 
     def test_custom_leads_keep_their_roles(self):
-        text = self.run_game("bond", "Fern", "open eyes", "hero steward Ash curls grey",
-                             "hero explorer Moss crop blue", "east", "north", "switch Moss",
-                             "hero steward Elm", "look Elm", "quit")
+        text = self.run_game("bond", "Fern", "open eyes", "steward Ash curls grey",
+                             "explorer Moss crop blue", "east", "north", "switch Moss",
+                             "steward Elm", "look Elm", "quit")
         self.assertIn("1 fate point", text)
         self.assertIn("SWITCH EXPLORER", text)
         self.assertIn("Elm has curls and grey eyes.", text)
@@ -115,8 +115,8 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(state["explorer"]["name"], "Moss")
         self.assertNotIn("ash", state["agents"])
         self.assertEqual(state["agents"]["elm"]["role"], "steward")
-        self.run_game("1", "hero explorer Elm", "hero explorer Fern",
-                      "hero explorer Leaf curls fog", "switch Elm", "quit")
+        self.run_game("1", "explorer Elm", "explorer Fern",
+                      "explorer Leaf curls fog", "switch Elm", "quit")
         state = save.load_game("fern")
         self.assertEqual(state["current_phase"], "steward")
         self.assertEqual(state["explorer_name"], "Moss")
@@ -135,3 +135,30 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(save.load_game("tuft")["explorer_location"], "skerry_landing")
         self.run_game("1", "seek sun", "quit")
         self.assertEqual(save.load_game("tuft")["explorer_location"], "ws_shore")
+
+    def test_the_seed_sees_back(self):
+        from engine import parser
+
+        text = self.run_game("bond", "Pip", "open eyes", "yes", "look", "quit")
+        self.assertIn("through yours", text)
+        self.assertIn("freckles", text)
+        self.assertEqual(text.count("Is that right?"), 1)
+        self.assertIn("I know you now", text)
+        self.assertNotIn("HERO", text)
+        self.assertEqual(parser.parse("hero")[0], "unknown")
+        self.assertEqual(parser.parse("describe")[0], "unknown")
+
+    def test_portraits_survive_a_name_change_a_switch_and_a_reload(self):
+        line = "I have a Star on my chin."
+        text = self.run_game("bond", "Pip", "open eyes", "no", "describe self",
+                             "Describe SELF " + line, "steward Pearl", "east", "north",
+                             "explorer Thorn", "switch Thorn", "describe self A split brow.", "quit")
+        self.assertIn("What did I miss?", text)
+        self.assertIn("DESCRIBE SELF", text)
+        state = save.load_game("pip")
+        self.assertEqual(state["portraits"], {"steward": line, "explorer": "A split brow."})
+        text = self.run_game("1", "look Pearl", "look self", "describe self bad\x1b[31m",
+                             "describe self " + "word " * 42, "quit")
+        self.assertIn(line, text)
+        self.assertIn("A split brow.", text)
+        self.assertEqual(save.load_game("pip")["portraits"], state["portraits"])

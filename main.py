@@ -603,6 +603,19 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
     def handle_command(self, cmd, args):
         """Route a parsed command to its handler."""
+        if self.state.get("portrait_question"):
+            answer = args[0].strip().lower().rstrip(".!") if cmd == "unknown" and args else ""
+            if answer in ("yes", "no"):
+                self.state.pop("portrait_question")
+                if answer == "yes":
+                    display.seed_speak("There you are. I know you now.")
+                else:
+                    from engine import heroes
+                    display.seed_speak("What did I miss?")
+                    heroes.how_to_change()
+                return
+            if cmd not in ("save", "quit", "help", "look", "steward", "explorer", "describe"):
+                self.state.pop("portrait_question")
         self._last_sky_warning = getattr(self, "_sky_warning", None)
         self._sky_warning = None
         from engine import mysteries

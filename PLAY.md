@@ -6,10 +6,11 @@ Type one line at a time. Press Enter after each line. Try `HELP` for tips. Use `
 
 ## Meet your seed
 
-Type `BOND`. Pick a name for your seed. After you open your eyes, type `HERO` to pick names and looks for both roles. You can do this later, too.
+Type `BOND`. Pick a name for your seed. Type `OPEN EYES`. When the seed sees you, say `YES` or `NO`. You can also walk on.
+
+Use `STEWARD Fern` or `EXPLORER Kit` to pick a name. Type `DESCRIBE SELF` and your own words to change how you look. For example, `DESCRIBE SELF I have a long red braid.` Each role has its own look. You can change it later.
 
 ```text
-OPEN EYES
 INVOKE TRASH
 SCAVENGE
 SCAVENGE

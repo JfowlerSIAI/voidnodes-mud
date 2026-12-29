@@ -49,7 +49,9 @@ COMMAND_ALIASES = {
 # All recognized commands and which phase they're valid in
 COMMANDS = {
     # Universal commands (prologue included for tutorial)
-    "hero":      {"args": "optional"},
+    "steward":   {"args": "optional"},
+    "explorer":  {"args": "optional"},
+    "describe":  {"args": "required"},
     "zones":     {"args": "optional"},
     "look":      {"phases": ["explorer", "steward", "prologue"], "args": "optional"},
     "go":        {"phases": ["explorer", "steward", "prologue"], "args": "required"},
@@ -149,6 +151,12 @@ def parse(raw_input):
     parts = raw.lower().split()
     verb = parts[0]
     args = parts[1:]
+
+    # Preserve the player's prose. DESCRIBE in a recruit talk is separate.
+    if parts[:2] == ["describe", "self"]:
+        return "describe", ["self", *raw.split(None, 2)[2:]]
+    if verb == "describe":
+        return "unknown", [raw]
 
     # The seed says "Open your eyes." Keep other OPEN targets distinct.
     if parts in (["open", "eyes"], ["open", "my", "eyes"], ["open", "your", "eyes"]):

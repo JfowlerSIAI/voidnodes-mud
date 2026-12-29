@@ -51,9 +51,17 @@ class ExamineMixin:
             unit = "mote" if motes == 1 else "motes"
             display.info(f"  Worth {motes} {unit} to {self.seed_name}.")
 
-    def cmd_hero(self, args):
+    def cmd_steward(self, args):
         from engine import heroes
-        heroes.customize(self, args)
+        heroes.customize(self, "steward", args)
+
+    def cmd_explorer(self, args):
+        from engine import heroes
+        heroes.customize(self, "explorer", args)
+
+    def cmd_describe(self, args):
+        from engine import heroes
+        heroes.describe_self(self, args[1:])
 
     def cmd_look(self, args):
         room = self.current_room()
@@ -74,7 +82,9 @@ class ExamineMixin:
                     display.narrate("ASPECTS lists them. INVOKE one for 1 fate point.")
                     display.narrate("Your next roll gets +2 for a skill on its list, or +1 for others.")
                     display.narrate("No list? Any skill gets +2.")
-                    display.prose("HERO lets you pick names and looks for both roles.")
+                    from engine import heroes
+                    print()
+                    heroes.first_sight(self)
             return
 
         self._examine_target(" ".join(args))
@@ -967,4 +977,5 @@ class ExamineMixin:
             display.info("PLANT HOUSE BY SHELTER or PLANT HOUSE BY GARDEN. It stays there for good.")
 
         display.display_help(self.state["current_phase"], seed_name=self.seed_name)
-        display.prose("HERO · Pick names and looks for both roles.")
+        from engine import heroes
+        heroes.how_to_change()
