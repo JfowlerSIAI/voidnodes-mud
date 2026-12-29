@@ -1,0 +1,543 @@
+{
+  "id": "cheap_seats",
+  "name": "Cheap Seats",
+  "trail": "Left behind",
+  "biome": "cloakroom at the tail of a storm",
+  "landing_clue": "Every coat at the Cheap Seats has its collar turned up but one.",
+  "aspect": {"text": "Cheap Seats", "affinity": ["Notice"]},
+  "entry_room": "cheap_seats_step",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "wire", "rope"],
+  "grid": [
+    [0, 1, "cheap_seats_back"],
+    [1, 1, "cheap_seats_stool"],
+    [2, 0, "cheap_seats_dryer"],
+    [2, 1, "cheap_seats_rail"],
+    [2, 2, "cheap_seats_gloves"],
+    [3, 1, "cheap_seats_step"]
+  ],
+  "rooms": [
+    {
+      "id": "cheap_seats_step",
+      "name": "The Boot Scraper",
+      "description": "Half a house. From inside comes the last long roll of a storm. The cloakroom lies north. The landing is south.",
+      "exits": {"north": "cheap_seats_rail", "south": "skerry_landing"},
+      "features": [
+        {
+          "id": "cheap_seats_step_keyhole",
+          "name": "Keyhole",
+          "keywords": [
+            "hole", "through keyhole", "through the keyhole", "door", "lock", "in keyhole",
+            "in the keyhole", "through door", "through the door", "street", "gap"
+          ],
+          "description": "The door is gone. A neat little view of the street still hangs in the air at the height of a child's eye."
+        },
+        {
+          "id": "cheap_seats_step_chalk_mark",
+          "name": "Chalk Mark",
+          "keywords": [
+            "chalk", "dog", "iron dog", "paws", "four paws", "fan", "tail", "marks", "in chalk",
+            "in the chalk", "cleats", "outline", "scraper", "step", "ears"
+          ],
+          "description": "A child has drawn round all four paws in chalk. For the tail she had to draw a fan."
+        },
+        {
+          "id": "cheap_seats_step_soft_ground",
+          "name": "Soft Ground",
+          "keywords": [
+            "under dog", "under the dog", "under iron dog", "under the iron dog", "under scraper",
+            "under the scraper", "under paw", "under the paw", "under paws", "under the paws",
+            "between paws", "between the paws", "mud", "soft mud", "in mud", "in the mud",
+            "under back", "under the back", "by tail", "by the tail", "under tail",
+            "under the tail", "wet ground", "under his paws", "between his paws", "mud prints"
+          ],
+          "description": "Two deep tracks in the mud between his paws. Someone got down on both knees to say good night."
+        }
+      ]
+    },
+    {
+      "id": "cheap_seats_rail",
+      "name": "The Brass Rail",
+      "description": "A card on the rail gives the rates. One pin to leave a coat. Two pins to sit in the dark with the coats. A thin brass pipe runs from the far end of the stool to the till. The floor ends in a clean cut. The coats go on for yards. The stool is north, the drying rack west and the glove box east. The step is south.",
+      "exits": {
+        "north": "cheap_seats_stool",
+        "west": "cheap_seats_dryer",
+        "east": "cheap_seats_gloves",
+        "south": "cheap_seats_step"
+      },
+      "features": [
+        {
+          "id": "cheap_seats_rail_till",
+          "name": "Till",
+          "keywords": ["in till", "in the till", "drawer", "pins", "pin", "pipe", "brass pipe"],
+          "description": "One long slot for pins and a little round well for the heads. In the bottom of the well is the face of a dog."
+        },
+        {
+          "id": "cheap_seats_rail_rate_card",
+          "name": "Rate Card",
+          "keywords": ["card", "rates", "back of card", "rail", "brass rail"],
+          "description": "On the back, in a much older hand, a list of things to try if a coat won't come when called."
+        },
+        {
+          "id": "cheap_seats_rail_list",
+          "name": "List",
+          "keywords": ["things", "things to try", "coats", "coat"],
+          "description": "First try a low whistle. Then go a little way off and make a noise like a cold neck."
+        },
+        {
+          "id": "cheap_seats_rail_loose_change",
+          "name": "Loose Change",
+          "keywords": [
+            "storm", "thunder", "rain", "change", "pockets", "buttons", "pocket", "in coat",
+            "in the coat", "in pocket", "in the pocket", "in pockets", "in the pockets",
+            "in coat pockets", "in the coat pockets", "penny", "coins", "row", "row of coats",
+            "key", "keys", "noise", "sound", "coins in pockets"
+          ],
+          "description": "First a key rings against a penny. Then all down the row of coats the loose change rolls to the other side."
+        },
+        {
+          "id": "cheap_seats_rail_cheap_light",
+          "name": "Cheap Light",
+          "keywords": [
+            "why", "price", "cost", "fee", "in dark", "in the dark", "in light", "in the light",
+            "price of seat", "under rates", "under the rates", "under card", "under the card",
+            "child", "fair price", "two pins", "one pin", "how much", "pay", "light", "dark",
+            "hand", "under sign", "under the sign"
+          ],
+          "description": "Under the rates a child has written, How much to sit in the light? In a fine firm hand below it, You can do that anywhere."
+        }
+      ]
+    },
+    {
+      "id": "cheap_seats_dryer",
+      "name": "The Drying Rack",
+      "description": "A little model of the cheap seats hangs here to dry. Half a doll's cloak makes the seat. The other half makes a blind. A blue hem on the blind laps over a white hem on the seat by the width of a thumb. Even with a lamp inside the model you can't see a speck of light. The rail is east.",
+      "items": ["torn_fabric"],
+      "exits": {"east": "cheap_seats_rail"},
+      "features": [
+        {
+          "id": "cheap_seats_dryer_model",
+          "name": "Model",
+          "keywords": [
+            "little model", "inside model", "inside the model", "in model", "in the model",
+            "doll", "cloak", "lamp", "rack"
+          ],
+          "description": "Under the little seat are two lumps of pink gum. One has the full set of a doll's teeth in it."
+        }
+      ]
+    },
+    {
+      "id": "cheap_seats_gloves",
+      "name": "Odd Gloves",
+      "description": "A box of left gloves. The right ones have a box of their own miles off in plain sight. On the lid two handprints face each other across a gap. A little brass sun on one ring finger fits a round dent in the other palm. The wood between the prints is worn smooth. The rail is west.",
+      "exits": {"west": "cheap_seats_rail"},
+      "features": [
+        {
+          "id": "cheap_seats_gloves_knot_hole",
+          "name": "Knot Hole",
+          "keywords": [
+            "knothole", "hole", "through hole", "through the hole", "box", "gloves",
+            "right gloves", "right ones", "through knot hole", "through the knot hole",
+            "through knothole", "through the knothole", "through hole in knot",
+            "through the hole in knot", "inside knot hole", "inside the knot hole",
+            "inside knothole", "inside the knothole", "in knot hole", "in the knot hole",
+            "in knothole", "in the knothole", "under knot hole", "under the knot hole",
+            "other side of hole"
+          ],
+          "description": "Through a knot hole in the side of the box you can see clear into the box of right gloves. A white slip sticks out of a small black cuff."
+        },
+        {
+          "id": "cheap_seats_gloves_black_cuff",
+          "name": "Black Cuff",
+          "keywords": [
+            "cuff", "small black cuff", "slip", "white slip", "receipt", "paper", "in cuff",
+            "in the cuff", "in black cuff", "in the black cuff", "inside cuff", "inside the cuff",
+            "in glove", "in the glove", "inside glove", "inside the glove", "in small black cuff",
+            "in the small black cuff", "inside black cuff", "inside the black cuff",
+            "in right glove", "in the right glove", "inside right glove",
+            "inside the right glove"
+          ],
+          "description": "Good for two on the way out. The slip is folded long and thin to mark a place in a book."
+        },
+        {
+          "id": "cheap_seats_gloves_book",
+          "name": "Book",
+          "keywords": ["page", "place", "last page", "in book", "in the book"],
+          "description": "Someone has turned down a corner. On it a tiny hand has tried, six times running, to draw a thumb."
+        }
+      ]
+    },
+    {
+      "id": "cheap_seats_stool",
+      "name": "The Long Camp Stool",
+      "description": "Half a black cloak makes the seat. The other half hangs above it for a blind. Your fingers can trace the cut. Fine blue thread on one edge, coarse white on the other. Both hems worn clean through at the fold. Coat backs brush your nose to the north. The brass rail is south.",
+      "exits": {"south": "cheap_seats_rail"},
+      "locked_exits": {
+        "north": {
+          "target": "cheap_seats_back",
+          "condition": "solved:cheap_seats",
+          "locked_desc": "You part two coats. In the gap hangs another coat, still warm across the shoulders.",
+          "open_text": "Two sleeves lift to let you under. Each has a small wet patch at the cuff."
+        }
+      },
+      "features": [
+        {
+          "id": "cheap_seats_stool_warm_dip",
+          "name": "Warm Dip",
+          "keywords": [
+            "dip", "dips", "wool", "seat", "stool", "side", "under stool", "under the stool",
+            "hands", "gap", "coats", "ring", "sun", "dent", "palms"
+          ],
+          "description": "Feel where the wool dips and you find a warm spot. On one side a small one. On the other a whole lap."
+        },
+        {
+          "id": "cheap_seats_stool_two_hems",
+          "name": "Two Hems",
+          "keywords": [
+            "cloak", "blind", "black cloak", "cloth", "half cloak", "fold", "hem", "hems",
+            "both hems", "white", "blue", "white hem", "blue hem", "blue edge", "white edge",
+            "ends", "cut", "cut edge", "other half", "under seat", "under the seat",
+            "under cloak", "under the cloak", "in fold", "in the fold", "under blind",
+            "under the blind", "through holes", "through the holes", "thread", "white thread",
+            "blue thread", "threads", "seam", "knots", "hem of cloak", "seams", "stitches",
+            "under knees", "under the knees"
+          ],
+          "description": "You know the white by the hard little knots. Whoever did the blue buried every end."
+        }
+      ]
+    },
+    {
+      "id": "cheap_seats_back",
+      "name": "The Other Side of the Coats",
+      "description": "Here are all the fronts. A whole crowd dressed for rain, each coat with its best button done up. Between two cuffs a round hole in the wool lets in a star. Far out on the bare end of the rail the first drop of rain swells on a hook. The cheap seats are south.",
+      "exits": {"south": "cheap_seats_stool"},
+      "features": [
+        {
+          "id": "cheap_seats_back_drop_of_rain",
+          "name": "Drop of Rain",
+          "keywords": [
+            "drop", "rain", "first drop", "hook", "through drop", "through the drop", "in drop",
+            "in the drop", "street", "rain drop", "raindrop"
+          ],
+          "description": "In the round of the drop the whole street hangs upside down. Every last pair of boots is out of the wet."
+        },
+        {
+          "id": "cheap_seats_back_puddle",
+          "name": "Puddle",
+          "keywords": [
+            "floor", "puddles", "floorboards", "water", "prints", "pair", "feet", "wet prints",
+            "wet feet", "wet footprints", "footprints", "rain on floor", "water on floor", "down",
+            "in puddle", "in the puddle", "wet floor", "ground", "through puddle",
+            "through the puddle", "prints on floor", "tracks", "shoes"
+          ],
+          "description": "Two sets of wet prints go up to a puddle. On the far side there's just the big pair, a good bit deeper."
+        },
+        {
+          "id": "cheap_seats_back_a_hole_in_the_coat",
+          "name": "A Hole in the Coat",
+          "keywords": [
+            "hole", "star", "round hole", "round the hole", "in hole", "in the hole", "button",
+            "wool", "buttonhole", "through hole", "through the hole", "through wool",
+            "through the wool", "between cuffs", "between the cuffs", "star in hole",
+            "hole in wool", "through round hole", "through the round hole", "through coat",
+            "through the coat", "through coats", "through the coats", "cuff", "cuffs", "coat",
+            "fronts", "coats", "best button", "hole in coat"
+          ],
+          "description": "Close one eye and you can see where the star was sewn on. Four small holes and one last bit of gold thread."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Two Pins for the Dark",
+    "steps": [
+      {
+        "room": "cheap_seats_step",
+        "prompt": "There is time, between the first crash and the next, to do both boots. A little iron dog on the step holds out his back. Two clean streaks run down it. Mud lies thick on either side.",
+        "question": "What does the iron dog on the step do for a living?",
+        "hint": "All that mud comes from feet just like yours.",
+        "details": {
+          "dog": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "iron dog": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "little dog": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "little iron dog": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "scraper": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "back": "A thin iron back, as high as a step. The tail goes right up into a brass pipe.",
+          "streaks": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "clean streaks": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "mud": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "boots": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "shoes": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "two streaks": "One long streak and a short one. The two parts of a very clean boot print lie just beyond the dog.",
+          "pipe": "A thin row of brass pins runs round his collar. On his tag, in letters as small as fleas, it says GOOD FOR TWO.",
+          "tail": "A thin row of brass pins runs round his collar. On his tag, in letters as small as fleas, it says GOOD FOR TWO.",
+          "brass pipe": "A thin row of brass pins runs round his collar. On his tag, in letters as small as fleas, it says GOOD FOR TWO.",
+          "collar": "A thin row of brass pins runs round his collar. On his tag, in letters as small as fleas, it says GOOD FOR TWO.",
+          "tag": "A flea has left a tiny round hat on the G.",
+          "fleas": "A flea has left a tiny round hat on the G.",
+          "letters": "A flea has left a tiny round hat on the G."
+        },
+        "answers": [
+          "scrape boots", "scrape my boots", "scrape both boots", "scrape boots on dog",
+          "scrape boots on back", "scrape boots on his back", "scrape boots on iron dog",
+          "scrape my boots on dog", "scrape my boots on his back", "scrape shoes", "scrape boot",
+          "scrape mud", "scrape mud off boots", "scrape mud off", "boot scraper", "scraper",
+          "boot scrape", "scrape", "clean boots", "clean shoes", "clean my boots", "clean feet",
+          "wipe feet", "wipe my feet", "wipe both feet", "wipe boots", "wipe boots on dog",
+          "wipe my boots", "rub boots on dog", "rub boots on back", "wipe shoes", "scrapes boots",
+          "cleans boots", "boots", "boot", "scrape heels", "rub feet", "scrape feet",
+          "scrape soles", "scrape mud off my boots", "scrape boots on dog back",
+          "scrape boots on dogs back", "scrape boots on his iron back", "shine boots",
+          "clean mud off boots", "scrape both", "clean both boots", "wipe mud off boots",
+          "wipe feet on dog", "rub boots", "boot cleaner", "scrape off mud"
+        ],
+        "misses": [
+          "dog", "iron dog", "pet dog", "pet", "pat dog", "pat", "pet iron dog", "pet little dog",
+          "stroke dog", "scratch dog", "scratch ears", "scratch dog behind ears", "rub dog",
+          "pat iron dog", "scratch back", "scratch his back", "step over dog", "step on dog",
+          "lift dog", "turn dog", "press dog", "two pins", "bark", "guard", "guard dog", "watch",
+          "watch dog", "guard house", "sit", "sit down", "scrape dog", "brush dog", "wash dog",
+          "pull tail"
+        ],
+        "miss_text": "The dog leans into you. There's a hard edge to his back. His eyes shut tight with joy when your heel goes over it.",
+        "success": "The first boot makes his tail beat once. At the second, two brass pins pop up out of his collar and run down a pipe. Somewhere in the house a till says Plink. Plink. A little light goes on over a long stool in the dark, past the rail to the north."
+      },
+      {
+        "room": "cheap_seats_stool",
+        "question": "How did they get it quite dark on the long stool?",
+        "prompt": "You sit on the end of a little slip of paper. The blind rests on your knees. A thin bright line runs where the hems meet. There's a thumb's worth of slack in the blue one.",
+        "details": {
+          "stool": "A long low seat of black wool. Your weight draws the white edge tight.",
+          "seat": "The white hem runs along the front edge, just under your knees.",
+          "blind": "The roll has come to a stop. The loose blue edge lies in your lap.",
+          "roll": "There's no more cloth on the roll. There's a good bit loose in your lap.",
+          "cloak": "One clasp, one cut, two quite different sorts of wear. The seat has gone shiny. The blind has faded to the color of tea.",
+          "clasp": "The hook is up by the roof. The eye is under your seat.",
+          "cut": "The cut goes right through a little pocket. Half a penny would fit in what's left.",
+          "hems": "Edge to edge, the holes in the two folds let in a fine row of sparks. The cloth just past each fold is sound.",
+          "hem": "The blue edge is loose enough to lie flat over the white one.",
+          "blue": "A loose flap of good black wool lies just above the worn blue fold.",
+          "blue hem": "A loose flap of good black wool lies just above the worn blue fold.",
+          "white": "Your weight holds this edge still. The cloth below the worn fold is thick and sound.",
+          "white hem": "Your weight holds this edge still. The cloth below the worn fold is thick and sound.",
+          "line": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "light": "It comes through the worn folds. A thumb laid across both puts out an inch of it.",
+          "holes": "A thumb laid across both folds puts out an inch of light.",
+          "slack": "Enough to bring the blue hem a little way past the white.",
+          "knees": "A flap of black wool lies loose across them.",
+          "under seat": "A little brass eye and the hard white ends of thread.",
+          "receipt": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "slip": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "paper": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "slip of paper": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "back": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "back of slip": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "back of receipt": "Paid in full. On the back, in very small print, Good for two on the way out.",
+          "pins": "You hear the second pin settle against the first.",
+          "pipe": "You hear the second pin settle against the first.",
+          "till": "You hear the second pin settle against the first.",
+          "pin": "You hear the second pin settle against the first.",
+          "through gap": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "gap": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "through holes": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "through hole": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "hole": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "through pinhole": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "pinhole": "A hundred little holes in a row. Through one you can see the whole iron dog.",
+          "teeth": "Between two teeth he holds the end of a very fine lead. It runs out of sight to the north.",
+          "mouth": "Between two teeth he holds the end of a very fine lead. It runs out of sight to the north.",
+          "dog": "Between two teeth he holds the end of a very fine lead. It runs out of sight to the north.",
+          "iron dog": "Between two teeth he holds the end of a very fine lead. It runs out of sight to the north.",
+          "lead": "Between two teeth he holds the end of a very fine lead. It runs out of sight to the north."
+        },
+        "answers": [
+          "overlap", "overlap hems", "overlap both hems", "overlap edges", "overlap folds",
+          "overlap cloth", "overlap blue and white", "overlap blue hem and white hem",
+          "overlap blue hem", "lap hems", "lap blue over white", "blue over white",
+          "blue hem over white hem", "blue over white hem", "blue hem over white",
+          "blind over seat", "lay blue over white", "lay blue hem over white hem",
+          "lay blue hem over white", "lay blind over seat", "fold blue over white",
+          "fold blue hem over white hem", "fold blue hem", "fold blue hem over", "fold hem over",
+          "fold hems together", "fold blind over seat", "cover white", "cover white hem",
+          "cover white with blue", "cover white hem with blue hem", "cover holes with blue hem",
+          "cover light with blue hem", "tuck blue over white", "tuck blue hem over white hem",
+          "tuck blind over seat", "tuck blind under knees", "tuck blue hem under knees",
+          "draw blue over white", "pull blue over white", "pull blue hem over white hem",
+          "pull blind over seat", "slide blue over white", "pull blue", "pull blue down",
+          "pull blue hem over white", "pull blue over white hem", "smooth blue over white",
+          "smooth blue hem over white", "smooth blue hem over white hem",
+          "fold blue over white hem", "fold blue hem over white", "pull blue hem over",
+          "pull blue hem down", "draw blind over seat", "overlap blue and white hems",
+          "cover holes", "overlap blue hem over white hem", "pull blind down over seat",
+          "drape blue over white", "drape blind over seat", "draw blind across knees",
+          "cover knees"
+        ],
+        "misses": [
+          "sit", "sit down", "sit on stool", "close blind", "lower blind", "pull blind",
+          "pull blind down", "pull blue hem", "pull hems", "stretch blind", "join hems",
+          "match hems", "line up hems", "press hems together", "hold hems together", "pin hems",
+          "pin hems together", "pin blind", "pin", "pins", "clasp", "close clasp", "cover light",
+          "white over blue", "white hem over blue hem", "pin blind to seat", "pin cloak",
+          "cover with hands", "pay", "pay two pins", "peek through gap", "peek through holes",
+          "peek through hole", "peek", "peep through gap", "peep", "peep through holes",
+          "tuck blue under white", "tuck blue hem under white hem", "put blue under white",
+          "tuck blind under seat", "pull white hem", "pull white", "tug white", "tug white hem",
+          "tug at white hem", "tug white one", "pull white one", "pull on white hem",
+          "pull on white", "move white", "move white hem", "draw white", "push white",
+          "tug on white hem"
+        ],
+        "miss_text": "For a moment the holes line up just so. You can count the teeth in the little dog's mouth. The white edge is fast under you. The blue one will reach past it.",
+        "hint": "At the drying rack even a lit lamp can keep a secret.",
+        "success": "You smooth the blue hem a thumb's width over the white. Your knees hold it there. Every last spark goes out. Thunder cracks under the stool. A small hot hand slips into yours. Where you'd expect a ring you feel a little dot of sun. It rises twice against your thumb."
+      },
+      {
+        "room": "cheap_seats_stool",
+        "question": "What is the small hand on the stool trying to tell you by touch?",
+        "prompt": "Something small and hot rests in your hand. On a ring finger a little dot of sun nudges the pad of your thumb twice. A pause. Twice again. The hand lies quite still for your turn.",
+        "details": {
+          "hand": "A small left hand. The palm is hot and quite dry. The fingers hold yours as lightly as a place in a book.",
+          "small hand": "A small left hand. The tip of its ring finger curls up to find your thumb.",
+          "hands": "Your thumb rests on the warm spot. There's room beside you on the stool.",
+          "finger": "On the ring finger a little hard spot beats twice. The rest of the hand has no pulse at all.",
+          "fingers": "Four curled round yours. One of them bears a tiny warm bump.",
+          "ring": "No band. Just one round hot spot where a ring ought to be.",
+          "ring finger": "A little dot of sun stands proud of the skin. It sinks a bit under your thumb and springs back.",
+          "dot": "It gives under the least touch. Two little beats, as far apart as the two pins in the saucer.",
+          "sun": "Small enough to hide under your thumb. A little give to it, like the top of a bell.",
+          "dot of sun": "Small enough to hide under your thumb. A little give to it, like the top of a bell.",
+          "thumb": "The soft pad fits over the dot. You can feel each of the two taps long after it ends.",
+          "taps": "Two close together, then a space just big enough for two more.",
+          "dark": "You can feel the smile on your own face. That's about the size of it.",
+          "stool": "The next stretch of wool dips a little under a weight.",
+          "blind": "The blue hem lies snug over the white. The dark holds.",
+          "hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "hems": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "blue hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "white hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "cloak": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "cut": "You know the white by the hard little knots. Whoever did the blue buried every end."
+        },
+        "answers": [
+          "twice", "two", "two taps", "tap twice", "tap two times", "tap tap", "tap back",
+          "tap twice back", "tap back twice", "tap dot twice", "tap sun twice",
+          "tap little sun twice", "tap dot of sun twice", "tap ring finger twice",
+          "tap finger twice", "tap hand twice", "tap small hand twice", "tap thumb twice",
+          "tap twice with thumb", "tap dot", "tap sun", "tap ring finger", "tap dot of sun",
+          "press twice", "press back twice", "press dot twice", "press sun twice",
+          "press dot of sun twice", "press ring finger twice", "press finger twice",
+          "press hand twice", "press thumb twice", "press dot", "press sun", "press dot of sun",
+          "squeeze twice", "squeeze hand twice", "squeeze small hand twice", "squeeze back twice",
+          "squeeze finger twice", "squeeze twice back", "nudge twice", "nudge back twice",
+          "nudge back", "answer twice", "answer with two taps", "return two taps", "return taps",
+          "repeat taps", "copy taps", "double tap", "tap", "tap hand", "tap finger",
+          "tap back with thumb", "tap in time", "knock twice", "two knocks",
+          "squeeze twice in return", "tap little hand twice", "squeeze little hand twice",
+          "tap back two times", "tap twice on hand", "nudge thumb twice", "tap tap back",
+          "tap with thumb twice", "squeeze it twice", "two more taps", "return tap",
+          "tap it twice"
+        ],
+        "misses": [
+          "tap once", "once", "one tap", "tap three times", "three taps", "press once",
+          "press three times", "squeeze once", "squeeze three times", "hold hand", "hold hands",
+          "hold small hand", "squeeze hand", "squeeze", "shake hand", "stroke hand", "touch hand",
+          "touch dot", "touch sun", "let go", "wait", "whistle", "listen", "listen carefully",
+          "listen to thunder", "listen to hand", "listen to taps", "listen to dark",
+          "listen in dark", "clap", "clap hands", "clap twice", "steal ring", "pull ring off",
+          "slip off ring", "try on ring"
+        ],
+        "miss_text": "The hand starts over, very slowly, the way you might teach a very big dog a very small trick. One tap. One more. Your thumb gets the next turn.",
+        "hint": "There's a little space after the second beat. Just enough room for an echo.",
+        "success": "At your second tap a big cold hand comes out of a sleeve on your other side. It turns palm up. In the palm is a round dent the size of the little sun. A white flash waits in the cracks of your knuckles. It can wait all night."
+      },
+      {
+        "room": "cheap_seats_stool",
+        "question": "Whose hands should meet when the flash comes on the long stool?",
+        "prompt": "You have a hand in each of yours. One hot, one cold. The little sun and the dent in the big palm are an inch apart. The flash will come as soon as you make up your mind.",
+        "details": {
+          "hands": "The little hand reaches across you, ring finger first. The big one cups the air below it.",
+          "hand": "One small left hand, one big right hand. Neither has much of a grip on you now.",
+          "small hand": "Its ring finger reaches for the hollow in the big palm.",
+          "little hand": "Its ring finger reaches for the hollow in the big palm.",
+          "hot hand": "The little sun has come to rest on the far side of your thumb.",
+          "big hand": "A right hand with a broad palm. There's a neat round hollow in the middle.",
+          "cold hand": "A right hand with a broad palm. There's a neat round hollow in the middle.",
+          "palm": "A cup for a very small drink of light.",
+          "big palm": "A round dent in the middle. Even in the dark you know just what would fit.",
+          "dent": "The size and shape of the dot on the little ring finger. The rim is worn smooth.",
+          "hollow": "The size and shape of the dot on the little ring finger.",
+          "sun": "It leans out over the dent. You feel a little heat come back off the cold skin.",
+          "dot": "It leans out over the dent. You feel a little heat come back off the cold skin.",
+          "ring finger": "The sun on it would fit neatly in the dent.",
+          "finger": "The little ring finger points straight at the big palm.",
+          "flash": "A thread of white runs round each of your fingers. It stops where the two hands almost touch.",
+          "light": "A thread of white runs round each of your fingers. It stops where the two hands almost touch.",
+          "knuckles": "You can see every bone in your own hands. Beyond them, two empty cuffs.",
+          "sleeves": "One short, one long. Both lead north into the press of coats.",
+          "coats": "Their backs strain at the shoulders.",
+          "stool": "A dip to either side of you. The wool across your lap is drawn tight between them.",
+          "hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "hems": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "blue hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "white hem": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "cloak": "You know the white by the hard little knots. Whoever did the blue buried every end.",
+          "cut": "You know the white by the hard little knots. Whoever did the blue buried every end."
+        },
+        "answers": [
+          "join", "join hands", "join their hands", "join two hands", "join both hands",
+          "join hands together", "join them", "join them together", "bring hands together",
+          "bring their hands together", "bring two hands together", "bring them together",
+          "hold hands together", "hold their hands together", "press hands together",
+          "press their hands together", "press palms together", "touch hands together",
+          "touch their hands together", "touch palms", "clasp their hands", "link hands",
+          "link their hands", "match hands", "hands together", "their hands",
+          "let them hold hands", "let hands meet", "let them meet", "let them touch",
+          "let hands touch", "sun in dent", "dot in dent", "sun to dent", "dot to dent",
+          "sun in palm", "sun to palm", "finger in dent", "finger to palm", "ring finger to palm",
+          "fit sun in dent", "fit dot in dent", "fit sun into dent", "fit dot into dent",
+          "fit sun in palm", "fit sun in hollow", "press sun into dent", "press sun in dent",
+          "press dot into dent", "press dot in dent", "press sun to dent", "press dot to dent",
+          "press sun to palm", "press dot to palm", "press finger to palm",
+          "press ring finger to palm", "touch sun to dent", "touch dot to dent",
+          "touch sun to palm", "touch finger to palm", "touch ring finger to palm",
+          "touch small hand to big hand", "match sun to dent", "match dot to dent",
+          "put hands together", "put their hands together", "put sun in dent", "put dot in dent",
+          "put finger in dent", "put little hand in big hand", "put small hand in big hand",
+          "guide finger into dent", "guide little finger into dent", "little finger in dent",
+          "press little finger into dent", "touch little finger to palm",
+          "clap their hands together", "match sun and dent", "touch sun and dent",
+          "fit sun to dent", "press little sun into dent", "touch sun to big palm",
+          "join hot and cold hands", "hot and cold", "hot and cold hands", "touch hands",
+          "join palms", "bring palms together"
+        ],
+        "misses": [
+          "wait", "flash", "light", "strike match", "light match", "light torch", "open blind",
+          "lift blind", "hold hands", "hold both hands", "hold tight", "squeeze", "squeeze hands",
+          "squeeze both hands", "squeeze twice", "tap twice", "clap", "clap hands", "my hands",
+          "small hand", "big hand", "hot hand", "cold hand", "let go", "listen",
+          "listen carefully", "listen to thunder", "listen in dark", "listen to dark",
+          "let go of hands", "let go of both hands", "release hands", "release both hands",
+          "hold on", "pull hands apart"
+        ],
+        "miss_text": "A small breath in the dark. For a blink you see a fine row of brass hooks, each with its hand up like a child who knows. Then dark again. The big hand turns yours over and shows you how, guiding your thumb into the dent. Now it wants the little finger.",
+        "hint": "The odd gloves have a picture of this part. Your hands aren't in it.",
+        "success": "The little sun fits the dent. Flash. For one white instant you see the whole street on its way home in the rain. Two coats walk off hand in hand. They've left a gap to the north. Something bright swings there on the end of a rope."
+      }
+    ],
+    "after": "There's a dip in the wool on either side of you. Far past the gap to the north, two sets of wet feet keep quite different time."
+  },
+  "artifact": {
+    "id": "cheap_seats_thunder_pin",
+    "name": "Thunder Pin",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "cheap_seats_back"},
+    "description": "A long pin of coiled wire with a loop of bell rope for a head. Keep it for wire and rope on the pad. Wire goes into a signal beacon. Rope helps upgrade the junkyard. Or feed it once for 7 motes.",
+    "hint_sensory": "a bright pin swinging by a loop of bell rope",
+    "notice_dc": -10,
+    "discovery_text": "The Thunder Pin swings close. In its bright head you see the little iron dog on the step. Someone has come back for him.",
+    "keep_items": ["wire", "rope"],
+    "keep_effect": "You ease the wire out of its coil and lay it beside the rope on the pad. The last kink comes out with a small clear ping. A good sound to send a long way.",
+    "mote_value": 7,
+    "feed_effect": "The pin slips through the last loop. Seven motes fall in a row. At last the thunder dies away. In the hush you hear a dog shake himself dry. +7 motes."
+  }
+}
