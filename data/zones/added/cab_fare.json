@@ -1,0 +1,611 @@
+{
+  "id": "cab_fare",
+  "name": "Cab Fare",
+  "trail": "Night work",
+  "biome": "lakeside rail yard",
+  "landing_clue": "A train goes by in the glass of a cab at Cab Fare. The cab keeps up.",
+  "aspect": {"text": "Cab Fare", "affinity": ["Notice"]},
+  "entry_room": "cab_fare_steps",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "metal_scraps", "torn_fabric"],
+  "grid": [
+    [0, 1, "cab_fare_clock"],
+    [0, 2, "cab_fare_desk"],
+    [1, 0, "cab_fare_steps"],
+    [1, 1, "cab_fare_in"],
+    [1, 2, "cab_fare_out"],
+    [2, 2, "cab_fare_rank"],
+    [2, 1, "cab_fare_pond"]
+  ],
+  "rooms": [
+    {
+      "id": "cab_fare_steps",
+      "name": "The Last Three Steps",
+      "description": "Three wet steps hang off the end of a long train. Below the last one the rain falls quite a way before it hits the stars. West lies the skerry. East a board turns over in its sleep.",
+      "exits": {"west": "skerry_landing", "east": "cab_fare_in"},
+      "features": [
+        {
+          "id": "cab_fare_steps_bottom_step",
+          "name": "Bottom Step",
+          "keywords": [
+            "step", "steps", "last step", "wet steps", "under step", "under the step",
+            "under last step", "under the last step", "underside", "under steps",
+            "under the steps", "hat", "hook", "under bottom step", "under the bottom step",
+            "under third step", "under the third step", "under last three steps",
+            "under the last three steps", "under bottom", "under the bottom", "bottom",
+            "beneath step", "beneath the step"
+          ],
+          "description": "On the underside of the last step someone has put up a little hook for a hat. It's quite dry under there."
+        },
+        {
+          "id": "cab_fare_steps_rain",
+          "name": "Rain",
+          "keywords": ["drop", "drops", "stars", "down"],
+          "description": "You pick out one drop and watch it all the way down. A star goes out with a small spit."
+        },
+        {
+          "id": "cab_fare_steps_last_car",
+          "name": "Last Car",
+          "keywords": [
+            "train", "back of train", "long train", "in train", "in the train", "inside train",
+            "inside the train", "last train", "train window", "window", "window of train",
+            "through train window", "through the train window", "through window",
+            "through the window", "last seat", "last carriage", "carriage", "car", "door",
+            "to train", "train door", "under train", "under the train", "under car",
+            "under the car", "last coach", "coach", "car window", "windows", "wheels",
+            "end of train"
+          ],
+          "description": "Inside the last car a man wipes a clear patch in the steam. Through it you can see the same three steps, with a pair of feet still on them."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_in",
+      "name": "Arrivals",
+      "description": "The train has a station of its own between two cars. Here on the near face of the board each town has a little brass bed. The beds shake when the train takes a bend. West are the steps. North is the clock shop. The far face is east.",
+      "exits": {"west": "cab_fare_steps", "north": "cab_fare_clock", "east": "cab_fare_out"},
+      "features": [
+        {
+          "id": "cab_fare_in_brass_bed",
+          "name": "Brass Bed",
+          "keywords": [
+            "bed", "beds", "brass beds", "board", "sign", "near face", "near the face"
+          ],
+          "description": "At the foot of each bed two little brass toes stick out. On the sharp bends they curl up."
+        },
+        {
+          "id": "cab_fare_in_long_train",
+          "name": "Long Train",
+          "keywords": [
+            "under bed", "under the bed", "under brass bed", "under the brass bed", "under beds",
+            "under the beds", "under brass beds", "under the brass beds", "floor", "wall",
+            "train", "on floor", "on the floor", "on wall", "on the wall"
+          ],
+          "description": "A child has drawn a train on the floor under the bed. It goes all the way up the wall."
+        },
+        {
+          "id": "cab_fare_in_brass_toes",
+          "name": "Brass Toes",
+          "keywords": [
+            "toes", "toe", "little toes", "little brass toes", "feet", "foot of bed",
+            "foot of brass bed", "foot of the bed", "brass toe", "two toes",
+            "two little brass toes", "toes on bed", "toes of bed", "under toes", "under the toes",
+            "between toes", "between the toes", "bed feet"
+          ],
+          "description": "Between them they pinch the hem of a sheet. It's one long sheet for all the beds."
+        },
+        {
+          "id": "cab_fare_in_white_sheet",
+          "name": "White Sheet",
+          "keywords": [
+            "sheet", "sheets", "long sheet", "hem", "end of sheet", "end of the sheet",
+            "far end of sheet", "bed sheet", "white sheets", "one long sheet", "in sheet",
+            "in the sheet", "under sheet", "under the sheet", "other end", "blanket", "blankets",
+            "hem of sheet", "hem of the sheet", "end of board"
+          ],
+          "description": "At the far end of the board somebody rolls over. Six towns wake up with cold feet."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_clock",
+      "name": "Half Past",
+      "description": "A clock cut down the middle keeps good time for half an hour. On the bench a row of spare black slats reads EARLY, ON TIME, LATE. A price in chalk below the row. Half an hour each way. No charge for on time. One white glove hangs by its thumb from a nail above the bench. East is the cab desk. South are arrivals.",
+      "items": ["wire"],
+      "exits": {"east": "cab_fare_desk", "south": "cab_fare_in"},
+      "features": [
+        {
+          "id": "cab_fare_clock_white_glove",
+          "name": "White Glove",
+          "keywords": ["glove", "thumb", "nail", "bench"],
+          "description": "The tips of the first two fingers are black with oil. All along the little finger are the marks of teeth."
+        },
+        {
+          "id": "cab_fare_clock_minute_hand",
+          "name": "Minute Hand",
+          "keywords": [
+            "clock", "half clock", "clock face", "half hour", "time", "dial", "hands",
+            "hands of clock", "face", "watch", "six", "cut", "half past", "clock hand",
+            "clock cut in half"
+          ],
+          "description": "The minute hand runs out of clock at six. A little brass cup waits there to catch it."
+        },
+        {
+          "id": "cab_fare_clock_catch_cup",
+          "name": "Catch Cup",
+          "keywords": [
+            "cup", "brass cup", "bottom", "in cup", "in the cup", "little brass cup",
+            "bottom of cup", "in brass cup", "in the brass cup", "money", "fare", "coin", "dime",
+            "coins", "black thread", "thread", "little cup"
+          ],
+          "description": "In the bottom lies a dime with a hole in it. A bit of black thread still goes through the hole."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_desk",
+      "name": "The Cab Desk",
+      "description": "Under the glass a fringe of blue cloth sticks out. Two roads have left their prints on the wood. One minute straight to the train. One hour by the pond. A standing order in a small, neat hand. From work to the clock each night. Please stop far enough back to give me a good run. West is the clock shop. South are departures.",
+      "items": ["torn_fabric"],
+      "exits": {"west": "cab_fare_clock", "south": "cab_fare_out"},
+      "features": [
+        {
+          "id": "cab_fare_desk_cab_desk",
+          "name": "Cab Desk",
+          "keywords": [
+            "desk", "glass", "under glass", "under the glass", "order", "standing order",
+            "writing", "in desk", "in the desk", "pencil", "count", "nights", "mark"
+          ],
+          "description": "Below the order the driver has kept a count in pencil. Nights he ran, 312. Nights I had to blow the horn to get him out of bed, 1."
+        },
+        {
+          "id": "cab_fare_desk_road_map",
+          "name": "Road Map",
+          "keywords": [
+            "map", "cloth map", "roads", "prints", "wood", "pond", "blue cloth", "scratches",
+            "wood grain", "bench", "spur"
+          ],
+          "description": "You can read the old map in the dents in the wood. Halfway round the pond a little spur goes out to a bench and back."
+        },
+        {
+          "id": "cab_fare_desk_receipt_book",
+          "name": "Receipt Book",
+          "keywords": [
+            "book", "receipt", "receipts", "book of receipts", "top receipt", "fare", "top one",
+            "last fare", "last trip", "in book", "in the book", "papers", "top page", "ticket",
+            "paper", "slip of paper", "slip", "fare book", "receipt under glass", "under desk",
+            "under the desk", "under order", "under the order", "bill"
+          ],
+          "description": "One fare from work to the clock. One fare back to work for his hat. In the margin the driver has drawn a little hat."
+        },
+        {
+          "id": "cab_fare_desk_little_hat",
+          "name": "Little Hat",
+          "keywords": [
+            "hat", "his hat", "under hat", "under the hat", "margin", "in margin",
+            "in the margin", "under it", "writing under hat", "hand", "brim", "drawing",
+            "picture", "drawing of hat", "margin of book", "under drawing", "under the drawing",
+            "under little hat", "under the little hat"
+          ],
+          "description": "Under it in his small neat hand. I had it on."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_out",
+      "name": "Departures",
+      "description": "A row of little brass beds stands on end. Now and then a town wakes up and a white pillow falls at your feet. North is the cab desk. West are arrivals. A strip of red carpet runs south to the cab stand.",
+      "exits": {"north": "cab_fare_desk", "west": "cab_fare_in", "south": "cab_fare_rank"},
+      "features": [
+        {
+          "id": "cab_fare_out_departure_board",
+          "name": "Departure Board",
+          "keywords": [
+            "board", "sign", "far face", "hole", "through hole", "through the hole", "beds",
+            "bed"
+          ],
+          "description": "Through a hole in the board you can see the bottoms of all the little beds. One has a pair of long red drawers hung up to dry."
+        },
+        {
+          "id": "cab_fare_out_warm_pillow",
+          "name": "Warm Pillow",
+          "keywords": [
+            "pillow", "white pillow", "pillow on floor", "pillows", "other side", "print", "ear",
+            "under pillow", "under the pillow", "cool side"
+          ],
+          "description": "Still warm on one side. On the cool side a small ear has left its print."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_rank",
+      "name": "The One Cab Stand",
+      "description": "A cab built for three stands under the clock. One seat in front and two in back. A heel has worn a deep cup in the running board. North the red carpet rolls all the way to the train. West the road breaks off short over black water.",
+      "exits": {"north": "cab_fare_out"},
+      "locked_exits": {
+        "west": {
+          "target": "cab_fare_pond",
+          "condition": "solved:cab_fare",
+          "locked_desc": "The far end of the road is still wound tight on the rear axle of the cab.",
+          "open_text": "You step out on a strip of wet road. All along it the same three sets of footprints stop to look at things."
+        }
+      },
+      "features": [
+        {
+          "id": "cab_fare_rank_front_seat",
+          "name": "Front Seat",
+          "keywords": [
+            "seat", "driver seat", "drivers seat", "cab", "driver", "back of seat", "back seat",
+            "back of front seat", "blue paint", "paint"
+          ],
+          "description": "On the back of the front seat in neat blue paint. If I'm out when you call, my bench is halfway round."
+        },
+        {
+          "id": "cab_fare_rank_meter_teeth",
+          "name": "Meter Teeth",
+          "keywords": [
+            "under seat", "under the seat", "under front seat", "under the front seat",
+            "under cab", "under the cab", "teeth", "tooth", "tin", "in tin", "in the tin",
+            "carpet", "red carpet", "spare teeth"
+          ],
+          "description": "A little tin of spare teeth for the meter. One has a bit of red carpet caught in it."
+        },
+        {
+          "id": "cab_fare_rank_worn_heel",
+          "name": "Worn Heel",
+          "keywords": [
+            "heel", "cup", "deep cup", "running board", "board", "shoe", "heel mark", "worn spot",
+            "spot", "edge of cup", "step", "brake", "wear"
+          ],
+          "description": "The driver's own heel falls well short of the cup. In the bottom is one flake of red paint."
+        },
+        {
+          "id": "cab_fare_rank_silver_knife",
+          "name": "Silver Knife",
+          "keywords": [
+            "knife", "corkscrew", "blade", "tool", "folding knife", "tire", "tool for stones",
+            "stone", "stones", "tires"
+          ],
+          "description": "The driver keeps the little silver knife where she can reach it from either seat. Last week a bird got in a tire."
+        },
+        {
+          "id": "cab_fare_rank_cab_mirror",
+          "name": "Cab Mirror",
+          "keywords": [
+            "mirror", "in mirror", "in the mirror", "rearview mirror", "in rearview mirror",
+            "in the rearview mirror", "rear view mirror", "in rear view mirror",
+            "in the rear view mirror", "back window", "in cab mirror", "in the cab mirror",
+            "reflection", "flower", "red flower", "man in mirror", "red carnation", "carnation",
+            "behind cab", "behind the cab", "through mirror", "through the mirror"
+          ],
+          "description": "In the mirror a hill lies white with snow. A red flower comes over the top, then an inch of hat."
+        },
+        {
+          "id": "cab_fare_rank_three_pairs",
+          "name": "Three Pairs",
+          "keywords": [
+            "shoes", "three pairs of shoes", "pairs of shoes", "pairs", "in shoes",
+            "in the shoes", "soles", "wet shoes", "other shoe", "on running board",
+            "on the running board", "other pair", "laces", "wasp", "pear", "fruit", "bit of pear",
+            "pear on knife", "wings", "on knife", "on the knife", "in cup", "in the cup",
+            "little wasp"
+          ],
+          "description": "A wasp with red feet strolls off the end of a lace. She drops an inch or two, then remembers her wings."
+        }
+      ]
+    },
+    {
+      "id": "cab_fare_pond",
+      "name": "The Long Way Round",
+      "description": "One lap of road floats on the pond. At the cut you can see how thin a road is. A line of white paint curls off it like a peel. There is a dry spot on the low stone wall just right for a hand. The cab stand lies east.",
+      "exits": {"east": "cab_fare_rank"},
+      "features": [
+        {
+          "id": "cab_fare_pond_stone_wall",
+          "name": "Stone Wall",
+          "keywords": [
+            "wall", "low wall", "dry spot", "spot", "bench", "under wall", "under the wall",
+            "hook", "little hook", "hat", "under seat", "under the seat", "on wall",
+            "on the wall"
+          ],
+          "description": "On the pond side the wall makes a fine low bench. Under the seat, clear down at the last inch of the world, a little hook for a hat."
+        },
+        {
+          "id": "cab_fare_pond_far_bank",
+          "name": "Far Bank",
+          "keywords": [
+            "pond", "water", "bank", "on pond", "on the pond", "in water", "in the water",
+            "in pond", "in the pond", "duck", "blue duck", "two heads", "under bench",
+            "under the bench", "under stone bench", "under the stone bench", "duck on pond",
+            "other bank", "her duck", "little duck", "far side", "black water",
+            "other side of pond", "under road", "under the road", "water under road"
+          ],
+          "description": "A duck swims out from under the bench. At the far end of the pond it turns round without turning round."
+        },
+        {
+          "id": "cab_fare_pond_white_line",
+          "name": "White Line",
+          "keywords": [
+            "line", "paint", "peel", "white paint", "peel of paint", "paint peel", "under paint",
+            "under the paint", "under white paint", "under the white paint", "under line",
+            "under the line", "under white line", "under the white line", "line of paint",
+            "under peel", "under the peel", "curl", "curl of paint", "underside",
+            "underside of line", "under stripe", "under the stripe", "under curl",
+            "under the curl", "black feet", "white stripe", "edge of paint"
+          ],
+          "description": "On the underside of the white line a long row of little black feet. All going the other way."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "An Hour Between Trains",
+    "steps": [
+      {
+        "room": "cab_fare_in",
+        "question": "How can the woman on the night train have more time in town? Start at arrivals.",
+        "prompt": "A woman leans out of a window. A man runs the length of the train. Just as their hands meet he has to let go. Here he comes again. Her arrival at midnight has three slats on a pin. EARLY, ON TIME, LATE. ON TIME faces out.",
+        "details": {
+          "board": "The near face sets the time she gets here. A little wheel turns the slats. Through a hole you can see another wheel on the far side.",
+          "sign": "The near face sets the time she gets here. A little wheel turns the slats. The far face has a wheel of its own.",
+          "arrivals": "Only one bed has a light on. Hers. The light falls on a little wheel.",
+          "arrival": "The wheels of her train come to rest at the very stroke of twelve.",
+          "time": "She gets here at twelve. Through a hole in the board you can see when she leaves. Twelve.",
+          "clock": "Both hands point straight up. Neither has room to wave.",
+          "midnight": "She gets here at twelve and leaves at twelve.",
+          "slats": "Each slat has a time on its back. EARLY is eleven thirty. LATE is twelve thirty.",
+          "slat": "Each slat has a time on its back. EARLY is eleven thirty. LATE is twelve thirty.",
+          "pin": "The slats turn easily on the pin. Only the one that faces out counts.",
+          "wheel": "One turn each way from ON TIME. Small teeth at the rim give your thumb a grip.",
+          "bed": "A folded note sticks out from under her pillow.",
+          "beds": "One little bed is lit. A folded note sticks out from under its pillow.",
+          "pillow": "A folded note. On the outside, a wet thumbprint in blue ink.",
+          "under pillow": "A folded note. On the outside, a wet thumbprint in blue ink.",
+          "folded note": "\"I run all the way from work to see you.\" The letters get very small on the fold. \"Ask me to show you my soles.\"",
+          "note": "\"I run all the way from work to see you.\" The letters get very small on the fold. \"Ask me to show you my soles.\"",
+          "soles": "Smooth as two bars of new soap. On one heel a curl of red paint.",
+          "shoes": "Smooth as two bars of new soap. On one heel a curl of red paint.",
+          "heel": "The paint is still soft. Each time he sets off he leaves a little red half moon by the clock.",
+          "paint": "Cab red. A very fine shade for a man who runs all the way from work.",
+          "man": "He starts at the clock. He is still doing up his coat.",
+          "woman": "She has one glove off so she can feel his hand.",
+          "hands": "His hand comes away with a neat row of little white dents from her nails.",
+          "window": "Her bare hand has rubbed a clear patch in the steam.",
+          "train": "It has yet to come to a full stop before it starts again.",
+          "hole": "On the far side a woman in a little blue cap folds a bit of white paper round a pinch of salt.",
+          "in hole": "On the far side a woman in a little blue cap folds a bit of white paper round a pinch of salt.",
+          "through hole": "On the far side a woman in a little blue cap folds a bit of white paper round a pinch of salt.",
+          "hole in board": "On the far side a woman in a little blue cap folds a bit of white paper round a pinch of salt.",
+          "near face": "The near face sets the time she gets here. A little wheel turns the slats. Through a hole you can see another wheel on the far side.",
+          "arrivals board": "The near face sets the time she gets here. A little wheel turns the slats. Through a hole you can see another wheel on the far side.",
+          "arrival wheel": "One turn each way from ON TIME. Small teeth at the rim give your thumb a grip.",
+          "glove": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "her glove": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "white glove": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "gloves": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "hand in glove": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "gloved hand": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "white gloves": "She has let go of the little finger. One last tooth hangs on by a thread.",
+          "her gloves": "She has let go of the little finger. One last tooth hangs on by a thread."
+        },
+        "answers": [
+          "early", "earlier", "early arrival", "arrive early", "come early", "half hour early",
+          "eleven thirty", "turn early", "turn to early", "turn it to early",
+          "turn wheel to early", "turn sign to early", "turn board to early",
+          "turn slat to early", "turn slats to early", "turn arrivals to early",
+          "turn arrival to early", "set early", "set to early", "set it to early",
+          "set sign to early", "set board to early", "set wheel to early", "set arrival early",
+          "set arrivals early", "set arrival to early", "set arrivals to early",
+          "set time to early", "flip early", "flip to early", "flip sign to early",
+          "flip board to early", "flip slat to early", "flip slats to early", "choose early",
+          "show early", "make her early", "bring her in early", "set slat to early"
+        ],
+        "misses": [
+          "late", "later", "on time", "midnight", "arrive late", "twelve thirty", "turn late",
+          "turn to late", "turn sign to late", "turn board to late", "turn wheel to late",
+          "set late", "set to late", "set arrival to late", "set arrivals to late",
+          "set sign to late", "set board to late", "flip to late", "turn wheel", "turn board",
+          "turn sign", "turn slats", "flip sign", "flip slats", "stop train", "wait",
+          "hold hands", "hold their hands", "hold his hand", "hold her hand", "join hands",
+          "reach out", "hold hand", "wave", "reach for her hand", "reach for his hand",
+          "catch hands", "reach for hands", "turn slat", "flip slat", "turn it", "move slats",
+          "show me your soles", "show me soles", "show your soles", "show soles",
+          "show me your shoes", "ask to see soles", "show me your feet"
+        ],
+        "miss_text": "You catch a hand in each of yours. For a few steps the three of you run abreast. Then the train takes a bend. You're left holding one warm glove. She needs to get here sooner.",
+        "hint": "The clock shop sells half hours. Which one could she spend before midnight?",
+        "success": "Eleven thirty. She steps down onto the carpet and gets a good look at the cab that brings him to the clock. He gets out on the far side and runs around the hood. She bites the tip of her glove. East on the other face of the board her train still leaves at twelve."
+      },
+      {
+        "room": "cab_fare_out",
+        "question": "What should the far face at departures say to give them the other half hour?",
+        "prompt": "They sit on his coat and share a pear. At the first bite the train lets off steam. The board swings round on its post. The departure wheel has three stops. EARLY, ON TIME, LATE. It stands at ON TIME. The driver leans in from the south with a knife to cut the pear in three.",
+        "details": {
+          "board": "The two faces have separate wheels. Through a hole you can see EARLY still lit on the back.",
+          "sign": "The two faces have separate wheels. Through a hole you can see EARLY still lit on the back.",
+          "wheel": "The stops are half an hour apart. The wheel sets the time the train pulls out.",
+          "departure wheel": "The stops are half an hour apart. The wheel sets the time the train pulls out.",
+          "departures": "One town is still in bed. At twelve it tips up and spills them all out.",
+          "departure": "The train is due to leave at twelve. They have had half an hour.",
+          "time": "Eleven thirty to twelve. Half a pear each, if there were only two of them.",
+          "stops": "Eleven thirty, twelve, twelve thirty. The middle stop is worn quite flat.",
+          "slats": "EARLY would put them back to waving through glass.",
+          "train": "A white breath builds up under the wheels.",
+          "pear": "One bite out of it. A bead of juice runs all the way down his wrist.",
+          "knife": "A little silver knife with a corkscrew and a tool for getting stones out of tires.",
+          "driver": "She has brought a knife and three little twists of salt.",
+          "woman": "She holds his shoe up to the light. He sits very still.",
+          "man": "He has got as far as saying how far it is from work to the clock.",
+          "coat": "The lining has a map of town in it. A long blue loop goes right round a pond.",
+          "pillow": "A pillow hangs by one corner. Plenty of sleep left in it.",
+          "beds": "The last bed to tip will be hers.",
+          "hole": "You can see the wheel that sets the time she gets here. Still on EARLY. Beside it a little heap of salt.",
+          "in hole": "You can see the wheel that sets the time she gets here. Still on EARLY. Beside it a little heap of salt.",
+          "through hole": "You can see the wheel that sets the time she gets here. Still on EARLY. Beside it a little heap of salt.",
+          "hole in board": "You can see the wheel that sets the time she gets here. Still on EARLY. Beside it a little heap of salt."
+        },
+        "answers": [
+          "late", "later", "leave late", "depart late", "late departure", "half hour late",
+          "twelve thirty", "delay", "delay train", "delay departure", "turn late", "turn to late",
+          "turn it to late", "turn wheel to late", "turn departure wheel to late",
+          "turn sign to late", "turn board to late", "turn slat to late", "turn slats to late",
+          "turn departure to late", "turn departures to late", "set late", "set to late",
+          "set it to late", "set sign to late", "set wheel to late", "set board to late",
+          "set departure late", "set departures late", "set departure to late",
+          "set departures to late", "set departure wheel to late", "set time to late",
+          "flip late", "flip to late", "flip sign to late", "flip board to late",
+          "flip slat to late", "flip slats to late", "choose late", "show late",
+          "make train late", "set slat to late"
+        ],
+        "misses": [
+          "early", "earlier", "on time", "leave early", "eleven thirty", "turn early",
+          "turn to early", "turn sign to early", "turn board to early", "turn wheel to early",
+          "set early", "set to early", "set sign to early", "set board to early",
+          "set departure to early", "set departures to early", "flip to early", "turn wheel",
+          "turn sign", "turn board", "flip sign", "cut pear", "share pear", "wait", "turn slat",
+          "turn slats", "flip slat", "flip slats", "turn it", "move slats", "cut pear in three",
+          "cut pear in thirds", "cut pear into thirds", "cut pear into three",
+          "share pear with driver", "share with driver", "cut it into three", "split pear",
+          "split pear three ways", "cut pear three ways", "cut into thirds",
+          "cut pear into three pieces", "cut pear in 3", "three shares", "share pear three ways"
+        ],
+        "miss_text": "The driver cuts three fair shares. She takes the one with the stem for a handle. The train sucks the bite back out of his mouth. For an instant the pear is whole. The wheel springs back to twelve. They could use some time after that.",
+        "hint": "The first half hour came off the front of midnight. There's another on the far side.",
+        "success": "Twelve thirty. The train draws its steam back in and falls asleep. A whole hour lies loose on the carpet. The driver rolls it up and tucks it under her arm. South at the cab stand she has two roads to fit it to."
+      },
+      {
+        "room": "cab_fare_rank",
+        "question": "Which road at the cab stand will spend the hour on all three of them?",
+        "prompt": "The driver fits the roll of red carpet to the rear axle. Two brass buttons on the dash show a clock and a pond. Her two fares slide over to make room for her in back. She puts you in charge of the buttons. The driver spreads a cloth map across your knees. There's a hole where the pond should be. A corner of the mirror goes white.",
+        "details": {
+          "buttons": "The clock button is bright with use. There is still a skin of blue paper on the pond.",
+          "button": "A touch will do it. One button for each road.",
+          "brass buttons": "One minute by the clock. Sixty by the pond.",
+          "dash": "Under the two buttons a little brass plate says the cab knows both roads by heart.",
+          "dashboard": "Under the two buttons a little brass plate says the cab knows both roads by heart.",
+          "clock": "A straight run from here to the train. The second hand makes it once a minute.",
+          "clock button": "One minute. The little hand on the button goes round as you watch.",
+          "pond": "A long blue loop. Sixty little white posts, one for each minute.",
+          "pond button": "A long blue loop. Sixty little white posts, one for each minute.",
+          "roads": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "road": "The road on the axle has a red nap to it. Enough for a good long drive.",
+          "carpet": "You can still see three grains of salt where they sat.",
+          "roll": "An hour of red road, wound on the axle like thread on a spool.",
+          "axle": "A little wheel on the end counts out the fare as the road unwinds.",
+          "wheel": "The fare wheel has sixty teeth. Each one is a tiny seat.",
+          "cab": "In the rearview mirror a red flower bobs up and down in the dark.",
+          "mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "rearview mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "rear view mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "flower": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "red flower": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "running board": "The cup fits his heel to a hair. Nine years of getting out here in a hurry.",
+          "heel": "A little red paint comes off on your thumb.",
+          "driver": "She has never sat in back. She tries out both straps.",
+          "fares": "He turns out his pockets. She shuts his hand over the coins.",
+          "man": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "woman": "She has her stocking feet up on the front seat.",
+          "water": "There's a moon down there with a road wound round it.",
+          "map": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "cloth": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "cloth map": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "in map": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "in cloth": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "on map": "One minute straight to the train. One hour round the pond. The driver slips a finger through the hole from below.",
+          "hole": "On the tip of her finger in blue ink is a very small duck.",
+          "through hole": "On the tip of her finger in blue ink is a very small duck.",
+          "in hole": "On the tip of her finger in blue ink is a very small duck.",
+          "finger": "On the tip of her finger in blue ink is a very small duck.",
+          "through map": "On the tip of her finger in blue ink is a very small duck.",
+          "in pond": "On the tip of her finger in blue ink is a very small duck.",
+          "finger in hole": "On the tip of her finger in blue ink is a very small duck.",
+          "blue ink": "On the tip of her finger in blue ink is a very small duck.",
+          "duck": "It has two heads. One to see where it's going and one to see where it's been.",
+          "ink": "It has two heads. One to see where it's going and one to see where it's been.",
+          "small duck": "It has two heads. One to see where it's going and one to see where it's been.",
+          "two heads": "It has two heads. One to see where it's going and one to see where it's been.",
+          "heads": "It has two heads. One to see where it's going and one to see where it's been.",
+          "carnation": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "red carnation": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "snow": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "man on foot": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "in mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "in rear view mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "in rearview mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "mirror in cab": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "in glass": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "glass": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "rear mirror": "Behind you it's winter. A man on foot climbs a white hill with a red flower in his teeth. The man in the back seat turns round for a better look.",
+          "coins": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "coin": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "pockets": "Each coin is sewn into the lining by a single thread. He can break one loose with his thumb.",
+          "pocket": "Each coin is sewn into the lining by a single thread. He can break one loose with his thumb.",
+          "in pocket": "Each coin is sewn into the lining by a single thread. He can break one loose with his thumb.",
+          "in pockets": "Each coin is sewn into the lining by a single thread. He can break one loose with his thumb.",
+          "his pockets": "Each coin is sewn into the lining by a single thread. He can break one loose with his thumb.",
+          "man in back": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "man in back seat": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "back seat": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "passenger": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "his coat": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "lining": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "money": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "dime": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "fare": "He sews his cab fare into his coat one dime at a time. At half past eleven each night he breaks the last one loose with his thumb.",
+          "winter": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "hill": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "white hill": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "walker": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "buckle": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "flowers": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "other man": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "teeth": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "red flower in mirror": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel.",
+          "man in mirror": "A buckle on the walker's shoe taps once at each step. The driver taps along on the wheel."
+        },
+        "answers": [
+          "pond", "pond button", "pond road", "pond route", "blue", "blue button", "loop", "long",
+          "long way", "long road", "long way round", "long way around", "round pond",
+          "around pond", "by pond", "via pond", "long way round pond", "long way around pond",
+          "press pond", "press pond button", "press button with pond", "press blue button",
+          "push pond", "push pond button", "push blue button", "tap pond", "tap pond button",
+          "touch pond", "touch pond button", "hit pond", "hit pond button", "choose pond",
+          "choose pond road", "choose long way", "choose long road", "drive to pond",
+          "drive round pond", "drive around pond", "drive long way", "drive long way round",
+          "ride around pond", "ride round pond", "circle pond", "pond please", "hold pond",
+          "hold pond still", "touch pond on map", "point to pond", "point at pond", "touch hole",
+          "finger in hole", "long route", "road by pond", "road round pond"
+        ],
+        "misses": [
+          "clock", "clock button", "clock road", "short", "short way", "short road", "straight",
+          "train", "press clock", "press clock button", "push clock", "push clock button",
+          "tap clock", "tap clock button", "touch clock", "touch clock button", "choose clock",
+          "drive to train", "both", "both buttons", "press both", "press both buttons",
+          "press button", "push button", "drive", "start cab"
+        ],
+        "miss_text": "A minute later the cab is back. The driver has spent the whole trip getting her skirt out of the door. Fifty-nine minutes of carpet bunch up under your feet. She winds it all back on for another try.",
+        "hint": "There's a cloth map at the cab desk. Which button has a whole hour of bends in it?",
+        "success": "Out rolls the road. Halfway round the pond he tells her how far he runs. \"From the clock,\" he says. \"Sometimes from a little way before the clock.\" She owns up about the train. She works in the clock shop. They walk the rest of the way with the driver, who likes to hear what the tires sound like from outside. The Fare Wheel spins off the axle and lands flat on the low wall to the west. It's loose, within easy reach there. You can take it."
+      }
+    ],
+    "after": "In the cup a little silver knife lies open. There is just enough pear left on the blade for a wasp. Three pairs of shoes sit on the running board to dry."
+  },
+  "artifact": {
+    "id": "cab_fare_wheel",
+    "name": "Fare Wheel",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "cab_fare_pond"},
+    "description": "A brass wheel with sixty tiny seats along the rim. Keep it for +1 to one eligible craft roll at home per day. Only one bonus applies per roll. Or feed it to the seed once for 6 motes.",
+    "hint_sensory": "a small brass wheel ticking on stone",
+    "notice_dc": -10,
+    "discovery_text": "The Fare Wheel ticks to a stop on the low wall beside your hand. It's yours to take.",
+    "daily_bonus": {
+      "action": "craft",
+      "text": "The Fare Wheel runs along the edge of your work and marks the cuts a thumb's width apart."
+    },
+    "keep_effect": "You fit the wheel to a short wood grip. On its first trip across the bench it leaves a row of fine, even marks. At the far end it waits for your hand to bring it back.",
+    "mote_value": 6,
+    "feed_effect": "The seed sends a fine root through the hub. All sixty seats fill with drops of dew. For one turn of the wheel each drop holds a different view of the pond. +6 motes."
+  }
+}
