@@ -1,0 +1,588 @@
+{
+  "id": "cup_chain",
+  "name": "Cup Chain",
+  "trail": "Small lives",
+  "biome": "salt marsh",
+  "landing_clue": "A fish looks out of a kitchen window on Cup Chain.",
+  "aspect": {"text": "Cup Chain", "affinity": ["Notice"]},
+  "entry_room": "cup_chain_desk",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "coral_fragments", "rope"],
+  "grid": [
+    [0, 0, "cup_chain_toe"],
+    [0, 1, "cup_chain_bath"],
+    [0, 2, "cup_chain_drain"],
+    [1, 0, "cup_chain_heel"],
+    [1, 1, "cup_chain_desk"],
+    [1, 2, "cup_chain_cup"],
+    [2, 2, "cup_chain_tray"]
+  ],
+  "rooms": [
+    {
+      "id": "cup_chain_desk",
+      "name": "The Housing Desk",
+      "description": "The desk is a salt box laid on its side. Three brass bells hang in a row. One cord runs west into a boot, one north to a doll's bath and one east to a blue cup. A plank leads south to the landing.",
+      "exits": {
+        "south": "skerry_landing",
+        "west": "cup_chain_heel",
+        "north": "cup_chain_bath",
+        "east": "cup_chain_cup"
+      },
+      "features": [
+        {
+          "id": "cup_chain_desk_pencil_mark",
+          "name": "Pencil Mark",
+          "keywords": [
+            "mark", "writing", "note", "folded note", "desk", "salt box", "in wood",
+            "in the wood", "in desk", "in the desk", "words", "two words", "under mouse",
+            "under the mouse", "under her", "mouse", "under note", "under the note",
+            "under folded note", "under the folded note", "under her tail", "where mouse sat",
+            "under seat", "under the seat", "under tail", "under the tail", "in box",
+            "in the box", "inside box", "inside the box", "inside salt box",
+            "inside the salt box", "in salt box", "in the salt box", "under slip",
+            "under the slip", "fold", "promise", "chair", "box", "pencil", "paper", "under paper",
+            "under the paper", "chair box", "in chair box", "in the chair box", "where mouse was"
+          ],
+          "description": "Someone pressed so hard on a note you can read two words in the wood. I PROMISE."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_heel",
+      "name": "The Back of the Boot",
+      "description": "A child's boot lies on its side. The heel makes a fine little porch. A silver band runs up the inside wall and across the ceiling. Under your foot the leather gives a small wet kiss. The toe lies north. The desk is east.",
+      "exits": {"east": "cup_chain_desk", "north": "cup_chain_toe"},
+      "features": [
+        {
+          "id": "cup_chain_heel_heel",
+          "name": "Heel",
+          "keywords": [
+            "porch", "on porch", "on the porch", "inside heel", "inside the heel", "leather",
+            "back of boot"
+          ],
+          "description": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin."
+        },
+        {
+          "id": "cup_chain_heel_size_stamp",
+          "name": "Size Stamp",
+          "keywords": [
+            "stamp", "size", "side", "side of boot", "number", "pinhead", "smallest one",
+            "head of pin", "pin head", "stamp on boot", "on side", "on the side"
+          ],
+          "description": "A big 8 stamped deep in the side of the boot. Both floors have lace curtains."
+        },
+        {
+          "id": "cup_chain_heel_lace_curtain",
+          "name": "Lace Curtain",
+          "keywords": [
+            "lace", "curtain", "curtains", "lace curtains", "behind curtains",
+            "behind the curtains", "behind curtain", "behind the curtain", "8", "eight", "floors",
+            "floor", "top window", "bottom window", "window", "windows", "eyes"
+          ],
+          "description": "Two pairs of eyes at the top window. At the bottom window a pair of eyes on tiptoe."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_toe",
+      "name": "The Big Toe",
+      "description": "Rain comes in through five pink bays. Under the big toe the moss holds a whole fresh pond. Overhead, through the thin wet leather, you can count six white eggs. One has a little dark curl in it. The heel lies south. A lace runs east to the bath.",
+      "items": ["luminous_moss"],
+      "exits": {"south": "cup_chain_heel", "east": "cup_chain_bath"},
+      "features": [
+        {
+          "id": "cup_chain_toe_white_egg",
+          "name": "White Egg",
+          "keywords": [
+            "egg", "eggs", "white eggs", "six eggs", "in egg", "in the egg", "in eggs",
+            "in the eggs", "curl", "dark curl", "curl inside", "sixth", "sixth egg",
+            "little curls", "curls"
+          ],
+          "description": "Five little curls go round one way. The sixth has backed up a bit to get a good run at it."
+        },
+        {
+          "id": "cup_chain_toe_toe_hole",
+          "name": "Toe Hole",
+          "keywords": [
+            "toe", "big toe", "nail", "leather", "toe of boot", "shoe", "in toe", "in the toe",
+            "in leather", "in the leather", "half moon", "boot"
+          ],
+          "description": "A child has pushed her big toe right through the leather. You can still see the little half moon her nail made on the way out."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_bath",
+      "name": "The Slipper Bath",
+      "description": "Two hot taps and no cold. Both turn on a nail. The bath stands on four gold feet in a crust of salt. A lace leads west to the toe of the boot. The desk lies south. A drain runs east to the sea.",
+      "exits": {
+        "west": "cup_chain_toe",
+        "south": "cup_chain_desk",
+        "east": "cup_chain_drain"
+      },
+      "features": [
+        {
+          "id": "cup_chain_bath_gold_foot",
+          "name": "Gold Foot",
+          "keywords": ["foot", "feet", "gold feet", "four feet", "salt", "crust"],
+          "description": "Three of the feet have five toes each. On the fourth the little toe is a lump of salt with a nail painted on."
+        },
+        {
+          "id": "cup_chain_bath_shoe_store",
+          "name": "Shoe Store",
+          "keywords": [
+            "under bath", "under the bath", "under feet", "under the feet", "under gold feet",
+            "under the gold feet", "shelf", "shoes", "under tub", "under the tub",
+            "under slipper bath", "under the slipper bath", "under slippers",
+            "under the slippers", "shoe", "under his feet", "under foot", "under the foot",
+            "bottom of bath", "below bath", "below the bath", "small shoes", "pairs", "on shelf",
+            "on the shelf", "toad's shoes", "toad shoes", "slippers", "first pair",
+            "pair of shoes", "pairs of shoes", "shoes under bath"
+          ],
+          "description": "Under the bath a shelf holds a hundred pairs of very small shoes. A card in a wet hand says FIRST PAIR FREE."
+        },
+        {
+          "id": "cup_chain_bath_wet_card",
+          "name": "Wet Card",
+          "keywords": [
+            "card", "back of card", "other side of card", "back", "writing", "first pair free",
+            "tag", "price", "sign", "price tag", "on card", "on the card", "under card",
+            "under the card", "hand", "wet hand", "front of card", "pencil", "tadpole", "on back",
+            "on the back"
+          ],
+          "description": "On the back, a toad has worked out in pencil how many pairs a tadpole will come back for."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_drain",
+      "name": "A Yard of Sea",
+      "description": "Between two lips of tin lies a strip of live green sea. Little fish turn on their sides to slip past one another. At this end the tide runs west up the drain into the bath. At the far end, south, a round hole in the blue cup frames one bright mouse eye's worth of sea.",
+      "resources": {"fish_water": "wild"},
+      "exits": {"west": "cup_chain_bath", "south": "cup_chain_cup"},
+      "features": [
+        {
+          "id": "cup_chain_drain_tin_lip",
+          "name": "Tin Lip",
+          "keywords": ["tin", "lip", "lips", "tin lips", "sea", "water", "fish", "little fish"],
+          "description": "A fish runs its nose along the tin. On the dry side you can feel it go by with your finger."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_cup",
+      "name": "The Best Blue Cup",
+      "description": "The cup stands tall enough to keep the spray out. A low round hole marks the spot where the foot of the handle broke off. The sea lies north, the desk west. A steep flight of spoon bowls leads south under the rim of a tray.",
+      "exits": {"north": "cup_chain_drain", "west": "cup_chain_desk"},
+      "locked_exits": {
+        "south": {
+          "target": "cup_chain_tray",
+          "condition": "solved:cup_chain",
+          "locked_desc": "A big claw has a firm grip on the top spoon. The rest of the flight hangs loose.",
+          "open_text": "The top spoon beds down in its old dent. All the little bowls below it come level."
+        }
+      },
+      "features": [
+        {
+          "id": "cup_chain_cup_broken_edge",
+          "name": "Broken Edge",
+          "keywords": [
+            "edge", "break", "hole", "round hole", "round the hole", "in hole", "in the hole",
+            "through hole", "through the hole", "handle", "foot of handle", "cut", "inside cut",
+            "inside the cut", "edge of cut", "along edge", "along the edge", "cut in cup",
+            "under cut", "under the cut", "end of cut", "where it broke"
+          ],
+          "description": "The top of the break is sharp enough to cut a thread. The bottom has been rubbed as smooth as the bowl of a spoon."
+        },
+        {
+          "id": "cup_chain_cup_on_the_sill",
+          "name": "On the Sill",
+          "keywords": [
+            "mother", "mom", "chin", "mother mouse", "little chin", "matchbox", "soup",
+            "mothers bed", "mother in bed", "bed", "quilt", "writing", "sill", "window sill",
+            "on sill", "behind chin", "behind the chin", "steam"
+          ],
+          "description": "On the sill, in a small round hand, MOTHER, BLOW ON IT FIRST."
+        },
+        {
+          "id": "cup_chain_cup_small_witness",
+          "name": "Small Witness",
+          "keywords": [
+            "witness", "under bed", "under the bed", "under matchbox", "under the matchbox",
+            "under quilt", "under the quilt", "behind bed", "behind the bed", "little witness",
+            "under chin", "under the chin", "other paw", "second paw", "paw", "signature",
+            "small paw", "witness mark", "signatures", "small blue paw", "little mouse",
+            "smallest mouse", "small mouse", "through crack", "through the crack", "paw print",
+            "smaller paw"
+          ],
+          "description": "Under the bed a very small mouse lies flat on his back. A bead of blue ink hangs from the tip of his pen. He has to wait for it."
+        }
+      ]
+    },
+    {
+      "id": "cup_chain_tray",
+      "name": "Room for One More",
+      "description": "On the underside of the tray someone has drawn a place for each dish in blue pencil. Cup, bath, salt box. Even the boot has a place. In the one small space left over there's a bunch of grapes with a long tail and two round ears. The spoons lead north.",
+      "exits": {"north": "cup_chain_cup"},
+      "features": [
+        {
+          "id": "cup_chain_tray_blue_pencil_line",
+          "name": "Blue Pencil Line",
+          "keywords": [
+            "line", "pencil", "blue pencil", "pencil line", "drawing", "tray", "under tray",
+            "under the tray", "underside", "boot", "place", "place for boot", "left boot",
+            "blue line", "laces", "between laces", "between the laces"
+          ],
+          "description": "The pencil went round a left boot. A small hand has written WHERE IS RIGHT in the space between the laces."
+        },
+        {
+          "id": "cup_chain_tray_odd_grape",
+          "name": "Odd Grape",
+          "keywords": [
+            "grapes", "grape", "bunch", "bunch of grapes", "ears", "mouse", "tail", "nose",
+            "fruit", "last one", "top grape", "last grape", "count"
+          ],
+          "description": "Count the grapes from the top and you get nine. Start at the tail and the last one has a nose."
+        },
+        {
+          "id": "cup_chain_tray_right_boot",
+          "name": "Right Boot",
+          "keywords": [
+            "right", "other boot", "other foot", "right shoe", "matching boot", "missing boot",
+            "where is right", "pair", "right one"
+          ],
+          "description": "A long way off across the water a child is hopping home."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Four into Three",
+    "steps": [
+      {
+        "room": "cup_chain_desk",
+        "question": "How can you get the last applicant out of the wet fold at the housing desk?",
+        "prompt": "A mouse sits on a folded note. In the box marked CHAIR lies a wet slip of paper. A pink end sticks out of the fold. The mouse has clipped a peg to each end of the slip. Each peg has a little crank. One fits your left thumb, one your right. How will you get the last applicant out?",
+        "details": {
+          "mouse": "She has brought all her goods in a thimble. A crumb pokes out of the top.",
+          "goods": "One crumb, a white thread and a bit of blue paint.",
+          "thimble": "A crumb wears a white thread round its waist.",
+          "crumb": "The thread goes through a hole in the crumb. There are tooth marks on the thread.",
+          "thread": "A tiny paper tag at the far end says ANCHOR.",
+          "tag": "On the back, in much smaller teeth, IN CASE OF SOUP.",
+          "note": "On the outside, in a neat round hand, I PROMISE. The mouse sits hard on the rest.",
+          "folded note": "On the outside, in a neat round hand, I PROMISE. The mouse sits hard on the rest.",
+          "paper": "So wet it has gone clear. A long pink loop lies inside. The two ends of the paper twist in opposite ways.",
+          "slip": "So wet it has gone clear. A long pink loop lies inside. The two ends of the paper twist in opposite ways.",
+          "wet slip": "The ends have been twisted before. The middle is as fat as a pea.",
+          "slip of paper": "The ends have been twisted before. The middle is as fat as a pea.",
+          "fold": "A long pink loop floats in a drop of water. The way out is wide at the middle.",
+          "in fold": "A long pink loop floats in a drop of water. The way out is wide at the middle.",
+          "applicant": "When you pinch the ends of the slip he slides a little way out, then goes back in with the water.",
+          "last applicant": "When you pinch the ends of the slip he slides a little way out, then goes back in with the water.",
+          "pink end": "He taps the box twice with his tail. The mouse taps twice back.",
+          "worm": "He taps the box twice with his tail. The mouse taps twice back.",
+          "chair": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "pegs": "Both bite deep into the paper, well clear of the pink bit.",
+          "peg": "Both bite deep into the paper, well clear of the pink bit.",
+          "bells": "Each bell has a mouth full of salt. The cords will still give a good tug.",
+          "desk": "Three homes on the books. The last line of the page is still wet.",
+          "crank": "A blue arrow curls round each crank. The arrows go opposite ways.",
+          "cranks": "A blue arrow curls round each crank. The arrows go opposite ways.",
+          "both cranks": "A blue arrow curls round each crank. The arrows go opposite ways.",
+          "arrows": "One winds in like a snail. The other comes all the way out.",
+          "blue arrows": "One winds in like a snail. The other comes all the way out.",
+          "thumb": "Your thumbs settle into two little hollows. Someone with much smaller thumbs has been at this for years.",
+          "thumbs": "Your thumbs settle into two little hollows. Someone with much smaller thumbs has been at this for years.",
+          "in box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "in chair box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "box marked chair": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "inside box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "in salt box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "inside salt box": "The box is just big enough for a damp curl of paper and a pencil point.",
+          "in chair": "The box is just big enough for a damp curl of paper and a pencil point."
+        },
+        "answers": [
+          "wring out applicant", "wring applicant out", "wring applicant",
+          "wring out last applicant", "wring last applicant out", "wring last applicant", "wring",
+          "wring out", "wring it out", "wring paper", "wring out paper", "wring paper out",
+          "wring slip", "wring out slip", "wring slip out", "wring wet slip",
+          "wring out wet slip", "wring slip of paper", "wring out slip of paper", "wring fold",
+          "wring out fold", "wring out worm", "wring worm out", "wring water out",
+          "wring out water", "wring out chair", "twist", "twist paper", "twist slip",
+          "twist fold", "twist ends", "twist both ends", "twist ends of paper",
+          "twist ends of slip", "twist pegs", "turn pegs", "turn both pegs", "turn cranks",
+          "twist pegs in opposite directions", "twist ends in opposite directions", "pegs",
+          "squeeze", "squeeze paper", "squeeze slip", "squeeze fold", "squeeze applicant out",
+          "squeeze out applicant", "squeeze out worm", "squeeze worm out", "squeeze out water",
+          "press paper", "press slip", "roll up paper", "roll up slip", "peg both ends",
+          "peg ends", "clip pegs", "turn", "turn both", "turn both cranks", "turn handles",
+          "turn left and right", "turn opposite ways", "turn in opposite directions",
+          "turn cranks opposite ways", "turn cranks in opposite directions",
+          "turn pegs opposite ways", "twist both pegs", "wind cranks", "wind pegs", "crank",
+          "crank pegs", "crank both", "turn cranks in opposite ways",
+          "turn cranks in different directions", "turn both cranks opposite ways",
+          "crank both ways", "turn pegs in opposite directions", "turn handles opposite ways",
+          "turn one left and one right", "turn one each way", "twist cranks", "crank handles",
+          "turn crank", "crank both cranks", "turn cranks together", "twist one each way",
+          "wring it", "opposite directions", "opposite ways", "turn them", "twist both",
+          "turn them in opposite directions", "twist in opposite directions",
+          "turn cranks opposite directions", "turn both cranks in opposite directions",
+          "twist them in opposite directions", "turn pegs opposite directions", "wring him out",
+          "turn each crank", "twist them", "turn both ways", "turn cranks both ways",
+          "turn each way", "turn cranks opposite"
+        ],
+        "misses": [
+          "open", "open paper", "open slip", "open fold", "unfold", "unfold slip", "unfold paper",
+          "unfold fold", "unfold note", "open note", "pull", "pull worm", "pull applicant",
+          "pull out applicant", "pull applicant out", "pull pink end", "shake", "shake slip",
+          "shake paper", "dry paper", "dry slip", "worm", "mouse", "paper", "slip", "turn left",
+          "turn right", "turn both right", "turn both left", "turn one crank",
+          "turn in same direction", "pull on pegs", "pull pegs", "turn left crank",
+          "turn right crank", "turn cranks same way", "who", "who is it", "who is in there",
+          "who is in box", "who is applicant", "who is last applicant", "which applicant",
+          "who are you", "who is this", "who applied", "what applicant", "who is in chair",
+          "whose chair", "who needs help", "who is talking", "anyone there", "whos there",
+          "who is there"
+        ],
+        "miss_text": "'Me,' says the wet slip of paper. 'Would you mind awfully?' The mouse puts your thumbs back on the cranks.",
+        "hint": "Think of the last thing you do to a wet sock before it goes on the line.",
+        "success": "Out comes a worm in a fine state of mind. 'I applied for the chair. I have a house.' He slips back into the wet fold, head out. 'Mouse wants cup. Crab in cup wants bath. Toad in bath wants boot. Snail in boot wants to stay. Start west at the heel.'"
+      },
+      {
+        "room": "cup_chain_heel",
+        "question": "How can the snail stay in the boot and leave the whole wet floor for the toad?",
+        "prompt": "The snail has his bed on the wet floor. He means to stay in the boot, close to his eggs. The toad needs every inch of that floor when he spreads out at night. The snail puts out one long horn for you to steer.",
+        "details": {
+          "snail": "His house is on his back. His bed is the flat wet bit of him underneath.",
+          "bed": "It comes with him. You can see the last place he slept halfway up the wall.",
+          "house": "It goes where he goes. A chip in the lip has healed up white.",
+          "shell": "A little roof of his own. A chip in the lip has healed up white.",
+          "horn": "It leans where you point. Both eyes are on the ceiling.",
+          "horns": "Both eyes are on the ceiling.",
+          "eggs": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "floor": "A faint print of a toad reaches from seam to seam. Even his thumbs have a place.",
+          "wet floor": "A faint print of a toad reaches from seam to seam. Even his thumbs have a place.",
+          "wall": "The leather bends in here. At night the two walls touch.",
+          "walls": "The leather bends in here. At night the two walls touch.",
+          "ceiling": "Stiff as a board. A broad wet track leads all the way to the eggs.",
+          "roof": "Stiff as a board. A broad wet track leads all the way to the eggs.",
+          "trail": "The wet stripe on the ceiling ends in a neat round patch the size of the snail.",
+          "wet trail": "The wet stripe on the ceiling ends in a neat round patch the size of the snail.",
+          "boot": "The thick sole makes a sound roof. The rest is rather soft.",
+          "in boot": "The thick sole makes a sound roof. The rest is rather soft.",
+          "sole": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "toad": "From the bath comes the sound of a large wet thumb trying to get a grip on china.",
+          "porch": "Dry as toast. The snail's horn curls up at the very thought.",
+          "silver band": "A broad stripe going out. Six very fine stripes coming back.",
+          "band": "A broad stripe going out. Six very fine stripes coming back.",
+          "slime": "A broad stripe going out. Six very fine stripes coming back.",
+          "under foot": "A faint print of a toad reaches from seam to seam. Even his thumbs have a place.",
+          "under my foot": "A faint print of a toad reaches from seam to seam. Even his thumbs have a place.",
+          "foot": "A faint print of a toad reaches from seam to seam. Even his thumbs have a place.",
+          "thumbs": "In one thumbprint a very small snail has gone round and round till it got the whorls right.",
+          "thumbprints": "In one thumbprint a very small snail has gone round and round till it got the whorls right.",
+          "white eggs": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "in egg": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "egg": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "in eggs": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "curl": "One egg has a little dark curl. While you watch, the curl turns over. A second curl sets off to catch it.",
+          "heel": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin.",
+          "leather": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin.",
+          "back of boot": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin.",
+          "on porch": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin.",
+          "inside heel": "A round place worn smooth in the leather. Inside it a smaller one, and a smaller one still, all the way down to the head of a pin.",
+          "pin": "He was born on this porch.",
+          "pinhead": "He was born on this porch.",
+          "head of pin": "He was born on this porch.",
+          "smallest one": "He was born on this porch.",
+          "smallest": "He was born on this porch.",
+          "hard sole": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "sole of boot": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "nails": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "brass nails": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "hat": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "row of nails": "All along one wall runs a row of little brass nails. The snail has hung a hat on one.",
+          "heel nails": "All along one wall runs a row of little brass nails. The snail has hung a hat on one."
+        },
+        "answers": [
+          "ceiling", "roof", "sole", "boot ceiling", "ceiling of boot", "roof of boot",
+          "on ceiling", "on roof", "to ceiling", "to roof", "upside down", "snail on ceiling",
+          "snail to ceiling", "snail on roof", "snail to roof", "snail on sole",
+          "snail upside down", "move snail to ceiling", "move snail onto ceiling",
+          "move snail on ceiling", "move snail to roof", "move snail to sole", "move snail up",
+          "move snail to boot ceiling", "move bed to ceiling", "move bed to roof",
+          "put snail on ceiling", "put snail onto ceiling", "put snail on roof",
+          "put snail on sole", "put bed on ceiling", "point up", "point at ceiling",
+          "point to ceiling", "point at roof", "point to roof", "point at sole", "point horn up",
+          "point horn at ceiling", "point horn to ceiling", "point snail up",
+          "point snail at ceiling", "point snail to ceiling", "steer up", "steer snail up",
+          "steer horn up", "steer snail to ceiling", "steer snail onto ceiling",
+          "steer to ceiling", "steer horn to ceiling", "steer snail to roof", "send snail up",
+          "send snail to ceiling", "send snail to roof", "guide snail to ceiling",
+          "lift snail to ceiling", "hang snail", "hang snail from ceiling", "hang from ceiling",
+          "climb to ceiling"
+        ],
+        "misses": [
+          "wall", "walls", "side", "porch", "heel", "floor", "toe", "moss", "shell", "eggs",
+          "snail", "boot", "bath", "cup", "point at wall", "point to wall", "point at toe",
+          "point to toe", "move snail", "move snail to wall", "move snail to toe",
+          "move snail to porch", "put snail on wall", "put snail in toe", "put snail outside",
+          "evict snail", "move toad to boot", "toad to boot"
+        ],
+        "miss_text": "The snail lays a wet ruler along the floor. The toad is one boot wide. The snail rolls up his ruler and looks up.",
+        "hint": "Which way does a snail have to face to kiss his eggs good night?",
+        "success": "The snail goes up. For a moment the whole boot hangs from his foot. A bell gives a dry little cluck. At the bath, east of the toe or north of the desk, two tenants have come to the same door."
+      },
+      {
+        "room": "cup_chain_bath",
+        "question": "At the bath, who must move where first to make room for the crab?",
+        "prompt": "The crab has one claw over the lip of the bath. The toad has both arms round the plug. 'Fresh rain and a soft bed,' says the toad. 'Salt water up to here,' says the crab, pointing to his chin. The tide is on its way in. The worm holds a pencil over the first change of address.",
+        "details": {
+          "crab": "He still has one claw on the top spoon at the cup. The other has come a very long way.",
+          "claw": "It just clears the toes of the bath. Three barnacles have come along for the ride.",
+          "claws": "One on the cup steps, one on the bath. He can hold on a bit longer.",
+          "toad": "His feet are tucked up under his chin. He has been in the shape of a bath for a week.",
+          "feet": "Four gold feet on the bath. Two pink feet on the toad, fast asleep.",
+          "plug": "The first salt drop has come through on the chain. The toad draws his feet up higher.",
+          "chain": "Salt water beads on the links, one drop higher each time.",
+          "bath": "There's room for one broad back. The plug holds back the whole sea.",
+          "in bath": "A little fresh rain left under the toad. Salt creeps in round the plug.",
+          "water": "Fresh in the boot. Going salt here.",
+          "rain": "A steady patter comes from the big toe west.",
+          "bed": "The moss in the toe of the boot is thick enough to take the print of a whole toad.",
+          "boot": "Fresh rain on moss. The floor is free all the way to the heel.",
+          "toe": "The lace goes straight to the moss bed. A little slime shines high overhead.",
+          "lace": "A good short walk west, even with both feet asleep.",
+          "drain": "A green tongue of sea slips up the pipe from the east.",
+          "tide": "In a little while the bath will be fit for a crab.",
+          "worm": "He has left a long clean space after the word TOAD.",
+          "pencil": "The point rests just after the word TOAD.",
+          "address": "The old address reads BATH, UNDER PLUG, IF OUT TRY UNDER BATH.",
+          "cup": "High and dry. The crab has had to go down to the sea six times a day to wet his eyes."
+        },
+        "answers": [
+          "toad", "toad first", "move toad", "send toad", "boot", "big toe", "toe", "moss",
+          "moss bed", "boot first", "toad to boot", "toad in boot", "toad into boot",
+          "toad to toe", "toad to big toe", "toad to moss", "toad to bed", "toad to boot first",
+          "toad goes to boot", "toad goes in boot", "toad moves to boot", "move toad to boot",
+          "move toad into boot", "move toad to toe", "move toad to big toe", "move toad to moss",
+          "move toad west", "move toad out", "move toad first", "move toad from bath to boot",
+          "move toad out of bath", "send toad to boot", "send toad into boot", "send toad to toe",
+          "send toad west", "send toad to moss", "put toad in boot", "put toad into boot",
+          "put toad in toe", "put toad on moss", "lead toad to boot", "guide toad to boot",
+          "carry toad to boot", "lift toad out", "lift toad out of bath", "evict toad",
+          "write boot", "write toad", "write toad to boot", "point to boot", "point at boot",
+          "point to toad", "point at toad", "toad to boot crab to bath",
+          "toad to boot and crab to bath", "move toad to boot and crab to bath"
+        ],
+        "misses": [
+          "crab", "crab first", "bath", "crab to bath", "crab in bath", "crab into bath",
+          "move crab", "move crab to bath", "move crab into bath", "put crab in bath",
+          "send crab to bath", "crab to boot", "move crab to boot", "cup", "toad to cup",
+          "move toad to cup", "mouse", "mouse to cup", "plug", "pull plug", "unplug bath",
+          "fill bath", "open drain", "drain bath", "swap", "swap toad and crab"
+        ],
+        "miss_text": "The toad opens his mouth. Inside is just room for a crab. The worm draws a firm line through that address. A soft wet bed lies west.",
+        "hint": "The first change of address has to end at a vacant bed. The snail has just made one.",
+        "success": "The toad steps west onto the moss. His feet wake up and go on a little farther without him. Out pops the plug. In come the sea and most of the crab. He keeps one claw on the spoon steps till the mouse signs for the cup. She's there now, south of the drain or east of the desk."
+      },
+      {
+        "room": "cup_chain_cup",
+        "question": "Where in the cup can you show the mouse the sea without lifting her off the floor?",
+        "prompt": "The mouse unfolds her note. 'I promise my mother a view of the sea from bed.' Her mother lies in a matchbox on the floor of the cup. The rim is a long way up. A small round patch of green light runs back and forth across the quilt. Where should the head of the bed go?",
+        "details": {
+          "mouse": "She can stand on her hind legs and see over the rim. She has tried describing the sea. Her mother thinks it's a kind of soup.",
+          "mother": "One eye is open. It follows the green patch all the way across the quilt.",
+          "note": "The signature is a small blue paw. Under it a much smaller paw has signed as witness.",
+          "folded note": "The signature is a small blue paw. Under it a much smaller paw has signed as witness.",
+          "bed": "The matchbox slides on the glaze. At the head there's a little notch just big enough for a chin.",
+          "head": "The notch at this end would fit right under the hole.",
+          "matchbox": "At one end a tiny chin has worn the cardboard smooth.",
+          "in matchbox": "Under the quilt, two feet and a stout white thread tied to the little toe.",
+          "quilt": "A square of blue silk with one grape on it. A green spot goes over it like a reading glass.",
+          "light": "It comes in sideways through the broken foot of the handle.",
+          "patch": "It comes in sideways through the broken foot of the handle.",
+          "green light": "A little fish swims across it, upside down.",
+          "green patch": "A little fish swims across it, upside down.",
+          "hole": "Just the height of a chin on a pillow. Through it a long green wave folds up and starts again.",
+          "in hole": "A fish is looking in. It has a very good view of the bed.",
+          "through hole": "A fish is looking in. It has a very good view of the bed.",
+          "round hole": "A long strip of sea fits through it, right down to the last fish.",
+          "handle": "The foot broke clean out of the wall. A ring of little blue grapes runs round the hole.",
+          "foot": "A round hole edged in blue grapes. Beyond it the sea goes by.",
+          "grapes": "The same bunch is painted under the lip of the bath. One grape has a nick in it.",
+          "grape": "A small nick in the blue shows a much older coat of blue.",
+          "nick": "Under the paint is another bunch of grapes. Under that, the tip of a blue tail.",
+          "tail": "It curls round a crumb on a very fine white line.",
+          "cup": "The break in the side is low enough to let a little light in under the bed.",
+          "in cup": "The break in the side is low enough to let a little light in under the bed.",
+          "rim": "Too high by the length of a mouse standing on another mouse.",
+          "sea": "You can hear it through the hole. Every seventh wave gives a small wet gulp.",
+          "floor": "Smooth enough to slide a full matchbox with one finger.",
+          "crab": "One claw grips the top spoon. The tips drum a slow tune on the bowl.",
+          "spoons": "The top bowl has a blue thumbprint in it. Something blue lies on the tray below."
+        },
+        "answers": [
+          "hole", "holes", "round hole", "handle hole", "hole in cup", "hole in side",
+          "hole in handle", "hole in wall", "broken handle", "handle", "foot of handle", "window",
+          "by hole", "at hole", "under hole", "next to hole", "beside hole", "through hole",
+          "through hole in cup", "by handle", "green light", "light", "bed by hole",
+          "bed at hole", "bed to hole", "bed under hole", "bed next to hole", "head by hole",
+          "head at hole", "head under hole", "head to hole", "matchbox by hole",
+          "matchbox to hole", "mouse to hole", "mother to hole", "move bed to hole",
+          "move bed by hole", "move bed next to hole", "move bed under hole",
+          "move bed beside hole", "move bed to window", "move bed to handle", "move bed to light",
+          "move head to hole", "move head of bed to hole", "move matchbox to hole",
+          "move matchbox by hole", "move matchbox under hole", "move mouse to hole",
+          "move mother to hole", "slide bed to hole", "slide bed by hole", "slide bed under hole",
+          "slide bed to window", "slide matchbox to hole", "slide matchbox under hole",
+          "slide matchbox by hole", "push bed to hole", "push matchbox to hole",
+          "put bed by hole", "put bed at hole", "put bed under hole", "put bed next to hole",
+          "put matchbox by hole", "put matchbox under hole", "put head by hole",
+          "put head under hole", "point at hole", "point to hole", "point through hole",
+          "point at handle", "show hole", "show mouse hole", "show hole to mouse",
+          "show mouse sea through hole", "show sea through hole", "face hole",
+          "face bed toward hole", "line up bed with hole", "move bed up to hole",
+          "move her to hole", "move matchbox near hole", "turn bed toward hole"
+        ],
+        "misses": [
+          "rim", "top", "edge", "lip", "on rim", "by rim", "at rim", "move bed to rim",
+          "put bed on rim", "lift bed", "lift mouse", "lift mother", "lift matchbox", "tip cup",
+          "turn cup", "tilt cup", "turn cup over", "roll cup", "break cup", "cut hole",
+          "make hole", "drain", "sea", "bed", "matchbox", "move bed", "slide bed",
+          "move matchbox", "slide matchbox", "floor", "quilt", "move mouse to cup",
+          "put mouse in cup", "put mother in cup", "move mother to cup", "into cup",
+          "put mouse in bed", "move mouse", "move mother", "shift bed", "cup floor", "turn bed",
+          "blow on it", "blow on it first", "blow", "blow on spoon", "blow on spoonful",
+          "blow on sea", "blow on water", "blow on soup", "blow across cup", "blow on cup",
+          "blow in cup", "blow in hole", "blow on mouse", "cool it", "cool soup", "cool it down",
+          "blow first"
+        ],
+        "miss_text": "\"Here, dear. Like this.\" The old mouse blows across the green patch on her quilt. A little fish swims out of the light. \"Now if I could just get my mouth up to that hole.\"",
+        "hint": "A cup with a sound handle would have been quite useless to her.",
+        "success": "A chin settles in the notch. 'Too much salt,' says her mother, and lies there watching it for miles. The mouse signs. The last claw lets go. On the tray down the spoons south lies the Blue Handle, loose and close enough to take in one hand."
+      }
+    ],
+    "after": "A little chin fills the hole by day. On the sill inside, a crumb rides at anchor in a spoonful of sea. The spoon steps south are firm underfoot."
+  },
+  "artifact": {
+    "id": "cup_chain_blue_handle",
+    "name": "Blue Handle",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "cup_chain_tray"},
+    "description": "A blue loop of china with a deep groove for a line. Keep it for +1 to one fishing roll at home each day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a blue loop with a white break at each end",
+    "notice_dc": -10,
+    "discovery_text": "The Blue Handle lies loose in a shallow dent in the tray. Your fingers fit right round it. You can take the Blue Handle.",
+    "daily_bonus": {
+      "action": "fish",
+      "text": "The line slips through the Blue Handle. Even the lightest bite makes the china sing."
+    },
+    "keep_effect": "You bind the Blue Handle to the end of your rod. Now you can sit well back from the bank and feel the fish try the bait, one small knock at a time.",
+    "mote_value": 7,
+    "feed_effect": "The seed grows a little blue ear. For a while you can put your ear to it and hear the wash of the sea. Then a very old voice asks for a spoon. +7 motes."
+  }
+}
