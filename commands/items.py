@@ -1,6 +1,6 @@
 """Items domain — take, drop, wear, remove, use, give, inventory."""
 
-from engine import display, dice, masterwork
+from engine import erosion, display, dice, masterwork
 from models.character import BODY_SLOTS
 
 STACK_SIZE = 5
@@ -101,6 +101,14 @@ class ItemsMixin:
         return True
 
     def cmd_take(self, args):
+        room = self.current_room()
+        pack = self.current_character().inventory
+        before = len(pack)
+        self._take_items(args)
+        if len(pack) > before:
+            erosion.work(self, room)
+
+    def _take_items(self, args):
         if not args:
             display.error("Take what?")
             return
@@ -1100,6 +1108,7 @@ class ItemsMixin:
         display.narrate("You plant the Signal Beacon into the ground. It hums to life,")
         display.narrate("a steady pulse of light anchoring this place in the void.")
         display.success(f"Beacon placed at {room.name}. {self.steward_name} can now SEEK here.")
+        display.narrate(erosion.warning(zone_data))
         self._log_event("beacon_placed", comic_weight=2, zone=zone_id)
 
     def cmd_reclaim(self, args):
