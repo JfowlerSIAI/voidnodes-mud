@@ -1,0 +1,707 @@
+{
+  "id": "penny_show",
+  "name": "Penny Show",
+  "trail": "In print",
+  "biome": "traveling paper theater",
+  "landing_clue": "A strip of pink tickets blows out of the Penny Show. Every other ticket has a bite out of it.",
+  "aspect": {"text": "Penny Show", "affinity": ["Notice"]},
+  "entry_room": "penny_show_window",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "wire", "resin"],
+  "grid": [
+    [0, 1, "penny_show_fly"],
+    [0, 2, "penny_show_sun"],
+    [1, 0, "penny_show_road"],
+    [1, 1, "penny_show_row"],
+    [1, 2, "penny_show_aisle"],
+    [1, 3, "penny_show_window"],
+    [2, 1, "penny_show_shop"]
+  ],
+  "rooms": [
+    {
+      "id": "penny_show_window",
+      "name": "The Penny Window",
+      "description": "Half a cart hangs out over the cut. One wheel turns in the dark. A strip of pink paper runs down a spoke and in at the hub. A brass thumb at the window tears you off a ticket and presses it into your hand. In small red type it says ONE PENNY FOR THE SEAT. BOTH HANDS GO IN FREE. A strip of carpet leads west into the cart. East is the skerry.",
+      "exits": {"east": "skerry_landing", "west": "penny_show_aisle"},
+      "features": [
+        {
+          "id": "penny_show_window_pink_ticket",
+          "name": "Pink Ticket",
+          "keywords": [
+            "ticket", "tickets", "print", "red type", "back of ticket", "paper", "price", "line",
+            "penny", "in print", "in the print", "type", "foot of ticket", "half price"
+          ],
+          "description": "Down at the foot in very small type it says Children half price. A child has drawn a line across the middle of a penny."
+        },
+        {
+          "id": "penny_show_window_cart_wheel",
+          "name": "Cart Wheel",
+          "keywords": [
+            "wheel", "spoke", "hub", "rim", "in hub", "in the hub", "cart", "nail", "nick",
+            "hole", "through hole", "through the hole", "light", "pink light"
+          ],
+          "description": "There's a nick in the rim where a nail came out. Each time it comes round you get a wink of pink light through the hole."
+        },
+        {
+          "id": "penny_show_window_brass_thumb",
+          "name": "Brass Thumb",
+          "keywords": [
+            "thumb", "hand", "polish", "pink nail", "thumbnail", "under thumb", "under the thumb",
+            "tip of thumb"
+          ],
+          "description": "One little pink nail on the end. The polish goes well over the edge."
+        },
+        {
+          "id": "penny_show_window_back_of_a_hand",
+          "name": "Back of a Hand",
+          "keywords": [
+            "hands", "my hand", "my hands", "both hands", "both my hands", "back of hand",
+            "on hand", "on the hand", "on hands", "on the hands", "stamps", "stamp", "pink stamp",
+            "pink stamps", "pink ink", "both stamps", "back of my hand", "back of both hands",
+            "back of hands", "backs of hands", "backs of my hands", "on my hand", "on my hands",
+            "on back of hand", "on the back of hand", "left hand", "right hand", "each hand",
+            "guest", "other hand"
+          ],
+          "description": "On the back of each hand is a little pink stamp. Both say GUEST OF THE OTHER."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_aisle",
+      "name": "The Long Aisle",
+      "description": "A hundred rows of red plush run downhill to a stage the size of a slice of bread. Each seat has an open box on its lap. A hundred little mirrors in the lids catch the light. Far up the aisle to the west, in the cheap seats, somebody winks. North a slit in the tent lets in the sun. East is the ticket window.",
+      "exits": {
+        "east": "penny_show_window",
+        "west": "penny_show_row",
+        "north": "penny_show_sun"
+      },
+      "features": [
+        {
+          "id": "penny_show_aisle_box_lid",
+          "name": "Box Lid",
+          "keywords": [
+            "boxes", "box", "little boxes", "lids", "lid", "inside box", "inside the box",
+            "in box", "in the box", "mirror", "in mirror", "in the mirror", "round mirror",
+            "round the mirror", "inside lid", "inside the lid", "under lid", "under the lid",
+            "mirrors", "wink", "somebody", "someone", "who winked", "man", "woman", "person",
+            "winking", "somebody winks", "cheap seats", "back row", "up aisle", "up the aisle",
+            "down aisle", "down the aisle", "up", "aisle", "in lid", "in the lid", "in boxes",
+            "in the boxes", "in mirrors", "in the mirrors", "open box", "open boxes",
+            "in open box", "in the open box"
+          ],
+          "description": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test."
+        },
+        {
+          "id": "penny_show_aisle_dark_stage",
+          "name": "Dark Stage",
+          "keywords": [
+            "stage", "under stage", "under the stage", "boots", "boards", "under boards",
+            "under the boards", "footlights", "pair of boots", "toes", "dark"
+          ],
+          "description": "From here you can see clear under the boards. A pair of boots stands in the dark with the toes turned out, ready to go on."
+        },
+        {
+          "id": "penny_show_aisle_other_eye",
+          "name": "Other Eye",
+          "keywords": [
+            "eye", "my eye", "my other eye", "other one", "other", "reflection", "my reflection",
+            "eyes", "both eyes", "my eyes", "own eye", "my own eye", "glass", "one eye", "in eye",
+            "in the eye"
+          ],
+          "description": "You keep both eyes open this time. A little brown wing sweeps up and down the glass at the far end of the aisle."
+        },
+        {
+          "id": "penny_show_aisle_seat_back",
+          "name": "Seat Back",
+          "keywords": [
+            "seats", "seat", "plush", "red plush", "seat backs", "back of seat",
+            "back of my seat", "my seat", "feet", "knees", "lap", "my lap", "row", "rows",
+            "red rows", "red seats", "legs"
+          ],
+          "description": "On the inside of each lid is a little round mirror set at a slant. From any seat in the house you can see who has put their feet up on the back of yours."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_sun",
+      "name": "The Night Shift",
+      "description": "A small round sun clocks in at dusk. Its whole part is to shine through a hole in a slice of Swiss cheese. By dawn the light has to be in the next hole. There's a stool here for the long wait. West is the fly loft. South is the aisle.",
+      "items": ["wire"],
+      "exits": {"west": "penny_show_fly", "south": "penny_show_aisle"},
+      "features": [
+        {
+          "id": "penny_show_sun_wood_stool",
+          "name": "Wood Stool",
+          "keywords": [
+            "stool", "seat", "under stool", "under the stool", "legs", "rung", "top",
+            "lowest rung", "heels", "marks", "scorch marks"
+          ],
+          "description": "The top is cold. On the lowest rung are two small scorch marks just far enough apart for a pair of heels."
+        },
+        {
+          "id": "penny_show_sun_swiss_cheese",
+          "name": "Swiss Cheese",
+          "keywords": [
+            "cheese", "slice", "hole", "holes", "slice of cheese", "slice of swiss cheese",
+            "through hole", "through the hole", "through cheese", "through the cheese",
+            "under hole", "under the hole", "next hole"
+          ],
+          "description": "Someone has drawn a short line in pencil under each hole. The sun has to get its chin just level with it."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_fly",
+      "name": "High Over the House",
+      "description": "From here you can see how the trick is done. Two lines run from the stage over little wheels to the handles on the sides of the last box. Each handle bears a fat iron weight. It is a long drop from the wheels to the pads of wool. East is the sun's stool. South are the cheap seats.",
+      "exits": {"east": "penny_show_sun", "south": "penny_show_row"},
+      "features": [
+        {
+          "id": "penny_show_fly_iron_weight",
+          "name": "Iron Weight",
+          "keywords": [
+            "weight", "weights", "iron weights", "bottom of weight", "base", "base of weight",
+            "flat base", "ear", "ears", "wax", "rag"
+          ],
+          "description": "On the flat base of each weight is a great big ear in low relief. Somebody has been down here with a rag to get the wax out."
+        },
+        {
+          "id": "penny_show_fly_short_ends",
+          "name": "Short Ends",
+          "keywords": [
+            "ends", "lines", "line", "knot", "two lines", "rope", "ropes", "pulleys", "pads",
+            "wool", "wheels"
+          ],
+          "description": "Halfway along each line is a knot with two short ends. For a little way up the rope they climb together."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_row",
+      "name": "The Very Last Row",
+      "description": "A high seat with a plug of pink paper in the arm. It fits the hole in your pink ticket. A box as wide as your lap, with a handle on each side. Inside is a fine copy of this house, right down to the rip in the green felt on the floor. A little hill swells under the rip. East is the aisle, north the fly loft and south the shop. A low door under the seat faces west.",
+      "exits": {
+        "east": "penny_show_aisle",
+        "north": "penny_show_fly",
+        "south": "penny_show_shop"
+      },
+      "locked_exits": {
+        "west": {
+          "target": "penny_show_road",
+          "condition": "solved:penny_show",
+          "locked_desc": "The door has a brass ear for a knob. A long bolt rests on a tiny shelf inside the ear.",
+          "open_text": "The bolt lies in the dust. The door swings wide on a bit of pink ticket."
+        }
+      },
+      "features": [
+        {
+          "id": "penny_show_row_little_house",
+          "name": "Little House",
+          "keywords": [
+            "inside box", "inside the box", "in box", "in the box", "box", "inside", "house",
+            "copy", "boxes", "last row", "under roof", "under the roof", "roof", "head", "hair",
+            "inside house", "inside the house", "in house", "in the house"
+          ],
+          "description": "Right up under the roof of the little house you can see the back of your own head. There's a bit of pink paper in your hair."
+        },
+        {
+          "id": "penny_show_row_rip_in_the_felt",
+          "name": "Rip in the Felt",
+          "keywords": [
+            "rip", "rip in felt", "tear", "felt", "green felt", "under felt", "under the felt",
+            "hill", "under rip", "under the rip", "edge", "edges", "thread", "green thread",
+            "stitches", "stitch", "bow", "bows", "through rip", "through the rip"
+          ],
+          "description": "The edges of the rip have been sewn up once with green thread. Each stitch has a little bow in it so you can undo it from below."
+        },
+        {
+          "id": "penny_show_row_pink_plug",
+          "name": "Pink Plug",
+          "keywords": [
+            "plug", "pink", "pink paper", "paper", "arm", "arm of seat", "in arm", "in the arm",
+            "on arm", "on the arm", "plug of paper", "plug of pink paper", "in plug",
+            "in the plug", "on plug", "on the plug", "type", "pink circle", "red type",
+            "bit of paper", "seat arm", "in seat", "in the seat", "armrest", "hole", "round plug",
+            "round the plug", "inside arm", "inside the arm", "letter o", "hole in ticket",
+            "round plug of pink paper", "round the plug of pink paper", "on paper",
+            "on the paper", "piece of paper", "pink dot", "pink plug of paper", "paper plug"
+          ],
+          "description": "On it, in very small red type, is the O in ONE."
+        },
+        {
+          "id": "penny_show_row_little_moth",
+          "name": "Little Moth",
+          "keywords": [
+            "moth", "her", "moth in box", "moth in last box", "brown moth", "baby moth",
+            "little brown moth", "moth wings", "claps", "clap", "cheers", "wings", "applause",
+            "last box", "very last box", "her ticket", "ticket", "ticket in box", "moth ticket",
+            "wet wings", "case", "damp wings", "free"
+          ],
+          "description": "She has eaten her way round the word FREE. She's saving it for last."
+        },
+        {
+          "id": "penny_show_row_folded_note",
+          "name": "Folded Note",
+          "keywords": [
+            "note", "inside note", "inside the note", "in note", "in the note", "in folded note",
+            "in the folded note", "letter", "paper note", "six seats", "writing", "message",
+            "writing on note", "in her coat", "invitation", "lining", "in lining",
+            "in the lining", "in coat", "in the coat", "coat", "coat lining", "her coat"
+          ],
+          "description": "In a small round hand. Please save six seats for my coat. I shall be in the lining."
+        },
+        {
+          "id": "penny_show_row_short_sleeve",
+          "name": "Short Sleeve",
+          "keywords": [
+            "sleeve", "inside sleeve", "inside the sleeve", "in sleeve", "in the sleeve",
+            "in cuff", "in the cuff", "up sleeve", "up the sleeve", "up her sleeve",
+            "inside cuff", "inside the cuff", "in my sleeve", "up my sleeve", "inside my sleeve",
+            "under sleeve", "under the sleeve", "sleeve of coat", "her sleeve", "in my cuff",
+            "in her sleeve", "under cuff", "under the cuff", "cuff", "sleeves", "patch",
+            "daylight", "teeth", "tooth marks", "patch of daylight", "bite", "hole in sleeve"
+          ],
+          "description": "Halfway up the sleeve is a little patch of daylight. Round the edge are the marks of very small teeth."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_shop",
+      "name": "The Hand Shop",
+      "description": "On a bench lie nine pairs of paper hands, all lefts. A print on the wall shows how to bring a show to a close. A whole cast bows on one broad palm. The other hand holds the edge of a green rug clear of their feet. Beyond the rug a road climbs a hill. North is the last row.",
+      "items": ["torn_fabric", "resin"],
+      "exits": {"north": "penny_show_row"},
+      "features": [
+        {
+          "id": "penny_show_shop_paper_hand",
+          "name": "Paper Hand",
+          "keywords": [
+            "hand", "hands", "paper hands", "lefts", "left hands", "pairs", "bench", "finger",
+            "middle finger", "pencil", "bump", "eighteen hands", "on back", "on the back",
+            "smallest hand", "back of hand", "fingers"
+          ],
+          "description": "On the back of the smallest hand, in pencil, is a sum. Whoever did it had to borrow a finger."
+        },
+        {
+          "id": "penny_show_shop_last_sum",
+          "name": "Last Sum",
+          "keywords": [
+            "sum", "number", "below sum", "below the sum", "under sum", "under the sum",
+            "numbers", "arithmetic", "answer", "under hand", "under the hand",
+            "back of smallest hand"
+          ],
+          "description": "Under the sum, in quite a different hand, She may go now."
+        }
+      ]
+    },
+    {
+      "id": "penny_show_road",
+      "name": "The Short Way Home",
+      "description": "Under the felt a road runs in thick gray pencil. It has a whole hill to itself. At the bend the lead is worn to a silver shine just the width of a little wheel. The road runs on past a thumbprint of a pond to the cut. Here on the near bank a flat stone comes up to your knee. The low door leads east.",
+      "exits": {"east": "penny_show_row"},
+      "features": [
+        {
+          "id": "penny_show_road_wheel_track",
+          "name": "Wheel Track",
+          "keywords": [
+            "road", "bend", "track", "wheel mark", "mark", "shine", "pencil", "hill", "dots",
+            "dot", "dark dots", "row", "gray", "wheel", "over hill", "over the hill",
+            "under felt", "under the felt", "under green felt", "under the green felt", "felt",
+            "under flap", "under the flap", "under hill", "under the hill", "under road",
+            "under the road", "on road", "on the road", "over bend", "over the bend", "rip",
+            "flap"
+          ],
+          "description": "At each full turn of the wheel a tiny bit of the gray has been spared. A row of dark dots goes up the hill and down the other side."
+        },
+        {
+          "id": "penny_show_road_hill_pond",
+          "name": "Hill Pond",
+          "keywords": [
+            "pond", "thumbprint", "thumbprint of pond", "in pond", "in the pond", "water",
+            "across pond", "across the pond", "bank", "near bank", "near the bank", "far bank",
+            "far side", "other side", "other bank", "pond water", "bottom of pond", "in water",
+            "in the water", "on water", "on the water", "thumb print"
+          ],
+          "description": "A little wind rubs a line out of the thumbprint. A fish puts it back."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Great Praise to the People Up Cheap",
+    "steps": [
+      {
+        "room": "penny_show_aisle",
+        "question": "How do you let the house know you're here?",
+        "prompt": "Across the aisle at ankle height runs a strip of pink paper. In the nearest lid an eye looks you up and down. It shuts once. All the way up the hill a hundred eyes shut once.",
+        "details": {
+          "eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "my eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "eyes": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "hundred eyes": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "own eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "nearest eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "nearest lid": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "nearest mirror": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "eye in lid": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "shut eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "eye in mirror": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "eye in box": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "all eyes": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "reflection": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "my reflection": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "in eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "one eye": "It's your own eye, a hundred seats away. You shut it to make sure. Well, that was a poor test.",
+          "strip": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "pink": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "pink strip": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "strip of pink paper": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "pink paper": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "paper": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "ankles": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "ankle": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "rope": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "across aisle": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "strip of paper": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "paper strip": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "my ankles": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "under strip": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "back of strip": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "pink ribbon": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "ribbon": "In small red type along the strip, ONE AT A TIME. The strip runs once round your ankle and back up the aisle.",
+          "ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "pink ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "my ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "on ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "back of ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "stub": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "torn end": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "ticket stub": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end."
+        },
+        "answers": [
+          "wink", "wink at eye", "wink back", "wink at eyes", "wink once", "wink one eye",
+          "wink at them", "wink at mirror", "wink at box", "wink at lid", "wink at nearest lid",
+          "wink at house", "wink to house", "return wink", "wink to them", "wink back once",
+          "wink my eye", "wink left eye", "wink right eye", "wink at somebody", "wink at stage",
+          "blink", "blink back", "blink once", "blink twice", "blink one eye", "blink eyes",
+          "blink my eyes", "blink at eye", "blink both eyes", "shut eye", "shut one eye",
+          "shut my eye", "shut eyes once", "shut eyes", "shut my eyes", "shut my eyes once",
+          "shut one eye once", "close eye", "close one eye", "close eyes", "close eyes once",
+          "close my eye", "close my eyes", "close my eyes once", "close left eye",
+          "shut left eye", "close right eye", "shut right eye", "close both eyes",
+          "shut both eyes", "close one eye once", "shut it", "shut it once", "close it", "my eye",
+          "one eye", "eyes", "wink wink", "winking", "blink at them", "bat eyes", "bat eye",
+          "shut my left eye", "shut my right eye", "close my left eye", "close my right eye",
+          "wink with one eye", "wink back at it", "return greeting", "copy eye", "copy them",
+          "answer wink", "wink at it", "wink at audience", "wink at seats", "wink at cheap seats",
+          "wink at myself", "wink at reflection"
+        ],
+        "misses": [
+          "wave", "wave back", "wave hand", "wave hands", "wave ticket", "show ticket",
+          "present ticket", "tear ticket", "tear strip", "step over paper", "step over strip",
+          "step over it", "break paper", "lift paper", "pull paper", "pull strip", "rip paper",
+          "rip ticket", "slide ticket", "ticket", "show pink ticket", "show my ticket",
+          "lift ticket", "hold up ticket", "hand over ticket", "raise hand", "raise hands",
+          "raise my hand", "put up hand", "hand up", "raise both hands", "applaud", "clap",
+          "hello", "here", "im here", "yes", "me", "shout", "cheer", "nod", "nod back", "smile",
+          "smile back", "bow", "hop", "jump", "jump over paper", "jump over strip", "duck",
+          "open box", "ring bell", "punch ticket", "punch hole", "tap box", "wave at eye",
+          "touch eye", "poke eye", "clear throat", "lift hand", "snap fingers", "show it",
+          "wave to them", "call out", "whistle", "laugh", "stand up", "put hand up", "shout here",
+          "tap mirror"
+        ],
+        "miss_text": "A hundred hands go up. Good heavens, what a lot of people still want seats.",
+        "hint": "Try the greeting you got.",
+        "success": "The strip rolls up with a snap. Your ticket has a little round hole in it now. Through the hole you can see one empty seat, all the way west."
+      },
+      {
+        "room": "penny_show_row",
+        "question": "How can the very last row get a good view of the stage?",
+        "prompt": "Far below, a pin of a king cries, \"Here the stage rises to meet the people up cheap!\" He waits. \"Here the stage rises to meet the people up cheap!\" Two lines go taut. The handles on your box kick against your knees.",
+        "details": {
+          "king": "He has a gold crown, a red nose and two bare sticks where his hands ought to be. He has quite run out of lines.",
+          "sticks": "A dab of old glue shines on each tip.",
+          "stage": "One line at each end. Both run up to the loft and back down to your box.",
+          "lines": "Each line runs over a wheel. The stage is at one end and a handle at the other.",
+          "line": "The line runs over a wheel. One end goes up as the other goes down.",
+          "handles": "Two iron grips ride in slots. Both are at the very top. There's room for a good long stroke below.",
+          "handle": "A grip of cold iron at the top of a long slot. Its mate is just like it.",
+          "slots": "A pair of long cuts down the sides of the box. At the foot of each is a little pad of wool.",
+          "box": "The roof is open. In the last row of the little house a moth in a good coat sits with a box on its lap.",
+          "in box": "A moth in a good coat sits in the last row with a box on its lap.",
+          "moth": "Its coat has six sleeves. Out of one sticks the tip of a folded note.",
+          "coat": "Six sleeves and a folded note in the cuff of the shortest.",
+          "sleeves": "A folded note sticks out of the shortest cuff.",
+          "note": "In a small round hand. Please save six seats for my coat. I shall be in the lining.",
+          "folded note": "In a small round hand. Please save six seats for my coat. I shall be in the lining.",
+          "lining": "Six pale eggs in a row. Each has a pink ticket pasted to it by one corner.",
+          "eggs": "The last egg has a crack in it. A very fine saw goes in and out.",
+          "felt": "The nap is worn off in a narrow stripe that goes up and over the hill.",
+          "hill": "One bit of the hill is shiny enough to catch the light.",
+          "door": "A brass ear sticks out from under the seat. There's a bolt on a shelf inside it.",
+          "ear": "A brass ear with a loose bolt in it. It points straight at the cheap seat.",
+          "ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "pink ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "back of ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "on ticket": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "strip of paper": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "pink paper": "On the back, in pencil, a little hill with a road over it. The road runs off the torn end.",
+          "wheel": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "hub": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "spoke": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "knot": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "through knot": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "knot in floor": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "through knot in floor": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "through hole": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "under floor": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "in hub": "Through a knot in the floor you can see the pink paper going into the hub. None comes out the other side.",
+          "hand": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my hand": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "hands": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my hands": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "palms": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my palms": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "fingers": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my fingers": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "palm": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my palm": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "back of my hand": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down.",
+          "my lap": "A groove in each handle fits your hand. The wood is worn smooth at the top, rough all the way down."
+        },
+        "answers": [
+          "pull", "pull down", "pull handles", "pull handle", "pull both", "pull both handles",
+          "pull two handles", "pull handles down", "pull handle down", "pull both handles down",
+          "pull down handles", "pull down both handles", "pull down on handles",
+          "pull down on both handles", "pull on handles", "pull on both handles",
+          "push handles down", "push down handles", "push both handles down", "press handles",
+          "press handles down", "lower handles", "lower both handles", "lower handle", "handles",
+          "both handles", "handle", "tug handles", "tug both handles", "yank handles",
+          "pull lines", "pull both lines", "pull ropes", "pull cords", "raise stage",
+          "bring stage up", "hoist stage", "pull both handles down at once",
+          "push down both handles", "pull both down", "press both handles down",
+          "push down on handles", "pull handles down together", "weigh down handles",
+          "slide both handles down", "pull both at once", "lift stage with handles",
+          "haul on handles", "press both down", "move handles down"
+        ],
+        "misses": [
+          "lift handles", "raise handles", "lift handle", "push handles up", "turn handles",
+          "turn handle", "pull left handle", "pull right handle", "pull one handle",
+          "left handle", "right handle", "clap", "applaud", "cheer", "lower box", "lift box",
+          "raise box", "push box down", "pull box up", "box up", "box down", "pull box",
+          "pull down box", "tilt box", "raise handles up", "lift handles up", "push both up",
+          "lift both handles", "push handles", "push box", "tilt stage", "push handles together",
+          "lift stage", "pull one", "raise both handles", "open box", "lift seat", "raise seat",
+          "move seat", "tip seat", "stand on seat", "pull on seat", "push seat", "lift chair",
+          "turn box over"
+        ],
+        "miss_text": "One end of the stage hops. The king slides the length of his realm on his seat. Both grips settle back at the tops of their slots.",
+        "hint": "Over a wheel, the best way to send one end to the roof is to send the other to the floor.",
+        "success": "The weights sink into wool. Up sails the stage, past a hundred rows of noses, to fit in the open top of your box. The king holds out two bare sticks to you. 'Mind the gap,' he says. 'I lost a good pair of hands down there.'"
+      },
+      {
+        "room": "penny_show_row",
+        "question": "What could the king and his whole company stand on for their bow?",
+        "prompt": "The king leans out over the lip of the stage. Behind him a cook, a horse and eight small trees crowd up to see. Just below his boot is a gap as wide as your hand. On the far lip four little dents in a row would take the tips of your fingers. The king lays his two sticks flat across the gap to show you how. They fall a good inch short.",
+        "details": {
+          "king": "He hooks his sticks over the edge and feels about with one small boot for a step.",
+          "sticks": "The two sticks curl at the tips. They'd fit round your little finger.",
+          "boot": "The sole is all over wet black ink.",
+          "boots": "The soles are all over wet black ink.",
+          "hand": "From the heel of your hand to the tips of your fingers is just the width of the gap.",
+          "hands": "One would do for a floor. You'd still have one to spare.",
+          "palm": "A good broad floor with a few lines on it. The king knows those by heart.",
+          "gap": "A hand's breadth of air. The king's boot swings in it.",
+          "stage": "The floor ends in a clean cut. No steps. The king has his eye on your hand.",
+          "lip": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "horse": "Four boots, all on the wrong feet.",
+          "cook": "He holds a pie quite flat on the palm of one hand.",
+          "trees": "One of them has put out a fresh green leaf in the heat of the lamps.",
+          "cast": "They line up in order of height. The horse cheats.",
+          "company": "They line up in order of height. The horse cheats.",
+          "hill": "A flap of green felt lies over the slope. The edge curls up like the lip of a wave.",
+          "felt": "Under a loose flap you can see a bit of gray pencil.",
+          "box": "The stage fits the top of the box to a hair. There's just room underneath for your hand.",
+          "dents": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "far lip": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "fingers": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "four dents": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "little dents": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "cups": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "shallow cups": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "finger tips": "Four shallow cups in the wood. Your thumb would hang out over the side.",
+          "fingertips": "Four shallow cups in the wood. Your thumb would hang out over the side."
+        },
+        "answers": [
+          "hand", "my hand", "hands", "my hands", "palm", "my palm", "open palm", "open hand",
+          "open my hand", "open hands", "open my hands", "hold out hand", "hold out my hand",
+          "hold hand out", "hold my hand out", "hold out hands", "hold out my hands",
+          "hold out palm", "hold out my palm", "hold palm out", "hold hand under king",
+          "hold hand under stage", "hold out finger", "extend hand", "extend my hand",
+          "extend palm", "lend hand", "lend king hand", "catch king", "cup hands", "cup my hands",
+          "put hand out", "put out hand", "put out my hand", "put hand in gap",
+          "put my hand in gap", "put hand under stage", "put hand under king",
+          "put palm under king", "bridge gap", "bridge gap with hand", "make bridge", "make step",
+          "finger", "little finger", "fit fingers", "put fingers in dents",
+          "put fingertips in dents", "lay hand flat", "hold hand flat", "hold out flat hand",
+          "stretch out hand", "reach out", "reach out hand", "palm up", "hold hand palm up",
+          "put fingers on lip", "put fingers on far lip", "put hand flat",
+          "put fingertips on lip", "lay fingers in dents", "lay fingertips in dents",
+          "hold up hand", "fit fingers in dents", "fit fingertips in dents",
+          "put my fingers in dents", "lend him hand", "palm of my hand", "hold hand over gap",
+          "hold hands out", "make bridge with hand", "bridge with hand", "hold out hand palm up",
+          "hold out both hands", "hold out both my hands", "both hands", "reach out both hands",
+          "reach out my hands", "stretch out both hands", "spread hands", "extend hands",
+          "lay my hands across gap", "hold both hands out", "hold my hands out",
+          "lend both hands", "hands across gap", "bridge with both hands", "lay hands flat",
+          "lay both hands flat", "hold hands flat", "hold both hands flat", "lay palms flat",
+          "put hands flat", "put both hands flat", "stretch hands flat", "put my hands flat",
+          "lay my hands flat", "hold my hands flat", "lay hands across gap",
+          "spread hands across gap"
+        ],
+        "misses": [
+          "clap", "clap hands", "clap my hands", "applaud", "applause", "cheer", "bow",
+          "shake hands", "shake hand", "shake sticks", "attach hands", "glue hands",
+          "paper hands", "left hands", "jump", "push king", "push little king", "push him",
+          "push cast", "nudge king"
+        ],
+        "miss_text": "The king bows too soon. His crown drops through the gap. A small bare head peers over the edge to see what it landed on. There's a need for a floor here.",
+        "hint": "The cook has a way of carrying a pie that would suit a king.",
+        "success": "The king takes hold of your little finger with both sticks. One by one they step out. On the palm of your hand the whole cast takes its bow. Even the trees bend at the waist. Now the horse is trying to nose up the loose green felt with one boot."
+      },
+      {
+        "room": "penny_show_row",
+        "question": "Where can the cast get off your hand and start for home?",
+        "prompt": "Your palm is full. The cook points to a rip in the felt on the hill. A little wheel pokes out of the rip and spins. You have one hand free.",
+        "details": {
+          "felt": "A loose green flap covers the hill. The horse has got its toe under one corner.",
+          "green felt": "A loose green flap covers the hill. The horse has got its toe under one corner.",
+          "flap": "The bit by the rip comes away as easily as the corner of a sheet.",
+          "rip": "Under the torn edge there's a road in gray pencil. A cart waits on it.",
+          "under felt": "A little cart stands on a pencil road. The shaft of the cart is just out of reach of the horse.",
+          "under flap": "A little cart stands on a pencil road. The horse can smell home.",
+          "wheel": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "cart": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "road": "A pencil road under the felt. At the bend it shines like a spoon.",
+          "hill": "The green comes off. A little gray road lies under it.",
+          "hand": "One hand full of warm feet. One free to lift the green flap.",
+          "hands": "One hand full of warm feet. One free to lift the green flap.",
+          "palm": "Eleven small shadows fall across your life line. The horse is the only one still in the sun.",
+          "cast": "They can step down as soon as the road is clear.",
+          "king": "He has tucked his sticks under his arms to keep them warm.",
+          "horse": "The horse has worked a boot under the flap. It could use a little help.",
+          "cook": "He points under the felt. His pie has a small round window in the crust.",
+          "pie": "Through the hole you see a bright yellow light. The night shift has found a second job.",
+          "hub": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "spoke": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "on wheel": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "little wheel": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "wheel hub": "A strip of pink paper comes out of the hub and runs up one spoke. The road is a shade too narrow to be a ticket.",
+          "ticket": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "pink paper": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "paper": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "pink ticket": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "on paper": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "strip of paper": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "strip": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "torn end": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "end of ticket": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "end of paper": "The torn end fits yours. Even the two halves of a little gray stone match.",
+          "stone": "A boot print too small to see whole. Half of a heel and half of a very sharp turn.",
+          "gray stone": "A boot print too small to see whole. Half of a heel and half of a very sharp turn.",
+          "little gray stone": "A boot print too small to see whole. Half of a heel and half of a very sharp turn."
+        },
+        "answers": [
+          "lift felt", "lift green felt", "lift flap", "lift green flap", "lift corner",
+          "lift edge", "lift rug", "lift carpet", "lift rip", "lift up felt", "lift up flap",
+          "raise felt", "pull felt", "pull flap", "pull up felt", "pull felt up",
+          "pull back felt", "pull felt back", "pull back flap", "pull flap back",
+          "pull back green felt", "peel felt", "peel back felt", "peel felt back",
+          "fold back felt", "fold felt back", "roll up felt", "roll back felt", "roll felt back",
+          "move felt", "move flap", "open flap", "open felt", "uncover road", "clear road",
+          "expose road", "felt", "flap", "road", "under felt", "on road", "on hill", "in cart",
+          "lower hand", "lower my hand", "lower palm", "lower cast", "set cast on hill",
+          "set them on hill", "set cast on road", "set them on road", "put cast on hill",
+          "put them on hill", "put cast on road", "put them on road", "let them off",
+          "untie bows", "undo bows", "untie bow", "undo bow", "untie little bows",
+          "undo stitches", "pull bow", "untie green bows", "loosen bows", "untie stitches",
+          "unpick stitches", "pull bows", "untie knots", "undo knots", "pull thread",
+          "undo thread", "untie green thread", "open bows", "open rip", "loosen stitches",
+          "open up felt", "lift corner of felt", "lift flap of felt", "pull off felt",
+          "undo felt", "unlace felt", "lift felt flap", "lift edge of felt", "undo green bows",
+          "loosen bow", "unpick thread", "lift flap in felt"
+        ],
+        "misses": [
+          "clap", "clap hands", "clap my hands", "applaud", "applause", "cheer", "bow",
+          "shake hands", "spin wheel", "turn wheel", "close box", "tip hand", "tip palm",
+          "tie bows", "tie bow", "sew rip", "sew felt", "mend felt", "sew up rip", "close flap",
+          "cover hill"
+        ],
+        "miss_text": "The cook sees it coming. He puts the pie over his head like a tin hat. Best get them all safe on the far side of that green flap first.",
+        "hint": "A boot has made a start. A finger under the same corner could lay bare a whole road.",
+        "success": "The green bows slip free. You lift the felt and lay your hand flat by a little pencil road. Off they go into a cart. The horse backs into the shafts of its own accord. At the top of the hill they turn for one last bow. Both your hands are free."
+      },
+      {
+        "room": "penny_show_row",
+        "question": "What does the last row owe the players for a good show?",
+        "prompt": "The trees hold their bow till their leaves brush the road. The king has his two sticks poised a hair apart. Under your seat a great brass ear strains to hear. On each of your palms is half a black star in wet ink.",
+        "details": {
+          "hands": "Two halves of a star. The tips would meet if your palms did.",
+          "palms": "The ink is still wet. You could print a whole star on each hand at once.",
+          "star": "Half on the left hand. Half on the right. The points lean in toward each other.",
+          "ink": "Black as the soles of the king's boots.",
+          "king": "He taps his sticks once, very softly, to show you how.",
+          "sticks": "They meet with a little dry crack.",
+          "trees": "Eight deep bows. A nest slips out of one tree and hangs by a thread.",
+          "nest": "In it a bird the size of a pea beats one wing against the other.",
+          "ear": "Inside the ear a brass bolt rests on a shelf as thin as a nail clipping.",
+          "brass ear": "Inside the ear a brass bolt rests on a shelf as thin as a nail clipping.",
+          "bolt": "It jumps at the least sharp sound.",
+          "door": "The brass ear on the low door is cupped toward your hands.",
+          "road": "The little wheel has worn the turn as smooth as glass.",
+          "cart": "One wheel hangs out over the edge of the hill and turns in the dark.",
+          "horse": "The horse bows last. The cart rolls up its back.",
+          "box": "In the last row of the little house a moth has all six sleeves rolled up."
+        },
+        "answers": [
+          "clap", "clap hands", "clap my hands", "clap both hands", "clap hands together",
+          "clap my hands together", "clap palms", "clap palms together", "clap for them",
+          "clap for king", "clap for cast", "clap for players", "clap loudly", "clap again",
+          "clapping", "applaud", "applaud them", "applaud cast", "applaud king",
+          "applaud players", "applaud loudly", "applause", "standing ovation", "ovation",
+          "put hands together", "put my hands together", "put palms together",
+          "bring hands together", "bring my hands together", "bring palms together",
+          "slap hands together", "slap palms together", "press palms together",
+          "press hands together", "make star", "join hands", "hands together"
+        ],
+        "misses": [
+          "bow", "bow back", "wave", "wave goodbye", "cheer", "whistle", "bravo", "encore",
+          "thank you", "thanks", "shout", "stomp", "snap fingers", "tap sticks", "knock",
+          "knock on door", "boo", "boo king", "boo cast", "boo actors", "hiss", "jeer"
+        ],
+        "miss_text": "The king blows you a kiss off the end of a stick. It lands on half a star. The other half is still waiting.",
+        "hint": "The king can do it with two sticks. You can do it with two empty hands.",
+        "success": "You clap. A black star blooms on each palm. A hundred boxes burst into cheers. In the very last one a moth gets off three good claps to your one. The bolt jumps clean out of the ear. Through the low door west you see a little Palm Stage lying loose on a stone, just the right size to take home."
+      }
+    ],
+    "after": "The box stands open. On its tiny stage two bare sticks beat time to the last few claps from the cheap seats. In the very last box a small moth sits eating its ticket. Its wings are still damp from the long climb out of its case. The low door west stands free."
+  },
+  "artifact": {
+    "id": "penny_show_palm_stage",
+    "name": "Palm Stage",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "penny_show_road"},
+    "description": "A little folding stage with two sticks that can hold a thing quite still. Keep it for +1 to one craft roll at home each day. Or feed it to the seed once for 8 motes.",
+    "hint_sensory": "a faint patter of boots on a hollow board",
+    "notice_dc": -10,
+    "discovery_text": "The Palm Stage lies loose on the flat stone by your knee. Its two sticks lift the edge so you can slip your fingers under it. You can take the Palm Stage.",
+    "daily_bonus": {
+      "action": "craft",
+      "text": "The two sticks on the Palm Stage hold the work steady. You have both hands for the tricky bit."
+    },
+    "keep_effect": "The stage folds out on your workbench. Two sticks reach up through the floor. Between them they hold a bent pin for you to set straight. The Palm Stage adds 1 to one craft roll at home each day.",
+    "mote_value": 8,
+    "feed_effect": "The seed swallows the stage. For a long time all is still. Then a leaf comes out, takes a deep bow and goes back in. +8 motes."
+  }
+}
