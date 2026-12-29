@@ -1,0 +1,530 @@
+{
+  "id": "taste_cape",
+  "name": "Taste Cape",
+  "trail": "Far shores",
+  "biome": "salt marsh",
+  "landing_clue": "Six cooks at Taste Cape roll a pat of fat uphill. One has got round to the front to slow it down.",
+  "aspect": {"text": "Taste Cape", "affinity": ["Notice"]},
+  "entry_room": "taste_cape_end",
+  "difficulty": "easy",
+  "scavenge_pool": ["frozen_water", "luminous_moss", "torn_fabric", "wire"],
+  "grid": [
+    [0, 3, "taste_cape_stool"],
+    [1, 1, "taste_cape_tip"],
+    [1, 2, "taste_cape_hood"],
+    [1, 3, "taste_cape_throat"],
+    [2, 0, "taste_cape_ice"],
+    [2, 1, "taste_cape_kitchen"],
+    [2, 3, "taste_cape_loft"],
+    [3, 1, "taste_cape_end"]
+  ],
+  "rooms": [
+    {
+      "id": "taste_cape_end",
+      "name": "The Short Pier",
+      "description": "Half a long table sticks out of the cut. Below, the bow of a little boat hangs by a rope called a painter. The loose end makes a fine brush. In the part of the sea a child has painted blue, the waves are still wet. The king went off in the stern. North the cooks still bring his dinner down the pier on wheels. South is the skerry.",
+      "exits": {"south": "skerry_landing", "north": "taste_cape_kitchen"},
+      "features": [
+        {
+          "id": "taste_cape_end_little_boat",
+          "name": "Little Boat",
+          "keywords": [
+            "boat", "bow", "in boat", "in the boat", "in bow", "in the bow", "bow of boat",
+            "on boat", "on the boat", "pier", "wind", "boy"
+          ],
+          "description": "The bow has a fine high seat for a boy to sit on and taste the wind. Just under the seat is a blue mark."
+        },
+        {
+          "id": "taste_cape_end_blue_mark",
+          "name": "Blue Mark",
+          "keywords": [
+            "mark", "seat", "under seat", "under the seat", "paint", "blue", "tongue",
+            "tongue print", "print", "under blue seat", "under the blue seat"
+          ],
+          "description": "A blue print of a tongue with a gap down the middle where the boy held a bit of string. The tip points south."
+        },
+        {
+          "id": "taste_cape_end_table_edge",
+          "name": "Table Edge",
+          "keywords": ["table", "long table", "edge", "under table", "under the table", "cut"],
+          "description": "Along the edge are six little dents in a row. You can just get your chin into one if you stand on tiptoe."
+        },
+        {
+          "id": "taste_cape_end_painted_sea",
+          "name": "Painted Sea",
+          "keywords": [
+            "sea", "ocean", "water", "sea below", "blue sea", "blue water", "painted water",
+            "painted ocean", "painted part", "blue paint", "painting", "tide", "waves", "how far",
+            "sea she painted", "sea under table", "sea under boat"
+          ],
+          "description": "The blue is still wet. A wave rolls up with a long blue curl of paint on its lip. Just before it breaks you can hear two spoons scrape the same bowl."
+        },
+        {
+          "id": "taste_cape_end_two_spoons",
+          "name": "Two Spoons",
+          "keywords": [
+            "wave", "under paint", "under the paint", "curl", "curl of paint", "lip", "under sea",
+            "under the sea", "under wave", "under the wave", "wave under table", "bowl", "spoon",
+            "spoons", "under water", "under the water", "in wave", "in the wave", "below wave",
+            "below the wave", "under blue", "under the blue", "sound", "bowl of soup",
+            "two spoons in bowl"
+          ],
+          "description": "One spoon goes all the way round. The other goes halfway to meet it."
+        },
+        {
+          "id": "taste_cape_end_paint_brush",
+          "name": "Paint Brush",
+          "keywords": [
+            "painter", "brush", "rope", "blue rope", "blue brush", "wet paint brush", "loose end",
+            "end of rope", "rope end", "end of painter", "brush on rope", "wet end", "wet rope",
+            "loose rope", "wet brush", "child", "girl"
+          ],
+          "description": "The loose end sweeps across the top of your bare foot. A little blue sea runs in between your toes."
+        },
+        {
+          "id": "taste_cape_end_four_bays",
+          "name": "Four Bays",
+          "keywords": [
+            "toes", "foot", "my foot", "feet", "my toes", "between toes", "between the toes",
+            "between my toes", "bare foot", "my bare foot", "sand", "toes of foot", "my feet",
+            "bays", "deepest bay", "bay"
+          ],
+          "description": "Four narrow bays. In the deepest one a man has drawn his boat up on the sand for the night."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_kitchen",
+      "name": "The King's Share",
+      "description": "It takes six cooks to roll a pat of fat. Each has a bit on the end of a hair to lick on the way. The cooks built a tongue as big as the king's to find out what his dinner tasted like. A pair of bare heels shows in the hide at its tip, north. West is the ice house. South is the pier.",
+      "exits": {
+        "south": "taste_cape_end",
+        "west": "taste_cape_ice",
+        "north": "taste_cape_tip"
+      },
+      "features": [
+        {
+          "id": "taste_cape_kitchen_dinner_wheel",
+          "name": "Dinner Wheel",
+          "keywords": ["wheel", "wheels", "dinner", "fat", "pat", "pat of fat"],
+          "description": "A cook has laid his ear to the side of the pat. All the way round the rim you can see where his ear has been."
+        },
+        {
+          "id": "taste_cape_kitchen_fine_hair",
+          "name": "Fine Hair",
+          "keywords": [
+            "hair", "hairs", "cook", "ear", "cooks", "behind ear", "behind the ear",
+            "behind one ear", "behind the one ear", "bald cook", "his ear", "bald head"
+          ],
+          "description": "Each cook has a hair tucked behind one ear. The bald cook has six."
+        },
+        {
+          "id": "taste_cape_kitchen_tongue_pattern",
+          "name": "Tongue Pattern",
+          "keywords": [
+            "tongue", "his tongue", "king tongue", "king's tongue", "kings tongue", "big tongue",
+            "pattern", "clear bit", "frost", "drawing", "paper", "tip", "on tongue",
+            "on the tongue", "window", "window glass", "shape", "taste", "food", "tongue of king",
+            "king"
+          ],
+          "description": "One winter the king licked the frost off the bakehouse window. The cooks laid a sheet of brown paper against the glass and drew round the clear bit."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_ice",
+      "name": "The Cold Hands",
+      "description": "The cooks sit in pairs with a lump of ice between their four hands. When the ache gets up to their elbows they put it by for the walk to the tooth. Pink prints of palms lie all over the ice. The kitchen is east.",
+      "items": ["frozen_water"],
+      "exits": {"east": "taste_cape_kitchen"},
+      "features": [
+        {
+          "id": "taste_cape_ice_palm_print",
+          "name": "Palm Print",
+          "keywords": [
+            "print", "prints", "palm", "palms", "palm prints", "pink prints", "hands", "ice",
+            "lump", "lump of ice", "on ice", "on the ice", "under ice", "under the ice", "in ice",
+            "in the ice"
+          ],
+          "description": "In one pink print the fingers are spread as wide as they will go. A much smaller hand has had a try inside it."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_tip",
+      "name": "The Tip",
+      "description": "Warm wet calf hide stretches east under a long hood. Little brass bells hang by gut from the underside. Here at the tip two deep heel marks face a stone as flat as a plate. A low rail goes all the way round the plate. Over the rail you can see right into the bow of the boat. South is the kitchen.",
+      "exits": {"south": "taste_cape_kitchen", "east": "taste_cape_hood"},
+      "features": [
+        {
+          "id": "taste_cape_tip_heel_marks",
+          "name": "Heel Marks",
+          "keywords": [
+            "mark", "marks", "heel", "heels", "heel mark", "deep heel marks", "deep marks",
+            "in heel marks", "in the heel marks", "in marks", "in the marks", "plate", "stone"
+          ],
+          "description": "On the floor of each dent sits a little boy with his arms round his knees. They have a long wait between bells."
+        },
+        {
+          "id": "taste_cape_tip_gut_line",
+          "name": "Gut Line",
+          "keywords": [
+            "under tongue", "under the tongue", "tongue", "under tip", "under the tip", "bells",
+            "under bells", "under the bells", "socks", "gut", "line", "gut cord", "underside",
+            "under hide", "under the hide", "between bells", "between the bells"
+          ],
+          "description": "Under here it is quite dry. A row of little socks hangs from the gut between the bells."
+        },
+        {
+          "id": "taste_cape_tip_blue_boat",
+          "name": "Blue Boat",
+          "keywords": [
+            "boat", "over rail", "over the rail", "over low rail", "over the low rail",
+            "below rail", "below the rail", "under rail", "under the rail", "down", "rail",
+            "past rail", "past the rail", "over edge", "over the edge", "bow", "bow of boat",
+            "in boat", "in the boat", "into boat", "into the boat", "into bow", "into the bow",
+            "pipe", "frying pan", "fat", "pan", "oat", "one oat", "child", "girl", "in bow",
+            "in the bow", "on boat", "on the boat", "boat below", "through rail",
+            "through the rail"
+          ],
+          "description": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_hood",
+      "name": "Under the Hood",
+      "description": "It is dark enough here to have two left feet. A strip of rough cloth runs under your soles from the tip in the west to the throat in the east. Two smooth spots in the cloth are just the width of a pair of big toes.",
+      "exits": {"west": "taste_cape_tip", "east": "taste_cape_throat"},
+      "features": [
+        {
+          "id": "taste_cape_hood_smooth_spot",
+          "name": "Smooth Spot",
+          "keywords": [
+            "spot", "spots", "smooth spots", "rough cloth", "strip", "strip of cloth", "stitches",
+            "stitch", "toe", "toes", "nail", "big toe", "nails", "ridge"
+          ],
+          "description": "In the dark you feel a little ridge of stitches round each spot. Someone has gone to the trouble of sewing a nail on each big toe."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_throat",
+      "name": "The Swallow",
+      "description": "Here the hide goes down a steep pitch to the end of the pier. Out past the cut a great white dish still sails on its own. A red stool stands on a high shelf north. West is the dark hood. South a single royal tooth grows up through the floor of a loft.",
+      "exits": {"west": "taste_cape_hood"},
+      "locked_exits": {
+        "south": {
+          "target": "taste_cape_loft",
+          "condition": "carry:frozen_water",
+          "locked_desc": "A fat pink gum fills the stair well around the tooth. A cook rubs his elbows. It takes a good lump of frozen water to make the gum draw back. The ice house is west under the hood, west to the tip, south and west.",
+          "open_text": "The tooth feels the frozen water right through your pack. An ache shoots up nine feet of ivory. The gum shrinks back into a neat pink roll and a cook slips a bread board under it. You still have your ice."
+        },
+        "north": {
+          "target": "taste_cape_stool",
+          "condition": "solved:taste_cape",
+          "locked_desc": "The shelf is well above your head. Its little flight of steps hangs by a gut cord from the last bell in the throat."
+        }
+      },
+      "features": [
+        {
+          "id": "taste_cape_throat_white_dish",
+          "name": "White Dish",
+          "keywords": [
+            "dish", "great white dish", "in dish", "in the dish", "rim", "out past cut", "spoon",
+            "in spoon", "in the spoon", "line", "loaves", "rag", "under rag", "under the rag",
+            "in white dish", "in the white dish"
+          ],
+          "description": "A spoon trails astern on a long line. At the deep end of the spoon six loaves are rising under a clean white rag."
+        },
+        {
+          "id": "taste_cape_throat_stern",
+          "name": "Stern",
+          "keywords": [
+            "boat", "little boat", "back of boat", "king", "in boat", "in the boat", "out to sea",
+            "under dish", "under the dish", "on water", "on the water", "hands", "hands of king",
+            "king in boat", "in hands", "in the hands", "his hands", "in his hands", "lap",
+            "in lap", "in the lap", "child", "girl", "in his lap", "palm", "palms", "kings hands",
+            "king's hands", "in little boat", "in the little boat", "in palm", "in the palm",
+            "in his palm", "girl with brush", "blue heel", "prints", "heel print", "heel prints"
+          ],
+          "description": "Far out on the water rides the stern of a little boat. The king sits quite still with his hands in his lap. A blue heel print lies in the palm of each."
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_loft",
+      "name": "The Hollow Tooth",
+      "description": "A whole school of cooks once sat in this tooth. In the soft part each child cut a picture of a bell with a bit of wool round its tongue. Under it the rule is cut deep. \"For drill only. At dinner the brass must kiss the brass.\" The stair goes north to the throat.",
+      "exits": {"north": "taste_cape_throat"},
+      "features": [
+        {
+          "id": "taste_cape_loft_school_bench",
+          "name": "School Bench",
+          "keywords": [
+            "bench", "school", "tooth", "inside tooth", "inside the tooth", "soft part",
+            "pictures", "picture", "words", "on tooth", "on the tooth", "row", "back row",
+            "ridge", "under bench", "under the bench", "under seat", "under the seat",
+            "under school bench", "under the school bench", "behind bench", "behind the bench"
+          ],
+          "description": "The back row sat on a ridge of hard white tooth. Low down behind it, cut in the wood, WHO TELLS THE COOK IT IS TIME TO EAT?"
+        }
+      ]
+    },
+    {
+      "id": "taste_cape_stool",
+      "name": "The Red Stool",
+      "description": "The seat is worn down in two small rounds. From here you can see into every kitchen on the spit. Each cook has a red stool tucked under the bench. A thin shelf just right for a bare foot runs along the edge of the cut. The steps go south.",
+      "exits": {"south": "taste_cape_throat"},
+      "features": [
+        {
+          "id": "taste_cape_stool_red_stool",
+          "name": "Red Stool",
+          "keywords": [
+            "stool", "seat", "rounds", "two rounds", "under stool", "under the stool",
+            "under seat", "under the seat", "stools", "red stools"
+          ],
+          "description": "The two worn rounds are a long way apart for one small bottom. Each has a little hole at the back for a fishing pole."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Grain to His Taste",
+    "steps": [
+      {
+        "room": "taste_cape_tip",
+        "question": "How can one grain of salt reach all the little bells at the tip?",
+        "prompt": "You try a grain of salt on the hide. One bell gives such a high hard cry it sits you down in a puddle. The grain bounces back onto the flat stone. A short stone roller lies across it. Fine holes in the plate lead to the bells.",
+        "details": {
+          "salt": "One white cube. It will sit quite snug on top of any one of the holes.",
+          "grain": "The grain is as big as a die. A little white dust has come off one corner.",
+          "grain of salt": "The grain is as big as a die. A little white dust has come off one corner.",
+          "cube": "One corner is worn to a fine white dust.",
+          "dust": "A bit blows down two holes. Two high sweet notes rise out of the hide.",
+          "white dust": "A bit blows down two holes. Two high sweet notes rise out of the hide.",
+          "stone": "The stone is rough on top. The roller has worn a shallow track across it.",
+          "plate": "The plate is full of holes too small for a whole grain.",
+          "flat stone": "The plate is full of holes too small for a whole grain.",
+          "holes": "A fine white dust sifts through them when the wind blows.",
+          "hole": "A pin could go through. A grain of salt could not.",
+          "roller": "A heavy little stone log with a grip at each end. Each grip has room for five toes.",
+          "stone roller": "A heavy little stone log with a grip at each end. Each grip has room for five toes.",
+          "grips": "Ten little hollows. One has a corn pad in it.",
+          "bells": "Each hangs under a hole. The one that got the whole grain is still shaking.",
+          "bell": "A very small bell with a very large opinion of salt.",
+          "hide": "The hide gives under you like the skin on hot milk.",
+          "puddle": "It tastes of the sea. A folded note floats in it, dry inside.",
+          "note": "\"When I am king I shall have my dinner here with my feet in.\" The K wears a crown. On the back is a map.",
+          "folded note": "\"When I am king I shall have my dinner here with my feet in.\" The K wears a crown. On the back is a map.",
+          "map": "Two bare feet. Between the toes of the left one is a drawing of a blue boat.",
+          "boat": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "rail": "A hand rail at just the right height for a cook flat on his back.",
+          "heels": "The heels dug in hard. The toes seem to have had work to do.",
+          "heel marks": "The heels dug in hard. The toes seem to have had work to do.",
+          "drawing": "There is a table in the boat and a chair at either end. Both chairs are red.",
+          "map of boat": "There is a table in the boat and a chair at either end. Both chairs are red.",
+          "blue boat": "There is a table in the boat and a chair at either end. Both chairs are red.",
+          "in drawing": "There is a table in the boat and a chair at either end. Both chairs are red.",
+          "in blue boat": "There is a table in the boat and a chair at either end. Both chairs are red.",
+          "bow": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "in boat": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "over rail": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "in bow": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "little boat": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "bow of boat": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "child": "A child is frying one oat in the bowl of a pipe. Every so often she tips the pan and runs the hot fat up the sides.",
+          "pipe": "She has a fork all ready. One tine.",
+          "pan": "She has a fork all ready. One tine.",
+          "oat": "She has a fork all ready. One tine.",
+          "fork": "She has a fork all ready. One tine.",
+          "in pipe": "She has a fork all ready. One tine.",
+          "in pan": "She has a fork all ready. One tine.",
+          "bowl": "She has a fork all ready. One tine.",
+          "bowl of pipe": "She has a fork all ready. One tine.",
+          "on map": "Two bare feet. Between the toes of the left one is a drawing of a blue boat."
+        },
+        "answers": [
+          "roll", "roller", "stone roller", "roll salt", "roll grain", "roll grain of salt",
+          "roll over salt", "roll over grain", "roll roller", "roll roller over salt",
+          "roll stone roller", "push roller", "push stone roller", "push roller over salt",
+          "roller on salt", "roller on grain", "stone roller on salt", "grind", "grind salt",
+          "grind grain", "grind grain of salt", "grind cube", "grind salt with roller",
+          "grind grain with roller", "grind salt on stone", "grind it", "crush", "crush it",
+          "crush salt", "crush grain", "crush cube", "crush grain of salt",
+          "crush salt with roller", "crush grain with roller", "smash salt", "smash grain",
+          "break salt", "break grain", "powder salt", "mill salt"
+        ],
+        "misses": [
+          "salt", "grain", "taste", "taste salt", "taste grain", "lick salt", "ring bell",
+          "ring bells", "jump", "jump on salt", "stomp", "stomp on salt", "step on salt",
+          "kick salt", "push salt", "sprinkle salt", "spread salt", "put salt in hole",
+          "put salt on plate", "blow", "blow salt", "blow on salt", "dissolve salt",
+          "dissolve grain", "dissolve grain of salt", "lick grain", "melt salt", "throw salt",
+          "salt water", "dissolve salt in spit", "push salt through holes",
+          "push salt into holes", "push through holes", "push salt through",
+          "push grain through holes", "force salt through holes", "press salt through holes",
+          "push salt into hole", "press salt into holes", "push grain through hole"
+        ],
+        "miss_text": "One more high shriek. A cook leans over the rail and puts a small dry towel on your head. The grain needs to be in a great many places at once.",
+        "hint": "How much smaller than a hole is the dust on the roller?",
+        "success": "Under your feet the roller goes over the little cube. A hundred high notes rise together, soft as steam. So that is salt. A cook tries a pinch of sugar. A hundred low notes hum in your heels. East under the hood two little cakes of dust wait in the dark, one for each foot."
+      },
+      {
+        "room": "taste_cape_hood",
+        "question": "Under the hood, which foot has the salt?",
+        "prompt": "A cook slips a cake under each foot. The left one gives a low hum that goes up your shin. The right one sings high and clear. A warm hand waits at each ankle for you to lift the foot with the salt.",
+        "details": {
+          "foot": "Your left heel hums low. Your right toes sing high.",
+          "feet": "Your left heel hums low. Your right toes sing high.",
+          "toes": "The right ones sing just as high as the salt at the tip.",
+          "left": "A low hum. You feel it well up past the knee.",
+          "left foot": "The low sweet hum of the cook's pinch of sugar.",
+          "left heel": "The low sweet hum of the cook's pinch of sugar.",
+          "right": "A thin high song. You heard it first in a great deal of pain.",
+          "right foot": "A thin high song. You heard it first in a great deal of pain.",
+          "right toes": "The same high notes that rose from the white dust at the tip.",
+          "cakes": "Both cakes are round. Both are fine as flour. In the dark all flour is black.",
+          "cake": "A little dry disk. The edge comes apart at a touch.",
+          "salt": "Even in the dark you can recall the high cry of that first whole grain.",
+          "sugar": "The cook's pinch of sugar made the low notes hum.",
+          "hands": "There is a ring of pie dough on each thumb.",
+          "ankles": "A cook has one hand round each. You can feel him try to keep still.",
+          "hood": "It smells of all the hot dark places a loaf has been.",
+          "cloth": "A path for bare feet. A little way east the cloth starts to slope."
+        },
+        "answers": [
+          "right", "right foot", "right one", "right cake", "right side", "right toes",
+          "right leg", "right ankle", "salt right", "salt on right", "salt under right foot",
+          "high", "high one", "high note", "high notes", "lift right", "lift right one",
+          "lift right foot", "lift my right foot", "lift right leg", "lift right ankle",
+          "lift right toes", "raise right", "raise right foot", "raise my right foot",
+          "raise right leg", "point right", "point to right", "point to right foot",
+          "choose right", "choose right foot", "wiggle right toes"
+        ],
+        "misses": [
+          "left", "left foot", "left one", "left cake", "left side", "left toes", "left leg",
+          "left ankle", "salt left", "salt on left", "low", "low one", "low note", "lift left",
+          "lift left foot", "lift my left foot", "lift left leg", "raise left", "raise left foot",
+          "raise my left foot", "point left", "point to left foot", "choose left",
+          "choose left foot", "both", "both feet", "lift both feet", "lick toes", "lick foot",
+          "lick both feet", "lick both toes", "lick my feet", "taste both feet", "taste toes",
+          "lick both heels", "lick big toe"
+        ],
+        "miss_text": "The cook licks your left heel. He gives it a second lick for his own sake. Sugar. He pats the cakes back into shape. The low hum is still on the left.",
+        "hint": "Which sound sat you down in the puddle before you learned to make it soft?",
+        "success": "The cook dusts your right foot over a pot. Six cooks dip six hairs in the broth. Five nod. The last points east to the throat. Out there the high song of salt ends in a soft little cough."
+      },
+      {
+        "room": "taste_cape_throat",
+        "question": "What cuts short the high note of the last salt bell in the throat?",
+        "prompt": "A row of salt bells runs down the slope. Each sings high as a drop of broth goes by. The last gives a dull cough. Its little brass tongue wears a blue wool scarf with two long ends. A gut cord runs from the bell to the steps.",
+        "details": {
+          "bell": "The last bell is sound. A blue thread sticks out under its lip.",
+          "last bell": "The last bell is sound. A blue thread sticks out under its lip.",
+          "salt bell": "The little tongue swings all the way to the brass wall. You hear a soft cough.",
+          "bells": "All alike down to the small brass tongues. Only the last is dressed for winter.",
+          "salt bells": "All alike down to the small brass tongues. Only the last is dressed for winter.",
+          "tongue": "A bead of brass on a bit of gut. The wool is wound twice round the bead and tied in a bow.",
+          "brass tongue": "A bead of brass on a bit of gut. The wool is wound twice round the bead and tied in a bow.",
+          "clapper": "A small brass bead in a warm blue scarf. It could strike the bell bare.",
+          "bead": "Two small eyes have been scratched on it just above the scarf.",
+          "wool": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "blue wool": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "scarf": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "blue scarf": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "blue wool scarf": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "thread": "One long end of a bow in the wool.",
+          "blue thread": "One long end of a bow in the wool.",
+          "ends": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "bow": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "knot": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "cord": "The gut is taut. One good clear note would shake the steps loose.",
+          "gut cord": "The gut is taut. One good clear note would shake the steps loose.",
+          "steps": "Folded like a fan under the shelf. The last bell holds them up.",
+          "broth": "A fleck of fat sails by with a whole pepper bush on it.",
+          "tooth": "A little stair goes up the side of it. The tooth has a school room inside.",
+          "stool": "Someone has set a white saucer on the seat. You can just see the rim.",
+          "red stool": "Someone has set a white saucer on the seat. You can just see the rim.",
+          "wool scarf": "A loose bow holds it on. The wool is heavy with broth. Both ends have been sucked quite dry.",
+          "long ends": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "little knot": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "end": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "both ends": "One end is tied in a little knot to tell it from the other. Two cooks share this bell.",
+          "hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "his hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in his hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "lap": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in lap": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "child": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "girl": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in his lap": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "palm": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "palms": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "king": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "kings hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "king's hands": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "stern": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "little boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "back of boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in little boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "on water": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "king in boat": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "out to sea": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "under dish": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "hands of king": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in palm": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "in his palm": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "girl with brush": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "blue heel": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath.",
+          "prints": "The king sits quite still in the stern of a little boat. Between his thumbs, a thin blue line. The line goes up and down with his breath."
+        },
+        "answers": [
+          "wool", "blue wool", "scarf", "blue scarf", "blue wool scarf", "bow", "untie",
+          "untie wool", "untie blue wool", "untie scarf", "untie blue scarf",
+          "untie blue wool scarf", "untie bow", "untie knot", "untie ends",
+          "untie wool from bell", "untie scarf from tongue", "undo bow", "undo knot",
+          "undo scarf", "undo wool", "unwind wool", "unwrap wool", "unwrap scarf",
+          "unwrap tongue", "unwrap clapper", "strip wool", "free tongue", "free clapper",
+          "pull wool", "pull blue wool", "pull scarf", "pull blue scarf", "pull bow", "pull end",
+          "pull one end", "pull either end", "pull ends", "pull long end", "pull thread",
+          "pull blue thread", "pull wool off", "pull off wool", "pull off scarf", "tug wool",
+          "tug scarf", "tug end", "tug bow", "tug thread", "loosen bow", "loosen scarf",
+          "loosen wool", "cut wool", "cut scarf"
+        ],
+        "misses": [
+          "ring", "ring bell", "ring last bell", "ring bells", "ring salt bell", "strike bell",
+          "hit bell", "shake bell", "tap bell", "tune bell", "tune last bell", "pull bell",
+          "pull tongue", "pull clapper", "pull cord", "pull gut cord", "pull steps", "salt",
+          "add salt", "more salt", "suck wool", "suck scarf", "suck end", "suck broth", "cough",
+          "taste broth", "suck ends"
+        ],
+        "miss_text": "A little more broth comes out of the wool. The bell coughs. From a kitchen far down the spit comes a polite little cough in reply.",
+        "hint": "The cooks put something soft between two bits of brass when the children have a lesson.",
+        "success": "The scarf comes loose. One high clear note runs out over the cut. In all the little kitchens on the spit a bell rings once in reply. The steps fan out to the north. On the red stool above sits a white saucer with one hot seed of rye in a dab of cold fat. Beside it lies the Salt Chime, loose and small enough to take."
+      }
+    ],
+    "after": "The last bell swings bare. The steps stand open to the red stool north. The great white dish draws up beside the stern of a little boat. The king opens his hands and a girl steps out with her brush."
+  },
+  "artifact": {
+    "id": "taste_cape_chime",
+    "name": "Salt Chime",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "taste_cape_stool"},
+    "description": "A brass bell as small as a grain of salt. Keep it for +1 to one heal roll at home each day. Only one bonus can count on a roll. Or feed it to the seed once for 8 motes.",
+    "hint_sensory": "a high clear note in a white saucer",
+    "notice_dc": -10,
+    "discovery_text": "You sit on the red stool and eat one hot seed of rye with a dab of cold fat. It cracks between your teeth. All down the spit the cooks sit down to theirs. The Salt Chime lies loose in the saucer on your knee. You can take the Salt Chime.",
+    "daily_bonus": {
+      "action": "heal",
+      "text": "The Salt Chime sings against the spoon. Just that much salt in the warm water."
+    },
+    "keep_effect": "You sew the Salt Chime into the hem of a clean cloth. It gives a little cry when you wring the cloth out. Once a day at home it can add 1 to a heal roll.",
+    "mote_value": 8,
+    "feed_effect": "The seed rolls the little bell about in its mouth till all the salt is gone. Deep in the rock a table leg takes root. There will be room at both ends. +8 motes."
+  }
+}
