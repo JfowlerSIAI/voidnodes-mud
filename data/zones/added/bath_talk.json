@@ -1,0 +1,510 @@
+{
+  "id": "bath_talk",
+  "name": "Bath Talk",
+  "trail": "In print",
+  "biome": "hot springs on a drowned border",
+  "landing_clue": "At Bath Talk a wet floorboard stands in the street with its thumb out.",
+  "aspect": {"text": "Bath Talk", "affinity": ["Notice"]},
+  "entry_room": "bath_talk_cab",
+  "difficulty": "easy",
+  "scavenge_pool": ["resin", "torn_fabric", "luminous_moss"],
+  "grid": [
+    [0, 1, "bath_talk_lesson"],
+    [0, 2, "bath_talk_sill"],
+    [1, 0, "bath_talk_pine"],
+    [1, 1, "bath_talk_foot"],
+    [1, 2, "bath_talk_pool"],
+    [2, 1, "bath_talk_coats"],
+    [2, 2, "bath_talk_laundry"],
+    [3, 1, "bath_talk_cab"]
+  ],
+  "rooms": [
+    {
+      "id": "bath_talk_cab",
+      "name": "The Cab Stand",
+      "description": "A cab with a bit of red in the glass noses along the curb. A wet floorboard on two little wheels beats it to the door. Its one fare is a small red flower, one petal short. A pencil sticks out from behind its ear. North, steam pours out of the coat room. South is the landing.",
+      "exits": {"south": "skerry_landing", "north": "bath_talk_coats"},
+      "features": [
+        {
+          "id": "bath_talk_cab_red_flower",
+          "name": "Red Flower",
+          "keywords": [
+            "flower", "small red flower", "fare", "pencil", "ear", "flower head", "head",
+            "carnation", "pencil behind ear", "little red flower", "behind ear", "behind the ear"
+          ],
+          "description": "The flower has drawn an ear on the side of its head to keep the pencil in."
+        },
+        {
+          "id": "bath_talk_cab_cab_window",
+          "name": "Cab Window",
+          "keywords": [
+            "cab", "window", "glass", "red glass", "seat", "in cab", "in the cab", "in window",
+            "in the window", "through glass", "through the glass", "through window",
+            "through the window", "hat", "in hat", "in the hat", "rain", "nose", "spot",
+            "clear spot", "on seat", "on the seat"
+          ],
+          "description": "A small nose has rubbed a clear spot in the red glass. On the seat below it a hat lies upside down with a little rain in it."
+        },
+        {
+          "id": "bath_talk_cab_wet_board",
+          "name": "Wet Board",
+          "keywords": [
+            "board", "floorboard", "wet floorboard", "wheels", "little wheels", "side of board",
+            "edge"
+          ],
+          "description": "A girl has kept a record of her height along one edge. The last mark goes straight across the board and a little way up the wheel."
+        },
+        {
+          "id": "bath_talk_cab_wheel_mark",
+          "name": "Wheel Mark",
+          "keywords": [
+            "wheel", "height", "mark", "line", "pencil line", "last mark", "other side of wheel"
+          ],
+          "description": "On the other side of the wheel the pencil line runs off into the street."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_coats",
+      "name": "The Coat Room",
+      "description": "The border runs down the middle of a bench. On this side of it people part their lips. On the far side a row of little dark words drips on the tiles. The translator sits astride the line in a towel. A wheel track runs in under the bench and out again. North are the foot baths, east the wash, south the street.",
+      "exits": {
+        "south": "bath_talk_cab",
+        "north": "bath_talk_foot",
+        "east": "bath_talk_laundry"
+      },
+      "features": [
+        {
+          "id": "bath_talk_coats_bench_end",
+          "name": "Bench End",
+          "keywords": [
+            "bench", "under bench", "under the bench", "end", "track", "wheel track", "wheel",
+            "border", "line", "under towel", "under the towel", "towel", "row", "on tiles",
+            "on the tiles", "tiles", "words", "dark words"
+          ],
+          "description": "A drop has come off a word and rolled under the bench. A little red wheel has gone right through it. Now we can read it on both sides."
+        },
+        {
+          "id": "bath_talk_coats_red_thread",
+          "name": "Red Thread",
+          "keywords": [
+            "strip", "name", "red", "whose", "whose moon", "white strip", "little strip",
+            "name strip", "strip of cloth", "name tag", "label", "tag", "on strip",
+            "on the strip", "little white strip", "name tape", "other side", "back of strip",
+            "back of name tag", "red word", "button", "under strip", "under the strip",
+            "back of cloth", "white cloth", "question", "word in red", "red letters"
+          ],
+          "description": "The red thread goes all the way through the cloth. On the other side of the question a child has sewn a little button. It fits the hole in every coat."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_laundry",
+      "name": "The Night Wash",
+      "description": "Two shirts float face down in a tub. A boy calls out 'Your shirt!' and one swims to his brother. 'My shirt!' The other swims to him. Then they change sides and do it all over again. Through a grate in the north wall you can hear a woman singing in the deep bath. Out of the drain comes the end of a song. The bench is west.",
+      "exits": {"west": "bath_talk_coats"},
+      "features": [
+        {
+          "id": "bath_talk_laundry_shirt_cuff",
+          "name": "Shirt Cuff",
+          "keywords": [
+            "shirt", "shirts", "cuff", "cuffs", "tub", "in tub", "in the tub", "sleeve",
+            "sleeves", "ends", "boys", "boy", "fists", "fist", "wash", "in wash", "in the wash",
+            "in night wash", "in the night wash", "laundry", "suds", "water", "in water",
+            "in the water", "under water", "under the water"
+          ],
+          "description": "One boy has sewn up the ends of his sleeves. Each time his shirt comes back it brings him two good fists of water."
+        },
+        {
+          "id": "bath_talk_laundry_grate",
+          "name": "Grate",
+          "keywords": [
+            "wall", "north wall", "through grate", "through the grate", "woman", "in grate",
+            "in the grate", "under grate", "under the grate", "last note", "note", "top", "voice",
+            "scratch", "bath", "little one", "both boys"
+          ],
+          "description": "The woman sings a long way up and stops just short of the top. Both boys put in the last note. \"Stay till they go home,\" says the little one. \"You can hear the bath scratch its back.\""
+        },
+        {
+          "id": "bath_talk_laundry_drain",
+          "name": "Drain",
+          "keywords": [
+            "in drain", "in the drain", "down drain", "down the drain", "through drain",
+            "through the drain", "into drain", "into the drain", "song", "listen", "end of song",
+            "end", "singing", "verse", "last verse", "old song", "echo", "same word", "other end",
+            "drain hole", "plug", "word", "music", "sound", "words", "last word", "tune",
+            "last line", "drain pipe", "pipe", "down pipe", "down the pipe"
+          ],
+          "description": "Down the drain the woman is still singing the last verse. The boys have gone on to the next. Once in a great while they all come out on the same word."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_foot",
+      "name": "The Foot Baths",
+      "description": "Six stone feet stand in six bowls of hot water. A seventh bowl is full of little wet bars of soap. North, a path of thick glass leads to the school. West is the pine room. East, black and white tiles run into the deep bath. The bench is south.",
+      "exits": {
+        "west": "bath_talk_pine",
+        "east": "bath_talk_pool",
+        "south": "bath_talk_coats"
+      },
+      "locked_exits": {
+        "north": {
+          "target": "bath_talk_lesson",
+          "condition": "carry:resin",
+          "locked_desc": "You put a foot on the glass. It comes all the way back to yesterday. A print of your bare heel is still there. The bathers dab their soles with resin from the pine room west.",
+          "open_text": "One dab from the resin in your pack. Out of the soap comes a seventh stone foot. Your foot sticks so well that when you lift your knee the whole stair comes up like a fan. It folds flat into a fine rough path of glass edges. The stone foot sails off on its soap."
+        }
+      },
+      "features": [
+        {
+          "id": "bath_talk_foot_stone_foot",
+          "name": "Stone Foot",
+          "keywords": [
+            "foot", "feet", "stone feet", "toes", "bowl", "bowls", "toe", "big toe", "nail",
+            "toenail", "in bowl", "in the bowl", "first bowl", "paint", "wall"
+          ],
+          "description": "In the first bowl a big toe sticks out of the water. Someone has painted a little pink nail on the stone and a much bigger one on the wall behind it."
+        },
+        {
+          "id": "bath_talk_foot_soap_bars",
+          "name": "Soap Bars",
+          "keywords": [
+            "soap", "bars", "soap bar", "bar of soap", "bar", "little wet bars", "wet bars",
+            "bars of soap", "wet bars of soap", "wet soap", "little bars of soap", "little bars",
+            "soap dish", "seventh", "seventh bowl", "in seventh bowl", "in the seventh bowl",
+            "seventh foot", "bowl of soap", "lather", "suds", "bubbles"
+          ],
+          "description": "The bars have been worn into the shapes of toes. Eleven of them. Each has a little moon of white foam at the tip."
+        },
+        {
+          "id": "bath_talk_foot_eleventh_toe",
+          "name": "Eleventh Toe",
+          "keywords": [
+            "eleventh", "last toe", "11th toe", "eleventh bar", "eleven", "11", "spare toe",
+            "extra toe", "toe eleven", "last bar", "last bar of soap", "last one", "soap toe",
+            "toe tag", "tag", "price", "price tag", "label", "eleven toes", "toe of soap",
+            "eleventh toe in bowl", "spare", "soap toes"
+          ],
+          "description": "A price tag dangles from the tip on a short white thread. On one side, ONE CENT. On the other, RETURN FOR A PENNY."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_pine",
+      "name": "The Pine Room",
+      "description": "A pine grows through the hot floor. Clear beads of resin swell along a cut in the bark. Six bare prints lead east to the foot baths. A seventh, quite deep, has the maker's price cut in the heel.",
+      "items": ["resin"],
+      "exits": {"east": "bath_talk_foot"},
+      "features": [
+        {
+          "id": "bath_talk_pine_heel_print",
+          "name": "Heel Print",
+          "keywords": [
+            "print", "prints", "heel", "seventh print", "price", "prices", "cents", "five cents",
+            "on floor", "on the floor", "floor", "toes"
+          ],
+          "description": "Five cents. In the soft floor just past the heel you can make out a second price, one cent a toe."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_lesson",
+      "name": "The School for Two",
+      "description": "Two desks face each other across a ditch of warm water. On one desk a slate reads 'My duck.' A little wood duck sits on the slate. On the other it reads 'My duck!' The duck is in the arms of a child. The glass path runs south.",
+      "exits": {"south": "bath_talk_foot"},
+      "features": [
+        {
+          "id": "bath_talk_lesson_desk",
+          "name": "Desk",
+          "keywords": [
+            "desks", "under desk", "under the desk", "under desks", "under the desks", "ditch",
+            "water", "school", "both desks", "hollow", "toe", "big toe", "under my desk",
+            "under other desk", "under the other desk", "across ditch", "across the ditch",
+            "in ditch", "in the ditch"
+          ],
+          "description": "Under each desk a bare big toe has worn a hollow in the wood. You have to reach quite a way across the ditch to get your toe into the one under your own desk."
+        },
+        {
+          "id": "bath_talk_lesson_wood_duck",
+          "name": "Wood Duck",
+          "keywords": [
+            "duck", "wooden duck", "my duck", "holes", "two holes", "in holes", "in the holes",
+            "bird", "back of duck", "wood", "wings"
+          ],
+          "description": "The duck has two small holes in its back. A child has put her fingers in them to feel what it would be like to have a pair of wings."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_pool",
+      "name": "The Deep Bath",
+      "description": "A cut the width of a saw runs down the bath from the high window to your feet. Two half tubs, two brass rims. On the far rim sits a woman with her wet braid in her lap. A pair of stone lips makes a spout on each side of the cut. West are the foot baths. North is the window sill.",
+      "exits": {"west": "bath_talk_foot"},
+      "locked_exits": {
+        "north": {
+          "target": "bath_talk_sill",
+          "condition": "solved:bath_talk",
+          "locked_desc": "The sill is a long way up. Two brass pans hang overhead on cords. Each has a round dent just the size of a moon. A flight of cork steps floats on its side against the wall."
+        }
+      },
+      "features": [
+        {
+          "id": "bath_talk_pool_brass_rim",
+          "name": "Brass Rim",
+          "keywords": [
+            "rim", "rims", "brass rims", "cut", "gap", "on rim", "on the rim", "in ear",
+            "in the ear", "mouth", "ear", "near rim", "near the rim", "hole", "in gap",
+            "in the gap", "across cut", "across the cut"
+          ],
+          "description": "On the near rim someone has scratched a small ear. Across the cut, just where the hole in the ear ought to be, is a small round mouth."
+        },
+        {
+          "id": "bath_talk_pool_wet_tracks",
+          "name": "Wet Tracks",
+          "keywords": [
+            "under tub", "under the tub", "under tubs", "under the tubs", "under bath",
+            "under the bath", "floor", "wall", "far wall", "tracks", "footprints", "brass feet",
+            "feet", "short tracks", "brush", "stiff brush", "on wall", "on the wall",
+            "below tubs", "below the tubs", "under half tubs", "under the half tubs",
+            "two sets of tracks", "short wet tracks", "floor under tub", "under both tubs",
+            "under the both tubs", "across floor", "across the floor", "across room",
+            "across the room"
+          ],
+          "description": "Two sets of short wet tracks lead from the tubs to the far wall and back. On the wall, at the height of a big brass rim, someone has fixed a good stiff brush."
+        }
+      ]
+    },
+    {
+      "id": "bath_talk_sill",
+      "name": "The Dry Inch",
+      "description": "There is just one dry inch between the two panes. A strip of clean felt runs along it at waist height. Below the glass the cab and the floorboard race neck and neck in a pool of red light. The cork steps lead south to the bath.",
+      "exits": {"south": "bath_talk_pool"},
+      "features": [
+        {
+          "id": "bath_talk_sill_window_pane",
+          "name": "Window Pane",
+          "keywords": [
+            "window", "pane", "panes", "glass", "through window", "through the window",
+            "red light", "writing", "steam", "next pane", "noses", "clear spot", "on glass",
+            "on the glass", "spot"
+          ],
+          "description": "Low on the glass it says in steam, 'Who sits by the window when we both want to?' On the next pane two noses have made one long clear spot."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Bath for Two",
+    "steps": [
+      {
+        "room": "bath_talk_coats",
+        "question": "Which little word at the coat room bench will bring the moon to you?",
+        "prompt": "A full moon hangs in a wet coat at the far end of the bench. Two words are sewn into the lining, MY and YOUR. On the white strip where a name should go someone has sewn WHOSE in red. 'One will bring it to you,' says the translator. 'One will send it to me.' He shuts his eyes and holds out his hands.",
+        "details": {
+          "moon": "A cold round weight in the breast pocket. A little of it shows through the worn cloth.",
+          "coat": "The coat has two necks and one good pocket. A folded note sticks out of the cuff.",
+          "wet coat": "Two necks. One pocket full of light. A folded note in the cuff.",
+          "coats": "Only one has a moon in it. There's a folded note in its cuff.",
+          "in coat": "A moon in the pocket and a folded note up the sleeve.",
+          "pocket": "Light leaks out through the stitch holes.",
+          "lining": "MY has a thread that runs back to the lips. YOUR runs out to a pair of open hands.",
+          "words": "MY and YOUR. Each is just long enough to go round a wrist.",
+          "word": "MY and YOUR are sewn in with the same long hair.",
+          "my": "The thread comes back to the mouth that spoke.",
+          "your": "The thread runs out to the one who heard.",
+          "translator": "His eyes are shut. His hands are cupped. He has left a little space between his thumbs to let the water out.",
+          "hands": "Just the right size for a moon. He seems to have done this quite a bit.",
+          "bench": "Two sets of short cuts climb the end of the bench. There is a folded note in the coat cuff.",
+          "cuts": "Two children stood here back to back to see who grew most in the wash. One set of cuts ends a good inch short.",
+          "marks": "Two children stood here back to back to see who grew most in the wash. One set of cuts ends a good inch short.",
+          "cuff": "The folded note has been through the wash so often the words stand up in the paper.",
+          "sleeve": "A folded note peeks out of the cuff.",
+          "note": "When you get too tall for the bench I will find us a longer piece of wood. Under the bench is a small pencil map.",
+          "folded note": "When you get too tall for the bench I will find us a longer piece of wood. Under the bench is a small pencil map.",
+          "under bench": "At the turn under the bench a wet red petal sticks to the wood.",
+          "map": "The pencil line goes all the way out to the floorboard in the street.",
+          "pencil map": "The pencil line goes all the way out to the floorboard in the street.",
+          "floorboard": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "board": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "border": "On the near side a word warms your mouth. On the far side you can wring it out.",
+          "wheel track": "At the turn under the bench a wet red petal sticks to the wood.",
+          "track": "At the turn under the bench a wet red petal sticks to the wood.",
+          "tracks": "At the turn under the bench a wet red petal sticks to the wood.",
+          "under seat": "At the turn under the bench a wet red petal sticks to the wood.",
+          "wheel tracks": "At the turn under the bench a wet red petal sticks to the wood.",
+          "wheel": "At the turn under the bench a wet red petal sticks to the wood.",
+          "wheels": "At the turn under the bench a wet red petal sticks to the wood.",
+          "track under bench": "At the turn under the bench a wet red petal sticks to the wood.",
+          "red petal": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "petal": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "on petal": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "wet red petal": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "dry side": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "wet side": "On the dry side, in pencil, MY FARE. On the wet side the same two words in a much smaller hand.",
+          "fare": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "my fare": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "flower": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "red flower": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "cab": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "small red flower": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers.",
+          "under petal": "The board has drawn a little flower beside its words. The flower has drawn a long board beside hers."
+        },
+        "answers": [
+          "my", "my moon", "mine", "moon is mine", "my coat", "speak my", "whisper my", "call my",
+          "my word"
+        ],
+        "misses": [
+          "your", "yours", "your moon", "your coat", "moon is yours", "speak your",
+          "whisper your", "call your", "moon", "coat", "wet coat", "both", "our", "our moon",
+          "sit", "sit on board", "sit on floorboard", "ride", "ride board", "ride floorboard",
+          "sit on bench", "sit still", "sit down", "whose", "whose moon", "whose is it",
+          "whose is this moon", "ask whose", "ask whose moon", "whose coat", "whose is that",
+          "whose is it then", "whose is this", "name", "white strip", "strip", "red word",
+          "point at whose"
+        ],
+        "miss_text": "The translator catches the moon. You can see every bone in his hands. 'Whose?' he calls down the long row of coats. A hundred wet sleeves go up. He slips it back into the pocket. 'Let's try for just one of us.'",
+        "hint": "The boys at the wash east of the bench can send a shirt either way.",
+        "success": "MY slips round your wrist. The moon comes with it. So does the bench. So does a very cross cab. The translator snips the thread just past the moon. 'There's a woman in the deep bath with the other end.' The foot baths are north. From there the deep bath is east."
+      },
+      {
+        "room": "bath_talk_pool",
+        "question": "Which face of the bath tile will let the woman see a whole moon of her own?",
+        "prompt": "The woman has a bare loop of thread round her wrist. 'I had one too. It went out when they scrubbed the bath.' Under her clear water a loose tile lies white side up on a pin. A black lip shows at one edge. Your moon shines down on the white.",
+        "details": {
+          "woman": "She leans over the water. Where her dark braid trails in it there is a bright little bead of moon.",
+          "braid": "Each black hair holds a thin white arc. Where the hairs lie close you can see a patch of the moon, pits and all.",
+          "hair": "The moon shows up bright on the wet black hair.",
+          "water": "Over the white floor you can count her toes. Over the black tip of her braid you can count the pits on the moon.",
+          "in water": "A bright bit of moon lies on the black tip of her braid. The white tiles show only toes.",
+          "moon": "Yours hangs by its thread over the water. In the dark eye of the woman there is another, very small and quite whole.",
+          "tile": "It turns like a page. The white face is scoured flat. The black face has a border of tiny stars.",
+          "loose tile": "A pin runs through the middle. Either the black face or the white can lie flat under the water.",
+          "tiles": "One tile turns on a pin. Its black face is full of little stars.",
+          "pin": "The tile balances on it. A touch on either face will turn that face to the sky.",
+          "black": "In the wet ink of it your moon has a twin.",
+          "black face": "In the wet ink of it your moon has a twin.",
+          "white": "Every grain of sand on the bottom shows up. The sky is gone.",
+          "white face": "Every grain of sand on the bottom shows up. The sky is gone.",
+          "thread": "The two cut ends curl toward one another like toes in hot water.",
+          "loop": "An empty loop. A bead of light slides round and round it.",
+          "wrist": "The loop on her wrist is as bare as yours is bright.",
+          "cut": "Even the water is cut. A small wave butts its head against the gap.",
+          "bath": "Two half tubs. One sky.",
+          "tubs": "The half on her side was scrubbed till the white face of the tile came up.",
+          "spouts": "Two mouths of stone. Each has a cup worn in the lower lip.",
+          "lips": "A little wind blows out of each mouth when the woman speaks.",
+          "pans": "Each pan has room for just one round light. The cords run to the cork steps.",
+          "steps": "Light as they are, it will take two moons to tip them upright.",
+          "lip": "In the wet ink of it your moon has a twin.",
+          "black lip": "In the wet ink of it your moon has a twin.",
+          "edge": "In the wet ink of it your moon has a twin.",
+          "black edge": "In the wet ink of it your moon has a twin.",
+          "tooth": "A milk tooth, one of the bottom two. The tip of her tongue goes to the place it used to be.",
+          "lost tooth": "A milk tooth, one of the bottom two. The tip of her tongue goes to the place it used to be.",
+          "milk tooth": "A milk tooth, one of the bottom two. The tip of her tongue goes to the place it used to be.",
+          "little lost tooth": "A milk tooth, one of the bottom two. The tip of her tongue goes to the place it used to be."
+        },
+        "answers": [
+          "black", "black face", "black side", "black tile", "black tiles", "ink", "dark",
+          "dark side", "dark face", "black side up", "black face up", "black up", "turn black",
+          "turn black up", "turn black face up", "turn black side up", "turn tile black",
+          "turn tile to black", "turn tile to black side", "turn tile black side up",
+          "flip to black", "flip tile to black", "flip tile black side up", "tip black",
+          "tip black face", "touch black", "touch black face", "touch black tile", "press black",
+          "choose black", "show black", "ink side", "turn", "flip", "flip tile", "turn tile",
+          "turn tiles", "tilt tile", "tip tile", "rock tile", "turn it", "flip it",
+          "turn it over", "flip it over", "turn tile over", "flip tile over", "turn over tile",
+          "turn loose tile", "flip loose tile", "turn white tile over", "darken water",
+          "turn white tile", "turn over", "turn black lip up", "lift black lip",
+          "tip up black edge"
+        ],
+        "misses": [
+          "white", "white face", "white side", "white tile", "white tiles", "milk",
+          "white side up", "white face up", "white up", "turn white", "turn white up",
+          "turn white face up", "turn white side up", "turn tile white", "turn tile to white",
+          "flip to white", "flip tile to white", "tip white", "touch white", "touch white face",
+          "press white", "choose white", "tile", "both", "my", "your", "your moon", "share moon",
+          "share my moon", "share", "half", "half moon", "split moon", "moon", "cut moon in half",
+          "two halves", "break moon", "share half", "cut moon"
+        ],
+        "miss_text": "On the white tile lies a little lost tooth. 'Oh,' she says. 'I was six.' She cups a hand under the water. Half a moon comes to rest in it. 'What if we had a bigger patch of dark?'",
+        "hint": "What color is the sky in the part of the bath where you can see the stars?",
+        "success": "A whole moon wells up out of the black. The woman slips her loop round it. Now there is one on each wrist. She bends to her stone mouth. 'Your moon.' Hers flies up into the pan over your head. The cork steps rise at one end. She turns her face to you. 'Now you know how it sounds when I say it.'"
+      },
+      {
+        "room": "bath_talk_pool",
+        "question": "How will you send your moon across the cut?",
+        "prompt": "Her moon burns in the pan above you. Yours tugs at your wrist. 'At home,' she says, 'when a child wakes in the dark we bend close and call her the thing that lights the room.' She lays her cheek against the cut. 'You can tell the stone whose moon it is to be. Or you can tell me who I am.'",
+        "details": {
+          "woman": "She looks straight at you. 'My moon,' she says softly. This time nothing moves. 'That was what I called you. The first bit was for the stone.'",
+          "her": "She looks straight at you. 'My moon,' she says softly. 'That's what you are to me.'",
+          "cheek": "The cut has left a thin red line on her cheek. She has been leaning close for a long time.",
+          "cut": "On either side a cheek will fit the curve of the rim. Two mouths could speak here without the stone hearing a word.",
+          "mouth": "The stone is worn smooth at YOUR. A dark groove leads from it to the far pan. The woman is close enough to hear you breathe.",
+          "stone": "Two grooves in the lip. MY leads back to your wrist. YOUR leads to the pan above her.",
+          "stone mouth": "In the lower lip YOUR runs to her pan. MY runs back to your wrist.",
+          "lips": "The stone lips send a thing one way or the other. The warm ones can call a person by a name.",
+          "spout": "Two tracks in the stone lip. MY comes back. YOUR goes out.",
+          "spouts": "Each has a short track for MY and a long one for YOUR.",
+          "moon": "Your own moon is still on its thread. Hers lights your face. When she looks at you she has to shade her eyes.",
+          "my moon": "At the bench those words meant a thing you could own. Here she says them with her eyes on you.",
+          "your moon": "That was for the stone. Its long groove leads to the other bather.",
+          "my": "To the stone it means back to me. To a child in the dark it starts a name.",
+          "your": "The long groove. A word to send a thing away.",
+          "wrist": "The knot is loose enough to slip. The stone mouth is level with it.",
+          "thread": "One end at your wrist. The other curls just under the lip of the spout.",
+          "pan": "The pan over her is empty. The cord hums a low note when she speaks.",
+          "pans": "One full, one empty. The low end of the steps knocks against the wall.",
+          "steps": "One end up. The other still lies flat on the water.",
+          "child": "She cups a hand to her cheek to show you how close. 'You'd wake the whole house if you used the spout.'",
+          "name": "What would you call the one who lit the room for you?"
+        },
+        "answers": [
+          "your", "yours", "your moon", "your to stone", "your moon to stone", "your to mouth",
+          "your moon to mouth", "your into mouth", "your moon into mouth",
+          "your into stone mouth", "your moon into stone mouth", "your to spout",
+          "your moon to spout", "whisper your", "whisper your moon", "speak your",
+          "speak your moon", "my", "my moon", "my to her", "my moon to her", "my to woman",
+          "my moon to woman", "whisper my", "whisper my moon", "whisper my moon to her",
+          "call her my moon", "call woman my moon", "you are my moon", "youre my moon",
+          "you're my moon", "my dear", "my light", "my little moon", "my moon to you",
+          "your moon to you", "it is yours", "this is yours", "yours to keep", "you can have it",
+          "my own moon", "my sweet moon", "this moon is yours", "your moon to stone mouth",
+          "tell stone your moon", "tell stone your", "tell her my moon", "tell woman my moon",
+          "call her my little moon", "my dear moon", "yours to stone", "this is your moon",
+          "you are my light", "you are my little moon", "for you", "my love",
+          "your moon across cut"
+        ],
+        "misses": [
+          "mine", "moon", "moon to her", "our", "ours", "our moon", "both", "both moons", "stone",
+          "stone mouth", "mouth", "spout", "woman", "her", "to her", "to woman", "to stone",
+          "my to stone", "my moon to stone", "my into stone mouth", "my moon into stone mouth",
+          "light", "child", "sweetheart", "send moon", "send my moon", "send it",
+          "send it across", "send moon across", "share", "share moon", "both of us",
+          "mine to stone", "send her my moon", "send her moon", "her moon to her",
+          "my moon to stone mouth", "our moons"
+        ],
+        "miss_text": "A drop falls from the stone mouth. It says 'Mine' in the small hard voice of a tooth hitting a plate. The woman laughs. 'There's a word to send a thing across. Or you can call me what I call you.'",
+        "hint": "The stone understands the boys at the wash. The woman understands the child at the second desk.",
+        "success": "'Your moon,' says the stone, and sends it across. 'My moon,' says the woman, looking straight at you. She waits. You say it back. Neither moon moves. The steps roll upright. North on the sill a loose Moon Peg lies on a strip of felt, close enough to take."
+      }
+    ],
+    "after": "The two moons hang over the wrong halves of the bath. The cut is still there. From time to time the woman puts her cheek to it and the water on your side warms up. The cork steps stand firm to the north."
+  },
+  "artifact": {
+    "id": "bath_talk_moon_peg",
+    "name": "Moon Peg",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bath_talk_sill"},
+    "description": "A split peg with a cold white jaw and a soft green one. MY on the outside of each jaw. YOUR where they touch. Keep it for frozen water and luminous moss at home. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a little green light between two wooden jaws",
+    "notice_dc": -10,
+    "discovery_text": "The Moon Peg lies loose on the felt within reach. A cold drop runs down your finger. You can take the Moon Peg.",
+    "keep_items": ["frozen_water", "luminous_moss"],
+    "keep_effect": "The peg opens on the pad. Out fall a disk of frozen water and a round tuft of luminous moss. One lands on the other. For a moment you have a little green moon to read by.",
+    "mote_value": 7,
+    "feed_effect": "The seed bites down on the peg. Far off, a cab flashes red and turns for home. Two wet feet swing from each end of the floorboard as it rolls away with both fares. +7 motes."
+  }
+}
