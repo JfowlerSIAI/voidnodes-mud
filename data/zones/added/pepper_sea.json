@@ -1,0 +1,618 @@
+{
+  "id": "pepper_sea",
+  "name": "Pepper Sea",
+  "trail": "Small lives",
+  "biome": "fresh water garden",
+  "landing_clue": "A fork comes up out of the Pepper Sea with a green wheel still turning on each tooth but one.",
+  "aspect": {"text": "Pepper Sea", "affinity": ["Notice"]},
+  "entry_room": "pepper_sea_board",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "resin"],
+  "grid": [
+    [0, 3, "pepper_sea_dish"],
+    [1, 3, "pepper_sea_board"],
+    [1, 2, "pepper_sea_fork"],
+    [2, 2, "pepper_sea_weeds"],
+    [2, 1, "pepper_sea_port"],
+    [1, 1, "pepper_sea_bell"],
+    [2, 0, "pepper_sea_heart"]
+  ],
+  "rooms": [
+    {
+      "id": "pepper_sea_board",
+      "name": "The Breadboard",
+      "description": "The cut runs through a loaf. A few crumbs still hang out there in the shape of the missing end. One crumb rolls over on the tip of your finger. You can feel the crust side go by. The grain runs north to a blue glass hen. A voice quite close to your ear says, Come up this end. I've got something to show you. The handle of a fork runs west. The landing lies east.",
+      "exits": {
+        "east": "skerry_landing",
+        "north": "pepper_sea_dish",
+        "west": "pepper_sea_fork"
+      },
+      "features": [
+        {
+          "id": "pepper_sea_board_bread_crumb",
+          "name": "Bread Crumb",
+          "keywords": [
+            "crumb", "crumbs", "bread crumbs", "crust", "on finger", "on the finger", "finger",
+            "inside crumb", "inside the crumb", "in crumb", "in the crumb", "hole",
+            "through crust", "through the crust", "tip", "tip of finger"
+          ],
+          "description": "There's a hole in the crust. You roll the crumb a little and the sun comes up in it."
+        },
+        {
+          "id": "pepper_sea_board_soft_side",
+          "name": "Soft Side",
+          "keywords": [
+            "under crumb", "under the crumb", "other side", "under crumbs", "under the crumbs",
+            "under crust", "under the crust", "fingerprint", "print", "in print", "in the print",
+            "sun", "sunrise", "on soft side", "on the soft side", "legs"
+          ],
+          "description": "On the soft side, in the print of your finger, someone has drawn a sun with too many legs."
+        },
+        {
+          "id": "pepper_sea_board_warm_patch",
+          "name": "Warm Patch",
+          "keywords": [
+            "voice", "ear", "pilot", "chin", "speaker", "man", "source of voice", "by ear",
+            "by the ear", "on board", "on the board"
+          ],
+          "description": "There's a small warm patch on the board where somebody rests his chin."
+        },
+        {
+          "id": "pepper_sea_board_glass_hen",
+          "name": "Glass Hen",
+          "keywords": [
+            "glass", "through glass", "through the glass", "through blue glass",
+            "through the blue glass", "through hen", "through the hen", "in glass",
+            "in the glass", "blue glass", "blue hen", "hen", "eye", "through eye",
+            "through the eye", "glass eye", "in eye", "in the eye", "through glass hen",
+            "through the glass hen", "past hen", "past the hen", "blue glass hen",
+            "through blue glass hen", "through the blue glass hen", "under glass",
+            "under the glass"
+          ],
+          "description": "The hen is full of light. Seen through her tail the tip of your finger has a blue nail and no end."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_dish",
+      "name": "The Butter Dish",
+      "description": "A blue glass hen sits in a pool of butter oil. A little brush grows out of the tip of her tail. Just below it someone has bored an eye in the board. The grain runs south.",
+      "exits": {"south": "pepper_sea_board"},
+      "features": [
+        {
+          "id": "pepper_sea_dish_blue_hen",
+          "name": "Blue Hen",
+          "keywords": [
+            "hen", "glass hen", "blue glass hen", "beak", "tail", "brush", "her tail",
+            "tip of tail", "tail brush", "brush on tail", "little brush", "her brush",
+            "tail of hen", "hen tail", "oil brush"
+          ],
+          "description": "Deep in the blue glass of her beak is a single grain of corn. She's had it halfway down for years. Each time the hen tips forward her brush sweeps a little street clean. Halfway down it a man waits with his feet up."
+        },
+        {
+          "id": "pepper_sea_dish_round_glass",
+          "name": "Round Glass",
+          "keywords": [
+            "glass", "round the glass", "lens", "through glass", "through the glass",
+            "through lens", "through the lens", "eye", "through eye", "through the eye", "in eye",
+            "in the eye"
+          ],
+          "description": "At the far edge of the world a great pink ear comes into view. I wonder if we can hear him think, says the voice."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_fork",
+      "name": "The Long Pier",
+      "description": "Four bright piers run out from one oak post. All up its face, little cuts in pairs. A line and a pear. A line and a kite. The highest pair comes just to your chin. The breadboard is east. Green weeds lap the steps south. A bell hangs west.",
+      "exits": {
+        "east": "pepper_sea_board",
+        "south": "pepper_sea_weeds",
+        "west": "pepper_sea_bell"
+      },
+      "features": [
+        {
+          "id": "pepper_sea_fork_oak_post",
+          "name": "Oak Post",
+          "keywords": ["post", "fork", "handle", "marks", "cuts", "lines", "tide marks"],
+          "description": "One shaky hand has cut a whole summer into the wood. Here is the same pear nine times, with a little more gone from it each day."
+        },
+        {
+          "id": "pepper_sea_fork_hollow",
+          "name": "Hollow",
+          "keywords": [
+            "under post", "under the post", "under fork", "under the fork", "under handle",
+            "under the handle", "in hollow", "in the hollow", "shoes", "shoe", "heels",
+            "two shoes"
+          ],
+          "description": "Two wet shoes stand in the hollow with their toes to the wall. Out of the heel of one hangs the end of a little paper ladder."
+        },
+        {
+          "id": "pepper_sea_fork_paper_ladder",
+          "name": "Paper Ladder",
+          "keywords": ["ladder", "rungs", "heel", "back of ladder", "rung"],
+          "description": "On the back of each rung, in a very small hand, the same question. How far up my leg did you get?"
+        },
+        {
+          "id": "pepper_sea_fork_ninth_pear",
+          "name": "Ninth Pear",
+          "keywords": [
+            "pear", "pears", "pear day", "day of pear", "cut pear", "in pear", "in the pear",
+            "under pear", "under the pear", "last pear", "knife", "wasp", "last cut", "stone",
+            "wasp with knife", "ninth cut", "pear tree", "summer", "ninth day"
+          ],
+          "description": "In the ninth pear a wasp is at work. He has a knife of his own. He stops to give it an edge on the last bit of stone."
+        },
+        {
+          "id": "pepper_sea_fork_kite_day",
+          "name": "Kite Day",
+          "keywords": [
+            "kite", "kites", "kite line", "bows", "tail", "last bow", "bow", "boy",
+            "boy with kite", "thumb", "kite tail", "kite string", "line and kite", "on kite",
+            "on the kite"
+          ],
+          "description": "A long tail of bows. The last bow is tied round a boy's thumb."
+        },
+        {
+          "id": "pepper_sea_fork_bee_day",
+          "name": "Bee Day",
+          "keywords": [
+            "bee", "bees", "insect", "guest", "striped guest", "gold", "wings", "wing",
+            "wing marks", "striped print", "print", "pollen", "pollen bags", "under wing",
+            "under the wing", "bee on post", "bee print", "line and bee"
+          ],
+          "description": "A gold speck at the foot of the post. Another flits up to it. Two bees change places and the old speck flies away."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_weeds",
+      "name": "The Wheel Garden",
+      "description": "On each green stalk a pair of wheels spins so fast the teeth seem to stand still. A boat the size of a shoe goes by bottom up. Under it, snug in a ball of air, a small brown bear with eight feet reads a map. The piers are north. The boats tie up west.",
+      "exits": {"north": "pepper_sea_fork", "west": "pepper_sea_port"},
+      "features": [
+        {
+          "id": "pepper_sea_weeds_green_wheel",
+          "name": "Green Wheel",
+          "keywords": ["wheel", "wheels", "green wheels", "teeth", "stalk", "stalks"],
+          "description": "One wheel has a gap in its teeth. Each time the gap comes round a little green tongue pokes through to feel it."
+        },
+        {
+          "id": "pepper_sea_weeds_eight_feet",
+          "name": "Eight Feet",
+          "keywords": [
+            "bear", "brown bear", "little bear", "feet", "under boat", "under the boat", "boat",
+            "air", "ball", "ball of air", "under hull", "under the hull", "passenger"
+          ],
+          "description": "He has a finger on the map to keep his place. He has seven more on the boat to keep his place in the world."
+        },
+        {
+          "id": "pepper_sea_weeds_blue_line",
+          "name": "Blue Line",
+          "keywords": [
+            "map", "line", "cloth", "strip of cloth", "on map", "on the map", "paper",
+            "end of map", "in map", "in the map"
+          ],
+          "description": "A long blue line runs off the edge of the paper. He's sewn a little strip of clean cloth there to see where it goes."
+        },
+        {
+          "id": "pepper_sea_weeds_clear_bell",
+          "name": "Clear Bell",
+          "keywords": [
+            "bell", "stem", "hair", "fringe", "between stalks", "between the stalks",
+            "between wheels", "between the wheels", "under wheels", "under the wheels", "mouth",
+            "waving hair", "stems", "under stalks", "under the stalks", "garden", "in garden",
+            "in the garden", "through stalks", "through the stalks", "between stems",
+            "between the stems", "bottom of garden", "fringe of hair", "long stem", "thin stem",
+            "little bell", "bells", "under wheel", "under the wheel"
+          ],
+          "description": "A clear bell on a long thin stem sweeps crumbs into its mouth with a fringe of hair. A crumb kicks. The stem winds itself into a spring so fast the bell rings down at the bottom of the garden."
+        },
+        {
+          "id": "pepper_sea_weeds_spring",
+          "name": "Spring",
+          "keywords": [
+            "crumb", "crumbs", "kicking crumb", "mouth of bell", "inside bell", "inside the bell",
+            "in bell", "in the bell", "under bell", "under the bell", "inside crumb",
+            "inside the crumb", "moving crumb", "leg", "legs", "what kicked", "kicking", "coil",
+            "spiral"
+          ],
+          "description": "The bell comes up again, one slow turn at a time. Halfway up it meets the crumb coming down."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_bell",
+      "name": "The Diving Bell",
+      "description": "A clear bell hangs mouth down in the sea. Inside, a dry wick burns with a pin of gold at the tip. A little arrow points to a crack in one side. Every so often a bead of air slips out and the sea climbs one more rung of the ladder inside. A cord leads east to the pier. The black hill looms south.",
+      "exits": {"east": "pepper_sea_fork", "south": "pepper_sea_port"},
+      "features": [
+        {
+          "id": "pepper_sea_bell_ladder_rung",
+          "name": "Ladder Rung",
+          "keywords": [
+            "ladder", "rung", "rungs", "inside bell", "inside the bell", "in bell", "in the bell",
+            "through bell", "through the bell"
+          ],
+          "description": "On the first dry rung sit six pairs of bare feet. All sixty toes curl up each time the sea takes a breath."
+        },
+        {
+          "id": "pepper_sea_bell_slow_leak",
+          "name": "Slow Leak",
+          "keywords": [
+            "bead", "air", "bead of air", "bubble", "bubbles", "glass", "glass bell", "leak",
+            "air bubble", "beads", "water", "clear bell", "bell"
+          ],
+          "description": "Each bead has a little gold flame in it. All the way up to the roof of the sea the lights go out one by one."
+        },
+        {
+          "id": "pepper_sea_bell_dry_wick",
+          "name": "Dry Wick",
+          "keywords": [
+            "wick", "tip", "tip of wick", "fire", "flame", "light", "gold", "pin", "pin of gold",
+            "candle", "burning wick", "dry wick in bell", "through glass", "through the glass",
+            "candle flame"
+          ],
+          "description": "The wick is a bit of string with a knot in it for each day left. On a calm day you can count three."
+        },
+        {
+          "id": "pepper_sea_bell_small_arrow",
+          "name": "Small Arrow",
+          "keywords": [
+            "arrow", "crack", "new arrow", "in crack", "in the crack", "into crack",
+            "into the crack", "side", "through crack", "through the crack", "behind glass",
+            "behind the glass", "inside crack", "inside the crack", "by crack", "by the crack",
+            "bead in crack", "under arrow", "under the arrow", "mark", "little arrow", "tide",
+            "low tide", "other way", "hole", "glass crack"
+          ],
+          "description": "Someone has drawn a little arrow beside the crack. Each time the sea goes down, a bead of air comes in the way it went out."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_port",
+      "name": "Husk Port",
+      "description": "The sea goes in and out of a low arch at the foot of a black hill. A hot sweet wind comes out in puffs. The hill has deep folds like a fist that has held tight for years. A bell hangs north. The wheel garden lies east.",
+      "exits": {"north": "pepper_sea_bell", "east": "pepper_sea_weeds"},
+      "locked_exits": {
+        "west": {
+          "target": "pepper_sea_heart",
+          "condition": "solved:pepper_sea",
+          "locked_desc": "The roof of the arch dips well below the water. It's a long way west on one breath.",
+          "open_text": "The air in the husk tastes of toast. For six long strokes the roof drums on your knuckles. On the seventh there's sky."
+        }
+      },
+      "features": [
+        {
+          "id": "pepper_sea_port_hot_wind",
+          "name": "Hot Wind",
+          "keywords": [
+            "arch", "through arch", "through the arch", "wind", "puff", "puffs", "breath", "hill",
+            "folds", "black hill", "in folds", "in the folds"
+          ],
+          "description": "In the folds a sailor is drying his socks. He takes them in between puffs and holds them up to the light. Any land yet, sir?"
+        },
+        {
+          "id": "pepper_sea_port_wet_map",
+          "name": "Wet Map",
+          "keywords": [
+            "map", "pilot map", "chart", "sheet", "nail", "on map", "on the map", "in map",
+            "in the map", "both sides", "spoon", "tip", "tip of spoon", "corner", "pilot chart",
+            "other side", "black hill on map", "paper"
+          ],
+          "description": "The tip of the spoon has a fine row of teeth. From here they put you in mind of a white fence with a gate in it."
+        }
+      ]
+    },
+    {
+      "id": "pepper_sea_heart",
+      "name": "The Heart of the Hill",
+      "description": "A pale hook lies curled in a bed of white meal. It was going to be a vine. Through a split in the roof you see the holes in the lid of a pepper shaker. One hole would let this whole hill through. Beyond it, on the back of a spoon, the whole sea stands up in one round drop of pond water. A fork touches it with three points. The pilot stands on the pale hook, taking the height of the spoon with a bit of string. The arch leads east.",
+      "exits": {"east": "pepper_sea_port"},
+      "features": [
+        {
+          "id": "pepper_sea_heart_back_of_a_spoon",
+          "name": "Back of a Spoon",
+          "keywords": [
+            "spoon", "back of spoon", "in spoon", "in the spoon", "drop", "pond water", "sea",
+            "water", "on spoon", "on the spoon", "back", "reflection", "drop of water"
+          ],
+          "description": "In the bright bit of spoon just past the sea you can see the whole loaf. A finger holds a crumb up to the sun."
+        },
+        {
+          "id": "pepper_sea_heart_pale_hook",
+          "name": "Pale Hook",
+          "keywords": [
+            "hook", "vine", "leaves", "third leaf", "leaf", "little leaves", "root of vine",
+            "seed", "little hook", "curve", "in hook", "in the hook", "bend", "on hook",
+            "on the hook", "pale vine", "in meal", "in the meal", "inside hook",
+            "inside the hook", "pepper vine", "bed of meal"
+          ],
+          "description": "On the inside of the bend two little leaves lie flat against each other. Between them there's a third, still folded down the middle."
+        },
+        {
+          "id": "pepper_sea_heart_pilot_line",
+          "name": "Pilot Line",
+          "keywords": [
+            "pilot", "string", "bit of string", "knots", "knot", "root", "white root",
+            "loose end", "height", "cord", "line", "end of string", "pilots string",
+            "knot in string", "knot on string"
+          ],
+          "description": "The pilot has tied a knot for the height of the spoon and a knot for the height of the hill. The loose end has a little white root curled round it."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "A Screw of Pepper",
+    "steps": [
+      {
+        "room": "pepper_sea_dish",
+        "question": "What will hold the little glass over the eye in the breadboard?",
+        "prompt": "I've ground a bit of glass so small I have to lick my finger to pick it up. Here. Have a turn. The glass rocks on the dry rim of the eye. Each time it tips you catch a glimpse of a great green wheel.",
+        "details": {
+          "eye": "The hole goes clear through. A shallow ring round the lip is just the width of the little brush.",
+          "in eye": "Far below, a bright wheel turns. A spoke comes loose and swims away.",
+          "hole": "The hole goes clear through. A shallow ring round the lip is just the width of the little brush.",
+          "in hole": "Far below, a bright wheel turns. A spoke comes loose and swims away.",
+          "rim": "A dry ring of wood. One end of a fine hair sticks to an old spot of grease.",
+          "ring": "A dry ring of wood. One end of a fine hair sticks to an old spot of grease.",
+          "glass": "Flat on one side, fat on the other. A thumb would hide a hundred of them.",
+          "lens": "Flat on one side, fat on the other. A thumb would hide a hundred of them.",
+          "through glass": "The wheel stops. For one fine clear instant you see each tooth is a little waving hair.",
+          "through lens": "The wheel stops. For one fine clear instant you see each tooth is a little waving hair.",
+          "wheel": "I think it's a mill. Though I can't quite see where they put the grain.",
+          "brush": "Three fine hairs baked into the glass. The hen rocks on her round belly.",
+          "butter": "Soft enough to paint with. Clear oil gathers in the tracks of the brush.",
+          "oil": "A bead no bigger than a pinhead will go all the way round.",
+          "finger": "Just the right width to catch a little oil and run it round the eye.",
+          "breadboard": "A folded note fills a knife cut in the end grain.",
+          "board": "A folded note fills a knife cut in the end grain.",
+          "cut": "A folded note fills a knife cut in the end grain.",
+          "note": "When you get to the fork, please put a date on the last line. I ran out of numbers.",
+          "folded note": "When you get to the fork, please put a date on the last line. I ran out of numbers.",
+          "back of note": "On the back someone has tried out a few dates. A plum. A shoe. A bee with its legs full.",
+          "back": "On the back someone has tried out a few dates. A plum. A shoe. A bee with its legs full.",
+          "crumbs": "One crumb turns slowly on its long axis. A fine hole runs through it from end to end.",
+          "crumb": "One crumb turns slowly on its long axis. A fine hole runs through it from end to end.",
+          "tail": "Three fine hairs baked into the glass. The hen rocks on her round belly.",
+          "her tail": "Three fine hairs baked into the glass. The hen rocks on her round belly.",
+          "tail of hen": "Three fine hairs baked into the glass. The hen rocks on her round belly.",
+          "hairs": "Three fine hairs baked into the glass. The hen rocks on her round belly.",
+          "hen": "Tip her back and her tail dips in the oil. Tip her forward and it sweeps the rim.",
+          "blue hen": "Tip her back and her tail dips in the oil. Tip her forward and it sweeps the rim.",
+          "blue glass hen": "Tip her back and her tail dips in the oil. Tip her forward and it sweeps the rim.",
+          "glass hen": "Tip her back and her tail dips in the oil. Tip her forward and it sweeps the rim.",
+          "belly": "Tip her back and her tail dips in the oil. Tip her forward and it sweeps the rim.",
+          "thumb": "Just the right width to catch a little oil and run it round the eye.",
+          "my thumb": "Just the right width to catch a little oil and run it round the eye.",
+          "my finger": "Just the right width to catch a little oil and run it round the eye.",
+          "dish": "In the dish beneath the hen the world goes by upside down. A ship with three neat masts sails over your head.",
+          "butter dish": "In the dish beneath the hen the world goes by upside down. A ship with three neat masts sails over your head.",
+          "in dish": "In the dish beneath the hen the world goes by upside down. A ship with three neat masts sails over your head."
+        },
+        "answers": [
+          "oil", "butter", "grease", "brush", "butter dish", "dab of butter", "butter oil",
+          "oil glass", "oil lens", "oil rim", "oil ring", "oil hole", "oil eye", "oil board",
+          "oil breadboard", "oil brush", "butter glass", "butter lens", "butter rim",
+          "butter ring", "butter hole", "butter eye", "butter board", "butter breadboard",
+          "grease rim", "grease ring", "grease glass", "grease lens", "grease eye", "grease hole",
+          "brush rim", "brush ring", "brush glass", "brush lens", "brush eye", "brush on oil",
+          "brush on butter", "brush oil on rim", "brush oil on glass", "brush butter on rim",
+          "brush butter on glass", "brush rim with oil", "brush rim with butter",
+          "brush glass with oil", "brush glass with butter", "dab butter", "dab oil",
+          "dab butter on rim", "dab butter on glass", "dab oil on rim", "dab oil on glass",
+          "rub butter on glass", "rub butter on rim", "rub oil on glass", "rub oil on rim",
+          "spread butter", "spread butter on rim", "spread butter on glass",
+          "put butter on glass", "put butter on lens", "put butter on rim", "put butter on eye",
+          "put oil on glass", "put oil on lens", "put oil on rim", "put oil on eye", "apply oil",
+          "apply butter", "apply oil to glass", "apply butter to glass", "apply oil to rim",
+          "apply butter to rim", "stick glass", "stick glass down", "stick glass to board",
+          "stick glass to breadboard", "stick glass to rim", "stick glass over eye",
+          "stick glass with butter", "stick glass with oil", "stick lens", "stick lens down",
+          "set glass in butter", "set glass in oil", "dip brush", "dip brush in oil", "dip tail",
+          "dip tail in oil", "rock hen", "tip hen", "tilt hen", "tip hen back", "oil thumb",
+          "dip thumb", "dip thumb in oil", "dip finger in oil", "grease thumb", "rub rim",
+          "rub oil around rim", "tip hen forward", "tip hen back and forth",
+          "rock hen back and forth", "coat rim in oil", "tip blue hen", "tip glass hen",
+          "oil finger", "dip brush in butter", "oil tail", "dip her tail in oil", "swipe oil",
+          "paint rim with oil", "paint oil on rim", "wet rim", "paint rim",
+          "paint rim with butter", "dip brush in butter oil", "brush oil", "paint eye",
+          "oil rim with brush", "oil rim with finger", "brush tail", "tip her", "rock her",
+          "tip her back", "tip her forward", "dip her tail"
+        ],
+        "misses": [
+          "lick", "lick finger", "lick my finger", "lick fingers", "lick glass", "lick lens",
+          "lick rim", "wet finger", "water", "spit", "finger", "hold glass", "hold lens",
+          "press glass", "press lens", "pin glass", "nail", "hot nail", "nail glass"
+        ],
+        "miss_text": "For a tick it holds. Then the wheel rolls up your nose. 'Oh dear,' says the voice. 'Try a little of what's on the tail of the blue hen.'",
+        "hint": "A cook could make that dry ring sticky with one stroke of a brush.",
+        "success": "The glass beds down in a thin gold ring. A little oil stays on your thumb. You put your eye to the glass. A wheel comes apart into a hundred green mouths, each eating its own bit of the sky. South, the grain of the board opens into streets. At the far end a fork sticks out to the west like four long piers."
+      },
+      {
+        "room": "pepper_sea_fork",
+        "question": "What date belongs beside the last tide mark on the fork?",
+        "prompt": "A bare line waits for its picture. A dust of black pepper clings to your oily thumb. 'We had a Pear Day and a Kite Day,' says the voice. 'What shall we call today?' There's a low hum. On the fresh wood a little guest with six legs wipes two bags of gold on her pants.",
+        "details": {
+          "marks": "Each picture has a tiny set of tracks beside it. The pear has two wasp feet sunk deep in the juice. The kite has the prints of a boy's heels.",
+          "tide marks": "Each picture has a tiny set of tracks beside it. The pear has two wasp feet sunk deep in the juice. The kite has the prints of a boy's heels.",
+          "dates": "Things that happened to be here when the sea came up.",
+          "pictures": "Things that happened to be here when the sea came up.",
+          "line": "Six wet dots. A dust of yellow. Room for one small picture.",
+          "last line": "Six wet dots. A dust of yellow. Room for one small picture.",
+          "mark": "Six wet dots. A dust of yellow. Room for one small picture.",
+          "knife": "A rose thorn sticks out of a crack in the post. It draws a good fine line.",
+          "fork": "The long oak handle has a hollow underneath. A small pair of shoes stands in it.",
+          "post": "The long oak handle has a hollow underneath. A small pair of shoes stands in it.",
+          "handle": "The long oak handle has a hollow underneath. A small pair of shoes stands in it.",
+          "under fork": "A small pair of shoes stands in a hollow in the wood.",
+          "hollow": "Two shoes with their toes to the wall. A bit of paper peeps out of one.",
+          "shoes": "Two shoes with their toes to the wall. A bit of paper peeps out of one.",
+          "in shoes": "A scrap of a map. A dotted line leads from the door of one shoe to the door of the other.",
+          "in shoe": "A scrap of a map. A dotted line leads from the door of one shoe to the door of the other.",
+          "paper": "A scrap of a map. A dotted line leads from the door of one shoe to the door of the other.",
+          "map": "At the halfway point, under a fold, a little X.",
+          "fold": "Here we slept in the open for the first time.",
+          "under fold": "Here we slept in the open for the first time.",
+          "x": "Here we slept in the open for the first time.",
+          "guest": "A striped fur coat. Four clear wings. She smells of hot wax and clover.",
+          "little guest": "A striped fur coat. Four clear wings. She smells of hot wax and clover.",
+          "legs": "On each hind leg a neat basket full of pollen.",
+          "bags": "On each hind leg a neat basket full of pollen.",
+          "gold": "The gold comes off in a fine dust. It smells of clover.",
+          "pants": "Black and yellow. Very full in the knee.",
+          "wings": "The two on each side hook together in flight.",
+          "bee": "She plants a foot in the wet wood. A small gold star comes off on it.",
+          "hum": "It stops when she folds her wings.",
+          "pear": "There's a wasp in the cut half. Someone has given it a tiny knife of its own.",
+          "kite": "A long tail of bows. The last bow is tied round a boy's thumb.",
+          "sea": "A stray grain of pollen floats by. From below, a dozen mouths take neat round bites out of it.",
+          "thumb": "A light touch leaves a little striped oval. All it needs is wings.",
+          "thumbprint": "A light touch leaves a little striped oval. All it needs is wings.",
+          "pepper": "A light touch leaves a little striped oval. All it needs is wings.",
+          "dust": "A light touch leaves a little striped oval. All it needs is wings.",
+          "finger": "A light touch leaves a little striped oval. All it needs is wings.",
+          "black pepper": "A light touch leaves a little striped oval. All it needs is wings.",
+          "thorn": "A rose thorn sticks out of a crack in the post. It draws a good fine line.",
+          "glass": "Far off on the board the little glass shows the sky. Something huge bows over it. The brush sweeps the clouds away.",
+          "through glass": "Far off on the board the little glass shows the sky. Something huge bows over it. The brush sweeps the clouds away.",
+          "eye": "Far off on the board the little glass shows the sky. Something huge bows over it. The brush sweeps the clouds away.",
+          "through eye": "Far off on the board the little glass shows the sky. Something huge bows over it. The brush sweeps the clouds away."
+        },
+        "answers": [
+          "bee", "bees", "honeybee", "honey bee", "bumblebee", "bumble bee", "picture of bee",
+          "picture of honeybee", "draw bee", "draw bees", "draw honeybee", "draw honey bee",
+          "draw bumblebee", "draw picture of bee", "draw bee on fork", "draw bee on line",
+          "draw bee on wood", "draw bee by line", "draw bee beside line", "draw guest",
+          "carve bee", "carve bees", "carve honeybee", "carve honey bee", "carve bumblebee",
+          "carve picture of bee", "carve bee on fork", "carve bee in fork", "carve bee into fork",
+          "carve bee on wood", "carve bee in wood", "carve bee by line", "carve bee beside line",
+          "carve bee on line", "carve guest", "cut bee", "cut picture of bee", "cut bee in wood",
+          "cut bee in fork", "mark bee", "mark fork with bee", "mark line with bee",
+          "date line with bee", "date mark with bee", "date with bee", "sketch bee",
+          "scratch bee", "etch bee", "paint bee", "write bee", "draw insect", "draw little guest",
+          "picture of guest", "thumbprint", "press thumb", "print bee", "stamp bee",
+          "draw bee with thumb", "make bee", "add wings", "draw wings", "thumb print",
+          "press thumb on post", "make thumbprint", "press thumb on line", "bee with thumb",
+          "put thumb on line", "press thumb to line", "make print", "stamp thumb", "print thumb",
+          "press thumb against wood", "bee day", "day of bee", "honeybee day", "honey bee day",
+          "bumblebee day", "day of bees", "call it bee day", "draw bee day", "draw day of bee",
+          "day of honeybee", "day of honey bee", "day of bumblebee"
+        ],
+        "misses": [
+          "wasp", "fly", "ant", "beetle", "butterfly", "pear", "kite", "red kite", "gold",
+          "pollen", "honey", "flower", "clover", "today", "now", "knife", "draw wasp", "draw fly",
+          "draw pear", "draw kite", "draw flower", "draw line", "carve line", "carve wasp",
+          "carve fly", "carve pear", "carve kite", "mark line", "date line", "wasp day",
+          "day of wasp", "hornet", "hornet day", "draw hornet", "ant day", "fly day", "kite day",
+          "pear day", "knife day", "pollen day", "day of knife", "day of fly", "one with knife",
+          "gold day", "striped day", "yellow jacket", "yellow jacket day", "pepper day", "pepper",
+          "day of pepper", "peppercorn day", "pepper sea", "black pepper", "black pepper day"
+        ],
+        "miss_text": "Your sitter walks across the sketch, takes the thorn in both front feet and adds stripes. Then she backs up to give you a good view of her pollen bags.",
+        "hint": "The date is the name of today's guest. Who wears a fur coat to work in the clover?",
+        "success": "You leave a small striped print and give it wings with the tip of a nail. She tries to crawl under the wing you've drawn. Then she lifts off. The wind of it sends a fleet of little husks racing for the black hill. You can see them tie up at the port, south of the bell and west of the wheel garden."
+      },
+      {
+        "room": "pepper_sea_port",
+        "question": "How can a little open boat carry a whole breath of air under the hill?",
+        "prompt": "One last husk lies in the shallows, open to the sky. Just room for your head in the bowl. I could bore a hole in it for a mast, says the voice. A small brown pilot on the dock shakes all eight feet at once.",
+        "details": {
+          "husk": "Light, tough and in one piece. The lip makes a good tight seal against your palm.",
+          "husks": "Each has a deep round bowl. The ones tied to the dock show only their smooth backs.",
+          "boat": "Light, tough and in one piece. The lip makes a good tight seal against your palm.",
+          "boats": "Each has a deep round bowl. The ones tied to the dock show only their smooth backs.",
+          "bowl": "A good big pocket of air, if only you could keep it from going out the top.",
+          "in boat": "A pool of sun lies in the bottom. You could put it on your head like a hat.",
+          "in husk": "A pool of sun lies in the bottom. You could put it on your head like a hat.",
+          "lip": "All one smooth curve. No leaks.",
+          "pilot": "He cups four feet over his head. With the other four he walks down an unseen flight of stairs. His hat stays quite level.",
+          "bear": "He cups four feet over his head. With the other four he walks down an unseen flight of stairs.",
+          "feet": "Four make a roof. Four walk down.",
+          "dock": "A row of little brown domes bobs at the end of the dock. Laughter comes up from under one.",
+          "under dock": "A brown bear in a bubble holds a bit of string. At the far end of the string a small green wheel is out for a walk.",
+          "arch": "The water fills it to the roof a little way in. Beyond the dip there's a gleam of white.",
+          "hill": "In the folds of its black coat, a fine white dust. One sniff makes the whole dock jump.",
+          "black hill": "In the folds of its black coat, a fine white dust. One sniff makes the whole dock jump.",
+          "wind": "It comes in short snorts. I do believe the hill has a cold.",
+          "water": "Clear and sweet. Your finger comes out with a little green bracelet. It lets go and swims off.",
+          "air": "It wants to go straight up. There's a fine big pocket of it in the bell to the north.",
+          "bell": "The mouth stays under and the air stays in.",
+          "mast": "A fine idea for a trip on top of the water.",
+          "head": "Just the size of the hollow in the husk.",
+          "little pilot": "He cups four feet over his head. With the other four he walks down an unseen flight of stairs. His hat stays quite level.",
+          "hat": "A little white cap with a black peak. There's writing inside.",
+          "cap": "A little white cap with a black peak. There's writing inside.",
+          "white cap": "A little white cap with a black peak. There's writing inside.",
+          "his hat": "A little white cap with a black peak. There's writing inside.",
+          "pilots hat": "A little white cap with a black peak. There's writing inside.",
+          "pilots cap": "A little white cap with a black peak. There's writing inside.",
+          "inside hat": "IF FOUND AT SEA PLEASE LEAVE AT SEA.",
+          "in hat": "IF FOUND AT SEA PLEASE LEAVE AT SEA.",
+          "inside cap": "IF FOUND AT SEA PLEASE LEAVE AT SEA.",
+          "in cap": "IF FOUND AT SEA PLEASE LEAVE AT SEA.",
+          "writing": "IF FOUND AT SEA PLEASE LEAVE AT SEA."
+        },
+        "answers": [
+          "flip", "flip it", "flip boat", "flip boats", "flip husk", "flip husks", "flip bowl",
+          "flip boat over", "flip husk over", "flip it over", "flip over boat", "flip over husk",
+          "turn boat", "turn husk", "turn bowl", "turn boat over", "turn boats over",
+          "turn husk over", "turn husks over", "turn bowl over", "turn it over", "turn over boat",
+          "turn over husk", "turn over bowl", "turn boat upside down", "turn husk upside down",
+          "turn it upside down", "turn bowl upside down", "turn boat bottom up",
+          "turn husk bottom up", "turn boat mouth down", "turn husk mouth down", "upside down",
+          "bottom up", "mouth down", "boat upside down", "husk upside down", "upside down boat",
+          "upside down husk", "invert", "invert boat", "invert boats", "invert husk",
+          "invert husks", "invert bowl", "overturn boat", "overturn husk", "tip boat over",
+          "tip husk over", "roll boat over", "roll husk over", "capsize boat", "capsize husk",
+          "trap air", "trap air in boat", "trap air in husk", "trap air under boat",
+          "trap air under husk", "put boat over head", "put husk over head", "put bowl over head",
+          "put boat on head", "put husk on head", "put bowl on head", "put boat over my head",
+          "put husk over my head", "put boat on my head", "put husk on my head", "boat as hat",
+          "husk as hat", "boat as bell", "husk as bell", "diving bell", "make diving bell",
+          "make bell", "make diving bell from husk", "make diving bell from boat",
+          "duck under boat", "duck under husk", "hide under boat", "hide under husk",
+          "turn husk upside down over my head", "turn husk upside down over head",
+          "turn husk over my head", "flip husk over my head", "invert husk over head",
+          "invert husk over my head", "turn it upside down over my head",
+          "put husk upside down on my head", "put husk upside down over my head",
+          "turn husk over and put it on my head", "turn boat upside down over my head",
+          "turn bowl upside down over my head", "hold husk upside down",
+          "hold husk upside down over head", "hold husk over my head",
+          "put upside down husk on my head", "put upside down boat on head",
+          "turn it upside down over head", "flip it over my head", "flip boat over my head"
+        ],
+        "misses": [
+          "bore hole", "bore hole in boat", "bore hole in husk", "drill hole",
+          "drill hole in boat", "drill hole in husk", "poke hole", "hole", "mast", "add mast",
+          "make mast", "sail", "sail boat", "row", "row boat", "swim", "dive", "dive under arch",
+          "hold breath", "hold my breath", "blow", "blow bubble", "blow bubbles", "fill boat",
+          "fill husk", "sink boat", "sink husk", "bell", "air", "bubble"
+        ],
+        "miss_text": "The pilot lends you his last breath in a neat silver ball. It goes straight up. He waits, cheeks sucked in, for you to catch it under something.",
+        "hint": "The pilot's friends in the garden and the dry wick in the bell both have a roof over their air.",
+        "success": "You turn the husk mouth down. The pilot slips under the rim and takes a long loud breath. There's plenty left for you. The way west under the hill is clear. Through the arch you see a pale hook and beside it a loose Glass Speck, bright as a wink, low enough to take."
+      }
+    ],
+    "after": "The pilot hangs his wet map on a nail. The black hill takes up both sides of the sheet. In one corner he has drawn a spoon so large that all he could fit in was the tip."
+  },
+  "artifact": {
+    "id": "pepper_sea_glass",
+    "name": "Glass Speck",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "pepper_sea_heart"},
+    "description": "A bit of bent glass that makes the least things plain. Keep it for +1 to one heal roll at home each day. Or feed it to the seed once for 6 motes.",
+    "hint_sensory": "a small round gleam in the white meal",
+    "notice_dc": -10,
+    "discovery_text": "The Glass Speck lies loose in the white meal beside the hook, just at your fingertips. You can take the Glass Speck home.",
+    "daily_bonus": {
+      "action": "heal",
+      "text": "Through the glass you see the fine end of a splinter and ease it out whole."
+    },
+    "keep_effect": "You set the glass in a loop of wire by the bandages. On the pad of your thumb, in the long pink rows, a little brown bear is walking home.",
+    "mote_value": 6,
+    "feed_effect": "The seed swallows the glass. For a moment you can see out through its skin. A great face bends over the sky. Oh, says a voice as small as your own. So that's who it was. +6 motes."
+  }
+}
