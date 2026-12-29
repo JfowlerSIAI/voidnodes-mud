@@ -1,0 +1,475 @@
+{
+  "id": "bag_race",
+  "name": "Bag Race",
+  "trail": "House rules",
+  "biome": "lost luggage pier",
+  "landing_clue": "Eight bags tear round the bend at Bag Race. The finish is still falling.",
+  "aspect": {"text": "Bag Race", "affinity": ["Notice"]},
+  "entry_room": "bag_race_scale",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "rope"],
+  "grid": [
+    [0, 1, "bag_race_booth"],
+    [1, 0, "bag_race_stool"],
+    [1, 1, "bag_race_cut"],
+    [1, 2, "bag_race_stands"],
+    [2, 1, "bag_race_bend"],
+    [2, 2, "bag_race_sink"],
+    [3, 1, "bag_race_scale"]
+  ],
+  "rooms": [
+    {
+      "id": "bag_race_scale",
+      "name": "The Bag Scale",
+      "description": "High over the pier a brass scale weighs the light from the lost finish. The needle jumps half an inch before each flash. Its tip is bent like a hook. A child has stood on tiptoe in the wet paint under the dial. Eight lanes of red rug curl north. Home lies south.",
+      "exits": {"south": "skerry_landing", "north": "bag_race_bend"},
+      "features": [
+        {
+          "id": "bag_race_scale_brass_scale",
+          "name": "Brass Scale",
+          "keywords": ["scale", "bag scale", "dial", "face", "numbers"],
+          "description": "The marks on the dial get closer and closer till the last two share a line."
+        },
+        {
+          "id": "bag_race_scale_needle",
+          "name": "Needle",
+          "keywords": [
+            "tip", "hook", "bent tip", "flash", "light", "hooked tip", "tip of needle", "shadow"
+          ],
+          "description": "For the least bit of a second you can see the hook and its shadow coming in neck and neck."
+        },
+        {
+          "id": "bag_race_scale_small_heels",
+          "name": "Small Heels",
+          "keywords": [
+            "feet", "paint", "weight", "footprints", "under dial", "under the dial", "heels",
+            "child", "prints", "toe", "toes", "wet paint", "my weight", "my feet",
+            "myself on scale", "tiptoe", "on tiptoe", "on the tiptoe", "tiptoes", "on tiptoes",
+            "on the tiptoes", "my heels", "two heels", "my toes", "her heels", "her toes",
+            "stand on tiptoe", "prints in paint", "under feet", "under the feet", "under my feet",
+            "bare heels"
+          ],
+          "description": "Two small heels just clear of the ground. She was trying to weigh less. You try it too. For a moment the two of you weigh the same."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_bend",
+      "name": "The Hairpin",
+      "description": "Little brass wheels have worn eight deep grooves in the bend. A sign reads EACH BAG MUST WIN BACK ITS OWN WEIGHT. A wash stand hangs east. The cut lies north. The scale is south.",
+      "exits": {"south": "bag_race_scale", "east": "bag_race_sink", "north": "bag_race_cut"},
+      "features": [
+        {
+          "id": "bag_race_bend_wheel_rut",
+          "name": "Wheel Rut",
+          "keywords": [
+            "rut", "ruts", "groove", "grooves", "wheels", "green", "green bag", "in green bag",
+            "in the green bag"
+          ],
+          "description": "In the green rut two long white scratches run side by side all the way round the bend."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_sink",
+      "name": "The Wash Stand",
+      "description": "A pink cake of soap lies in the sink. Two neat rows of small teeth have bitten clean through it. One top tooth stood well out in front. The bend is west.",
+      "items": ["wire"],
+      "exits": {"west": "bag_race_bend"},
+      "features": [
+        {
+          "id": "bag_race_sink_pink_soap",
+          "name": "Pink Soap",
+          "keywords": ["soap", "cake", "cake of soap", "teeth", "bite", "tooth", "sink"],
+          "description": "Down in each tooth mark sits a round pink bubble. You have twenty little noses."
+        },
+        {
+          "id": "bag_race_sink_wash_stand",
+          "name": "Wash Stand",
+          "keywords": [
+            "stand", "under sink", "under the sink", "washstand", "under wash stand",
+            "under the wash stand", "basin", "water", "tap", "in sink", "in the sink", "drain",
+            "plug", "plug hole", "on stand", "on the stand", "mirror", "in mirror",
+            "in the mirror", "towel", "on sink", "on the sink", "under soap", "under the soap"
+          ],
+          "description": "The tap is too high to reach. Under the stand a fresh cake of soap has been set on edge to make a step."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_stool",
+      "name": "The Low Stool",
+      "description": "A woman sews a handle to the rug. She draws her knees to her chin. A great fold of rug rises in her lap. Six yards off, her cup of tea slides right up to her lips. The cut is east.",
+      "items": ["torn_fabric"],
+      "exits": {"east": "bag_race_cut"},
+      "features": [
+        {
+          "id": "bag_race_stool_fold",
+          "name": "Fold",
+          "keywords": [
+            "in fold", "in the fold", "under fold", "under the fold", "rug", "in rug",
+            "in the rug", "red rug", "lap", "knees", "handle", "inside fold", "inside the fold",
+            "rag", "knee"
+          ],
+          "description": "Deep in the fold of the rug is a book of lost things. A bit of red wool keeps the place."
+        },
+        {
+          "id": "bag_race_stool_red_wool",
+          "name": "Red Wool",
+          "keywords": [
+            "wool", "bit of red wool", "book", "in book", "in the book", "book of lost things",
+            "page", "last page", "red thread", "end of book", "inside book", "inside the book",
+            "line", "book of things", "entry", "last entry", "list", "pencil", "under sea",
+            "under the sea", "under entry", "under the entry", "back of book", "last thing",
+            "last line"
+          ],
+          "description": "On the last page, in a good round hand, someone has put down the sea. The next line is blank."
+        },
+        {
+          "id": "bag_race_stool_tea_cup",
+          "name": "Tea Cup",
+          "keywords": [
+            "tea", "cup", "cup of tea", "in cup", "in the cup", "sea", "in tea", "in the tea",
+            "tea in cup", "on sea", "on the sea", "in sea", "in the sea", "wave"
+          ],
+          "description": "A little white wave breaks on the side of the cup nearest you."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_stands",
+      "name": "Two Good Seats",
+      "description": "A wet wool coat takes up two seats. A small brass plate on the bench gives the rule. \"In a tie the first bit of bag to touch the tape wins.\" A long thin nose has rubbed the plate bright. West lies the cut.",
+      "exits": {"west": "bag_race_cut"},
+      "features": [
+        {
+          "id": "bag_race_stands_wool_coat",
+          "name": "Wool Coat",
+          "keywords": [
+            "coat", "wet coat", "wet wool coat", "seats", "pocket", "pockets", "turned pocket",
+            "in pocket", "in the pocket", "in pockets", "in the pockets", "inside pocket",
+            "inside the pocket"
+          ],
+          "description": "One pocket is turned out over the next seat to save it for a friend."
+        },
+        {
+          "id": "bag_race_stands_brass_plate",
+          "name": "Brass Plate",
+          "keywords": [
+            "nose", "in plate", "in the plate", "in brass", "in the brass", "nose in brass",
+            "my nose", "end of nose", "plate", "long nose", "thin nose"
+          ],
+          "description": "In the bright brass your own nose comes a good inch ahead of the rest of you."
+        },
+        {
+          "id": "bag_race_stands_back_row",
+          "name": "Back Row",
+          "keywords": [
+            "up", "row", "rows", "stands", "bleachers", "crowd", "benches", "behind bench",
+            "behind the bench", "above bench", "above the bench", "up at stands", "up in stands",
+            "all seats", "cheap seats", "back rows", "high seats", "other seats", "rest of seats",
+            "behind me", "front row", "up in seats", "up at seats", "people", "spectators"
+          ],
+          "description": "High up in the cheap seats a man gets to his feet to see over the head of the man in front. All the way down to you the seats are empty."
+        },
+        {
+          "id": "bag_race_stands_good_manners",
+          "name": "Good Manners",
+          "keywords": [
+            "man", "his hat", "hat", "man in front", "man behind", "man in cheap seats",
+            "man in back row", "man behind him", "last man", "man standing", "face", "head",
+            "his head", "man behind me", "high up"
+          ],
+          "description": "He takes off his hat so the man behind him can see."
+        },
+        {
+          "id": "bag_race_stands_saved_place",
+          "name": "Saved Place",
+          "keywords": [
+            "spare seat", "seat", "next seat", "empty seat", "dry seat", "under coat",
+            "under the coat", "under pocket", "under the pocket", "saved seat", "friend",
+            "seat beside coat", "second seat", "other seat", "seat next to coat", "wood", "bench"
+          ],
+          "description": "The coat draws its pocket back. Under it the wood is quite dry. For as long as you care to sit here you can feel the race go by through the seat of your pants."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_cut",
+      "name": "The Cut",
+      "description": "The pier ends in a row of pale splinters. A white tape flies from a nail in the judge's booth. The stool is west, the stands east, the bend south.",
+      "exits": {
+        "west": "bag_race_stool",
+        "east": "bag_race_stands",
+        "south": "bag_race_bend"
+      },
+      "locked_exits": {
+        "north": {
+          "target": "bag_race_booth",
+          "condition": "solved:bag_race",
+          "locked_desc": "A little red arm bars the way north. On its cuff are the words UNTIL WE HAVE A WINNER.",
+          "open_text": "You step across the cut. A single thread of white tape clings to your sock."
+        }
+      },
+      "features": [
+        {
+          "id": "bag_race_cut_white_tape",
+          "name": "White Tape",
+          "keywords": [
+            "tape", "nail", "white strip", "strip", "finish", "finish line", "in booth",
+            "in the booth", "camera", "judge", "booth", "end of tape"
+          ],
+          "description": "The end of the tape has been cut so often it is all ends. A small bird has tied two together to make a seat."
+        },
+        {
+          "id": "bag_race_cut_black_heel",
+          "name": "Black Heel",
+          "keywords": [
+            "heel", "tooth", "teeth", "black heel on tooth", "last tooth", "milk teeth",
+            "twenty teeth", "black tooth", "heel of tooth", "in blue", "in the blue", "blue",
+            "blue bag", "in blue bag", "in the blue bag", "bag", "bags", "zipper", "open bag",
+            "heel mark", "under tape", "under the tape", "black heels"
+          ],
+          "description": "The tooth with the black heel has one last hop to go. Nineteen little faces lean out of Blue to see it in."
+        }
+      ]
+    },
+    {
+      "id": "bag_race_booth",
+      "name": "The Judge's Booth",
+      "description": "A strip of film hangs to dry. Eight bags in a dead heat. Then one more frame, all white, with a little brass hook in it. The prize tray is open at waist height. The cut lies south.",
+      "exits": {"south": "bag_race_cut"},
+      "features": [
+        {
+          "id": "bag_race_booth_prize_tray",
+          "name": "Prize Tray",
+          "keywords": ["tray", "in tray", "in the tray", "bottom of tray", "rim"],
+          "description": "Eight little wheel tracks lead up the lip of the tray. On the way down there are just two."
+        },
+        {
+          "id": "bag_race_booth_last_frame",
+          "name": "Last Frame",
+          "keywords": [
+            "film", "photo", "picture", "photograph", "frame", "last photo", "last picture",
+            "hook", "brass hook", "strip", "strip of film", "bags", "white", "last bit",
+            "in film", "in the film", "under hook", "under the hook"
+          ],
+          "description": "In the white of the last frame you can just make out the child from the scale. Both feet are clear of the ground."
+        },
+        {
+          "id": "bag_race_booth_small_winner",
+          "name": "Small Winner",
+          "keywords": [
+            "child", "girl", "little girl", "feet", "her feet", "in picture", "in the picture",
+            "winner"
+          ],
+          "description": "She's over the tape and still going up."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "By a Tooth",
+    "steps": [
+      {
+        "room": "bag_race_bend",
+        "question": "Which bag lost a set of milk teeth at the bend?",
+        "prompt": "A set of milk teeth chatters in your palm. Two bags hang back, mouths wide. One blue, one green. Both have pink gums.",
+        "details": {
+          "teeth": "Twenty little teeth. One of the top ones sticks way out.",
+          "milk teeth": "Twenty little teeth. One of the top ones sticks way out.",
+          "tooth": "The long tooth has a curl of pink soap on its tip.",
+          "top tooth": "The long tooth has a curl of pink soap on its tip.",
+          "long tooth": "The long tooth has a curl of pink soap on its tip.",
+          "set": "Two rows on a fine gold spring. They snap at a loose thread.",
+          "set of milk teeth": "Two rows on a fine gold spring. They snap at a loose thread.",
+          "bags": "Both have ten holes in each gum. The top rows don't quite match.",
+          "mouths": "The blue mouth has one hole out front. The green mouth has two.",
+          "gums": "The blue mouth has one hole out front. The green mouth has two.",
+          "pink gums": "The blue mouth has one hole out front. The green mouth has two.",
+          "holes": "One hole out front in blue. Two out front in green.",
+          "blue": "One deep hole sits well ahead of the rest in the top gum.",
+          "blue bag": "One deep hole sits well ahead of the rest in the top gum.",
+          "in blue bag": "One deep hole sits well ahead of the rest in the top gum.",
+          "blue mouth": "One deep hole sits well ahead of the rest in the top gum.",
+          "green": "Two holes sit side by side well out in front.",
+          "green bag": "Two holes sit side by side well out in front.",
+          "in green bag": "Two holes sit side by side well out in front.",
+          "green mouth": "Two holes sit side by side well out in front.",
+          "boards": "A trail of wet pink crumbs leads east to the sink.",
+          "sign": "In small print below the rule, Even the last ounce must come home under its own steam.",
+          "rule": "In small print below the rule, Even the last ounce must come home under its own steam.",
+          "weight": "In small print below the rule, Even the last ounce must come home under its own steam.",
+          "on sign": "In small print below the rule, Even the last ounce must come home under its own steam.",
+          "palm": "You hold still. The teeth walk to the tips of your fingers.",
+          "hand": "You hold still. The teeth walk to the tips of your fingers.",
+          "in hand": "You hold still. The teeth walk to the tips of your fingers.",
+          "in my hand": "You hold still. The teeth walk to the tips of your fingers.",
+          "in palm": "You hold still. The teeth walk to the tips of your fingers.",
+          "scale": "From here it looks like the tiny brass hand of a clock. Each time it jumps, a flash.",
+          "dial": "From here it looks like the tiny brass hand of a clock. Each time it jumps, a flash.",
+          "needle": "From here it looks like the tiny brass hand of a clock. Each time it jumps, a flash.",
+          "spring": "The spring runs from the last top tooth to the last bottom tooth. With ten in each bag they'd have to kiss all the way round.",
+          "gold spring": "The spring runs from the last top tooth to the last bottom tooth. With ten in each bag they'd have to kiss all the way round.",
+          "fine gold spring": "The spring runs from the last top tooth to the last bottom tooth. With ten in each bag they'd have to kiss all the way round."
+        },
+        "answers": [
+          "blue", "blue one", "blue bag", "blue mouth", "blue gums", "in blue", "in blue bag",
+          "in blue mouth", "teeth in blue", "teeth in blue bag", "fit blue", "fit blue bag",
+          "fit teeth in blue bag", "put teeth in blue", "put teeth in blue bag",
+          "put teeth in blue mouth", "put milk teeth in blue bag", "match blue", "choose blue",
+          "choose blue bag", "point to blue", "point at blue bag", "to blue", "to blue bag",
+          "let blue bite", "let blue bite me", "hold out teeth to blue", "show teeth to blue",
+          "tip teeth into blue bag", "empty hand into blue bag", "tip teeth into blue",
+          "blue teeth", "put teeth in blue bags mouth", "put teeth in mouth of blue bag",
+          "hand teeth to blue", "blue bag gets teeth", "hold teeth out to blue bag",
+          "teeth to blue bag", "blue bag teeth", "blue lost teeth"
+        ],
+        "misses": [
+          "green", "green one", "green bag", "green mouth", "green gums", "in green",
+          "in green bag", "in green mouth", "teeth in green", "teeth in green bag", "fit green",
+          "fit green bag", "fit teeth in green bag", "put teeth in green",
+          "put teeth in green bag", "put teeth in green mouth", "put milk teeth in green bag",
+          "match green", "choose green", "choose green bag", "point to green",
+          "point at green bag", "to green", "to green bag", "let green bite", "let green bite me",
+          "hold out teeth to green", "show teeth to green", "tip teeth into green bag",
+          "empty hand into green bag", "tip teeth into green", "green teeth",
+          "put teeth in green bags mouth", "put teeth in mouth of green bag",
+          "hand teeth to green", "green bag gets teeth", "hold teeth out to green bag",
+          "teeth to green bag", "green bag teeth", "green lost teeth", "weigh myself",
+          "weigh teeth", "weigh bags", "put teeth in bag", "touch gums", "split teeth",
+          "split teeth between bags", "ten each", "split them", "half each", "split set",
+          "divide teeth", "divide teeth between bags"
+        ],
+        "miss_text": "Green tries a smile. A whole tooth's worth of wind whistles through it. Out they come.",
+        "hint": "Someone had a bite of the soap out east.",
+        "success": "Click. Blue sinks a good inch on its springs. Green spits out two big front teeth of its own. All eight bags fly north to the cut."
+      },
+      {
+        "room": "bag_race_cut",
+        "question": "How can you bring the finish within reach of the pier?",
+        "prompt": "Eight bags skid to a halt at your heels. You sit with your legs out straight. A rug runs from under your knees to the booth six yards out in the dark. A handle lies across your lap.",
+        "details": {
+          "handle": "Both ends are sewn to the rug. There's room under it for both knees.",
+          "under handle": "Your knees fit snug under the loop.",
+          "loop": "Both ends are sewn to the rug just past your knees.",
+          "knees": "A line of old creases runs across the rug just where your knees bend.",
+          "knee": "A line of old creases runs across the rug just where your knees bend.",
+          "legs": "Your heels rest on a bare plank. They could slide back a long way.",
+          "heels": "The plank is slick as soap.",
+          "rug": "Soft at the creases. Strong at the seams. It spans the cut like a long red tongue.",
+          "red rug": "Soft at the creases. Strong at the seams. It spans the cut like a long red tongue.",
+          "creases": "Six yards of rug would fit in one good fold.",
+          "fold": "The old fold runs right under your knees.",
+          "seams": "The same small stitches as the work by the stool out west.",
+          "booth": "It bobs on the dark, tethered by the rug.",
+          "nails": "Bent flat on the far side. They'll hold.",
+          "tape": "White tape flaps at the far end of the rug.",
+          "bags": "Eight pairs of wheels spin in the air. Eight small brakes smell hot.",
+          "cut": "Six yards of dark. The rug hangs slack across it.",
+          "stool": "West of here, a woman sits with her sewing.",
+          "arm": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "red arm": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "cuff": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "sleeve": "A stiff little sleeve with all the buttons done up. Nothing in it."
+        },
+        "answers": [
+          "knees", "bend", "bend knees", "bend my knees", "bend legs", "bend my legs",
+          "raise knees", "raise my knees", "lift knees", "lift my knees", "draw knees in",
+          "draw in knees", "draw knees to chin", "draw my knees to my chin", "pull knees to chin",
+          "pull knees in", "pull my knees in", "tuck knees", "tuck knees in", "tuck legs",
+          "slide heels back", "fold", "fold rug", "fold red rug", "fold track",
+          "fold rug with knees", "fold rug over knees", "make fold", "pleat rug",
+          "lift handle with knees", "pull handle with knees", "lift knees to chin",
+          "knees to chin", "bring knees to chest", "draw knees to chest", "draw up knees",
+          "bend both knees", "draw knees up", "raise rug", "sit with knees up", "knees up",
+          "pull knees up", "scrunch rug", "gather rug in lap", "draw up my knees",
+          "pull my knees up", "raise both knees", "bring my knees to my chin",
+          "pull rug onto lap", "bunch rug up"
+        ],
+        "misses": [
+          "handle", "pull", "pull handle", "lift handle", "tug handle", "pull rug", "tug rug",
+          "pull tape", "pull booth", "jump", "leap", "stretch legs", "stand", "stand up", "crawl",
+          "scoot", "step off pier", "move legs", "push with feet"
+        ],
+        "miss_text": "You scoot out over the cut. Eight bags bite the seat of your pants and haul you back. Best stay low.",
+        "hint": "Out west a cup of tea makes the trip without spilling a drop.",
+        "success": "Your knees meet your chin. Six yards of rug rise in your lap. The booth bumps the pier. Eight bags hit the tape at once. Blue has one small brass hook to spare."
+      },
+      {
+        "room": "bag_race_cut",
+        "question": "What bit of Blue can still reach past the other bags?",
+        "prompt": "Eight flat noses press the tape. The judge's camera ticks. Blue has a short strap on its back and a long zipper down its nose. A brass hook hangs from the zipper.",
+        "details": {
+          "blue": "Blue is full to the teeth. Its nose bulges hard against the zipper.",
+          "blue bag": "Blue is full to the teeth. Its nose bulges hard against the zipper.",
+          "nose": "The zipper runs from the strap to the very tip of the nose.",
+          "noses": "Dead even. The tape has yet to break.",
+          "strap": "A short loop sewn flat at both ends. It won't stretch.",
+          "short strap": "A short loop sewn flat at both ends. It won't stretch.",
+          "back": "The strap lies flat. The top of the zipper is here.",
+          "zipper": "Shut tight. The hook slides from here to the tip of the nose as the zipper opens.",
+          "long zipper": "Shut tight. The hook slides from here to the tip of the nose as the zipper opens.",
+          "hook": "It sticks out half an inch past the end of the slide.",
+          "brass hook": "It sticks out half an inch past the end of the slide.",
+          "slide": "All the way back by the strap. It slides forward to open the bag.",
+          "tape": "Thin enough to cut on a brass edge.",
+          "camera": "The shutter is just starting to close.",
+          "teeth": "One has a black heel. The others have gone a long way to fetch it.",
+          "bags": "Every nose is flat against the tape. The stands are dead quiet.",
+          "stands": "A brass plate gleams on a bench to the east.",
+          "arm": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "red arm": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "cuff": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "sleeve": "A stiff little sleeve with all the buttons done up. Nothing in it.",
+          "scale": "Away south the needle jumps. Half an inch. The flash has yet to come.",
+          "light": "Away south the needle jumps. Half an inch. The flash has yet to come.",
+          "flash": "Away south the needle jumps. Half an inch. The flash has yet to come.",
+          "needle": "Away south the needle jumps. Half an inch. The flash has yet to come.",
+          "milk teeth": "One has a black heel. The others have gone a long way to fetch it.",
+          "tooth": "One has a black heel. The others have gone a long way to fetch it.",
+          "blue teeth": "One has a black heel. The others have gone a long way to fetch it.",
+          "black heel": "It smells of wood smoke. Far down under the soot is a small pink curl of soap.",
+          "heel": "It smells of wood smoke. Far down under the soot is a small pink curl of soap."
+        },
+        "answers": [
+          "hook", "brass hook", "zipper", "long zipper", "unzip", "unzip blue", "unzip bag",
+          "unzip blue bag", "unzip zipper", "open", "open blue", "open bag", "open blue bag",
+          "open zipper", "pull zipper", "pull zipper forward", "pull hook", "pull brass hook",
+          "pull hook forward", "slide hook", "slide brass hook", "slide hook forward",
+          "slide zipper", "slide zipper forward", "slide hook to nose", "move hook",
+          "move hook forward", "push hook", "push hook forward", "pull on zipper", "pull zip",
+          "zip", "unzip it", "zipper hook", "zip blue", "open blue zipper", "pull zipper on blue",
+          "pull on hook", "pull blue zipper", "unzip blues nose", "open blues zipper",
+          "pull zipper down", "slide zipper down", "open zip", "zipper pull", "move zipper",
+          "unzip nose", "pull zipper to tape"
+        ],
+        "misses": [
+          "strap", "short strap", "pull strap", "stretch strap", "lift strap", "nose",
+          "push nose", "push blue", "push bag", "push blue bag", "teeth", "milk teeth", "bite",
+          "bite tape", "cut tape", "long strap", "swing strap", "handle", "long nose", "pull bag",
+          "strap on back"
+        ],
+        "miss_text": "The wet coat stands up. The wet coat sits down. Still a tie. Something on Blue can slide.",
+        "hint": "How far out would the hook stick if Blue came all undone?",
+        "success": "You unzip Blue. The hook cuts the tape by half an inch. Twenty teeth spill out and take a lap of honor. The prize tray rings in the booth to the north."
+      }
+    ],
+    "after": "Blue lies open at the cut. One by one the teeth hop back in. The booth rests against the pier to the north."
+  },
+  "artifact": {
+    "id": "bag_race_lap_strap",
+    "name": "Lap Strap",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bag_race_booth"},
+    "description": "A whole lap folded into a strap. Keep it for a hide and some torn fabric. Pair the hide with metal scraps for a strong patch. Or feed it once for 6 motes.",
+    "hint_sensory": "a loop of blue hide with a red cloth lining",
+    "notice_dc": -10,
+    "discovery_text": "In the tray, in a slant of light, lies the Lap Strap. You can take it by the loop.",
+    "keep_items": ["hide", "torn_fabric"],
+    "keep_effect": "You spread the hide and torn fabric on the pad. For a moment they hold the shape of a bag. Through the open top you can see all eight lanes of sky.",
+    "mote_value": 6,
+    "feed_effect": "The strap slips loose. A long red lane rolls out into the dark. Eight small sets of wheels go humming down it. +6 motes."
+  }
+}
