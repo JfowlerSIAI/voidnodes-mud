@@ -1,0 +1,741 @@
+{
+  "id": "bee_vote",
+  "name": "Bee Vote",
+  "trail": "Small lives",
+  "biome": "a houseboat at low tide",
+  "landing_clue": "The sun is trying to get its arm out of a wet shirt at Bee Vote.",
+  "aspect": {"text": "Bee Vote", "affinity": ["Notice"]},
+  "entry_room": "bee_vote_steps",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "wire", "resin", "plant_fiber"],
+  "grid": [
+    [2, 2, "bee_vote_steps"],
+    [1, 2, "bee_vote_chair"],
+    [0, 2, "bee_vote_bed"],
+    [1, 1, "bee_vote_pantry"],
+    [1, 0, "bee_vote_stove"],
+    [1, 3, "bee_vote_wash"],
+    [1, 4, "bee_vote_mast"],
+    [0, 4, "bee_vote_box"]
+  ],
+  "rooms": [
+    {
+      "id": "bee_vote_steps",
+      "name": "The Back Steps",
+      "description": "Three steps hang below the hull of a houseboat. On the way up, a little brush on each step sweeps the mud off your heels. The last one gets between your toes. Someone has cut the bristles short in the shape of a very small foot. Below the last brush the steps go on for three more feet in the glass of a little round window. North is the kitchen. South is the skerry.",
+      "exits": {"south": "skerry_landing", "north": "bee_vote_chair"},
+      "features": [
+        {
+          "id": "bee_vote_steps_heel_brush",
+          "name": "Heel Brush",
+          "keywords": [
+            "brush", "brushes", "last brush", "bristles", "foot", "toes", "heels",
+            "brush on step", "last one", "small foot", "in bristles", "in the bristles"
+          ],
+          "description": "Five little tufts stand up where the toes go. The one for the big toe has been worn bald."
+        },
+        {
+          "id": "bee_vote_steps_round_window",
+          "name": "Round Window",
+          "keywords": [
+            "little round window", "window", "glass", "in glass", "in the glass", "in window",
+            "in the window", "through window", "through the window", "feet", "my feet",
+            "below steps", "below the steps", "below brush", "below the brush", "under brush",
+            "under the brush", "under last brush", "under the last brush", "step", "steps",
+            "round the window", "through it", "through glass", "through the glass",
+            "through little window", "through the little window", "through round window",
+            "through the round window", "past glass", "past the glass", "other side of glass",
+            "out window", "far side of glass"
+          ],
+          "description": "Your two feet come down the steps to meet you. They stop on the far side of the glass."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_chair",
+      "name": "The Head of the Table",
+      "description": "A kitchen chair faces west into the sun. A sun at the top of its high back. A moon at the foot. A little map cut in the wood between. Each room gets one square. North is a bed. West is the pantry, east the wash deck. The back steps hang to the south.",
+      "exits": {
+        "south": "bee_vote_steps",
+        "north": "bee_vote_bed",
+        "west": "bee_vote_pantry"
+      },
+      "locked_exits": {
+        "east": {
+          "target": "bee_vote_wash",
+          "condition": "carry:torn_fabric",
+          "locked_desc": "A brass bar lies across the door. The sun has had all afternoon to heat it. A wet fly lands on it and goes quite dry. You need a thick fold of cloth. There's some under the pillow to the north.",
+          "open_text": "With the torn fabric round your hand you lift the bar. It drops into a deep slot in the wall. You shake out the cloth. One row of blue checks has gone brown."
+        }
+      },
+      "features": [
+        {
+          "id": "bee_vote_chair_wooden_moon",
+          "name": "Wooden Moon",
+          "keywords": [
+            "moon", "cheek", "pinhole", "hole", "hole in moon", "map", "little map", "moon cheek",
+            "in cheek", "in the cheek", "other cheek", "in moon", "in the moon", "far side",
+            "back of board"
+          ],
+          "description": "On the far side of the board the moon has a cheek too. Someone has gone to the trouble of giving it a kiss in red."
+        },
+        {
+          "id": "bee_vote_chair_chair_leg",
+          "name": "Chair Leg",
+          "keywords": [
+            "leg", "legs", "chair legs", "children", "feet", "socks", "sock", "under seat",
+            "under the seat", "under chair", "under the chair", "chair", "seat"
+          ],
+          "description": "Each of the four legs wears a little red sock. Under the seat in blue pencil it says WHICH OF YOU HAS GOT MY OTHER TWO."
+        },
+        {
+          "id": "bee_vote_chair_blue_teeth",
+          "name": "Blue Teeth",
+          "keywords": [
+            "in note", "in the note", "inside note", "inside the note", "in folded note",
+            "in the folded note", "inside folded note", "inside the folded note", "note",
+            "note inside", "fold", "inside fold", "inside the fold", "under knot",
+            "under the knot", "teeth", "row of teeth", "on note", "on the note", "folded note"
+          ],
+          "description": "On the inside of the fold is a row of blue teeth marks. She had both hands full when she came to tie it on."
+        },
+        {
+          "id": "bee_vote_chair_mast_head",
+          "name": "Mast Head",
+          "keywords": [
+            "mast", "top of mast", "beyond wash", "wash", "wash deck", "mast on map", "ship",
+            "roof", "east", "to east", "to mast", "map of houseboat", "houseboat", "boat", "sail"
+          ],
+          "description": "A mast stands two rooms off past the white shirt. A man up there could poke a hole in the sun with one hand."
+        },
+        {
+          "id": "bee_vote_chair_black_hem",
+          "name": "Black Hem",
+          "keywords": [
+            "cloth", "strip", "black cloth", "strip of black cloth", "hem", "edge of cloth",
+            "edge of black cloth", "in hem", "in the hem", "under hem", "under the hem",
+            "under cloth", "under the cloth", "inside hem", "inside the hem", "black dress",
+            "dress", "black strip", "her dress", "hem of dress", "under black cloth",
+            "under the black cloth", "inside black cloth", "inside the black cloth",
+            "back of cloth", "along hem", "along the hem", "black knot", "under black knot",
+            "under the black knot", "behind cloth", "behind the cloth", "seam", "inside dress",
+            "inside the dress", "ducks", "row of ducks", "yellow ducks"
+          ],
+          "description": "A strip of black dress with the hem still in it. Inside the hem, where nobody would see, someone has sewn a row of yellow ducks."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_bed",
+      "name": "One Square North",
+      "description": "A deep pine box fits under the bed. It smells of clean shirts. Beside the keyhole a child has cut a bee. One short stroke to the right for one beat and a loop back to her nose. A strip of torn fabric trails out from under the pillow. It has the blue checks of a kitchen towel. A brown tide line cuts the pillow in two.",
+      "items": ["torn_fabric"],
+      "exits": {"south": "bee_vote_chair"},
+      "features": [
+        {
+          "id": "bee_vote_bed_pine_box",
+          "name": "Pine Box",
+          "keywords": [
+            "box", "keyhole", "in keyhole", "in the keyhole", "through keyhole",
+            "through the keyhole", "under bed", "under the bed", "in box", "in the box"
+          ],
+          "description": "Through the keyhole you can see a row of small brass hooks. On the floor of the box below each hook is a little heap of rust."
+        },
+        {
+          "id": "bee_vote_bed_pillow_slip",
+          "name": "Pillow Slip",
+          "keywords": [
+            "pillow", "under pillow", "under the pillow", "on pillow", "on the pillow", "case",
+            "pillow case", "pillowcase", "under bed pillow", "under the bed pillow", "tide line",
+            "brown tide line", "kitchen towel", "towel", "checks", "blue checks", "sheet",
+            "bed clothes", "head", "bed", "dent", "dip", "hollow", "print", "cheek",
+            "dent in pillow"
+          ],
+          "description": "In the dip where a head lay, the tide line goes round a small dry island. A long black hair runs from shore to shore."
+        },
+        {
+          "id": "bee_vote_bed_bed_scout",
+          "name": "Bed Scout",
+          "keywords": [
+            "bee", "scout", "scout bee", "bee scout", "cut", "loop", "nose", "bee in wood",
+            "small bee", "flight", "drawing", "bee in pine", "bee on box", "by keyhole",
+            "by the keyhole", "wood", "one beat", "stroke"
+          ],
+          "description": "The cut is black with old honey. One wing is a print of the tip of a finger."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_pantry",
+      "name": "The Good Fork",
+      "description": "A fork has grown fast into a block of salt, right up to the roots of its teeth. A fine cut goes round its handle. Beside the cut a small hand has scratched SEA ON THE DAY THE SUN GOT STUCK AT SIX. The cut runs on across the wall. West is the stove. East is the chair.",
+      "exits": {"west": "bee_vote_stove", "east": "bee_vote_chair"},
+      "features": [
+        {
+          "id": "bee_vote_pantry_fork_handle",
+          "name": "Fork Handle",
+          "keywords": ["fork", "handle", "cut", "mark", "salt", "teeth", "wall"],
+          "description": "Just above the cut is a second, very short cut. The small hand has put a roof on it and a door under it."
+        },
+        {
+          "id": "bee_vote_pantry_six",
+          "name": "Six",
+          "keywords": [
+            "six on wall", "mark on wall", "words", "writing", "curl", "six oclock",
+            "six o clock", "number", "on wall", "on the wall", "stairs", "writing on wall"
+          ],
+          "description": "The six is big enough to put your finger in. A flight of stairs goes down the inside of the curl."
+        },
+        {
+          "id": "bee_vote_pantry_lower_landing",
+          "name": "Lower Landing",
+          "keywords": [
+            "inside six", "inside the six", "inside 6", "inside the 6", "in six", "in the six",
+            "in 6", "in the 6", "bottom of stairs", "down stairs", "down the stairs",
+            "down inside", "in curl", "in the curl", "down curl", "down the curl", "inside curl",
+            "inside the curl", "downstairs", "through six", "through the six", "through curl",
+            "through the curl", "end of curl", "bottom of six", "under six", "under the six",
+            "bottom of curl", "inside number six", "inside the number six", "in number six",
+            "in the number six"
+          ],
+          "description": "Someone is moving out. A bed is wedged in the turn of the stair. Two little brass feet stick up through the top of the six."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_stove",
+      "name": "Two Squares West",
+      "description": "The iron stove has gone cold. On a white tile above it a child has drawn a bee in soot. Two short strokes straight up for two beats. A loop back to the start. East through two open doors is the chair. A line of salt goes round the flue well above the fire.",
+      "exits": {"east": "bee_vote_pantry"},
+      "features": [
+        {
+          "id": "bee_vote_stove_iron_seam",
+          "name": "Iron Seam",
+          "keywords": ["seam", "fish bone", "bone", "flue", "salt", "salt line"],
+          "description": "A white fish bone sticks out of the seam. On the iron behind it is a neat black fan where the tail went on beating."
+        },
+        {
+          "id": "bee_vote_stove_little_track",
+          "name": "Little Track",
+          "keywords": [
+            "foot", "heel", "heel print", "footprint", "print", "ash", "ashes", "toes",
+            "under stove", "under the stove", "ash pan", "pan", "grate"
+          ],
+          "description": "Someone has drawn a house round the little foot in the ash. The door fits just between two toes."
+        },
+        {
+          "id": "bee_vote_stove_scrap_of_news",
+          "name": "Scrap of News",
+          "keywords": [
+            "paper", "news", "paper corner", "corner", "last scrap", "in grate", "in the grate",
+            "scrap", "last scrap of news", "newsprint", "bit of paper", "scrap of paper",
+            "house paper", "in ash pan", "in the ash pan", "paper in grate", "grating",
+            "last paper", "letter"
+          ],
+          "description": "On a strip of paper caught in a crack in the iron the tail of a 6 runs off the edge. The rest has gone up the flue."
+        },
+        {
+          "id": "bee_vote_stove_bee_in_soot",
+          "name": "Bee in Soot",
+          "keywords": [
+            "stove scout", "scout", "bee", "bee on tile", "tile", "on tile", "on the tile",
+            "white tile", "soot", "drawing", "child", "strokes", "two strokes", "loop", "beats",
+            "dance", "black bee", "tail"
+          ],
+          "description": "All the way up the wall, level with the tip of the tail, two more taps of a small black finger."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_wash",
+      "name": "The Long Sleeve",
+      "description": "A white shirt hangs by its cuffs. In the west sleeve the sun burns at six. It has worn the cloth so thin you can see the seams in the sun. A shadow falls due east along the deck. One square west is the chair. One square east is the mast.",
+      "exits": {"west": "bee_vote_chair", "east": "bee_vote_mast"},
+      "features": [
+        {
+          "id": "bee_vote_wash_sun_seam",
+          "name": "Sun Seam",
+          "keywords": [
+            "sun", "seam", "seams", "shirt", "sleeve", "west sleeve", "cuff", "cuffs"
+          ],
+          "description": "All round the rim of the sun the stitches are small and quite even. At the bottom there is a knot as big as your head."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_mast",
+      "name": "Two Squares East",
+      "description": "The last of the sun goes in through a knot hole high above the salt. You can see clear to the heart of the mast. It is hollow, dry and gold all the way down. There is room here for ten great sheets of comb. A stair curls up the outside to a little porch on the north face. Two squares west by way of the wash is the chair.",
+      "exits": {"west": "bee_vote_wash"},
+      "locked_exits": {
+        "north": {
+          "target": "bee_vote_box",
+          "condition": "solved:bee_vote",
+          "locked_desc": "A fold of sail lies tight across the stair. One end runs through the little round door. From inside comes the faint tick of a loose catch."
+        }
+      },
+      "features": [
+        {
+          "id": "bee_vote_mast_knot_hole",
+          "name": "Knot Hole",
+          "keywords": [
+            "mast", "knot", "hole", "knothole", "in mast", "in the mast", "in hole",
+            "in the hole", "through hole", "through the hole", "hollow"
+          ],
+          "description": "Halfway down the hollow a twig has grown in instead of out. At the very tip it has made one pale green leaf."
+        }
+      ]
+    },
+    {
+      "id": "bee_vote_box",
+      "name": "The Front Porch",
+      "description": "A scrap of sail makes a fine awning. At the round door a row of bees stand head down, tails high. Their wings fan the smell of home out over the water. On the sill is a saucer just big enough for a thumb. The stair winds south to the foot of the mast.",
+      "exits": {"south": "bee_vote_mast"},
+      "features": [
+        {
+          "id": "bee_vote_box_round_door",
+          "name": "Round Door",
+          "keywords": [
+            "door", "round the door", "in door", "in the door", "bees", "bee", "wings", "tails",
+            "feet", "dark", "inside door", "inside the door", "through door", "through the door",
+            "dancing bee", "dancer", "row"
+          ],
+          "description": "Just inside the dark a bee gives a short high pip and butts a dancing bee in the ribs. The dancer stops."
+        },
+        {
+          "id": "bee_vote_box_last_lid",
+          "name": "Last Lid",
+          "keywords": [
+            "lid", "lids", "wax lid", "last wax lid", "wax lids", "cap", "last cap",
+            "last little lid", "cell", "last cell", "honey", "under lid", "under the lid",
+            "on lid", "on the lid", "top", "little lid"
+          ],
+          "description": "The lid is so thin you can see a long black leg go past under it. Then another. Then nobody for quite a while."
+        },
+        {
+          "id": "bee_vote_box_little_saucer",
+          "name": "Little Saucer",
+          "keywords": [
+            "saucer", "on saucer", "on the saucer", "under saucer", "under the saucer",
+            "in saucer", "in the saucer", "below saucer", "below the saucer",
+            "under little saucer", "under the little saucer", "bottom of saucer", "thumb", "dish",
+            "under dish", "under the dish", "little dish", "fourth lid", "wax on saucer",
+            "under sill", "under the sill", "small saucer", "saucer on sill", "sill", "dents"
+          ],
+          "description": "A wax lid has stuck to the bottom of the saucer. In it are six little dents and the long smooth track of a belly."
+        },
+        {
+          "id": "bee_vote_box_black_face",
+          "name": "Black Face",
+          "keywords": [
+            "bee from stove", "other scout", "stove scout", "soot", "black bee", "black soot",
+            "black face of bee", "face", "scout at stove", "bee in soot", "scouts", "wet bee",
+            "old scout", "scout bee", "one scout", "black scout", "flying bee",
+            "bee with black face", "dark bee", "scout"
+          ],
+          "description": "One bee has a black face. Each time she washes it a little more gold comes through."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "One Vote for the Stove",
+    "steps": [
+      {
+        "room": "bee_vote_chair",
+        "question": "What did the last keeper leave for the swarm at the head of the table?",
+        "prompt": "A swarm hangs from the chair back like a black wool cap. A strip of black cloth is tied to one leg. Under the knot a folded note sticks out by one corner. On the fold in blue pencil. Tell the bees each birth, each death, each change of house.",
+        "details": {
+          "chair": "The bees have left a clear patch of wood around the knot.",
+          "chair back": "On the bare wood a few bees run short straight runs across the little map.",
+          "map": "The sun at the top has a W in its mouth. The moon at the foot has an E. A bed is cut into the right edge. A pinhole in the moon lets a point of sunlight through.",
+          "bees": "The ones on the rim have linked feet. A whole crowd hangs by the feet of a few.",
+          "swarm": "A few bees come and go. The rest hang on to one another.",
+          "cap": "At the hem each bee has a good grip on the next.",
+          "cloth": "A strip torn from a black dress. The hem is still in it.",
+          "black cloth": "The knot holds a bit of paper against the chair leg.",
+          "knot": "One corner of the note lifts in the draft.",
+          "leg": "Under the knot is a folded note. A fat drop of wax has gone clear with age.",
+          "note": "On the outside it says, \"If I am away.\" The pen shook so hard it went through the paper.",
+          "folded note": "On the outside it says, \"If I am away.\" The pen shook so hard it went through the paper.",
+          "paper": "The paper is folded twice. The loose corner fits between two fingers.",
+          "corner": "There is a print in the wax. A thimble.",
+          "wax": "A thimble has left a ring of little pits.",
+          "thimble": "One pit has gone clean through the paper. Through it you can see a speck of blue.",
+          "pit": "A blue eye looks back. Someone drew a face on the inside of the fold.",
+          "speck": "A blue eye looks back. Someone drew a face on the inside of the fold.",
+          "eye": "A child's eye, in blue pencil. The lashes go all the way round.",
+          "pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in moon": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain of rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "blue dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "baby": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "white wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "black thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "strand": "The two ends come out through the wood and tie on the back of the moon.",
+          "pin": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "pin hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in cheek": "A grain of rice is wedged in the hole. It has two blue dots for eyes."
+        },
+        "answers": [
+          "unfold note", "unfold folded note", "unfold paper", "unfold it", "unfold", "open note",
+          "open folded note", "open paper", "open it", "open fold", "open", "untie knot",
+          "undo knot", "loosen knot", "untie cloth", "untie black cloth", "untie",
+          "slip out note", "slide out note", "pull note", "pull out note", "pull paper",
+          "pull corner", "lift corner", "lift note", "note", "folded note", "paper", "break seal",
+          "break wax"
+        ],
+        "misses": [
+          "knock", "knock on chair", "knock on wood", "tell bees", "tell swarm", "tell news",
+          "whisper", "whisper to bees", "hello", "dance", "wake bees", "ring bell",
+          "tell bees keeper died", "tell bees keeper is dead", "keeper died", "she died",
+          "he died", "tell bees about keeper", "keeper is dead", "tell bees of death",
+          "tell bees keeper has died", "tell bees about death", "tell bees keeper dead",
+          "tell bees of keepers death", "tell bees of death of keeper", "keeper has died",
+          "keeper dead", "keeper is gone", "last keeper is dead", "last keeper died",
+          "tell bees last keeper died", "tell bees of keeper", "tell bees someone died",
+          "tell them keeper died", "death", "someone died", "about death", "tell death",
+          "tell bees about last keeper", "death of keeper", "tell bees of keepers passing",
+          "tell bees about death of keeper", "tell bees death", "your keeper died",
+          "tell bees she died", "tell bees he died", "you have new keeper",
+          "tell bees she is away", "tell bees he is away", "tell bees keeper is away",
+          "tell bees keeper left", "tell bees she is gone", "tell bees birth",
+          "tell bees about birth", "tell bees baby was born", "tell bees change of house",
+          "tell bees she left", "tell bees about baby", "tell them she is away",
+          "tell them keeper left", "tell them about birth", "tell them baby was born",
+          "tell bees about new baby", "tell bees she has gone", "tell bees she has gone away",
+          "tell bees she went away", "tell bees he has gone", "tell bees keeper has gone",
+          "tell bees keeper has left"
+        ],
+        "miss_text": "A bee comes down the chair leg and takes the hem between her jaws. For a little while the two of you hold it up. One by one the bees above you turn round to hear. Under the hem is the keeper's last note.",
+        "hint": "The keeper left the loose end of the fold on your side of the knot.",
+        "success": "Inside is a child with blue eyes and a gap in her teeth. From the gap comes a line of small neat words. Last bit of news in the ash pan. The stove is west past the pantry."
+      },
+      {
+        "room": "bee_vote_stove",
+        "question": "What news lies in the ash pan two squares west of the chair?",
+        "prompt": "A corner of white paper shows through the grate. The ash pan has a brass lip worn bright underneath. A little heap of cold ash rests against it.",
+        "details": {
+          "stove": "The grate is fixed. The shallow pan below it rides on two iron rails.",
+          "grate": "The bars are too close for a finger. The paper lies flat in the pan.",
+          "paper": "One word shows between the bars. BACK.",
+          "corner": "A scorched corner. One more fire would have done for it.",
+          "ash": "There is a small bare heel print in it. Five toes point to the door.",
+          "ashes": "There is a small bare heel print in the ash. Five toes point to the door.",
+          "print": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "heel": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "pan": "The lip curls under to give your fingers a hold. Two rails run out toward your knees.",
+          "ash pan": "It slides on two rails. A scrap of paper lies inside.",
+          "in pan": "Through the grate you can just make out the word BACK.",
+          "in ash pan": "Through the grate you can just make out the word BACK.",
+          "lip": "Four smooth hollows on the underside. Your fingers settle right in.",
+          "brass lip": "Four smooth hollows on the underside. Your fingers settle right in.",
+          "rails": "They run straight out from under the stove.",
+          "scout": "For the stove she points her head up the chair back, toward the sun cut in the wood.",
+          "bee": "Two beats of her wagging tail on the straight run. On the loop home she keeps it still.",
+          "flue": "The last tide left a small white fish bone in the seam.",
+          "salt": "The stove would fill right to the top.",
+          "foot": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "heel print": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "small print": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "bare heel": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "bare heel print": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "footprint": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "foot print": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "toe": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "toes": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "five toes": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "in ash": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "in ashes": "The toes barely touched. Someone rocked back on one heel and then was gone.",
+          "news": "One word shows between the bars. BACK.",
+          "last news": "One word shows between the bars. BACK.",
+          "scrap": "One word shows between the bars. BACK.",
+          "scrap of news": "One word shows between the bars. BACK.",
+          "last scrap": "One word shows between the bars. BACK.",
+          "last scrap of news": "One word shows between the bars. BACK.",
+          "house paper": "One word shows between the bars. BACK.",
+          "white paper": "One word shows between the bars. BACK.",
+          "letter": "One word shows between the bars. BACK.",
+          "white corner": "One word shows between the bars. BACK.",
+          "in grate": "One word shows between the bars. BACK.",
+          "behind grate": "One word shows between the bars. BACK."
+        },
+        "answers": [
+          "pull pan", "pull ash pan", "pull out pan", "pull out ash pan", "pull pan out",
+          "pull ash pan out", "pull open pan", "pull open ash pan", "pull lip", "pull brass lip",
+          "pull handle", "pull", "open pan", "open ash pan", "open ashpan", "open drawer",
+          "pull drawer", "pull ashpan", "slide pan", "slide ash pan", "slide out pan",
+          "slide out ash pan", "slide pan out", "slide ash pan out", "slide open pan",
+          "slide open ash pan", "draw pan", "draw out pan", "draw out ash pan", "draw ash pan",
+          "empty pan", "empty ash pan", "lift paper", "pull paper", "pull out paper", "ash pan",
+          "ashpan", "pan", "brass lip", "pull it", "pull it out", "draw it out", "slide it",
+          "slide it out", "open it", "pull at it", "tug it", "tug it out", "pull it toward me",
+          "pull it towards me", "pull ash pan by lip", "draw it", "pull it open",
+          "pull it by lip", "pull it forward", "pull it back", "draw it back"
+        ],
+        "misses": [
+          "blow", "blow ash", "blow on ash", "blow away ash", "blow ashes", "sweep ash",
+          "sweep ashes", "brush ash", "brush away ash", "open grate", "lift grate",
+          "reach through grate", "light fire", "light stove", "burn paper", "paper", "back"
+        ],
+        "miss_text": "A little gray foot comes loose from the floor and goes to dust in the air. The paper is safe under the grate. The pan has slid out half an inch.",
+        "hint": "The bright side of the lip is the side you can curl your fingers under.",
+        "success": "Out slides the pan. The last scrap of the house paper reads THE SEA IS COMING BACK AT SIX. Under it, in blue pencil. It is still six. A drop of salt water lands on the hot part of your wrist. Two squares east the swarm waits on the chair. A pin still in the scrap holds it fast to your cuff."
+      },
+      {
+        "room": "bee_vote_chair",
+        "question": "What news must the swarm hear before it picks a house?",
+        "prompt": "A bee walks out on your thumb. She has just room to run up it for two beats. Another runs right for one. Under the black knot the child's mouth is open. What came in the last scrap of news?",
+        "details": {
+          "bee": "One vote for the stove. She puts her head toward the sun cut at the top and wags for two beats.",
+          "bees": "Two scouts dance for two houses. Neither has been down to the back steps lately.",
+          "swarm": "The bees at the rim have turned their heads toward your mouth.",
+          "thumb": "Your nail is just wide enough for a scout to turn on.",
+          "chair": "A band of salt runs under the seat.",
+          "map": "The stove is two squares west. The bed is one north. The long deck runs east.",
+          "note": "Tell the bees each birth, each death, each change of house.",
+          "child": "She has left a gap in her teeth just wide enough for the news to get out.",
+          "mouth": "The line of words starts in the gap. Tell the bees.",
+          "knot": "A strip of a black dress. They told the bees that bit of news long ago.",
+          "scrap": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "paper": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "news": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "sea": "A bead of it hangs from the bottom of the chair leg.",
+          "sun": "Due west. Still six.",
+          "stove": "The flue has a salt ring high up its neck.",
+          "bed": "The old tide line goes right across the pillow.",
+          "cuff": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "on cuff": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "sleeve": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "house paper": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "on sleeve": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "back of scrap": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "line": "It goes on round the back of the paper. A little boat rides the line.",
+          "blue line": "It goes on round the back of the paper. A little boat rides the line.",
+          "edge": "It goes on round the back of the paper. A little boat rides the line.",
+          "boat": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "little boat": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "back of paper": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "on back": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in moon": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain of rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "blue dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "baby": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "white wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "black thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "strand": "The two ends come out through the wood and tie on the back of the moon.",
+          "pin": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "pin hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in cheek": "A grain of rice is wedged in the hole. It has two blue dots for eyes."
+        },
+        "answers": [
+          "sea", "sea is coming back at six", "sea is coming back", "sea is coming",
+          "sea is back", "sea comes back at six", "sea comes back", "sea is returning",
+          "sea returns", "sea returns at six", "sea is rising", "sea at six",
+          "sea is coming at six", "sea will return", "sea will come back", "tide",
+          "tide is coming in", "tide is coming", "tide is back", "tide is rising",
+          "tide is coming back", "water is rising", "water is coming", "flood", "six",
+          "it is still six", "tell bees", "tell swarm", "tell news", "tell bees news",
+          "tell swarm news", "tell bees about sea", "tell bees about tide",
+          "tell swarm about sea", "tell bees sea is coming back at six",
+          "tell bees sea is coming back", "tell bees sea is coming", "tell bees sea is back",
+          "tell bees tide is coming in", "tell bees sea", "tell swarm sea is coming back",
+          "tell them", "tell them about sea", "tell them news", "warn bees", "warn swarm",
+          "whisper news", "whisper to bees", "whisper sea is coming back",
+          "whisper sea is coming back at six", "tell them sea is coming back at six",
+          "tell them sea is coming", "tell them sea is coming back",
+          "tell them sea comes back at six", "tell them sea is coming at six",
+          "sea will be back at six", "tell bees sea will be back at six",
+          "tell bees sea returns at six", "tell them sea returns at six", "warn them about sea",
+          "tell them about tide", "tell bees sea at six", "tell bees about flood",
+          "tell them it is still six", "sea comes back at 6", "sea is coming back at 6",
+          "sea is coming back at six it is still six", "tell swarm sea is coming back at six",
+          "tell them last news", "sea is back at six", "sea is due back at six"
+        ],
+        "misses": [
+          "stove", "bed", "box", "mast", "dance", "dance up", "dance right", "house", "new house",
+          "move house", "change of house", "birth", "death", "keeper is dead", "keeper is gone",
+          "sun", "sun is stuck", "sun is stuck at six", "tell bees keeper died",
+          "tell bees keeper is dead", "keeper died", "she died", "he died",
+          "tell bees about keeper", "tell bees of death", "tell bees keeper has died",
+          "tell bees about death", "tell bees keeper dead", "tell bees of keepers death",
+          "tell bees of death of keeper", "keeper has died", "keeper dead", "last keeper is dead",
+          "last keeper died", "tell bees last keeper died", "tell bees of keeper",
+          "tell bees someone died", "tell them keeper died", "someone died", "about death",
+          "tell death", "tell bees about last keeper", "death of keeper",
+          "tell bees of keepers passing", "tell bees about death of keeper", "tell bees death",
+          "your keeper died", "tell bees she died", "tell bees he died", "you have new keeper",
+          "dance down twice", "dance down two", "dance down two beats", "dance to mast",
+          "dance down", "vote for mast"
+        ],
+        "miss_text": "The bee takes a grain of salt from your wrist. It is a good deal bigger than her eye. Where did it come from?",
+        "hint": "The bees know the hour. What is due at that hour?",
+        "success": "At the word sea the whole cap draws up an inch. Out from under it comes a third scout, wet to the waist. She tries to dance. Her feet slip. She climbs onto your thumb and waits for your vote. The chair back has room for a dance. There is dry wood out east past the wash."
+      },
+      {
+        "room": "bee_vote_chair",
+        "question": "Which way and for how many beats will you dance on the chair back for a dry home?",
+        "prompt": "The wet bee taps your finger against the map. The stove scout dances up for two beats. The bed scout dances right for one. On this upright board up means toward the sun. Each beat buys one square. Dance with one finger to show her the way.",
+        "details": {
+          "bee": "She holds on to the end of your finger. Each time you tap the wood she gives a little wag.",
+          "wet bee": "She smells of wet pine. She has been in the box under the bed.",
+          "bees": "One runs up for two beats. One runs right for one. They take their time on the loop back. Only the straight run counts.",
+          "scout": "She starts each straight run in the same spot. Her head points the way. Her tail keeps time.",
+          "scouts": "Watch the straight bit. A long run means a long flight.",
+          "dance": "A scout makes a straight run, loops back, then makes the same run again. Only the straight bit tells how far.",
+          "dances": "Up for two beats buys two squares toward the sun. Right for one buys one square north.",
+          "finger": "You can dance with one finger. A tap each beat and a straight run up, down, left or right.",
+          "thumb": "The wet bee has a good grip now. You can dance with her on your thumb.",
+          "chair": "The board stands on end. The top faces the sun on the little map. The foot faces away.",
+          "chair back": "Up toward the sun. Down away from it. The two sides are north and south.",
+          "board": "At the top a sun. At the foot a moon. The wood between is worn as smooth as bone.",
+          "map": "At the top, the west sun. At the right, the north bed. Below the chair a shirt fills one square. A mast fills the next.",
+          "little map": "From the chair to the foot of the map there are two squares. The first has a shirt in it. The last has a mast.",
+          "sun": "It burns due west in the sleeve of a shirt. On the map it sits at the top.",
+          "moon": "The moon at the foot has an E in its mouth. A tiny round hole has been cut in one cheek.",
+          "hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "grain of rice": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "baby": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "stove": "Two squares west. Two beats up. The tide goes over the stove.",
+          "bed": "One square north. One beat right. The tide comes right into bed.",
+          "shirt": "One square east. It flaps on the line. No place to raise young.",
+          "wash": "The wash is halfway to the mast.",
+          "mast": "Two squares east of the chair, away from the sun. A round door high above the salt.",
+          "beats": "One tap for each square from the chair. The trip back does not count.",
+          "beat": "One tap for one square.",
+          "run": "The head gives the bearing. The wagging tail counts the beats.",
+          "knot": "The black cloth is quite dry. The end of it points straight down.",
+          "paper": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "scrap": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "cuff": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "on cuff": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "sleeve": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "house paper": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "news": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "on sleeve": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "back of scrap": "Pinned to your cuff in blue ink. THE SEA IS COMING BACK AT SIX. It is still six. A thin blue line runs off the edge.",
+          "line": "It goes on round the back of the paper. A little boat rides the line.",
+          "blue line": "It goes on round the back of the paper. A little boat rides the line.",
+          "edge": "It goes on round the back of the paper. A little boat rides the line.",
+          "boat": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "little boat": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "back of paper": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "on back": "Eight legs stick out below the boat. Four children are carrying it down to the sea.",
+          "pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in moon": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "in pinhole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "blue dots": "A baby in a white wrap. On the wood under it, six short words in blue. I told them you were born.",
+          "wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "white wrap": "A single strand of black thread ties it in. Someone made sure it could ride out a storm.",
+          "black thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "thread": "The two ends come out through the wood and tie on the back of the moon.",
+          "strand": "The two ends come out through the wood and tie on the back of the moon.",
+          "pin": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "pin hole": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "hole in cheek": "A grain of rice is wedged in the hole. It has two blue dots for eyes.",
+          "eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "her eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "eye": "You can see your head in her eye. The top of it is up against the sun.",
+          "my eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "bee eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "bee's eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "its eyes": "You can see your head in her eye. The top of it is up against the sun.",
+          "both eyes": "You can see your head in her eye. The top of it is up against the sun."
+        },
+        "answers": [
+          "dance down two", "dance down two beats", "dance down for two beats",
+          "dance down for two", "dance down twice", "dance twice down", "dance two down",
+          "dance two beats down", "dance down two squares", "dance down for two squares",
+          "dance down two steps", "dance down for two steps", "dance down and tap twice",
+          "dance down and wag twice", "dance toward moon for two beats",
+          "dance toward moon twice", "dance away from sun for two beats",
+          "dance away from sun two beats", "dance away from sun twice", "dance east two",
+          "dance east twice", "dance east two beats", "dance east for two beats",
+          "dance east two squares", "dance two squares east", "dance two east",
+          "dance two beats east", "dance to east for two beats", "move finger down twice",
+          "move finger down two beats", "move finger down for two beats", "move down two beats",
+          "move down twice", "trace down twice", "trace down two beats", "tap down twice",
+          "tap twice down", "tap down two", "tap down two beats", "wag down twice",
+          "wag down two beats", "waggle down twice", "waggle down two beats",
+          "waggle down for two beats", "point down and tap twice", "point down two beats",
+          "two down", "two beats down", "two squares down", "two steps down", "twice down",
+          "two east", "two beats east", "two squares east", "twice east",
+          "two beats away from sun", "two beats toward moon", "dance two down beats",
+          "dance down for two taps", "dance down two taps", "dance down and back twice",
+          "wag twice down", "waggle twice down", "trace two beats down", "tap two beats down",
+          "two taps down", "two wags down", "two beats toward foot", "two beats towards moon",
+          "dance toward foot for two beats", "dance down 2", "dance down 2 beats",
+          "dance down for 2 beats", "dance east 2", "dance east 2 beats", "dance down 2 squares",
+          "dance down for 2", "dance down by two", "dance two steps down", "dance down two times",
+          "dance twice toward moon", "dance down twice with finger",
+          "dance towards moon for two beats", "dance to moon for two beats",
+          "dance toward moon two beats", "dance to mast two beats down",
+          "dance toward moon for two", "dance down two beats to mast", "dance finger down twice",
+          "two beats to moon", "two beats to east", "2 beats down", "2 down", "waggle down two",
+          "point down twice", "dance two spaces down", "dance down two spaces",
+          "slide finger down two beats", "slide finger down twice", "walk down two",
+          "dance two steps east"
+        ],
+        "misses": [
+          "dance", "dance on chair", "dance on chair back", "dance on map", "dance with bee",
+          "dance with finger", "dance down", "dance east", "dance up", "dance left",
+          "dance right", "dance twice", "dance two beats", "two", "two beats", "mast",
+          "point at mast", "point to mast", "point down", "tap twice", "tap", "waggle",
+          "dance down one", "dance down once", "dance down one beat", "dance down for one beat",
+          "dance east once", "dance east one beat", "dance down three", "dance down three beats",
+          "dance down for three beats", "dance down three times", "dance up two",
+          "dance up twice", "dance up two beats", "dance up for two beats", "dance right once",
+          "dance right one beat", "dance right for one beat", "dance right twice",
+          "dance right two beats", "dance right for two beats", "dance left twice",
+          "dance left two beats", "dance left for two beats", "dance west twice",
+          "dance west two beats", "dance for stove", "dance for bed", "stove", "bed", "one down",
+          "one beat down", "two up", "two beats up", "two right", "two beats right", "two left",
+          "two beats left", "tap down once", "tap down", "waggle down", "dance to mast",
+          "dance for mast", "dance mast", "vote for mast", "vote mast", "dance down 1",
+          "dance down one square", "dance up 2 beats", "dance toward moon", "dance to bed",
+          "dance to stove", "vote stove"
+        ],
+        "miss_text": "The wet bee folds her legs under her. For a little while she will have nothing to do with your vote. Then she tries one of her own. One beat down. She flies east and comes back in a small rage with a thread of wet shirt in her jaws. Halfway.",
+        "hint": "Turn the world until west is at the top. Now dance the straight run from the chair to the mast, counting a beat for each square.",
+        "success": "Two beats down. She does it back to you. Off she goes. When she comes back she brings a curl of dry wood. Soon the chair is all one dance. Out east past the wash the sail lifts off the mast stair. On the little porch north of the mast a loose Scout Comb gleams on a saucer, yours to take. The sea comes in under the door."
+      }
+    ],
+    "after": "The houseboat nods at the end of its rope. The kitchen chair knocks gently against the roof. On its back, just where your finger stopped, a bee has filled the little cut of the moon with wax."
+  },
+  "artifact": {
+    "id": "bee_vote_scout_comb",
+    "name": "Scout Comb",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "bee_vote_box"},
+    "description": "Three wax cells with neat little lids. Keep it for crystal shards, resin and metal scraps. You could make a water filter in a workshop. Or feed it once for 8 motes.",
+    "hint_sensory": "a curl of wax warm as the inside of a hand",
+    "notice_dc": -10,
+    "discovery_text": "The Scout Comb lies loose on the saucer within easy reach. A bee walks off the last lid so you can take the Scout Comb.",
+    "keep_items": ["crystal_shards", "resin", "metal_scraps"],
+    "keep_effect": "You lift the lids at home. Crystal shards to catch the mist. A dab of resin to seal a crack. Metal scraps for a spout. A whole water filter in parts. In the soft wax below each lid is the print of a different pair of feet.",
+    "mote_value": 8,
+    "feed_effect": "The seed puts out a small white root. It runs down for two beats, loops back and does it again. Far out in the dark a speck of gold turns for home. +8 motes."
+  }
+}
