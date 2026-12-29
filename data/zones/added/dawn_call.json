@@ -1,0 +1,513 @@
+{
+  "id": "dawn_call",
+  "name": "Dawn Call",
+  "trail": "On oath",
+  "biome": "mill town",
+  "landing_clue": "Six dogs lean out of one upstairs window at Dawn Call. The bottom five have their eyes shut.",
+  "aspect": {"text": "Dawn Call", "affinity": ["Notice"]},
+  "entry_room": "dawn_call_end",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "torn_fabric", "resin"],
+  "grid": [
+    [0, 1, "dawn_call_pay"],
+    [0, 2, "dawn_call_mill"],
+    [1, 0, "dawn_call_stairs"],
+    [1, 1, "dawn_call_court"],
+    [1, 2, "dawn_call_lane"],
+    [2, 0, "dawn_call_end"],
+    [2, 2, "dawn_call_surgery"]
+  ],
+  "rooms": [
+    {
+      "id": "dawn_call_end",
+      "name": "The End of the Street",
+      "description": "The cut went right through a row of little brick houses. On the last bit of floor a pair of slippers sits with its toes out over the dark. Both heels have been chewed to the same low height. The stairs go north. The landing lies south.",
+      "exits": {"south": "skerry_landing", "north": "dawn_call_stairs"},
+      "features": [
+        {
+          "id": "dawn_call_end_pair_of_slippers",
+          "name": "Pair of Slippers",
+          "keywords": [
+            "slippers", "slipper", "shoes", "toes", "in slippers", "in the slippers",
+            "in slipper", "in the slipper", "toe", "window", "under slippers",
+            "under the slippers", "under slipper", "under the slipper", "under toes",
+            "under the toes", "under heels", "under the heels", "under shoes", "under the shoes",
+            "under pair", "under the pair"
+          ],
+          "description": "In the toe of each slipper a big toe has worn a little window. There's a bit of brown fur stuck to one heel."
+        },
+        {
+          "id": "dawn_call_end_heel",
+          "name": "Heel",
+          "keywords": [
+            "heels", "fur", "brown fur", "bite", "teeth", "tooth marks", "other slipper",
+            "other heel", "tooth", "gap"
+          ],
+          "description": "Two rows of tiny tooth marks with a gap in the top row. In the heel of the other slipper you find the tooth."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_stairs",
+      "name": "The Dog Stairs",
+      "description": "A flight of stone steps with a nice deep dip for feet and a little dip beside it for paws. From the court to the east comes a sharp peep. A boy on the top step lets out six lengths of string. The street drops away south.",
+      "exits": {"south": "dawn_call_end", "east": "dawn_call_court"},
+      "features": [
+        {
+          "id": "dawn_call_stairs_top_step",
+          "name": "Top Step",
+          "keywords": ["step", "steps", "dip", "paws", "stairs"],
+          "description": "At the top the two dips run into one. Just here a dog can get his nose up the back of your knee."
+        },
+        {
+          "id": "dawn_call_stairs_six_loops",
+          "name": "Six Loops",
+          "keywords": [
+            "loop", "loops", "boy", "string", "strings", "toe", "big toe", "hand", "hands",
+            "six lengths", "leashes"
+          ],
+          "description": "He has six loops to mind and five fingers to a hand. One loop goes round his big toe."
+        },
+        {
+          "id": "dawn_call_stairs_little_dip",
+          "name": "Little Dip",
+          "keywords": [
+            "paw marks", "rail", "pawprints", "paw prints", "two dogs", "three steps",
+            "side by side", "footprints", "bottom step", "way down", "halfway down",
+            "half way down", "one dip", "other dip", "fork", "hand rail", "handrail",
+            "steps below"
+          ],
+          "description": "Halfway down, the little dip forks. For three steps there's room for two dogs side by side. Those are the three steps with no rail."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_court",
+      "name": "The Night Court",
+      "description": "A black bird sits in judgment on the rim of a glass of water. He can give back a sneeze right down to the loose tooth. All pleas must be made by ear. The dog stairs lie west, the back lane east and the pay window north.",
+      "exits": {"west": "dawn_call_stairs", "east": "dawn_call_lane"},
+      "locked_exits": {
+        "north": {
+          "target": "dawn_call_pay",
+          "condition": "solved:dawn_call",
+          "locked_desc": "A clerk has his thumb on the catch. He wants to hear the judge give the hour before he pays a soul.",
+          "open_text": "The clerk lifts the sash. For years he's had his thumb on a little brass flower. It's come up on his skin."
+        }
+      },
+      "features": [
+        {
+          "id": "dawn_call_court_window_sill",
+          "name": "Window Sill",
+          "keywords": ["window", "pay window", "sill", "ledge"],
+          "description": "On the court side of the sill twelve pairs of elbows have worn the paint off. On the clerk's side there's one deep round pit."
+        },
+        {
+          "id": "dawn_call_court_collar_peg",
+          "name": "Collar Peg",
+          "keywords": ["collar", "empty collar", "peg", "hook"],
+          "description": "On the wall above the peg a boy has drawn a dog to fit the collar. He ran out of wall at the rump and put the tail on the ceiling."
+        },
+        {
+          "id": "dawn_call_court_floorboards",
+          "name": "Floorboards",
+          "keywords": [
+            "under bench", "under the bench", "floor", "on floor", "on the floor", "boards",
+            "wooden floor", "boards under bench", "nests", "nest", "dish", "dishes", "two nests",
+            "two old dogs", "old dogs", "by bench", "by the bench", "back of bench", "under seat",
+            "under the seat", "under chair", "under the chair", "marks on floor", "dog dish",
+            "bowl"
+          ],
+          "description": "Two old dogs have worn a pair of nests in the boards. Between them is a long smooth place where one has pushed his dish across to the other."
+        },
+        {
+          "id": "dawn_call_court_loose_tooth",
+          "name": "Loose Tooth",
+          "keywords": [
+            "tooth", "teeth", "loose tooth in sneeze", "sneeze", "his tooth", "his teeth",
+            "tooth in slipper", "missing tooth", "beak", "in glass", "in the glass",
+            "tooth in glass", "water", "glass of water", "bottom of glass"
+          ],
+          "description": "A little white tooth knocks against the glass. With each knock the boy on the stairs puts his tongue in the gap."
+        },
+        {
+          "id": "dawn_call_court_brown_pup",
+          "name": "Brown Pup",
+          "keywords": [
+            "pup", "puppy", "dog", "dogs", "brown dog", "sleeping pup", "his lips", "pups",
+            "brown puppy", "lap", "nearest lap", "six dogs", "six laps", "laps", "in lap",
+            "in the lap", "lips", "whistle", "brown pup in lap", "little dog", "six heads",
+            "heads"
+          ],
+          "description": "He can whistle with his eyes shut. Now the tip of his tail is trying to do it too."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_lane",
+      "name": "The Back Lane",
+      "description": "Two women can just walk abreast here if one puts an arm round the other. A blue mill shift hangs on a line. A little burn over the heart. In the pocket, one broken tooth from the watchman's wife's good comb. Her own wash hangs three streets off. The mill stands north, the doctor's door south and the court west.",
+      "exits": {
+        "west": "dawn_call_court",
+        "north": "dawn_call_mill",
+        "south": "dawn_call_surgery"
+      },
+      "features": [
+        {
+          "id": "dawn_call_lane_clothesline",
+          "name": "Clothesline",
+          "keywords": ["line", "wash", "shift", "blue shift", "mill shift", "hem"],
+          "description": "Along the hem a row of small blue stitches gives way to big white ones. For an inch or so the two run side by side."
+        },
+        {
+          "id": "dawn_call_lane_broken_tooth",
+          "name": "Broken Tooth",
+          "keywords": [
+            "tooth", "comb", "good comb", "wife", "wife comb", "tooth of comb", "pocket",
+            "in pocket", "in the pocket", "in shift", "in the shift", "in shift pocket",
+            "in the shift pocket", "flat", "lamp", "picture", "watchman"
+          ],
+          "description": "On the flat of the tooth a man in a tall hat holds up a lamp. At home the watchman sits up half the night cutting little pictures of himself."
+        },
+        {
+          "id": "dawn_call_lane_small_burn",
+          "name": "Small Burn",
+          "keywords": [
+            "burn", "heart", "little burn", "burn over heart", "spot", "hole in shift",
+            "over heart", "over the heart", "burn mark", "burn hole", "front", "burned cloth",
+            "match", "match head", "burnt spot", "over her heart", "burn on shift",
+            "burn in shift", "her heart", "match hole"
+          ],
+          "description": "The first match of each batch gets struck here. The cloth has gone brown and crisp round a hole the size of a match head. Someone has worked a little stitch all the way round it."
+        },
+        {
+          "id": "dawn_call_lane_buttonhole",
+          "name": "Buttonhole",
+          "keywords": [
+            "hole", "hole in shirt", "through hole", "through the hole", "through shift",
+            "through the shift", "through burn", "through the burn", "stitch", "thread",
+            "stitches", "through buttonhole", "through the buttonhole", "other shift",
+            "three streets", "little round hole", "through cloth", "through the cloth",
+            "through burn hole", "through the burn hole", "through match hole",
+            "through the match hole", "in hole", "in the hole", "seam"
+          ],
+          "description": "Three streets off, through the hole in this blue shift, you can see a blue shift on the other line. A little round hole in that one too. For a beat the wind gets them just right and you can see the sky."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_mill",
+      "name": "The Match Works",
+      "description": "The boiler fell out of the bottom of the town nine years ago. You can see a few stars through the bolt holes. On the wall a clock has twelve little brass dogs for hours. At six a dog lies flat, nose to the tip of his tail. Under him it says ONE LONG BLAST ENDS THE SHIFT. The lane runs south.",
+      "items": ["metal_scraps"],
+      "exits": {"south": "dawn_call_lane"},
+      "features": [
+        {
+          "id": "dawn_call_mill_bolt_hole",
+          "name": "Bolt Hole",
+          "keywords": [
+            "hole", "holes", "bolt holes", "stars", "through bolt holes",
+            "through the bolt holes", "boiler"
+          ],
+          "description": "Someone has chalked a ring round each hole and joined the rings with lines. One star short of a dog."
+        },
+        {
+          "id": "dawn_call_mill_clock_face",
+          "name": "Clock Face",
+          "keywords": [
+            "clock", "dogs", "twelve dogs", "dog", "brass dog", "hours", "hands",
+            "twelve little brass dogs", "one", "eleven", "dial", "brass dogs"
+          ],
+          "description": "Up close you can see that all twelve dogs are the same dog. At one he's a pup. By eleven he's gone white round the eyes."
+        },
+        {
+          "id": "dawn_call_mill_steam_whistle",
+          "name": "Steam Whistle",
+          "keywords": [
+            "whistle", "call", "dog whistle", "mill whistle", "blast", "long blast", "pipe",
+            "voice", "horn", "brass pipe", "mouth", "sound", "steam", "through whistle",
+            "through the whistle", "through mill whistle", "through the mill whistle",
+            "through steam whistle", "through the steam whistle", "through lip",
+            "through the lip", "through brass lip", "through the brass lip", "through pipe",
+            "through the pipe", "brass lip", "lip", "through horn", "through the horn",
+            "through mouth", "through the mouth", "in whistle", "in the whistle", "through it",
+            "through end", "through the end", "through hole in whistle",
+            "through the hole in whistle", "in steam whistle", "in the steam whistle",
+            "inside whistle", "inside the whistle", "inside steam whistle",
+            "inside the steam whistle", "end of whistle", "through brass pipe",
+            "through the brass pipe", "moon", "moon in his teeth", "fence"
+          ],
+          "description": "Only the brass lip is left. Through it a dog with a moon in his teeth is jumping a fence in the stars."
+        },
+        {
+          "id": "dawn_call_mill_last_hour",
+          "name": "Last Hour",
+          "keywords": [
+            "twelve", "12", "midnight", "noon", "twelfth hour", "twelfth dog", "twelve oclock",
+            "twelve o clock", "twelve on clock", "last dog", "last hour on clock",
+            "dog at twelve", "last brass dog", "clock at twelve", "face at twelve",
+            "above eleven", "above the eleven"
+          ],
+          "description": "At twelve the two hind feet go on alone. The rest of him is over the fence."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_surgery",
+      "name": "The Lung Doctor",
+      "description": "The doctor has a girl in a blue shift blowing a pea down a glass tube. She has to keep it up as long as the mill used to blow for six. She takes a deep breath. Out comes a thin sweet whistle. The pea hangs in the air like a little green world. The lane is north.",
+      "items": ["bandages"],
+      "exits": {"north": "dawn_call_lane"},
+      "features": [
+        {
+          "id": "dawn_call_surgery_glass_tube",
+          "name": "Glass Tube",
+          "keywords": ["tube", "pea", "green pea", "glass", "in tube", "in the tube"],
+          "description": "A red thread marks the best height the doctor ever got. The girl has to look down to see it."
+        },
+        {
+          "id": "dawn_call_surgery_door_frame",
+          "name": "Door Frame",
+          "keywords": [
+            "door", "frame", "height", "marks", "mark", "last mark", "child", "foot", "feet",
+            "above door", "above the door", "on door", "on the door"
+          ],
+          "description": "A child has stood here in her bare feet each year to have her height marked on the door. The last mark is on the frame above it."
+        }
+      ]
+    },
+    {
+      "id": "dawn_call_pay",
+      "name": "The Pay Window",
+      "description": "A shelf just wide enough for an elbow. Two old pay slips lie side by side under glass. Same girl, same small wage, forty years apart. On the first she signed with a cross. On the last she has a fine big hand and runs clean off the paper. The court lies south.",
+      "exits": {"south": "dawn_call_court"},
+      "features": [
+        {
+          "id": "dawn_call_pay_elbow_shelf",
+          "name": "Elbow Shelf",
+          "keywords": [
+            "shelf", "elbow", "under shelf", "under the shelf", "wood", "writing", "name",
+            "pay slips", "slips", "paper", "glass"
+          ],
+          "description": "Under the shelf she tried her name out in pencil. By the time you get to the far end you can read it with your eyes shut."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Six by the Bird",
+    "steps": [
+      {
+        "room": "dawn_call_court",
+        "question": "How did the wife call the dog?",
+        "prompt": "Twelve women in blue shifts stand accused of going home early. All twelve swear the mill blew for six. The watchman holds up an empty collar. His wife just gave a short whistle for his dog, he says. Behind the glass door six dogs lean in to hear the case. The judge wets his bill for a sample.",
+        "details": {
+          "judge": "He has a short bright bill and a long black throat. A cough goes in at one end and comes back quite as bad.",
+          "bird": "He has a short bright bill and a long black throat. A cough goes in at one end and comes back quite as bad.",
+          "glass": "On the water a little white feather jumps at each word.",
+          "water": "On the water a little white feather jumps at each word.",
+          "collar": "A bit of string runs from the buckle out west to the stairs. There's a folded note tucked under the strap.",
+          "empty collar": "A bit of string runs from the buckle out west to the stairs. There's a folded note tucked under the strap.",
+          "string": "Six strings under the door. The boy has made a little loop at his end for each finger. He's one finger short on that hand.",
+          "note": "\"Please let him sleep on my bed tonight.\" The last word takes two lines. On the back there's a map.",
+          "folded note": "\"Please let him sleep on my bed tonight.\" The last word takes two lines. On the back there's a map.",
+          "back": "A map of a bed. Six long shapes fit round a small boy like the staves of a barrel. There's a key in one corner.",
+          "back of note": "A map of a bed. Six long shapes fit round a small boy like the staves of a barrel. There's a key in one corner.",
+          "map": "A map of a bed. Six long shapes fit round a small boy like the staves of a barrel. There's a key in one corner.",
+          "key": "The black marks are noses. The red marks are cold feet. The patch of bare sheet at the foot is for the boy's dad when he gets off nights.",
+          "dog": "Five dogs on the floor. A fine white dog in a blue shift stands on the shoulders of the other five.",
+          "dogs": "Five dogs on the floor. A fine white dog in a blue shift stands on the shoulders of the other five.",
+          "women": "Each has a little burn on the front of her shift where she strikes the first match of a batch.",
+          "shifts": "Each has a little burn on the front where the girl strikes the first match of a batch.",
+          "watchman": "His lips are far too dry to make the sound himself.",
+          "wife": "Her seat beside the watchman is full of parcels. A long gray hair holds two of them together.",
+          "whistle": "A quick puff through the teeth. The boy on the stairs can do it with a tooth out.",
+          "window": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "glass door": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "door": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "prints": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "nose prints": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "noses": "Six wet prints on the glass. Five at the foot of the door and one at the height of a good tall man.",
+          "six dogs": "Five dogs on the floor. A fine white dog in a blue shift stands on the shoulders of the other five.",
+          "white dog": "Five dogs on the floor. A fine white dog in a blue shift stands on the shoulders of the other five.",
+          "strings": "Six strings under the door. The boy has made a little loop at his end for each finger. He's one finger short on that hand.",
+          "boy": "Six strings under the door. The boy has made a little loop at his end for each finger. He's one finger short on that hand.",
+          "seat": "Her seat beside the watchman is full of parcels. A long gray hair holds two of them together."
+        },
+        "answers": [
+          "whistle", "whistle once", "whistle short", "whistle briefly", "short whistle",
+          "one short whistle", "blow short whistle", "blow whistle", "whistle for dog",
+          "whistle for dogs", "whistle to dog", "whistle to dogs", "whistle at dog",
+          "whistle at dogs", "whistle for his dog", "whistle for watchmans dog", "call dog",
+          "call dogs", "call for dog", "call for dogs", "dog whistle", "short call", "short",
+          "quick whistle", "whistle through teeth", "whistle through my teeth", "phew", "tweet",
+          "whistle like bird", "copy bird", "peep", "make peep", "short peep", "short puff",
+          "copy judge", "quick puff", "imitate bird", "whistle quickly", "sharp peep",
+          "copy peep"
+        ],
+        "misses": [
+          "long", "long whistle", "whistle long", "whistle slowly", "whistle for town",
+          "whistle for six", "blow for six", "six", "six whistles", "whistle six times", "bark",
+          "bark like dog", "here boy", "here dog", "here", "dog", "dogs", "shake collar",
+          "ring bell", "call wife", "call watchman", "listen", "listen to dogs",
+          "listen to judge", "listen to dog", "listen to whistle", "listen to bird",
+          "wait for whistle", "sneeze", "make sneeze", "sneeze back", "cough", "imitate sneeze",
+          "fake sneeze", "sneeze at judge", "achoo", "do sneeze", "sneeze for judge"
+        ],
+        "miss_text": "The judge gives it back. He even puts in the little breath you took to start. Behind the glass a brown pup gives one quick puff in his sleep. A short whistle. The judge gives it back. The pup opens one eye.",
+        "hint": "The watchman gets to make his case first. Give the little peep you heard on the dog stairs.",
+        "success": "One short whistle. A brown pup noses the door open. Two old dogs come through tied in a bow. A fourth backs in dragging a fifth by the ear. Six steps down off their backs and shakes out his blue skirts. The judge gives your note back. Six more feet come running down the lane. Three women with two leashes apiece. Could that same note last a whole breath?"
+      },
+      {
+        "room": "dawn_call_court",
+        "question": "How could the little dog call sound like six at the mill?",
+        "prompt": "Six dogs sit in a row. At each short peep from the bench six heads tip to one side. The women draw a deep breath together. The match tester peeps out of the linen closet. She runs a finger from her lips all the way to the end of her arm.",
+        "details": {
+          "dogs": "The pup has both feet in the glass. The two old dogs have worked out how to sit back to back. Four still has hold of Five. Six smells of good hair oil.",
+          "dog": "The white dog has a blue shift on. There's a good comb caught in the hair behind one ear.",
+          "six": "A little burn over the heart. The hem has been let down a good six inches. Six inches of cloth a much deeper blue.",
+          "white dog": "A little burn over the heart. The hem has been let down a good six inches. Six inches of cloth a much deeper blue.",
+          "shift": "A little burn over the heart. The hem has been let down a good six inches. Six inches of cloth a much deeper blue.",
+          "comb": "One tooth gone. A long gray hair wound round each end. The watchman goes pink to the roots.",
+          "pup": "He's working his way down to the bottom of the glass one lick at a time.",
+          "old dogs": "They share a bow and a bad hip. Between them they have a very good seat.",
+          "judge": "He takes your peep apart. First a little click of spit, then the sweet bit, then the click of your teeth coming shut.",
+          "bird": "He takes your peep apart. First a little click of spit, then the sweet bit, then the click of your teeth coming shut.",
+          "women": "The match tester has a green pea in her cheek. She rolls it out on her tongue and back again without once parting her lips from a grin.",
+          "finger": "She draws the note out in the air. For as long as her finger moves her lips stay round.",
+          "arm": "She draws the note out in the air. For as long as her finger moves her lips stay round.",
+          "breath": "There's room in one good breath for a great deal more of the sweet bit.",
+          "note": "Deep in the note you hear a match catch. Two people blow it out.",
+          "whistle": "A little click at either end. All the stretch is in the middle.",
+          "pea": "It has a tiny flat spot where it rests at the foot of a glass tube.",
+          "mill": "Through the east door you can see the top of the mill clock. Its hands have fallen off.",
+          "match tester": "The match tester has a green pea in her cheek. She rolls it out on her tongue and back again without once parting her lips from a grin.",
+          "girl": "The match tester has a green pea in her cheek. She rolls it out on her tongue and back again without once parting her lips from a grin.",
+          "closet": "Through a crack in the door you can see four bare feet. One pair is up on tiptoe.",
+          "linen closet": "Through a crack in the door you can see four bare feet. One pair is up on tiptoe.",
+          "sweet bit": "Deep in the note you hear a match catch. Two people blow it out.",
+          "sweet": "Deep in the note you hear a match catch. Two people blow it out.",
+          "sweet part": "Deep in the note you hear a match catch. Two people blow it out.",
+          "middle note": "Deep in the note you hear a match catch. Two people blow it out.",
+          "bit in middle": "Deep in the note you hear a match catch. Two people blow it out.",
+          "sweet note": "Deep in the note you hear a match catch. Two people blow it out.",
+          "peep": "Deep in the note you hear a match catch. Two people blow it out.",
+          "part in middle": "Deep in the note you hear a match catch. Two people blow it out."
+        },
+        "answers": [
+          "long", "longer", "long whistle", "one long whistle", "whistle long", "whistle longer",
+          "whistle slowly", "slow whistle", "whistle long and slow", "whistle for longer",
+          "whistle for long time", "whistle for whole breath", "whistle for one breath",
+          "whistle in one breath", "whistle for six", "whistle for town", "whistle for mill",
+          "blow for six", "blow long", "blow longer", "blow long whistle", "blow one long blast",
+          "one long blast", "long blast", "dawn call", "stretch whistle", "stretch out whistle",
+          "stretch whistle out", "stretch call", "stretch out call", "stretch note",
+          "stretch out note", "stretch it", "stretch it out", "stretch sound", "stretch dog call",
+          "hold whistle", "hold note", "hold call", "hold it", "hold it longer",
+          "hold whistle longer", "draw out whistle", "draw out note", "draw it out",
+          "make it longer", "make whistle longer", "sustain note", "sustain whistle", "pheeeeeew",
+          "peeeeeep", "stretch peep", "hold peep", "whistle as long as i can",
+          "whistle in one long breath", "blow slowly", "long peep", "extend note",
+          "hold breath and whistle", "blow long and low", "long puff", "make it long",
+          "one breath"
+        ],
+        "misses": [
+          "whistle", "whistle once", "whistle again", "short whistle", "whistle short",
+          "whistle for dog", "whistle for dogs", "whistle twice", "whistle six times",
+          "whistle six", "six whistles", "six short whistles", "six", "whistle louder",
+          "loud whistle", "blow harder", "breathe", "breathe in", "deep breath", "inhale",
+          "hold breath", "howl", "sing", "peep", "repeat", "repeat whistle"
+        ],
+        "miss_text": "Six heads tip the other way. One old dog puts a paw out to keep his friend from going over. The woman with the pea has air to spare. She hasn't let her teeth come shut yet.",
+        "hint": "The doctor down off the lane measures a breath in mill time. How much sound can you fit between two clicks of your teeth?",
+        "success": "You stretch the sweet bit till your ribs ache. Out of the dead mill comes the end of your own whistle. Bolts slide back all over town. Out of the linen closet come the watchman's wife and the match tester, hip to hip. The wife has a little burn over her heart. The girl has the watchman's big silver watch tucked into her belt. The pea drops out of her mouth. The judge tries both sounds, one in his bill and one in his throat. The clerk calls, 'What time is it, Your Honor?'"
+      },
+      {
+        "room": "dawn_call_court",
+        "question": "Which sound should the judge give the pay clerk for the hour?",
+        "prompt": "The bird waits for you to choose his reply. He taps his bill for the dog call. He strokes his throat for the mill call. The clerk has put his ear to the crack under the pay window.",
+        "details": {
+          "bird": "He can copy a whole day by ear. He's never learned which end of it comes first.",
+          "judge": "He can copy a whole day by ear. He's never learned which end of it comes first.",
+          "bill": "One bright little peep lives in there. Six tails sweep the floor.",
+          "beak": "One bright little peep lives in there. Six tails sweep the floor.",
+          "throat": "A long ripple runs down his throat. Through the glass you can see the water rise at one end.",
+          "glass": "The long note sets up a little tide in the glass.",
+          "clerk": "He has a stack of pay slips ready and a pen tucked in the ear he isn't using.",
+          "window": "On the sill in small print it says, \"Pay falls due at the first sound of six.\"",
+          "pay window": "On the sill in small print it says, \"Pay falls due at the first sound of six.\"",
+          "rule": "Pay falls due at the first sound of six. There's no word about who has to make it.",
+          "wife": "She puts her hand in the match tester's pocket. Two fingers poke out of a hole. The other woman takes hold of them.",
+          "woman": "She puts her hand in the match tester's pocket. Two fingers poke out of a hole. The other woman takes hold of them.",
+          "women": "Two of them are trying to button one blue shift round two waists. The rest have made a little wall with their backs.",
+          "shift": "A neat cut from neck to hem. Each woman has sewn a pocket in her half.",
+          "pocket": "Two fingers poke out of a hole. The other woman takes hold of them.",
+          "watchman": "He's found his wife's good comb. Very gently he works a knot out of the white dog's ear.",
+          "dogs": "All six are watching the tip of the bill.",
+          "dog call": "It's over by the time the clerk gets his ear to the crack.",
+          "mill call": "It lasts long enough to put a coat on and go down two flights of stairs.",
+          "hour": "The clock up at the mill still has a picture for every hour.",
+          "watch": "The lid stands open. Inside is a little round picture of the watchman's wife. There's a second lid under the first.",
+          "silver watch": "The lid stands open. Inside is a little round picture of the watchman's wife. There's a second lid under the first.",
+          "watchmans watch": "The lid stands open. Inside is a little round picture of the watchman's wife. There's a second lid under the first.",
+          "lid": "The lid stands open. Inside is a little round picture of the watchman's wife. There's a second lid under the first.",
+          "second lid": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "under lid": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "under second lid": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "inside watch": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "picture": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "under first lid": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out.",
+          "inside second lid": "Another little round picture of the watchman's wife. In this one she's laughing so hard you can see the gap where a tooth came out."
+        },
+        "answers": [
+          "throat", "his throat", "birds throat", "judges throat", "point at throat",
+          "point to throat", "point at his throat", "point to his throat", "stroke throat",
+          "stroke his throat", "touch throat", "tap throat", "choose throat", "mill", "mill call",
+          "mill whistle", "mill sound", "choose mill call", "choose mill whistle", "long",
+          "long one", "dawn call", "long note", "long sound", "long whistle", "one long whistle",
+          "long blast", "choose long one", "choose dawn call", "choose long whistle",
+          "repeat long whistle", "repeat dawn call", "repeat long note", "repeat mill call",
+          "repeat mill whistle", "echo long whistle", "echo mill call", "sound mill whistle",
+          "sound dawn call", "whistle long", "whistle longer", "whistle for six", "blow for six",
+          "call six", "strike six", "six", "six oclock", "tell time", "tell him six",
+          "point to birds throat", "stroke my throat", "sound six", "sing six", "six o clock",
+          "whistle long and loud", "mill blast", "throat call", "stroke birds throat",
+          "touch his throat", "point at birds throat", "point at judges throat",
+          "point to judges throat", "tip head back", "tip his head back",
+          "judge strokes his throat"
+        ],
+        "misses": [
+          "bill", "beak", "his bill", "tap bill", "tap his bill", "point at bill",
+          "point to bill", "point at beak", "point to beak", "choose bill", "dog", "dogs",
+          "dog call", "dog whistle", "choose dog call", "short", "short one", "short call",
+          "short whistle", "short note", "choose short one", "repeat short whistle",
+          "repeat dog call", "whistle short", "whistle", "repeat", "both", "both sounds", "bark",
+          "guilty", "not guilty", "point at his bill", "point to his bill", "touch his bill",
+          "point at judges bill", "point to judges bill", "point to birds bill",
+          "point at birds bill", "tap birds bill", "tap judges bill"
+        ],
+        "miss_text": "The clerk slides a biscuit under the sash. It's the first thing anyone here has been paid in nine years. He puts his ear back to the crack for the sound that ends a shift.",
+        "hint": "The clerk pays by the sound of the old mill clock. Which part of the judge can hold that much air?",
+        "success": "The bird tips his head back and gives the town six in your own breath. The clerk shoves up the pay window to the north. Twelve women get a full night's pay. The watchman's wife gets ten minutes with her girl before the first dog wants in. On the sill up north the clerk lays out one last pin."
+      }
+    ],
+    "after": "The judge has gone to sleep on one foot. In the lap nearest the bench the brown pup purses its lips. One sharp peep. Six heads rise from six laps. The pay window is open to the north."
+  },
+  "artifact": {
+    "id": "dawn_call_pay_pin",
+    "name": "Pay Pin",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "dawn_call_pay"},
+    "description": "A brass pin from two old pay slips. The coil hums for one long breath. Keep it for +1 to one heal roll at home per day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a little hum in the brass",
+    "notice_dc": -10,
+    "discovery_text": "The Pay Pin lies loose on the sill beside the two old slips. Its point fits the hole in the cross and the dot of the last i. You can take the Pay Pin home.",
+    "daily_bonus": {
+      "action": "heal",
+      "text": "The doctor used to time a breath this way. The pin hums against your wrist. A tight chest lifts and falls in time."
+    },
+    "keep_effect": "You pin the coil to a clean square of cloth. At the first sickbed you wind it up with a nail. Halfway through the long low hum a second breath joins yours.",
+    "mote_value": 7,
+    "feed_effect": "The seed swallows the pin and blows for six. All over the rock the day's work comes to a stop. For ten whole minutes you have the place to yourself. Then a wet nose comes up under your hand. +7 motes."
+  }
+}
