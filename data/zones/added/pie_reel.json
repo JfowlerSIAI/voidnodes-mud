@@ -1,0 +1,632 @@
+{
+  "id": "pie_reel",
+  "name": "Pie Reel",
+  "trail": "On oath",
+  "biome": "cemetery siding",
+  "landing_clue": "A train goes into Pie Reel with all its hats on.",
+  "aspect": {"text": "Pie Reel", "affinity": ["Notice"]},
+  "entry_room": "pie_reel_grave",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "metal_scraps", "crystal_shards"],
+  "grid": [
+    [0, 0, "pie_reel_cab"],
+    [0, 1, "pie_reel_drum"],
+    [0, 2, "pie_reel_nest"],
+    [1, 0, "pie_reel_switch"],
+    [1, 1, "pie_reel_face"],
+    [2, 0, "pie_reel_stall"],
+    [2, 1, "pie_reel_grave"]
+  ],
+  "rooms": [
+    {
+      "id": "pie_reel_grave",
+      "name": "The Gunner's Grave",
+      "description": "A stone man lies on his back with a gun across his belly. He paid for letters so big you have to go north to read them. At his feet a crank sticks out of a little brass box. For a handle it has a pink china ear. West is a pie stall. South is the skerry.",
+      "exits": {
+        "south": "skerry_landing",
+        "north": "pie_reel_face",
+        "west": "pie_reel_stall"
+      },
+      "features": [
+        {
+          "id": "pie_reel_grave_brass_box",
+          "name": "Brass Box",
+          "keywords": [
+            "box", "slot", "in slot", "in the slot", "window", "in window", "in the window",
+            "through window", "through the window", "round window", "round the window", "glass",
+            "under box", "under the box", "under brass box", "under the brass box",
+            "under window", "under the window", "under little brass box",
+            "under the little brass box"
+          ],
+          "description": "All round the little window are prints of noses in the brass. One has two holes wide apart and a row of fine stiff hairs."
+        },
+        {
+          "id": "pie_reel_grave_big_letter",
+          "name": "Big Letter",
+          "keywords": ["letter", "letters", "big letters", "words", "stone", "tomb"],
+          "description": "From down here you can read the whole of one T. A pair of pants hangs over each end of it to dry."
+        },
+        {
+          "id": "pie_reel_grave_chalk_watch",
+          "name": "Chalk Watch",
+          "keywords": [
+            "under gun", "under the gun", "gun", "under his gun", "wrist", "inside wrist",
+            "inside the wrist", "inside of wrist", "inside the of wrist", "hand", "hands",
+            "watch", "under hand", "under the hand", "his wrist", "belly"
+          ],
+          "description": "A child has drawn a watch on the inside of his wrist. Both hands point to the pie stall."
+        },
+        {
+          "id": "pie_reel_grave_china_ear",
+          "name": "China Ear",
+          "keywords": [
+            "ear", "handle", "brass arrow", "shaft", "square shaft", "arrow", "little china ear",
+            "crank", "jam", "thumb", "turning ear", "second ear", "other ear", "pink ear",
+            "little ear", "curl", "thumb grip", "in ear", "in the ear"
+          ],
+          "description": "On the back of the ear a woman has put her name in very small blue letters. On the side that faces him she has drawn a mouth."
+        },
+        {
+          "id": "pie_reel_grave_missing_tooth",
+          "name": "Missing Tooth",
+          "keywords": [
+            "mouth", "tooth", "teeth", "wheel teeth", "missing teeth", "mouth on ear",
+            "inside mouth", "inside the mouth", "gap", "through gap", "through the gap",
+            "gap in teeth", "tooth missing", "through teeth", "through the teeth", "in mouth",
+            "in the mouth", "gap in mouth"
+          ],
+          "description": "The little mouth drawn on the ear has a tooth missing. Through the gap you can see the teeth of the wheel go by."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_stall",
+      "name": "The Penny Slice",
+      "description": "A rack of glass pies cools in the sun. You lick a corner for free. First dust, then burnt brown sugar, then a hole you can see the train through. Small tongues have worn the bottom shelf quite clear. East is the grave. North a footpath runs between the rails.",
+      "items": ["resin"],
+      "exits": {"east": "pie_reel_grave", "north": "pie_reel_switch"},
+      "features": [
+        {
+          "id": "pie_reel_stall_glass_pie",
+          "name": "Glass Pie",
+          "keywords": [
+            "pie", "pies", "glass pies", "rack", "shelf", "bottom shelf", "hole", "through hole",
+            "through the hole", "lick", "tongue", "in pie", "in the pie", "through pie",
+            "through the pie", "through glass", "through the glass", "crust", "slice",
+            "through slice", "through the slice", "through glass pie", "through the glass pie",
+            "in slice", "in the slice", "penny slice", "through my slice", "through penny slice",
+            "through the penny slice", "through glass pies", "through the glass pies", "in hole",
+            "in the hole", "inside pie", "inside the pie", "through pie crust",
+            "through the pie crust", "through crust", "through the crust", "through train",
+            "through the train", "through my pie", "through slice of pie",
+            "through the slice of pie", "train", "last car", "burnt sugar", "brown sugar",
+            "corner", "my corner", "through sugar", "through the sugar", "boy", "boy on train",
+            "boy in train", "licked corner"
+          ],
+          "description": "Through the hole you can see a boy in the last car lick a hole in his own slice. For a bit you have one large brown eye between you."
+        },
+        {
+          "id": "pie_reel_stall_gum_roof",
+          "name": "Gum Roof",
+          "keywords": [
+            "under shelf", "under the shelf", "under bottom shelf", "under the bottom shelf",
+            "tongues", "gum", "chalk", "houses", "wads", "under pies", "under the pies",
+            "under pie", "under the pie", "below shelf", "below the shelf"
+          ],
+          "description": "Six little wads of gum, each stuck to the roof of a house drawn in chalk."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_switch",
+      "name": "The Split Rail",
+      "description": "One track ends in the air. The other bends north to a parked cab. In the mud on the switch plate three toes are pressed deep. The little back toe barely broke the skin. A drop falls off the rail. The plate dips and a whole length of track stirs in its sleep. East is the tomb. South is the pie stall.",
+      "exits": {"south": "pie_reel_stall", "east": "pie_reel_face", "north": "pie_reel_cab"},
+      "features": [
+        {
+          "id": "pie_reel_switch_switch_plate",
+          "name": "Switch Plate",
+          "keywords": ["plate", "switch", "mud", "toes", "toe", "prints", "tracks", "back toe"],
+          "description": "A long way back in the mud the little toe made a full stop at every step. Then the stops get farther apart and quit."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_cab",
+      "name": "The Good Side",
+      "description": "Two caps hang above a round mirror. Each man has scratched a part in the silver where he likes his hair to go. In a print on the wall one holds the glass steady while the other spits on his thumb. A strip of film leads out of the cab window to the drum east of here. The first few feet are wound tight on the wrong side of the start pin. The rails run south.",
+      "items": ["wire"],
+      "exits": {"south": "pie_reel_switch", "east": "pie_reel_drum"},
+      "features": [
+        {
+          "id": "pie_reel_cab_print",
+          "name": "Print",
+          "keywords": [
+            "wall", "picture", "men", "thumb", "mirror", "round mirror", "round the mirror",
+            "glass", "silver"
+          ],
+          "description": "Both men have their mouths wide open. It must be quite hard to do the top of your head with your mouth shut."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_drum",
+      "name": "Inside the Stone Man",
+      "description": "A film drum fills the hollow of his chest. His ribs make a fine short ladder to the hub. West a strip of film goes out to the cab. South is the face of the tomb. A square of daylight falls through a little door in his east side.",
+      "exits": {"west": "pie_reel_cab", "south": "pie_reel_face"},
+      "locked_exits": {
+        "east": {
+          "target": "pie_reel_nest",
+          "condition": "solved:pie_reel",
+          "locked_desc": "A brass pin holds the door by one corner. The fat round head of the pin is out on the face of the tomb.",
+          "open_text": "The door swings on a strip of film. For an inch or two you see the soles of a very large pair of feet."
+        }
+      },
+      "features": [
+        {
+          "id": "pie_reel_drum_back_of_stone",
+          "name": "Back of Stone",
+          "keywords": [
+            "stone", "back", "behind stone", "behind the stone", "back of tomb", "behind tomb",
+            "behind the tomb", "ribs", "wall", "back of statue", "other side", "stone back"
+          ],
+          "description": "The man who cut the big letters tried his tools here first. A little train in a long thin cut goes all the way round the ribs to the last car."
+        },
+        {
+          "id": "pie_reel_drum_last_car",
+          "name": "Last Car",
+          "keywords": [
+            "train", "car", "little train", "cut", "in last car", "in the last car", "window",
+            "boy", "last window", "hands", "finger"
+          ],
+          "description": "At the last window a boy holds his ears out with both hands. A fine curl of stone still joins his little finger to the sky."
+        },
+        {
+          "id": "pie_reel_drum_last_frame",
+          "name": "Last Frame",
+          "keywords": [
+            "last frame of film", "end", "last bit", "end of film", "last picture", "last strip",
+            "last bit of film", "last page", "film ends", "last hat", "end of reel",
+            "tail of film", "end of strip", "other end", "last inch", "last inch of film",
+            "end of train", "final frame", "edge of film", "last foot of film"
+          ],
+          "description": "Most of the last frame is taken up by a thumb. Under the nail is a fine black line of dirt. In the bit of sky left over, a hat is coming down."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_face",
+      "name": "Three Heights of Glory",
+      "description": "At hat height the stone reads HE SHOT, at belt height THE HEN, at knee height SAVED THE TRAIN. A glass eye sits beside each line. North is the drum, west the split rail and south the grave.",
+      "exits": {
+        "south": "pie_reel_grave",
+        "west": "pie_reel_switch",
+        "north": "pie_reel_drum"
+      },
+      "features": [
+        {
+          "id": "pie_reel_face_stone_letter",
+          "name": "Stone Letter",
+          "keywords": [
+            "letter", "letters", "words", "inscription", "stone", "tomb", "cut", "slot",
+            "in slot", "in the slot", "through slot", "through the slot"
+          ],
+          "description": "The feet of the letters are full of rain. In the deep end of the H a fly is doing the backstroke."
+        },
+        {
+          "id": "pie_reel_face_stone_hat",
+          "name": "Stone Hat",
+          "keywords": [
+            "hat", "hat height", "he", "brim", "under hat", "under the hat", "his hat", "top hat",
+            "top line"
+          ],
+          "description": "The brim is wide enough to keep the rain off HE."
+        },
+        {
+          "id": "pie_reel_face_blue_fold",
+          "name": "Blue Fold",
+          "keywords": [
+            "knee", "knee height", "leg", "pants", "fold", "hem", "knees", "good pants"
+          ],
+          "description": "Someone has let down the hem of his good pants. There is a much bluer sky in the fold."
+        },
+        {
+          "id": "pie_reel_face_low_eye",
+          "name": "Low Eye",
+          "keywords": [
+            "eye", "lowest eye", "glass eye", "bottom eye", "in eye", "in the eye", "in low eye",
+            "in the low eye", "in lowest eye", "in the lowest eye", "through low eye",
+            "through the low eye", "hen", "crumbs", "train", "edge of glass"
+          ],
+          "description": "At the very edge of the glass a little girl is running beside the train. She lets go of the last hand and goes on running."
+        },
+        {
+          "id": "pie_reel_face_little_toe",
+          "name": "Little Toe",
+          "keywords": [
+            "toe", "toes", "feet", "nail", "gun shot", "foot", "back toe", "plate", "feet of hen",
+            "her foot", "tip", "mud", "foot of picture", "switch plate", "three toes", "hen foot",
+            "back foot"
+          ],
+          "description": "Three toes hold the plate down. The little one at the back curls up tight at the shot. It stays curled till the last wheel is over."
+        }
+      ]
+    },
+    {
+      "id": "pie_reel_nest",
+      "name": "The Other Breast Pocket",
+      "description": "A nest of curled ticket stubs fits snug against the stone. In the bottom lies a white egg with a little square of sky on it. Every time a cloud goes by, the egg goes blue. The door west leads back to the drum.",
+      "exits": {"west": "pie_reel_drum"},
+      "features": [
+        {
+          "id": "pie_reel_nest_ticket_stub",
+          "name": "Ticket Stub",
+          "keywords": [
+            "ticket", "tickets", "stub", "stubs", "ticket stubs", "nest", "in nest",
+            "in the nest", "under egg", "under the egg", "back of ticket", "on egg", "on the egg"
+          ],
+          "description": "A train runs along the back of the stub under the egg. The last car has come clean off the edge of the paper and goes on in pencil up the egg."
+        },
+        {
+          "id": "pie_reel_nest_white_egg",
+          "name": "White Egg",
+          "keywords": [
+            "egg", "shell", "sky", "in egg", "in the egg", "in shell", "in the shell",
+            "inside egg", "inside the egg", "cloud", "clouds", "square", "square of sky",
+            "little square", "under shell", "under the shell", "sky on egg", "ear to egg",
+            "egg shell", "blue egg", "white shell", "through shell", "through the shell",
+            "through egg", "through the egg", "pencil", "inside shell", "inside the shell",
+            "inside white egg", "inside the white egg"
+          ],
+          "description": "From inside the shell comes the sound of a very small pencil being sharpened."
+        },
+        {
+          "id": "pie_reel_nest_first_crack",
+          "name": "First Crack",
+          "keywords": [
+            "crack", "in crack", "in the crack", "through crack", "through the crack",
+            "pencil point", "chick", "baby chick", "little chick", "beak", "hole in egg",
+            "hole in shell", "in hole", "in the hole", "through hole", "through the hole", "eye",
+            "his eye", "eye in egg", "crack in shell", "crack in egg", "other eye", "tip of beak",
+            "outside egg", "outside the egg"
+          ],
+          "description": "There's a hole in the shell just big enough to put your eye to. Somebody has got there first."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Who Saved the Train?",
+    "steps": [
+      {
+        "room": "pie_reel_grave",
+        "question": "How do you get the gunner's last picture to move?",
+        "prompt": "In a little round window in the box a puff of smoke hangs at the mouth of the gun. Under the crank a brass arrow goes round and round. What sets the picture going?",
+        "details": {
+          "crank": "The handle is a little china ear. A thumb fits nicely in the curl.",
+          "handle": "A china ear, pink inside. It turns on a square shaft.",
+          "ear": "There is a good deal of jam in it.",
+          "box": "A belt runs from the shaft of the crank into the grave.",
+          "brass box": "A belt runs from the shaft of the crank into the grave.",
+          "slot": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "in slot": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "picture": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "film": "A row of little square holes fits over the teeth of a wheel.",
+          "arrow": "It goes the way the hands go on a clock.",
+          "brass arrow": "It goes the way the hands go on a clock.",
+          "gun": "Both barrels point out over the edge of the stone.",
+          "smoke": "Through the hole in the smoke you can see a bit of brown crust.",
+          "man": "He has had himself laid out in his good boots.",
+          "gunner": "He has had himself laid out in his good boots.",
+          "boots": "One sole has a price cut in it. The other says PAID.",
+          "grave": "The stone is warm where the belt goes in.",
+          "train": "Both men in the cab have their backs to the track.",
+          "window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "in window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "through window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "round window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "little window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "in round window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "through round window": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "in box": "A train bears down on the gunner. The smoke has a hole in it the size of a pea.",
+          "pie": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste.",
+          "pies": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste.",
+          "glass pie": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste.",
+          "glass pies": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste.",
+          "stall": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste.",
+          "pie stall": "The cook has made the crust right on the glass. Now and then a little black fly stops for a taste."
+        },
+        "answers": [
+          "crank", "turn", "turn crank", "turn handle", "turn ear", "turn brass crank",
+          "turn crank clockwise", "turn clockwise", "clockwise", "crank clockwise",
+          "crank handle", "crank box", "crank film", "wind", "wind crank", "wind handle",
+          "wind film", "wind up", "wind up box", "spin", "spin crank", "spin handle",
+          "rotate crank", "rotate handle", "work crank", "work handle", "play", "play film",
+          "start film", "turn forward", "turn crank forward", "crank forward",
+          "turn crank around", "turn china ear", "crank wheel", "start picture",
+          "turn crank right", "crank it", "turn it"
+        ],
+        "misses": [
+          "backward", "backwards", "reverse", "turn backward", "turn backwards",
+          "turn crank backward", "turn crank backwards", "crank backward", "crank backwards",
+          "counterclockwise", "turn crank counterclockwise", "push", "push crank", "push handle",
+          "push box", "pull", "pull crank", "pull handle", "shoot", "fire", "fire gun",
+          "shoot gun", "blow", "blow smoke", "shake box", "turn crank left", "rewind",
+          "play backwards", "turn it backwards", "turn handle backward", "turn handle backwards",
+          "listen", "listen to ear", "listen to crank", "listen to box", "listen at box",
+          "listen closely", "listen carefully", "listen to it", "listen in ear", "listen at ear",
+          "put ear to box", "listen to china ear", "listen to handle", "listen to pink ear",
+          "listen for tick", "listen to gun"
+        ],
+        "miss_text": "Tick. A tooth on the wheel strikes the stop. In the china ear you can hear a man two cars back ask his wife if she heard that. The arrow goes the other way round.",
+        "hint": "There's a good thumb grip on that ear.",
+        "success": "The ear goes round. The gun goes off. A train takes the bend so fast the hats stay behind in the air. Pip. The little round window goes dark. Its light runs up the stone and opens three bright eyes to the north."
+      },
+      {
+        "room": "pie_reel_face",
+        "question": "What hides the foot of the picture in the lowest eye?",
+        "prompt": "In the high eye the gunner fires. In the middle eye he falls dead of the kick. In the low eye a hot pie hangs over the track. The train goes clean through it. A fly has its tongue out on the near side of the glass.",
+        "details": {
+          "eyes": "Three views of the same six feet of film. Only the bottom glass draws flies.",
+          "eye": "The low one smells of burnt sugar.",
+          "high eye": "His shot knocks a neat round hole in a cloud of steam.",
+          "top eye": "His shot knocks a neat round hole in a cloud of steam.",
+          "middle eye": "He goes over backward. His good boots come up like a pair of ears.",
+          "low eye": "The pie has a wet nick in the rim just the width of a tongue.",
+          "lowest eye": "The pie has a wet nick in the rim just the width of a tongue.",
+          "bottom eye": "The pie has a wet nick in the rim just the width of a tongue.",
+          "in low eye": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "through low eye": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "pie": "The crust sits proud of the glass. The fly is making a small clear window in it.",
+          "crust": "A dab of hard brown sugar. At the wet edge it runs like honey.",
+          "sugar": "A dab of hard brown sugar. At the wet edge it runs like honey.",
+          "glass": "The pie is on your side. A dry sleeve has left a bit of cuff stuck to it.",
+          "lens": "The pie is on your side. A dry sleeve has left a bit of cuff stuck to it.",
+          "fly": "She has got as far as a small red comb. She stops to wash both hands.",
+          "comb": "It bobs up and down behind the crust.",
+          "train": "For a blink you see the wheels lean hard into the bend.",
+          "track": "The pie covers the very spot where one rail can swing either way.",
+          "film": "A scratch runs through all three views. It goes behind the pie.",
+          "letters": "With the dots in place it reads HE SHOT THE HEN. SAVED THE TRAIN.",
+          "dots": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "dot": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "hen": "There is a red tip just showing through the fly's window.",
+          "window": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "in window": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "through window": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "in eye": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "through eye": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "in slot": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "slot": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "round window": "There's the hole in the puff of smoke again. Through it you can see the crust of a pie.",
+          "pin": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "period": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "holes": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "pins": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "brass dots": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "periods": "Two brass heads sit flush with the stone. One after HEN, one after TRAIN. You couldn't get a hair under either.",
+          "foot": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "foot of picture": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "bottom of picture": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "bottom": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "feet": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "back foot": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "her foot": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "foot of hen": "Just under the crust you can see the tip of a little back toe. At the crack of the gun it curls up tight.",
+          "toe": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "tip": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "tip of toe": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "back toe": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "tip of back toe": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "claw": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "nail": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "mud": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "drop of mud": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants.",
+          "little back toe": "A drop of mud flies off the nail. You can follow it quite a long way up the gunner's good pants."
+        },
+        "answers": [
+          "lick", "lick pie", "lick off pie", "lick pie off", "lick pie off glass",
+          "lick pie off lens", "lick pie off eye", "lick glass", "lick lens", "lick eye",
+          "lick low eye", "lick bottom eye", "lick lowest eye", "lick crust", "lick sugar",
+          "lick it", "lick it off", "lick window", "taste", "taste pie", "taste crust",
+          "taste sugar", "bite pie", "wet pie", "wet glass", "wet lens", "wash", "wash pie",
+          "wash off pie", "wash pie off", "wash glass", "wash lens", "wipe", "wipe pie",
+          "wipe off pie", "wipe pie off", "wipe pie off glass", "wipe pie off lens", "wipe glass",
+          "wipe lens", "wipe low eye", "clean", "clean glass", "clean lens", "clean eye",
+          "clean low eye", "clean off pie", "rub pie", "rub glass", "rub lens", "rub off pie",
+          "scrape pie", "scrape off pie", "scrape pie off", "scrape lens", "peel pie",
+          "peel off pie", "dissolve sugar", "lick crust off", "lick glass eye", "lick pie crust",
+          "lick off crust", "lick sugar off", "lick away pie", "lick glass clean", "tongue",
+          "tongue on glass", "lick bottom of pie", "lick flys window", "lick corner",
+          "lick lens clean", "lick corner of pie", "lick eye clean"
+        ],
+        "misses": [
+          "pie", "hot pie", "sugar", "crust", "fly", "swat fly", "shoo fly", "catch fly",
+          "move pie", "push pie", "turn pie", "move dot", "move dots", "turn crank", "watch",
+          "watch film", "wait", "blow", "blow on pie", "blow on glass", "break glass",
+          "tap glass", "put dot after shot", "put dot after he shot", "put dot before hen",
+          "put dot in second hole", "put dot in right hole", "put period after shot",
+          "put pin after shot", "put first dot after shot", "put loose dot after shot",
+          "put it after shot", "after shot", "put period after he shot",
+          "move period after he shot", "move dot after he shot", "move dot to after he shot",
+          "move dot after shot", "slide dot after shot", "put dot after word shot",
+          "put dot in hole after shot", "dot after shot", "dot after he shot",
+          "slide period after shot", "push dot after shot", "move pin after shot",
+          "slide pin after shot", "move dot before hen", "move period before hen",
+          "after word shot", "he shot hen saved train", "move pin", "push pin", "pull pin",
+          "turn pin", "slide dot", "move period", "touch dots", "shoot hen", "wipe eye",
+          "smash pie", "scrape glass"
+        ],
+        "miss_text": "Nothing gives. Except, under the wet feet of the fly, six little spots of light. A bit of sugar crust melts on her tongue.",
+        "hint": "What wore the glass clear at the pie stall?",
+        "success": "The crust comes away in one sweet sheet. A hen stands on the switch plate. But the film starts with her foot already down. Who put it there? The loose end of the film flaps against the drum to the north."
+      },
+      {
+        "room": "pie_reel_drum",
+        "question": "How can you see what came before the hen put her foot down?",
+        "prompt": "A second crank rides on the hub. A pin marked START skips over a few feet of dark film on each turn. In a little square of glass the hen keeps lifting her foot just as the picture ends.",
+        "details": {
+          "crank": "This handle is a china ear too. It turns freely both ways.",
+          "handle": "The ear will go either way. The pin has a slope on its back.",
+          "ear": "The left ear. You had the right one at the grave.",
+          "hub": "A little arrow points the way the film usually runs. Someone has drawn a fine mustache on the head of the arrow.",
+          "arrow": "It runs clockwise. The dark bit is on the other side of the pin.",
+          "pin": "A tooth catches it on the way round. On the way back the tooth will ride up over it.",
+          "start": "The pin says START on one side. The other side is worn quite smooth.",
+          "start pin": "A tooth catches it on the way round. On the way back the tooth will ride up over it.",
+          "film": "Just short of START there's a flash of silver in the dark.",
+          "dark film": "Just short of START there's a flash of silver in the dark.",
+          "silver": "A small round mirror. There's a bit of white paper tucked under the rim.",
+          "mirror": "A curl of white paper sticks out behind the rim. On the hand that holds the glass a gold ring has worn quite thin.",
+          "paper": "A folded note. The writing is big enough to read through the glass.",
+          "note": "Save me a seat where I can see my dad. I'll know him by his ears.",
+          "folded note": "Save me a seat where I can see my dad. I'll know him by his ears.",
+          "ears": "Both china handles have a little notch in the lobe. So does the man on the left in the glass.",
+          "glass": "A curl of white paper sticks out behind the rim. On the hand that holds the glass a gold ring has worn quite thin.",
+          "hen": "Her eye is fixed on something just off the edge of the film.",
+          "foot": "Three toes in front and a little one behind.",
+          "drum": "It runs as sweetly one way as the other.",
+          "door": "The round head of the latch is out on the face of the tomb.",
+          "ladder": "The top rib has a nice flat spot for your knee.",
+          "round mirror": "A curl of white paper sticks out behind the rim. On the hand that holds the glass a gold ring has worn quite thin.",
+          "behind mirror": "A curl of white paper sticks out behind the rim. On the hand that holds the glass a gold ring has worn quite thin.",
+          "ring": "On the inside, in letters meant for one finger to read, HOLD STILL.",
+          "gold ring": "On the inside, in letters meant for one finger to read, HOLD STILL.",
+          "hand": "On the inside, in letters meant for one finger to read, HOLD STILL.",
+          "in ring": "On the inside, in letters meant for one finger to read, HOLD STILL.",
+          "inside ring": "On the inside, in letters meant for one finger to read, HOLD STILL."
+        },
+        "answers": [
+          "back", "backward", "backwards", "reverse", "rewind", "rewind film", "rewind reel",
+          "rewind drum", "reverse film", "reverse reel", "reverse crank", "reverse drum",
+          "reverse direction", "turn back", "turn backward", "turn backwards", "turn crank back",
+          "turn crank backward", "turn crank backwards", "turn handle back",
+          "turn handle backward", "turn handle backwards", "turn crank in reverse",
+          "turn crank other way", "turn other way", "other way", "crank back", "crank backward",
+          "crank backwards", "crank in reverse", "crank other way", "play backward",
+          "play backwards", "play film backward", "play film backwards", "play film in reverse",
+          "play in reverse", "wind back", "wind backward", "wind backwards", "wind film back",
+          "wind film backward", "wind film backwards", "roll back", "roll film back",
+          "spin backward", "spin backwards", "spin crank backward", "spin crank backwards",
+          "turn drum back", "turn drum backward", "turn drum backwards", "turn reel backward",
+          "turn reel backwards", "counterclockwise", "turn counterclockwise",
+          "turn crank counterclockwise", "crank counterclockwise", "turn left", "turn crank left",
+          "left", "back up film", "wind past start", "turn past start", "play it backwards",
+          "turn it backwards", "wind it back", "wind crank back", "rewind past start",
+          "before start", "turn it back", "roll film backwards"
+        ],
+        "misses": [
+          "turn", "turn crank", "crank", "turn handle", "spin", "spin crank", "turn drum", "wind",
+          "wind film", "play", "play film", "watch film", "forward", "forwards", "turn forward",
+          "turn crank forward", "crank forward", "clockwise", "turn clockwise",
+          "turn crank clockwise", "faster", "turn faster", "turn crank faster", "slower",
+          "turn slowly", "stop", "stop film", "pull pin", "lift pin", "move pin", "push pin",
+          "start", "wind forward", "start film", "play forward", "pull start pin"
+        ],
+        "miss_text": "Down goes the foot. Up comes the foot. At this rate you could teach a hen to march. The pin hops over the dark bit again.",
+        "hint": "The other side of START is smooth enough to ride over.",
+        "success": "Back goes the train. Up comes the foot. In the dark before START two men in the cab take turns at a round mirror. One holds it steady while the other wets his part. Neither sees the end of the track. The hen sees it. She runs the length of the rail to stamp on the plate. A pin pops loose on the face of the tomb to the south."
+      },
+      {
+        "room": "pie_reel_face",
+        "question": "Where should the loose dot go to give the hen her due?",
+        "prompt": "HE SHOT THE HEN. SAVED THE TRAIN. The dot after HEN rocks on its pin. A narrow slot leads from it to two empty holes, one after HE and one after SHOT. The dot after TRAIN is riveted fast.",
+        "details": {
+          "dot": "The loose dot slides in a slot. It can stop after HE or after SHOT.",
+          "dots": "The first one ends the claim that he shot the hen. The last one stays put.",
+          "loose dot": "It slides as easily as a bead on a wire.",
+          "first dot": "It slides as easily as a bead on a wire.",
+          "pin": "The long tail of the pin runs right through the stone to the little door.",
+          "slot": "It climbs from the end of the middle line to the two holes in the top line.",
+          "holes": "One puts a stop between HE and SHOT. The other puts a stop between SHOT and THE HEN.",
+          "hole": "Both holes are just the size of the loose pin.",
+          "he": "A very small word for such a big man.",
+          "shot": "True enough. In the high eye a load of lead goes clean through a puff of steam.",
+          "hen": "In the low eye she runs to the plate with both wings out for balance.",
+          "train": "The last car takes the bend. A small face at the window has its ears pushed forward with both hands.",
+          "letters": "HE SHOT THE HEN. SAVED THE TRAIN. There is room to end the first sentence sooner.",
+          "words": "HE SHOT THE HEN. SAVED THE TRAIN. There is room to end the first sentence sooner.",
+          "inscription": "HE SHOT THE HEN. SAVED THE TRAIN. There is room to end the first sentence sooner.",
+          "tomb": "The top line will stand as a sentence all by itself.",
+          "eyes": "In the first he fires. In the next he falls. In the last she saves the train.",
+          "glass": "A fly is busy with the last crumb in the corner.",
+          "fly": "Her belly is striped with light from the passing cars.",
+          "period": "The first period can slide up to either hole in the top line.",
+          "in slot": "A gleam of white wing. The hen is still running.",
+          "inside slot": "A gleam of white wing. The hen is still running.",
+          "through slot": "A gleam of white wing. The hen is still running."
+        },
+        "answers": [
+          "shot", "after shot", "after word shot", "after he shot", "he shot", "before hen",
+          "between shot and hen", "second hole", "right hole", "end of first line",
+          "end of top line", "top line", "move dot after shot", "move dot to after shot",
+          "move dot to shot", "move dot after he shot", "move dot before hen",
+          "move dot between shot and hen", "move dot to second hole", "move dot to right hole",
+          "move dot to end of first line", "move dot to end of top line",
+          "move first dot after shot", "move loose dot after shot", "slide dot after shot",
+          "slide dot to shot", "slide dot to after shot", "slide dot before hen",
+          "slide dot to second hole", "slide dot to right hole", "slide after shot",
+          "slide to shot", "move after shot", "move to shot", "dot after shot",
+          "dot after he shot", "dot before hen", "dot shot", "stop after shot",
+          "period after shot", "move period after shot", "move period to shot",
+          "slide period after shot", "pin after shot", "move pin after shot",
+          "slide pin after shot", "push dot after shot", "shift dot after shot", "end after shot",
+          "he shot hen saved train", "put dot after shot", "put dot after he shot",
+          "put dot before hen", "put dot in second hole", "put dot in right hole",
+          "put period after shot", "put pin after shot", "put first dot after shot",
+          "put loose dot after shot", "put it after shot", "put period after he shot",
+          "move period after he shot", "move dot to after he shot", "put dot after word shot",
+          "put dot in hole after shot", "move period before hen", "shot hole",
+          "put dot between shot and hen", "put it in second hole", "put period in second hole",
+          "after shot before hen", "put it after he shot", "put period before hen",
+          "top right hole", "he shot. hen saved train", "move it after shot", "move it to shot",
+          "move it up to shot", "move it after he shot", "move it to second hole",
+          "move it one hole", "move it to hole after shot", "move it up one",
+          "move it up one line", "put it to right of shot", "slide it after shot",
+          "slide it to shot", "slide it to second hole", "slide it up line",
+          "slide it up one line", "swing it after shot", "move it in front of hen",
+          "roll it after shot", "move it between shot and hen", "move it to after shot",
+          "shift it after shot", "move it into second hole", "move it past he", "roll it to shot",
+          "slide it up to shot", "turn it to shot", "push it after shot", "set it after shot"
+        ],
+        "misses": [
+          "he", "after he", "before shot", "between he and shot", "first hole", "left hole",
+          "move dot after he", "move dot to he", "move dot to after he", "move dot before shot",
+          "move dot to first hole", "move dot to left hole", "slide dot after he",
+          "slide dot to he", "slide dot to first hole", "dot after he", "period after he", "hen",
+          "after hen", "train", "after train", "move dot", "move dots", "slide dot", "slide dots",
+          "push dot", "pull dot", "lift dot", "move pin", "pull pin", "move period", "dot",
+          "first dot", "loose dot", "swap dots", "put dot after he", "put dot in first hole",
+          "move pin after he", "put dot after hen", "put it after he", "move period after he",
+          "push pin", "turn pin", "move it", "change words", "press pin", "dot after hen",
+          "put dot after train", "move it after he", "move it to he", "move it up to he",
+          "slide it after he", "move it to first hole", "slide it to first hole",
+          "move it up two lines", "leave it after hen", "slide it up two lines",
+          "put it in first hole", "move it to hen", "put it after hen"
+        ],
+        "miss_text": "The dot tries the first hole. HE. For a moment the gunner has a whole sentence to himself. The weight of his chin rolls the dot back. One hole farther along, perhaps?",
+        "hint": "He did fire the gun. Let him have just that much.",
+        "success": "HE SHOT. THE HEN SAVED THE TRAIN. The pin sinks home. In the low eye the last car slows to a crawl. A hundred hands come out of the windows and scatter crumbs. North at the drum the little east door swings loose."
+      }
+    ],
+    "after": "The cut still shows where the dot slid up a line. HE SHOT. THE HEN SAVED THE TRAIN. In the low eye a hen takes her time over a long row of crumbs."
+  },
+  "artifact": {
+    "id": "pie_reel_hen_lens",
+    "name": "Hen Lens",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "pie_reel_nest"},
+    "description": "A tiny brass lens with a nick for your thumb. Keep it for +1 to one craft roll at home each day. Only one daily bonus can help a roll. Or feed it once for 8 motes.",
+    "hint_sensory": "a little brass ring with a bright yolk of light",
+    "notice_dc": -10,
+    "discovery_text": "A loose Hen Lens lies on the lip of the nest, small enough to take home on your thumb. Through it you can see a chick at work on the first crack in the egg.",
+    "daily_bonus": {
+      "action": "craft",
+      "text": "Through the Hen Lens you can see just where the two edges meet."
+    },
+    "keep_effect": "You fit the Hen Lens to the edge of your workbench. In the first joint you hold under it, a gap as thin as a hair opens wide enough to let the daylight in. You close it.",
+    "mote_value": 8,
+    "feed_effect": "The seed swallows the lens. A little square of light falls on the ground. For once the film runs on past the end. The hen steps off the plate and eight chicks step off after her. +8 motes."
+  }
+}
