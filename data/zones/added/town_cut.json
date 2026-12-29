@@ -1,0 +1,605 @@
+{
+  "id": "town_cut",
+  "name": "Town Cut",
+  "trail": "In print",
+  "biome": "riverside print district",
+  "landing_clue": "A boy shakes a whole day's rain out of Town Cut.",
+  "aspect": {"text": "Town Cut", "affinity": ["Notice"]},
+  "entry_room": "town_cut_steps",
+  "difficulty": "easy",
+  "scavenge_pool": ["wire", "resin", "scattered_notes"],
+  "grid": [
+    [0, 2, "town_cut_window"],
+    [1, 0, "town_cut_steps"],
+    [1, 1, "town_cut_press"],
+    [1, 2, "town_cut_bridge"],
+    [2, 0, "town_cut_rack"],
+    [2, 1, "town_cut_bench"],
+    [0, 0, "town_cut_orchard"]
+  ],
+  "rooms": [
+    {
+      "id": "town_cut_steps",
+      "name": "The Steps of the Daily",
+      "description": "A boy sits on a stack of town plans. A square of roof sticks out from under him, drawn in red. Stone steps rise north to a tall door frame without a door. The press thumps east. A low door south smells of pears. The landing is west.",
+      "exits": {"west": "skerry_landing", "east": "town_cut_press", "south": "town_cut_rack"},
+      "locked_exits": {
+        "north": {
+          "target": "town_cut_orchard",
+          "condition": "solved:town_cut",
+          "locked_desc": "A bank of dirt fits the frame to a hair. Someone has dug a keyhole in it. One white root pokes through.",
+          "open_text": "With each step you climb, a little more of the sky comes up through the iron bars."
+        }
+      },
+      "features": [
+        {
+          "id": "town_cut_steps_town_plan",
+          "name": "Town Plan",
+          "keywords": [
+            "plan", "plans", "town plans", "map", "sheet", "paper", "stack", "roof", "red roof",
+            "on roof", "on the roof", "on red roof", "on the red roof", "flat roof", "boy",
+            "little boy", "boy on roof"
+          ],
+          "description": "On the red roof a little boy lies flat on his belly with his eye to a hole in the paper."
+        },
+        {
+          "id": "town_cut_steps_pin_hole",
+          "name": "Pin Hole",
+          "keywords": [
+            "hole", "pinhole", "hole in paper", "through hole", "through the hole", "in hole",
+            "in the hole", "under roof", "under the roof", "through pinhole",
+            "through the pinhole", "through paper", "through the paper", "under paper",
+            "under the paper", "under sheet", "under the sheet", "next sheet", "eye",
+            "through hole in paper", "through the hole in paper"
+          ],
+          "description": "Through the hole you can see the same boy on the next sheet down. He's lying on his back."
+        },
+        {
+          "id": "town_cut_steps_red_coat",
+          "name": "Red Coat",
+          "keywords": [
+            "under boy", "under the boy", "under his knee", "under knee", "under the knee",
+            "girl", "just under boy", "under him", "knee", "under little boy",
+            "under the little boy", "little girl"
+          ],
+          "description": "A little girl in a red coat is halfway out from under his knee. Both her hands are flat on the edge of the paper."
+        },
+        {
+          "id": "town_cut_steps_umbrella_rib",
+          "name": "Umbrella Rib",
+          "keywords": [
+            "umbrella", "rib", "rain", "under umbrella", "under the umbrella", "man", "handle",
+            "man with umbrella", "bare rib"
+          ],
+          "description": "One rib is bare. Every time the man turns the handle a little, a different part of him gets wet."
+        },
+        {
+          "id": "town_cut_steps_radish_bed",
+          "name": "Radish Bed",
+          "keywords": [
+            "bank", "dirt", "bank of dirt", "bed", "root", "radish", "red root", "red roots",
+            "roots", "radishes", "garden", "soil", "in garden", "in the garden", "in dirt",
+            "in the dirt", "under frame", "under the frame", "under bed", "under the bed", "legs",
+            "four legs", "little garden", "tops", "radish tops"
+          ],
+          "description": "A little bell on each root. As soon as one gets big enough to pull it starts to ring."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_press",
+      "name": "The Late Edition",
+      "description": "The ink smells of hot nuts. Little cold teeth of type nip at the heel of your hand. Above a bed of woodcuts the headline says TOWN OPENS NEW FLIGHT OF STEPS. No date. A boy calls out west. The cutting bench is south. East, an iron bridge spans the mill race.",
+      "exits": {
+        "west": "town_cut_steps",
+        "south": "town_cut_bench",
+        "east": "town_cut_bridge"
+      },
+      "features": [
+        {
+          "id": "town_cut_press_date_line",
+          "name": "Date Line",
+          "keywords": [
+            "date", "blank", "space", "headline", "type", "little beds", "beds", "bed", "lump",
+            "six beds", "empty bed", "under date", "under the date"
+          ],
+          "description": "In the space left for the date, someone has set seven little beds. Six have a lump in them."
+        },
+        {
+          "id": "town_cut_press_spade_mark",
+          "name": "Spade Mark",
+          "keywords": [
+            "spade", "blade", "spade in wood", "spade in print", "mark", "print of spade",
+            "spade shape", "shovel", "spade hole", "iron spade", "handle", "spade handle"
+          ],
+          "description": "An oval left on the lip of the press by a man who liked to lean his spade here. Three live ants still haul up a grain of dirt."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_bridge",
+      "name": "The Penny Bridge",
+      "description": "Here is the very flight of steps in the paper, down to the chip in the bottom stone. It goes down to the water. Facing the steps from the foot, you have the wall on your left and a fine iron rail on your right. One bar has a glint as small as a grain of salt. The press is west. A proof hangs in a window north.",
+      "items": ["wire"],
+      "exits": {"west": "town_cut_press", "north": "town_cut_window"},
+      "features": [
+        {
+          "id": "town_cut_bridge_chip_in_the_stone",
+          "name": "Chip in the Stone",
+          "keywords": [
+            "chip", "stone", "bottom stone", "bottom step", "step", "steps", "in chip",
+            "in the chip", "water", "river", "river water", "spoon", "spoonful", "chip in stone"
+          ],
+          "description": "The chip holds a spoonful of river water. A long way below, the river is a spoonful short."
+        },
+        {
+          "id": "town_cut_bridge_glint",
+          "name": "Glint",
+          "keywords": [
+            "light", "sun", "sunlight", "nick", "spark", "iron", "grain of sun", "in iron",
+            "in the iron", "thumb", "rail", "iron rail", "bar", "bars", "on rail", "on the rail",
+            "rail on right", "right rail", "fine iron rail", "bar of rail", "glint on rail",
+            "top bar"
+          ],
+          "description": "A grain of sun caught in a nick in the iron. It lights up your thumbnail from below. Pink as a shell."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_window",
+      "name": "The Proof in the Window",
+      "description": "A woodcut of the bridge stands on end beside its print. On the wood a dog lifts his left hind leg. On paper he lifts his right. In both, the man under the bridge has the same poor luck. A slip pinned to the glass says CIRCULATION SWORN TO. Below it, in pencil, By both readers. The bridge is south.",
+      "exits": {"south": "town_cut_bridge"},
+      "features": [
+        {
+          "id": "town_cut_window_pencil_mark",
+          "name": "Pencil Mark",
+          "keywords": [
+            "pencil", "slip", "note", "readers", "both readers", "circulation", "glass",
+            "under last word", "under the last word", "words", "dog", "nose", "tip", "thumb",
+            "marks", "wet marks"
+          ],
+          "description": "Under the last word are two small wet marks. One is the tip of a thumb and one is the end of a dog's nose."
+        },
+        {
+          "id": "town_cut_window_proof",
+          "name": "Proof",
+          "keywords": [
+            "print", "ink", "on sill", "on the sill", "sill", "red coat", "little girl", "girl",
+            "foot", "girl in red coat", "edge of print"
+          ],
+          "description": "The ink is still wet. At the very edge of the print a little girl in a red coat has put one foot down on the white sill."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_rack",
+      "name": "The Rack of Fine Days",
+      "description": "Thin blocks of pear wood dry on wires. Here are six cuts of the same bit of blue sky, from a fair day to a day so fine it hurts. On the back of each, a few brown lines run off the edge. The street door is north. Curly chips lie thick in the doorway east.",
+      "items": ["resin"],
+      "exits": {"north": "town_cut_steps", "east": "town_cut_bench"},
+      "features": [
+        {
+          "id": "town_cut_rack_back_of_a_block",
+          "name": "Back of a Block",
+          "keywords": [
+            "back", "backs", "block", "blocks", "back of block", "cuts", "lines", "brown lines",
+            "wood", "strokes", "brown line", "on back", "on the back", "shoes", "tallest",
+            "six strokes"
+          ],
+          "description": "Along one brown line are six short strokes, each a little higher than the last. Beside the top one a small hand has written SHOES OFF."
+        },
+        {
+          "id": "town_cut_rack_fine_day",
+          "name": "Fine Day",
+          "keywords": [
+            "sky", "blue", "blue sky", "fine days", "day", "fair day", "piece of sky",
+            "bits of sky", "sun", "block of sky", "one day", "side of block", "front", "fronts",
+            "face", "faces", "cloud", "clouds", "dry sky", "blue block", "sky blocks", "rack",
+            "wire", "wires", "on rack", "on the rack"
+          ],
+          "description": "At one end of the rack a small white cloud has caught on a splinter. Five days farther along it's still trying to get free."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_bench",
+      "name": "The Cutter's Elbow",
+      "description": "A deep smooth cup in the bench fits your elbow. Six men in good coats stand round a bank of dirt in a block of pear wood. Their faces have worn away. You can still count the buttons on their cuffs. The rack is west. A belt overhead runs north to the press.",
+      "exits": {"west": "town_cut_rack", "north": "town_cut_press"},
+      "features": [
+        {
+          "id": "town_cut_bench_spade_mark",
+          "name": "Spade Mark",
+          "keywords": [
+            "spade", "shovel", "blade", "shaft", "mark", "bench", "lip", "on bench",
+            "on the bench", "spade marks", "prints", "hole", "spades", "lip of bench"
+          ],
+          "description": "On the lip of the bench are the prints of a great many small black spades. One has dug right through to the drawer."
+        },
+        {
+          "id": "town_cut_bench_drawer",
+          "name": "Drawer",
+          "keywords": [
+            "in drawer", "in the drawer", "inside drawer", "inside the drawer", "through bench",
+            "through the bench", "through hole", "through the hole", "dust", "peas",
+            "peas in drawer", "pencil dust", "row of peas"
+          ],
+          "description": "A little heap of pencil dust. In it, a row of peas."
+        },
+        {
+          "id": "town_cut_bench_elbow_rest",
+          "name": "Elbow Rest",
+          "keywords": [
+            "elbow", "cup", "deep cup", "cup in bench", "my elbow", "under elbow",
+            "under the elbow", "under my elbow", "fold", "note", "folded note", "sketch",
+            "fences", "letters", "by elbow", "by the elbow", "paper", "under arm",
+            "under the arm", "left elbow", "right elbow"
+          ],
+          "description": "Under your elbow is a folded note. Six bits of sky, face down. Someone has joined all the bits of fence. One line comes back by way of your sleeve."
+        },
+        {
+          "id": "town_cut_bench_first_cut",
+          "name": "First Cut",
+          "keywords": [
+            "cut", "woodcut", "gouge", "steel gouge", "bank", "in cut", "in the cut", "block",
+            "block of wood", "wood", "pear wood", "men", "bank of dirt", "six men", "dirt",
+            "cut in wood", "chisel"
+          ],
+          "description": "In the grain a long white curl is halfway off the bench. A man with a shovel has put his ear to it like a shell."
+        }
+      ]
+    },
+    {
+      "id": "town_cut_orchard",
+      "name": "The Common Pear",
+      "description": "Six little yards run together under one great pear tree. Six gates hang open. High in the fork, out of reach of any ladder, a child's iron hoop has grown into the wood. A curl of fresh earth lies on each of the steps south.",
+      "exits": {"south": "town_cut_steps"},
+      "features": [
+        {
+          "id": "town_cut_orchard_iron_hoop",
+          "name": "Iron Hoop",
+          "keywords": [
+            "hoop", "fork", "tree", "pear tree", "in fork", "in the fork", "in hoop",
+            "in the hoop", "inside hoop", "inside the hoop", "paint", "red paint", "wood",
+            "on hoop", "on the hoop"
+          ],
+          "description": "On the inside of the hoop, where the wood has yet to reach, a strip of red paint is still wet."
+        },
+        {
+          "id": "town_cut_orchard_red_coat",
+          "name": "Red Coat",
+          "keywords": [
+            "girl", "coat", "red", "little girl", "child", "girl in red", "branch",
+            "lowest branch", "stick", "line", "girl in red coat", "child in red coat", "knees",
+            "dirt", "under pear tree", "under the pear tree", "under tree", "under the tree",
+            "little red coat", "her coat", "boy and girl"
+          ],
+          "description": "A girl has hung her red coat on the lowest branch. She's down on her knees in the dirt with a stick, drawing a house. Every so often she gets up and goes in through the front door."
+        },
+        {
+          "id": "town_cut_orchard_six_rooms",
+          "name": "Six Rooms",
+          "keywords": [
+            "room", "house", "drawing", "drawing of house", "front door", "drawn house",
+            "smallest room", "door of house", "smallest one", "daisy", "her house",
+            "inside house", "inside the house", "through front door", "through the front door",
+            "in house", "in the house", "drawing in dirt", "in dirt", "in the dirt",
+            "little house", "door"
+          ],
+          "description": "Six rooms so far. In the smallest one she has planted a daisy right up to its neck."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Opening",
+    "steps": [
+      {
+        "room": "town_cut_steps",
+        "question": "How can you get one drop of rain to fall on Town Cut?",
+        "prompt": "A round drop sits on the ridge of the paper roof. Down in the street a man has one finger on the catch of his umbrella. He's looking up at you.",
+        "details": {
+          "drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "drop of rain": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "raindrop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "round drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "water": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "rain": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "drop on roof": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "water drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "in drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "inside drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "street": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "down street": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "through drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "ridge": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "ridge of roof": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "drop of water": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "roof ridge": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "rain drop": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "man": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "man in street": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "hat": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "his hat": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "man with umbrella": "The whole street fits inside. The man has taken his hat off to get a better look.",
+          "umbrella": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "his umbrella": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "catch": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "handle": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "silver tip": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "under umbrella": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "finger": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "his finger": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "tip": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread.",
+          "parasol": "A long black one with a little silver tip. He's got it tucked under his arm like a loaf of bread."
+        },
+        "answers": [
+          "tap", "tap roof", "tap on roof", "tap paper roof", "tap red roof", "tap on red roof",
+          "tap on paper roof", "tap paper", "tap plan", "tap plans", "tap map", "tap it",
+          "tap drop", "tap on drop", "tap sheet", "tap water", "tap stack", "tap ridge",
+          "tap rain", "rap roof", "rap on roof", "knock", "knock roof", "knock on roof",
+          "knock drop off", "knock drop loose", "knock it off", "flick", "flick drop",
+          "flick roof", "flick paper", "flick water", "flick raindrop", "flick drop off", "nudge",
+          "nudge drop", "nudge roof", "touch drop", "touch roof", "poke drop", "tickle drop",
+          "shake", "shake paper", "shake roof", "shake stack", "shake plans", "shake plan",
+          "shake sheet", "shake map", "shake it", "shake boy", "shake town", "shake out rain",
+          "tip paper", "tip map", "tip roof", "tip plan", "tip sheet", "tilt", "tilt roof",
+          "tilt paper", "tilt sheet", "tilt plan", "tilt map", "bend paper", "bend roof",
+          "push drop", "push rain", "make it rain", "rain", "drip", "drip drop", "pat roof",
+          "hit roof", "tap with finger", "tap on paper", "tap raindrop", "tap lightly",
+          "tap lightly on roof", "let it rain", "roll drop", "slide drop", "drum fingers",
+          "drum on roof", "lift paper", "raise roof", "tip it", "shake town cut", "open umbrella",
+          "raise umbrella", "open his umbrella", "open up umbrella", "open it", "pop umbrella",
+          "put up umbrella", "open catch", "press catch", "release catch", "push catch",
+          "pop open umbrella", "put umbrella up", "open man's umbrella", "open umbrella for him",
+          "click catch", "press button", "click umbrella", "flip catch"
+        ],
+        "misses": [
+          "blow", "blow on drop", "blow on roof", "blow on paper", "blow on raindrop",
+          "blow rain", "blow drop", "blow it off", "blow drop off", "blow on it", "blow on water",
+          "blow it", "puff", "breathe", "breathe on it", "huff", "puff on drop", "blow gently",
+          "blow on ridge", "blow wind", "blow on map", "blow on red roof", "blow on rain",
+          "sneeze", "whistle", "wind", "blow at drop", "blow on paper roof"
+        ],
+        "miss_text": "You blow. The man's hat rolls the length of the street on its brim. The drop gives a little shiver and sits down again.",
+        "hint": "What does the first drop sound like on a tin roof?",
+        "success": "A little pop. The drop jumps off the ridge and runs down the red roof. A little way off, a man stands under an open umbrella, looking up to see if there's any more. From under it he calls, \"They're a hand short at the cutting bench!\" The boy points south through the door that smells of pears."
+      },
+      {
+        "room": "town_cut_bench",
+        "question": "How can the man in the woodcut get a good black spade to clear the steps?",
+        "prompt": "The last man has his fists on a patch of bare wood. A spade is drawn there in pencil. A little steel gouge fits inside the line or just outside it. Beside your elbow lies a trial cut with a wet print folded over it.",
+        "details": {
+          "man": "His two fists are one above the other. The pencil shaft runs through both.",
+          "last man": "His two fists are one above the other. The pencil shaft runs through both.",
+          "men": "Five have come to watch. The sixth has rolled up his good sleeves.",
+          "fists": "The knuckles stand up high enough to take ink.",
+          "spade": "A broad blade and a long thin shaft. The pencil line goes all the way around.",
+          "blade": "The tip just touches the dirt. There is room for the gouge on either side of the line.",
+          "shaft": "It would take one stroke to scoop it out.",
+          "line": "A pencil fence all around the spade. The wood is level on both sides.",
+          "pencil line": "A pencil fence all around the spade. The wood is level on both sides.",
+          "wood": "A thumb rubbed across the high bits comes away black.",
+          "block": "A thumb rubbed across the high bits comes away black.",
+          "woodcut": "A thumb rubbed across the high bits comes away black.",
+          "gouge": "A small scoop of steel. The lip is bright with use.",
+          "steel gouge": "A small scoop of steel. The lip is bright with use.",
+          "trial": "A button stands up in a little ditch. The ditch is clean right down to the grain.",
+          "trial cut": "A button stands up in a little ditch. The ditch is clean right down to the grain.",
+          "button": "Black on the paper. All around it, a ring of white.",
+          "buttons": "Every button stands up in its own little ditch.",
+          "print": "A black button in a ring of white. The paper never touched the bottom of the ditch.",
+          "wet print": "A black button in a ring of white. The paper never touched the bottom of the ditch.",
+          "elbow": "Under your elbow is a folded note. The fold is soft as cloth.",
+          "cup": "At the bottom of the cup is a folded note. It smells of pear skin.",
+          "bench": "A corner of a folded note sticks out from under your elbow.",
+          "note": "Six bits of sky from the rack, face down. Match the ends of the fences. A little sketch shows two rows of three.",
+          "folded note": "Six bits of sky from the rack, face down. Match the ends of the fences. A little sketch shows two rows of three.",
+          "sketch": "The six backs in the sketch make six little yards. At the point where all the fences meet is a round white spot.",
+          "backs": "The six backs in the sketch make six little yards. At the point where all the fences meet is a round white spot.",
+          "fences": "They all end at the rim of a round white spot. A tiny bean vine curls over the rim.",
+          "spot": "A stump seen from above. Six small sets of teeth have left their marks in a pear on the stump.",
+          "white spot": "A stump seen from above. Six small sets of teeth have left their marks in a pear on the stump.",
+          "stump": "In a split in the stump, someone has drawn a pip with two leaves.",
+          "pear": "Six bites down to the core. One pip is missing.",
+          "pip": "Two leaves and a long root. The root runs right off the note and onto the bench."
+        },
+        "answers": [
+          "outside", "around", "outline", "background", "outside line", "outside pencil line",
+          "around line", "around spade", "around shovel", "cut outside", "cut outside line",
+          "cut outside pencil line", "cut outside spade", "cut around", "cut around line",
+          "cut around spade", "cut around shovel", "cut around outline", "cut background",
+          "cut away background", "cut away wood around spade", "carve outside",
+          "carve outside line", "carve around", "carve around spade", "carve around shovel",
+          "carve background", "gouge outside", "gouge outside line", "gouge around",
+          "gouge around spade", "gouge around shovel", "gouge background", "gouge out background",
+          "leave spade", "leave spade raised", "raise spade"
+        ],
+        "misses": [
+          "inside", "inside line", "inside pencil line", "spade", "shovel", "cut inside",
+          "cut inside line", "cut inside pencil line", "cut spade", "cut out spade",
+          "cut out shovel", "cut shovel", "carve inside", "carve inside line", "carve spade",
+          "carve out spade", "carve shovel", "gouge inside", "gouge inside line", "gouge spade",
+          "gouge out spade", "gouge out shovel"
+        ],
+        "miss_text": "On a scrap you try it. The man goes to work with a spade-shaped hole. The first shovelful of dirt comes right through and lands in his vest pocket. The good block is still on the bench.",
+        "hint": "Feel the buttons. Which part of a cut gets to kiss the paper?",
+        "success": "A long curl of pear wood falls across your wrist. The spade stands proud. The belt takes the cut north to the press. Five men lean on the very first shovelful. A sixth keeps working."
+      },
+      {
+        "room": "town_cut_press",
+        "question": "Which side of the wood should take the rail to match the steps at the bridge?",
+        "prompt": "On the wood the steps face you, foot first. Two slots flank them, left and right. A strip of iron railing cut in pear wood lies loose between them. On the first print the chip in the bottom stone has hopped from left to right. The foreman has drawn a ring around the bare patch above it. There ought to be a rail there, just as at the bridge.",
+        "details": {
+          "steps": "You face them from the foot, just as you would at the bridge. One corner of the bottom step is chipped.",
+          "foot": "The bottom step is nearest your belt buckle.",
+          "wood": "The letters cut into the wood run backward. Even the little S in STEPS looks ill at ease.",
+          "block": "The letters cut into the wood run backward. Even the little S in STEPS looks ill at ease.",
+          "cut": "The spade has cleared a fine flight of steps. The cutter left a slot on each side.",
+          "woodcut": "The spade has cleared a fine flight of steps. The cutter left a slot on each side.",
+          "slots": "Same width, same depth. The strip will fit either one.",
+          "slot": "The strip will fit on either side. A small spring will pop it out again.",
+          "left": "A narrow slot along the left edge of the wood.",
+          "right": "A narrow slot along the right edge of the wood.",
+          "left slot": "The end of the slot is stained with ink from a backward S.",
+          "right slot": "A little spring shines at the bottom of the slot.",
+          "rail": "One nick in a bar will print as a glint of light. You could almost hear a wet hand squeak along this rail.",
+          "railing": "One nick in a bar will print as a glint of light. You could almost hear a wet hand squeak along this rail.",
+          "iron railing": "One nick in a bar will print as a glint of light. You could almost hear a wet hand squeak along this rail.",
+          "strip": "The bars stand up. Between them you can feel the fine grain of the sky.",
+          "proof": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "circle": "It runs down the right edge of the paper, from the top step to the foot.",
+          "patch": "The paper is bare on the right. A thumbprint marks the very spot where a hand would reach for the rail.",
+          "press": "The sheet comes down flat on the wood. A pair of small brass fingers peels it up by one ear.",
+          "type": "You have to read it from right to left. Someone has slipped a thin space between the two halves of TOWN.",
+          "print": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "first print": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "on print": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "paper": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "proof sheet": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "chip": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood.",
+          "bottom stone": "The circle is on the right of the printed steps. The chip in the stone has changed sides since it left the wood."
+        },
+        "answers": [
+          "left", "left side", "left slot", "on left", "in left", "in left slot", "rail left",
+          "rail on left", "rail in left slot", "railing left", "railing on left", "strip left",
+          "fit left", "fit rail left", "fit rail on left", "fit rail in left slot",
+          "fit rail into left slot", "fit railing left", "fit railing on left", "fit strip left",
+          "fit strip in left slot", "insert left", "insert rail left", "insert rail in left slot",
+          "insert rail into left slot", "insert strip in left slot", "slide rail left",
+          "slide rail into left slot", "slide strip into left slot", "slot left",
+          "slot rail left", "set rail left", "set rail on left", "put rail in left slot",
+          "put rail on left", "put railing on left", "put strip in left slot", "left of steps",
+          "put rail left", "put railing left", "put strip left", "put iron strip left",
+          "fit iron strip left", "set railing left", "set strip left", "set iron strip left",
+          "slide railing left", "slide strip left", "slide iron strip left", "move rail left",
+          "move railing left", "move strip left", "move iron strip left"
+        ],
+        "misses": [
+          "right", "right side", "right slot", "on right", "in right", "in right slot",
+          "rail right", "rail on right", "rail in right slot", "railing right",
+          "railing on right", "strip right", "fit right", "fit rail right", "fit rail on right",
+          "fit rail in right slot", "fit rail into right slot", "fit railing right",
+          "fit railing on right", "fit strip right", "fit strip in right slot", "insert right",
+          "insert rail right", "insert rail in right slot", "insert rail into right slot",
+          "insert strip in right slot", "slide rail right", "slide rail into right slot",
+          "slide strip into right slot", "slot right", "slot rail right", "set rail right",
+          "set rail on right", "put rail in right slot", "put rail on right",
+          "put railing on right", "put strip in right slot", "right of steps", "put rail right",
+          "put railing right", "put strip right", "put iron strip right", "fit iron strip right",
+          "set railing right", "set strip right", "set iron strip right", "slide railing right",
+          "slide strip right", "slide iron strip right", "move rail right", "move railing right",
+          "move strip right", "move iron strip right"
+        ],
+        "miss_text": "On the proof the rail goes straight up the wall. A snail gets a firm grip on it and makes the best time of his life. The spring spits the strip back out. The snail takes the long way down.",
+        "hint": "A wet print and its block meet nose to nose. There's a good pair in the window north of the bridge.",
+        "success": "The press shuts like a big warm hand. On the right of the printed steps a grain of light shines out. The boy west of here buys the first sheet for a penny. Over his head comes the scrape of a spade."
+      },
+      {
+        "room": "town_cut_steps",
+        "question": "How can the boy get the town opening down out of the sky?",
+        "prompt": "High in the sky a man digs a neat square hole. Clods fall up into it. The boy has a fresh map for sale. He holds the sheet flat by two opposite corners. The steps hang from the top edge. At the bottom a strip of borrowed sky shows through the bars of the rail.",
+        "details": {
+          "boy": "He tips his head first one way, then the other. He has a penny tucked in each ear.",
+          "thumbs": "With a thumb at each corner he could spin the sheet flat on his palm.",
+          "corners": "A drop hangs from the blue corner. Inside it the whole town stands the right way up.",
+          "map": "The print faces up. The sky is nearest your belly. At the far edge six men stand on their heads.",
+          "plan": "The sky is at the bottom. Six pairs of boots point up.",
+          "plans": "On yesterday's plans the bank of dirt sits at the bottom of the page.",
+          "sheet": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "paper": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "sky": "A piece from the rack, a day so fine it hurts. It belongs above the men's heads.",
+          "borrowed sky": "A piece from the rack, a day so fine it hurts. It belongs above the men's heads.",
+          "hole": "A square of good brown earth is missing from the blue. A worm hangs on by its tail.",
+          "man": "His coat has fallen over his head. He goes on digging by feel.",
+          "men": "Five hats have fallen off. The sixth man tied his on with string.",
+          "steps": "The grass on the top step stirs each time the man in the sky brings his spade down.",
+          "rail": "On the map the little glint is on the left. The bottom step is at the top.",
+          "rain": "One drop slides along the map and falls off into the sky.",
+          "umbrella": "A man holds it under his chin to keep the rain off his face.",
+          "dirt": "One clod after another sails up into the hole. The bank behind the boy is still as high as ever.",
+          "copy": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "new sheet": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "fresh sheet": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "on sheet": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "print": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "new map": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "fresh map": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "copy of map": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "town plan": "The print is on this side only. The paper is thin enough to spin on a finger.",
+          "corner": "A drop hangs from the blue corner. Inside it the whole town stands the right way up.",
+          "blue corner": "A drop hangs from the blue corner. Inside it the whole town stands the right way up.",
+          "opposite corners": "A drop hangs from the blue corner. Inside it the whole town stands the right way up.",
+          "in corner": "A drop hangs from the blue corner. Inside it the whole town stands the right way up.",
+          "drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "rain drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "drop of rain": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "in drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "inside drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "in drop of rain": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "under drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "through drop": "A man under an umbrella looks up. A drop falls on the tip of his nose.",
+          "keyhole": "Through the root hairs in the keyhole you can see six little empty gates.",
+          "root": "Through the root hairs in the keyhole you can see six little empty gates.",
+          "bank": "Through the root hairs in the keyhole you can see six little empty gates.",
+          "bank of dirt": "Through the root hairs in the keyhole you can see six little empty gates.",
+          "through keyhole": "Through the root hairs in the keyhole you can see six little empty gates.",
+          "in keyhole": "Through the root hairs in the keyhole you can see six little empty gates."
+        },
+        "answers": [
+          "turn", "turn map", "turn sheet", "turn paper", "turn plan", "turn plans",
+          "turn map around", "turn sheet around", "turn paper around", "turn plan around",
+          "turn plans around", "turn it around", "turn around", "turn map upside down",
+          "turn sheet upside down", "turn paper upside down", "turn upside down",
+          "turn map right side up", "turn sheet right side up", "turn right side up",
+          "right side up", "upside down", "half turn", "half circle", "turn half circle",
+          "turn map half turn", "turn map halfway", "spin", "spin map", "spin sheet",
+          "spin paper", "spin plan", "spin plans", "spin it", "spin map around",
+          "spin sheet around", "rotate", "rotate map", "rotate sheet", "rotate paper",
+          "rotate plan", "rotate plans", "rotate map halfway", "rotate map half turn", "flip",
+          "flip map", "flip paper", "flip sheet", "flip map upside down",
+          "flip sheet upside down", "reverse map", "swap corners", "sky at top", "sky on top",
+          "sky up", "boots down", "spin sheet round", "twist sheet round", "turn page around",
+          "turn page", "turn point down", "twist sheet", "spin it round", "turn it round",
+          "turn page upside down", "turn paper round", "turn it 180 degrees",
+          "turn map 180 degrees", "turn map round", "turn town upside down",
+          "turn it upside down", "turn plan upside down", "turn plan half turn",
+          "turn paper half turn", "rotate map 180", "rotate sheet 180", "turn boy around",
+          "turn print upside down"
+        ],
+        "misses": [
+          "fold", "fold map", "fold sheet", "fold paper", "fold plan", "fold plans",
+          "fold map in half", "fold sheet in half", "fold paper in half", "fold in half",
+          "bend map", "bend sheet", "roll map", "roll up map", "roll sheet", "buy map",
+          "buy plan", "buy paper", "buy sheet", "buy copy", "buy one", "buy", "buy town plan",
+          "buy new map", "buy yesterday's map", "buy maps", "buy plans", "pay boy",
+          "buy from boy", "pay penny", "buy map from boy", "buy fresh map", "buy that map",
+          "buy it", "buy newspaper"
+        ],
+        "miss_text": "The boy folds the map for a customer. For one sweet second the man in the sky can kiss his own bald spot. The boy opens it out again. \"Can't charge for that.\"",
+        "hint": "Keep the ink in sight. Which edge of the sheet ought to be nearest your boots?",
+        "success": "The boy spins the map half a turn. Six men land on their feet. The bank of dirt lifts out in one square piece, grass and all. North, at the head of the steps, a small Proof Block lies loose on a low stone. You can take it. A woman buys the map before the boy can name a price."
+      }
+    ],
+    "after": "Through the empty frame you can see six open gates. The bank of dirt stands on four short legs beside the steps. The boy grows radishes on it. Below, the cut dries in the shade, a red root dangling over each man's head."
+  },
+  "artifact": {
+    "id": "town_cut_proof_block",
+    "name": "Proof Block",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "town_cut_orchard"},
+    "description": "A thumb-sized cut of a house with room to grow. Keep it for +1 to one upgrade roll at home per day. Or feed it to the seed once for 7 motes.",
+    "hint_sensory": "a square of pear small enough to close your hand around",
+    "notice_dc": -10,
+    "discovery_text": "The Proof Block lies loose on the low stone by your knee. A dry corner sticks out over the edge, easy to take.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "A rub of the Proof Block shows you where the new work will meet the old."
+    },
+    "keep_effect": "You set the block by the tools. On the first scrap of paper you rub across it, the house has a new room. In the window of that room a hand is measuring for shelves. The Proof Block adds 1 to one upgrade roll at home each day.",
+    "mote_value": 7,
+    "feed_effect": "The seed takes the little house apart board by board. For a moment you can see clear through it to six yards full of sun. Then the last board goes in. Seven motes come out."
+  }
+}
