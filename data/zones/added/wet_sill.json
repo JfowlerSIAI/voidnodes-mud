@@ -1,0 +1,686 @@
+{
+  "id": "wet_sill",
+  "name": "Wet Sill",
+  "trail": "Night work",
+  "biome": "rain mill",
+  "landing_clue": "Eight silver spoons go over the falls at Wet Sill.",
+  "aspect": {"text": "Wet Sill", "affinity": ["Notice"]},
+  "entry_room": "wet_sill_table",
+  "difficulty": "easy",
+  "scavenge_pool": ["metal_scraps", "wire", "resin"],
+  "grid": [
+    [0, 3, "wet_sill_floor"],
+    [1, 0, "wet_sill_hook"],
+    [1, 1, "wet_sill_seat"],
+    [1, 2, "wet_sill_spout"],
+    [1, 3, "wet_sill_mill"],
+    [2, 1, "wet_sill_table"],
+    [2, 3, "wet_sill_drawer"]
+  ],
+  "rooms": [
+    {
+      "id": "wet_sill_table",
+      "name": "One Day a Year",
+      "description": "When her brother stood to go, she had one last question. On the third word rain filled the road from ditch to ditch. A ring of dark dots marks the spot on the table where he set his hat. North by the window stands a chair. South the house ends in a clean cut above the skerry.",
+      "exits": {"north": "wet_sill_seat", "south": "skerry_landing"},
+      "features": [
+        {
+          "id": "wet_sill_table_hat_mark",
+          "name": "Hat Mark",
+          "keywords": ["hat", "ring", "dots", "dark dots", "ring of dots", "spot", "table"],
+          "description": "One drop got loose from the ring. It ran all the way down the table to her place."
+        },
+        {
+          "id": "wet_sill_table_his_seat",
+          "name": "His Seat",
+          "keywords": [
+            "brother", "her brother", "man", "boy", "he", "his foot", "him", "his feet", "feet",
+            "his shoe"
+          ],
+          "description": "He has a child's way of sitting on one foot."
+        },
+        {
+          "id": "wet_sill_table_her_shoe",
+          "name": "Her Shoe",
+          "keywords": [
+            "sister", "his sister", "woman", "girl", "she", "her", "shoe", "stocking", "her foot",
+            "her toe", "big toe", "toe", "foot"
+          ],
+          "description": "She has slipped one foot out of her shoe. With her big toe she is keeping his stocking up."
+        },
+        {
+          "id": "wet_sill_table_two_heads",
+          "name": "Two Heads",
+          "keywords": [
+            "chair", "chairs", "back of chair", "two chairs", "second chair", "heads",
+            "first chair", "pair", "both of them", "window"
+          ],
+          "description": "From here you can see two heads above the back of the chair. Now and then they knock."
+        },
+        {
+          "id": "wet_sill_table_last_question",
+          "name": "Last Question",
+          "keywords": [
+            "question", "words", "three words", "bend", "rain", "road", "third word", "last word"
+          ],
+          "description": "Which way in? They have got as far as the bend again."
+        },
+        {
+          "id": "wet_sill_table_green_leaf",
+          "name": "Green Leaf",
+          "keywords": [
+            "leaf", "oak leaf", "wet leaf", "wet green leaf", "little leaf", "under leaf",
+            "under the leaf", "other side", "underside", "little oak leaf", "under green leaf",
+            "under the green leaf", "leaves", "on leaf", "on the leaf"
+          ],
+          "description": "An oak leaf. On the underside a snail has come all this way with one horn out."
+        },
+        {
+          "id": "wet_sill_table_other_horn",
+          "name": "Other Horn",
+          "keywords": [
+            "snail", "horn", "one horn", "horns", "other one", "snail on leaf", "second horn",
+            "on snail", "on the snail", "tip of horn"
+          ],
+          "description": "As you bend down for a better look the other one comes out."
+        },
+        {
+          "id": "wet_sill_table_loose_drop",
+          "name": "Loose Drop",
+          "keywords": [
+            "drop", "under table", "under the table", "under her place", "drop of rain",
+            "drop of water", "water", "under hat", "under the hat", "drop under table",
+            "beneath table", "beneath the table", "her place", "dark drop", "her end",
+            "underside of table", "under edge", "under the edge", "under cut", "under the cut",
+            "edge of table"
+          ],
+          "description": "The drop hangs under the lip of the table. Each time he laughs it grows long and thin. Each time she laughs it draws up tight."
+        },
+        {
+          "id": "wet_sill_table_bright_kettle",
+          "name": "Bright Kettle",
+          "keywords": [
+            "kettle", "bright side", "reflection", "side of kettle", "side of the kettle",
+            "in kettle", "in the kettle", "on kettle", "on the kettle", "in kettle side",
+            "in the kettle side", "kettle spout", "spout", "on side of kettle",
+            "on the side of kettle", "in side of kettle", "in the side of kettle",
+            "in bright kettle", "in the bright kettle", "bright side of kettle",
+            "bright side of the kettle", "under spout", "under the spout"
+          ],
+          "description": "Two very broad people sit close together. As you go round to the spout they get thin enough to go up it."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_seat",
+      "name": "The Dry Seat",
+      "description": "A chair stands between the fire and the window. A bend in a stream is drawn twice in the glass. A narrow finger put the mill door on the near bank. A wide one put it on the far bank. Both lines start at the same bend. A coat hangs west. The sill runs east to a tin spout. The table lies south.",
+      "exits": {"west": "wet_sill_hook", "east": "wet_sill_spout", "south": "wet_sill_table"},
+      "features": [
+        {
+          "id": "wet_sill_seat_top_rail",
+          "name": "Top Rail",
+          "keywords": ["chair", "seat", "rail", "back", "back of chair"],
+          "description": "Two small dents in the top rail, just far enough apart for front teeth."
+        },
+        {
+          "id": "wet_sill_seat_finger_marks",
+          "name": "Finger Marks",
+          "keywords": [
+            "finger", "fingers", "glass", "bend", "bend in road", "bend in stream", "two fingers",
+            "his finger", "her finger", "wide finger", "narrow finger", "stream", "on glass",
+            "on the glass", "in glass", "in the glass", "two banks", "banks", "on window",
+            "on the window", "drawing", "drop of water", "rain drop", "drop", "river",
+            "wide line", "thin line", "narrow line", "window glass"
+          ],
+          "description": "At the bend the wide finger went round a drop of water. The narrow one gave it six legs."
+        },
+        {
+          "id": "wet_sill_seat_little_mill",
+          "name": "Little Mill",
+          "keywords": [
+            "mill", "mill on sill", "little mill on sill", "mill door", "near bank",
+            "near the bank", "far bank", "water mill", "mill wheel", "wheel", "mill in glass",
+            "mill on glass", "mill in window", "two mills", "tiny mill", "little wheel",
+            "small mill"
+          ],
+          "description": "Shut one eye and the little mill on the sill fits her drawing. Shut the other and it fits his."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_hook",
+      "name": "The Sunday Coat",
+      "description": "A long black coat hangs by its neck. In the wool at the back is a little square of flour. Across the white run four clean tracks. The shortest bends in toward the next. At the foot of the wall a mouse has set up house in a cuff. Its front step is half a wooden spoon, bowl up to catch the drip. The chair lies east.",
+      "items": ["torn_fabric"],
+      "exits": {"east": "wet_sill_seat"},
+      "features": [
+        {
+          "id": "wet_sill_hook_sunday_coat",
+          "name": "Sunday Coat",
+          "keywords": [
+            "coat", "black coat", "wool", "flour", "square", "tracks", "back", "inside coat",
+            "inside the coat", "behind flour", "behind the flour", "white", "clean tracks",
+            "finger marks", "in coat", "in the coat", "inside sunday coat",
+            "inside the sunday coat", "in sunday coat", "in the sunday coat", "in black coat",
+            "in the black coat", "in wool", "in the wool", "under coat", "under the coat",
+            "inside black coat", "inside the black coat"
+          ],
+          "description": "On the inside, just behind the flour, the black wool is darned with blue. A long blue thread runs down to the cuff."
+        },
+        {
+          "id": "wet_sill_hook_cuff",
+          "name": "Cuff",
+          "keywords": ["in cuff", "in the cuff", "mouse", "house", "thread", "blue thread"],
+          "description": "The mouse sleeps with its nose in the thumb of a glove. A bit of white down on the tip of its nose goes up and down."
+        },
+        {
+          "id": "wet_sill_hook_glove",
+          "name": "Glove",
+          "keywords": [
+            "in glove", "in the glove", "thumb", "nose", "down", "white down", "feather",
+            "under glove", "under the glove", "pad", "desk pad", "tomorrow", "drawing", "page",
+            "desk", "paper", "rain", "in box", "in the box", "box for tomorrow",
+            "page from desk pad", "desk pad page", "under mouse", "under the mouse", "calendar"
+          ],
+          "description": "Under the glove is a page from a little desk pad. The box for tomorrow is full of rain in blue ink."
+        },
+        {
+          "id": "wet_sill_hook_half_spoon",
+          "name": "Half Spoon",
+          "keywords": [
+            "spoon", "wooden spoon", "front step", "drip", "step", "bowl", "in spoon",
+            "in the spoon", "on step", "on the step", "half wooden spoon"
+          ],
+          "description": "A drop falls in. The mouse has a front step for getting in and a bath for getting out."
+        },
+        {
+          "id": "wet_sill_hook_coat_hem",
+          "name": "Coat Hem",
+          "keywords": [
+            "hem", "black hem", "longest stitch", "long stitch", "towel", "white stitches",
+            "drying", "hem of coat", "under hem", "under the hem", "six stitches", "stitches",
+            "bottom of coat", "little wet towel", "wet towel"
+          ],
+          "description": "Six white stitches in the black hem. A little wet towel is out to dry on the longest one."
+        },
+        {
+          "id": "wet_sill_hook_coat_pocket",
+          "name": "Coat Pocket",
+          "keywords": [
+            "pocket", "pockets", "in pocket", "in the pocket", "in coat pocket",
+            "in the coat pocket", "inside pocket", "inside the pocket", "inside coat pocket",
+            "inside the coat pocket", "in pockets", "in the pockets", "in his pocket",
+            "inside pockets", "inside the pockets", "other pocket", "breast pocket", "his pocket",
+            "in other pocket", "in the other pocket", "lining", "pocket of coat", "coat pockets",
+            "in coat pockets", "in the coat pockets"
+          ],
+          "description": "A dry place in the shape of a hand. There is just room for another if the fingers go in one at a time."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_spout",
+      "name": "The Tin Spout",
+      "description": "A stain on the wall shows how much of the county came in through the tin spout. Below it a little wheel stands in a cut in the sill. A wire shaft runs east to a wood mill. West is the dry seat.",
+      "exits": {"west": "wet_sill_seat", "east": "wet_sill_mill"},
+      "features": [
+        {
+          "id": "wet_sill_spout_little_wheel",
+          "name": "Little Wheel",
+          "keywords": ["wheel", "rim", "spoon", "spoons", "bowls"],
+          "description": "In the bowl of each spoon you get a good look up your own nose."
+        },
+        {
+          "id": "wet_sill_spout_tin_spout",
+          "name": "Tin Spout",
+          "keywords": [
+            "spout", "through spout", "through the spout", "up spout", "up the spout",
+            "inside spout", "inside the spout", "in spout", "in the spout", "stain", "county",
+            "page", "wet page", "tin", "stain on wall"
+          ],
+          "description": "The wet end of a page hangs out of the spout. The ink has run down to one corner and made a good black pond."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_mill",
+      "name": "Two Banks",
+      "description": "The mill straddles a stream cut in the wood. You can rest a thumb on each bank. A thin saw cut runs down the roof from peak to eave. North a flight of very small steps leads to the loft. A bread drawer stands wide open to the south. The wheel lies west.",
+      "exits": {"west": "wet_sill_spout", "south": "wet_sill_drawer"},
+      "locked_exits": {
+        "north": {
+          "target": "wet_sill_floor",
+          "condition": "solved:wet_sill",
+          "locked_desc": "The steps end at the edge of the roof. Two little iron hooks hold it shut from inside.",
+          "open_text": "You put one eye to the gap. There is room for the rest of you. From the table comes the slow scrape of a second chair being drawn up beside the first."
+        }
+      },
+      "features": [
+        {
+          "id": "wet_sill_mill_saw_cut",
+          "name": "Saw Cut",
+          "keywords": [
+            "thin saw cut", "cut", "roof", "peak", "eave", "saw", "knot", "wood knot", "eye",
+            "saw mark"
+          ],
+          "description": "Half a knot on one side of the cut. Half on the other. The saw went right through the eye."
+        },
+        {
+          "id": "wet_sill_mill_drawer_pull",
+          "name": "Drawer Pull",
+          "keywords": ["drawer", "bread drawer", "pull", "handle", "in drawer", "in the drawer"],
+          "description": "A loop of bent tin nailed on at one end. At the other end a bent nail holds on to the tin for dear life."
+        },
+        {
+          "id": "wet_sill_mill_small_window",
+          "name": "Small Window",
+          "keywords": [
+            "mill", "wood mill", "wall", "end wall", "window", "in window", "in the window",
+            "on mill", "on the mill", "wooden mill"
+          ],
+          "description": "On the end wall somebody has drawn a little window. The view is drawn in too."
+        },
+        {
+          "id": "wet_sill_mill_paired_doors",
+          "name": "Paired Doors",
+          "keywords": [
+            "door", "doors", "two doors", "arch", "arches", "hinge", "hinges", "tube",
+            "brass tube", "two tubes", "brass tubes", "latch", "latches", "other door", "hands",
+            "two hands", "each door", "road", "wet road", "bank", "banks", "through door",
+            "through the door", "through doors", "through the doors", "between doors",
+            "between the doors", "both doors", "on doors", "on the doors", "white hand",
+            "white hands"
+          ],
+          "description": "Two brass latches, worn flat by two thumbs. On the near one a drop of water. In the drop, the latch on the far bank."
+        },
+        {
+          "id": "wet_sill_mill_matchbox",
+          "name": "Matchbox",
+          "keywords": [
+            "matches", "match", "tips", "two matches", "match box", "box", "in box", "in the box",
+            "in matchbox", "in the matchbox", "hook", "hooks", "under roof", "under the roof",
+            "two hooks", "spring", "springs", "match heads", "pair of matches"
+          ],
+          "description": "Six little beds in a row. In the last one a match with a red head lies the wrong way up."
+        },
+        {
+          "id": "wet_sill_mill_middle_post",
+          "name": "Middle Post",
+          "keywords": [
+            "post", "names", "name", "two names", "last name", "pencil marks", "marks", "pencil",
+            "rows", "rows of marks", "pair of names", "writing", "on post", "on the post",
+            "wooden post", "top of post", "foot of post", "on foot of post",
+            "on the foot of post", "little y", "fingers"
+          ],
+          "description": "From here you can see their hands on the wood. One little finger slips down over the edge. The other one goes after it."
+        },
+        {
+          "id": "wet_sill_mill_pencil_view",
+          "name": "Pencil View",
+          "keywords": [
+            "view", "through window", "through the window", "through small window",
+            "through the small window", "through glass", "through the glass", "view in window",
+            "people", "heads", "kitchen table", "light", "through little window",
+            "through the little window", "drawing", "drawing in window", "view from window",
+            "kitchen", "crack of light"
+          ],
+          "description": "A kitchen table. Two people sit at it with their heads together over a matchbox. The light comes from the crack between their hands."
+        },
+        {
+          "id": "wet_sill_mill_folded_note",
+          "name": "Folded Note",
+          "keywords": [
+            "note", "paper", "fold", "in note", "in the note", "under note", "under the note",
+            "crumb", "little crumb", "second page", "back of note", "promise", "page", "on note",
+            "on the note", "other page", "under crumb", "under the crumb", "next leaf", "leaves",
+            "in fold", "in the fold", "pages", "words", "paper in matchbox", "under matchbox",
+            "under the matchbox", "inside note", "inside the note"
+          ],
+          "description": "Two leaves of paper stuck together with a crumb. On the first, I WILL COME ROUND FOR YOU. On the next, I WILL STAY HERE THEN."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_drawer",
+      "name": "The Bread Drawer",
+      "description": "Two heels of bread lie cut side down. In the crumbs between them someone has tried out a pair of little doors. Two sets of hinge marks, one on each heel. A single pinhole goes clear through both when you put the heels back together. The mill lies north.",
+      "items": ["wire"],
+      "exits": {"north": "wet_sill_mill"},
+      "features": [
+        {
+          "id": "wet_sill_drawer_pinhole",
+          "name": "Pinhole",
+          "keywords": [
+            "pin hole", "hole", "through pinhole", "through the pinhole", "bread", "heels",
+            "crust", "drawer", "through bread", "through the bread", "both heels", "through hole",
+            "through the hole", "drop", "glass"
+          ],
+          "description": "Through one heel you can see a bit of the window. Through both you can see one drop on the glass, big as a pear."
+        }
+      ]
+    },
+    {
+      "id": "wet_sill_floor",
+      "name": "A Square of Dry Floor",
+      "description": "The rain has stopped. A square of dry floor hangs out over the cut. On the edge of the floor, close enough to reach, is a little mill shaped hollow in the dust. The steps go south.",
+      "exits": {"south": "wet_sill_mill"},
+      "features": [
+        {
+          "id": "wet_sill_floor_pencil_marks",
+          "name": "Pencil Marks",
+          "keywords": [
+            "post", "marks", "pencil", "two rows", "lines", "foot of post", "floor",
+            "pencil marks on post", "foot of the post", "level", "feet", "two feet"
+          ],
+          "description": "At the foot of the post two bare feet have been drawn round in pencil. The right one has grown half a toe."
+        },
+        {
+          "id": "wet_sill_floor_two_names",
+          "name": "Two Names",
+          "keywords": [
+            "name", "names", "fingers", "under fingers", "under the fingers", "last two marks",
+            "initials", "writing", "rows", "tail"
+          ],
+          "description": "You can see the tail of a small y. The rest is theirs."
+        },
+        {
+          "id": "wet_sill_floor_dry_spot",
+          "name": "Dry Spot",
+          "keywords": [
+            "dust", "in dust", "in the dust", "on floor", "on the floor", "square", "dry floor",
+            "dry square", "mill shaped hollow", "hole", "in hole", "in the hole", "hollow",
+            "in hollow", "in the hollow", "print", "where mill was", "mill print", "on dry floor",
+            "on the dry floor", "dry boards", "boards", "marks in dust", "square of dry floor"
+          ],
+          "description": "In the dust round the hollow, two tracks as fine as pencil lines. A mouse has had to go all the way round to visit next door."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "The Door of the Mill",
+    "steps": [
+      {
+        "room": "wet_sill_table",
+        "question": "How can he sit and see the bend in the road?",
+        "prompt": "His chair faces the fire. He stands behind it with both hands on the back. His sister draws a bend in the wet glass with one finger.",
+        "details": {
+          "sister": "Which way in? She leaves her finger at the bend.",
+          "question": "Which way in?",
+          "brother": "He shuts one eye to get the bend in line with something out in the rain.",
+          "hands": "His left hand grips the chair. His right is getting ready to draw.",
+          "finger": "A little run of clear glass leads down from her nail.",
+          "bend": "Just past the bend she has drawn a little square with a peaked roof.",
+          "window": "A mill in the wet glass. No door yet.",
+          "glass": "A mill in the wet glass. No door yet.",
+          "chair": "A light kitchen chair. The front feet have worn two little arcs in the boards.",
+          "back": "The top rail is pale where a chin has rested on it.",
+          "feet": "Two pale arcs run halfway round to the window.",
+          "floor": "The chair has turned here often enough to draw half a moon.",
+          "hat": "A wet black hat. Inside the band is a small white feather.",
+          "in hat": "A small white feather tucked under the band.",
+          "band": "A small white feather tucked under the band.",
+          "feather": "The end has been cut to a fine point. There is a little flour in the split.",
+          "table": "Two places set side by side along one edge. The other edge is up against the cut.",
+          "fire": "A good fire. His stockings steam.",
+          "road": "The road goes up like the wick of a lamp. The fire in the glass sits just at the tip.",
+          "in rain": "The road goes up like the wick of a lamp. The fire in the glass sits just at the tip.",
+          "rain": "The road goes up like the wick of a lamp. The fire in the glass sits just at the tip.",
+          "in window": "A mill in the wet glass. No door yet.",
+          "in glass": "A mill in the wet glass. No door yet.",
+          "mill": "A mill in the wet glass. No door yet.",
+          "roof": "A mill in the wet glass. No door yet."
+        },
+        "answers": [
+          "chair", "turn", "turn chair", "turn his chair", "turn chair round",
+          "turn chair around", "turn his chair round", "turn his chair around",
+          "turn chair to window", "turn chair toward window", "turn chair towards window",
+          "turn chair to face window", "face window", "face chair toward window", "swing chair",
+          "swing chair around", "spin chair", "move chair", "move chair to window",
+          "pull chair round", "pull chair around", "sit backwards", "sit backward",
+          "sit on chair backwards", "sit backwards on chair", "straddle chair", "turn it",
+          "turn around", "turn chair around to face window", "turn chair to face glass",
+          "face chair to window", "turn chair away from fire", "turn chair round to window",
+          "turn seat", "move chair near window", "move chair to face window", "spin",
+          "pivot chair", "move it", "turn him around", "sit facing window",
+          "turn his chair to face window", "turn to window", "window",
+          "turn chair so he can see window", "chair to window", "swivel chair",
+          "face chair towards window", "move chair towards window", "move chair toward window",
+          "face chair to glass", "rotate chair", "face chair at window", "sit in chair backwards"
+        ],
+        "misses": [
+          "ask sister", "ask sister about question", "ask question", "ask her",
+          "ask her about question", "question", "which way in", "ask brother",
+          "ask brother about mill", "sit", "sit down", "sit on chair", "sit in chair", "fire",
+          "face fire", "ask about mill", "ask about question", "tell her", "stand", "wait",
+          "move fire", "move window", "ask sister about mill", "ask sister question",
+          "ask what question", "ask her question", "ask her about mill", "listen to sister",
+          "what is question", "which way", "open window", "open glass", "open sash",
+          "open up window", "lift window", "push window open", "move chair to fire",
+          "turn chair to fire", "open wet window", "open door", "open windows",
+          "move chair towards fire", "move his chair to fire", "turn to fire", "sit by fire",
+          "sit by fireplace", "sit near fire", "sit facing fire", "sit down by fire",
+          "turn chair toward fire", "sit in front of fire", "sit down by fireplace",
+          "turn chair towards fire", "turn his chair to fire", "sit by hearth", "turn it to fire"
+        ],
+        "miss_text": "Which way in? From the fire he can see the whole road in the bright side of the kettle. It bends the wrong way. The wind lifts the window a bare inch. In comes a wet green leaf. He lets go of the chair to catch it.",
+        "hint": "The chair knows the way. See the marks its feet have made.",
+        "success": "You turn the chair. He sits. She rests her chin on the top rail. In the glass his finger comes up the other bank to meet hers. North by the dry seat you can see what they are drawing."
+      },
+      {
+        "room": "wet_sill_spout",
+        "question": "How can the rain turn the little wheel at the tin spout?",
+        "prompt": "The rain falls straight through the wheel. Eight little spoons hang from its rim, bowls down. Each swings on a pin. A thin hoop joins all eight handles.",
+        "details": {
+          "spout": "A steady stream hits the back of the top spoon and runs off both sides.",
+          "tin spout": "A steady stream hits the back of the top spoon and runs off both sides.",
+          "rain": "There is weight enough in a spoonful to bend the wire shaft.",
+          "water": "There is weight enough in a spoonful to bend the wire shaft.",
+          "wheel": "Eight spoons for paddles. The wheel runs free. It has no trouble at all standing still.",
+          "little wheel": "Eight spoons for paddles. The wheel runs free. It has no trouble at all standing still.",
+          "rim": "Each pin goes through the neck of a spoon.",
+          "spoon": "A spoon can turn clean over on its pin. The other seven have to go with it.",
+          "spoons": "A spoon can turn clean over on its pin. The other seven have to go with it.",
+          "little spoons": "A spoon can turn clean over on its pin. The other seven have to go with it.",
+          "bowl": "The hollow side faces the floor. A drop hangs from the lip.",
+          "bowls": "Eight little roofs. Not a drop gets in.",
+          "pin": "It lets the bowl swing up to face the rain.",
+          "pins": "They let the bowls swing up to face the rain.",
+          "hoop": "A half turn of the hoop will turn all eight spoons over.",
+          "thin hoop": "A half turn of the hoop will turn all eight spoons over.",
+          "handles": "They all move at once. One has a bit of red thread round it.",
+          "handle": "One handle has a bit of red thread round it.",
+          "thread": "Under the knot the silver is worn through to brass. This was somebody's own spoon.",
+          "red thread": "Under the knot the silver is worn through to brass. This was somebody's own spoon.",
+          "shaft": "It goes through the wall of the mill just above the stream.",
+          "wire": "The bent end of the wire fits a hole in a little round stone.",
+          "wire shaft": "It goes through the wall of the mill just above the stream."
+        },
+        "answers": [
+          "spoon", "spoons", "hoop", "turn spoon", "turn spoons", "turn spoon over",
+          "turn spoons over", "turn over spoon", "turn over spoons", "turn spoons up",
+          "turn bowls up", "turn bowls over", "turn bowls", "bowls up", "bowl up", "spoons up",
+          "flip", "flip spoon", "flip spoons", "flip bowls", "flip spoon over",
+          "flip spoons over", "tip spoon", "tip spoons", "tip bowls up", "tilt spoons",
+          "lift bowls", "raise bowls", "turn hoop", "turn thin hoop", "twist hoop", "flip hoop",
+          "rotate hoop", "spin hoop", "half turn", "half turn of hoop", "turn hoop halfway",
+          "turn hoop half turn", "move hoop", "lift hoop", "turn handles", "turn handle",
+          "twist spoons", "rotate spoons", "catch rain", "catch water", "catch rain in spoons",
+          "catch water in spoons", "fill spoons", "turn spoons bowl up", "turn spoon bowl up",
+          "turn spoons bowls up", "turn bowls face up", "turn spoons face up",
+          "turn spoons upside down", "flip spoons up", "tip spoons up", "turn bowls upward",
+          "turn bowls upwards", "turn bowls to sky", "bowls up to rain", "bowls to sky",
+          "turn hoop right over", "spoons bowls up", "spoons bowl up", "turn each spoon up"
+        ],
+        "misses": [
+          "wheel", "turn wheel", "turn little wheel", "spin", "spin wheel", "spin little wheel",
+          "push wheel", "turn shaft", "turn wire", "turn", "wind wheel", "crank wheel", "push",
+          "move wheel"
+        ],
+        "miss_text": "For one fine turn the mill grinds. A single grain of flour lands on your sleeve. The rain goes on washing the backs of the spoons.",
+        "hint": "What did the mouse do with its half of a spoon?",
+        "success": "The bowls swing up. The first fills, dips and spills. The next comes round for its share. East in the mill a stone begins to grind. Two loose doors jump in time on the near bank."
+      },
+      {
+        "room": "wet_sill_mill",
+        "question": "Where do the two loose doors fit at the mill?",
+        "prompt": "Two doors lie at your feet. A low arch opens on each bank. Both have holes for hinges. One door bears a white hand in flour. So does the other, down to the bent little finger.",
+        "details": {
+          "mill": "A single stone turns in the dark between the two arches.",
+          "door": "The hand is on the outside. On the inside a short brass tube runs from the latch into the wood.",
+          "doors": "They are twins. Each has a pair of hinges and a brass tube through the latch.",
+          "loose doors": "They are twins. Each has a pair of hinges and a brass tube through the latch.",
+          "hand": "A left hand on each door. Both prints are on the side that takes the rain.",
+          "hands": "A left hand on each door. Both prints are on the side that takes the rain.",
+          "white hand": "A left hand on each door. Both prints are on the side that takes the rain.",
+          "finger": "The tip bends in toward the ring finger. On one print the nail has grown back.",
+          "little finger": "The tip bends in toward the ring finger. On one print the nail has grown back.",
+          "flour": "Fresh flour sifts out of both arches at each turn of the stone.",
+          "arch": "Just wide enough for one door.",
+          "arches": "One faces the chair. One faces the dark glass. You can see straight through.",
+          "holes": "Two holes on the near bank and two on the far bank. Four hinges in all.",
+          "hinges": "Each pair fits either arch. There is no room to hang a second door on the same pair of holes.",
+          "bank": "Both banks have a worn stone step.",
+          "banks": "Both banks have a worn stone step.",
+          "near bank": "The step is worn deep on the left.",
+          "far bank": "The step is worn deep on the right.",
+          "step": "A little hollow for a heel. The other step has one too.",
+          "steps": "A heel has worn a hollow in each step.",
+          "tube": "A match would just fit. There is a box by the far step.",
+          "tubes": "A match would just fit. There is a box by the far step.",
+          "latch": "A short brass tube with a tiny iron hook at the back.",
+          "stone": "Two small streams of flour come off the same stone.",
+          "roof": "The saw cut divides the roof into two equal parts.",
+          "cut": "At the bottom of the cut are two iron hooks, one facing each way.",
+          "fingerprints": "The same left hand twice. One print is a little higher up the wood.",
+          "question": "Which way in? From here you can see daylight through both arches."
+        },
+        "answers": [
+          "both", "both banks", "both sides", "both arches", "each bank", "each side",
+          "each arch", "one each", "one on each", "one on each bank", "one on each side",
+          "one in each arch", "one in each", "one door on each bank", "one door on each side",
+          "one door in each arch", "near and far", "near and far banks", "near bank and far bank",
+          "opposite banks", "doors", "hinges", "hang", "hang doors", "hang both",
+          "hang both doors", "hang doors on hinges", "hang doors in arches",
+          "hang doors on both banks", "hang doors on each bank", "hang one on each bank",
+          "hang one on each side", "hang one in each arch", "hang one door on each bank",
+          "fit doors", "fit both", "fit both doors", "fit doors in arches",
+          "fit doors on both banks", "fit one on each bank", "mount doors", "attach doors",
+          "install doors", "set doors", "put doors on both banks", "put doors in arches",
+          "put one on each bank", "put one on each side", "put one in each arch",
+          "put one door on each bank", "put one door in each arch"
+        ],
+        "misses": [
+          "near", "far", "near bank", "far bank", "near side", "far side", "near arch",
+          "far arch", "hang door", "fit door", "hang door on near bank", "hang door on far bank",
+          "hang doors on near bank", "hang doors on far bank", "both on near bank",
+          "both on far bank", "sister", "brother"
+        ],
+        "miss_text": "One door swings sweetly. You hear a knock from the other bank. It is the loose door in your hand, knocking against your ring.",
+        "hint": "Half a loaf on either side of a knife. Which half has a cut face?",
+        "success": "A door swings shut on each bank. Two little puffs of flour come out of the brass tubes in the latches. A box slides down the roof into your hand. Two matches inside, both spent."
+      },
+      {
+        "room": "wet_sill_mill",
+        "question": "How can two spent matches lift the hooks inside the mill?",
+        "prompt": "A match fits each brass tube. Deep inside, two hooks meet tip to tip under the cut in the roof. Each has a spring. A folded note lines the matchbox.",
+        "details": {
+          "match": "The black end is soft. The bare end is polished from going into a brass tube.",
+          "matches": "Two spent matches of equal length. Each will reach one hook and no farther.",
+          "spent matches": "Two spent matches of equal length. Each will reach one hook and no farther.",
+          "box": "Two shallow grooves in the bottom, one black at each end. A folded note lies between them.",
+          "matchbox": "Two shallow grooves in the bottom, one black at each end. A folded note lies between them.",
+          "in box": "A folded note. The paper is worn thin at the folds.",
+          "in matchbox": "A folded note. The paper is worn thin at the folds.",
+          "note": "A promise in a child's large hand. I WILL COME ROUND FOR YOU. A crumb sticks to the fold.",
+          "folded note": "A promise in a child's large hand. I WILL COME ROUND FOR YOU. A crumb sticks to the fold.",
+          "fold": "A crumb holds two leaves of paper together.",
+          "crumb": "The crumb rolls off. On the next leaf, in a much smaller hand, I WILL STAY HERE THEN.",
+          "crumbs": "The crumb rolls off. On the next leaf, in a much smaller hand, I WILL STAY HERE THEN.",
+          "leaf": "On the back are two sums in years. Both have been rubbed out with bread.",
+          "next leaf": "On the back are two sums in years. Both have been rubbed out with bread.",
+          "back": "Two sums in years. Both have been rubbed out with bread.",
+          "sums": "The paper has gone soft where a thumb worked the bread. You hold it to the window. All you see is rain.",
+          "door": "One tube in each door. Each points straight at the other.",
+          "doors": "The two white hands face away from each other. The two tubes face in.",
+          "latch": "Two little brass mouths at the same height. A match will slide straight into each.",
+          "latches": "Two little brass mouths at the same height. A match will slide straight into each.",
+          "tube": "From either bank you can reach one hook with the bare end of a match.",
+          "tubes": "They run in from opposite banks. One match in each would just meet in the middle.",
+          "brass tubes": "They run in from opposite banks. One match in each would just meet in the middle.",
+          "hook": "The spring snaps it back the instant you let go.",
+          "hooks": "Both have to stay up long enough for the roof to part.",
+          "spring": "It takes very little to hold it back. One finger will do.",
+          "springs": "Let go of either hook and it catches again.",
+          "roof": "A thin line of flour jumps along the cut with each turn of the wheel.",
+          "cut": "At the middle of the cut there is a dark spot the size of two match heads.",
+          "bank": "You can reach both banks at once.",
+          "banks": "You can reach both banks at once.",
+          "wheel": "The little spoons go round. There is flour on the sill now, enough to write in.",
+          "mouths": "Two little brass mouths at the same height. A match will slide straight into each."
+        },
+        "answers": [
+          "both", "both matches", "matches", "two matches", "spent matches", "one each",
+          "one each way", "one in each", "one in each tube", "one in each door",
+          "one from each bank", "one match each way", "one match in each tube",
+          "one match in each door", "one match from each bank", "both ways", "both at once",
+          "both sides", "at once", "together", "send matches", "send both", "send both matches",
+          "send two matches", "send matches together", "send matches both ways",
+          "send matches each way", "send matches from both sides", "send match each way",
+          "send match in each way", "send one each way", "send one in each way",
+          "send one match each way", "send one from each bank", "send match from each bank",
+          "send match through each door", "send match through each tube",
+          "send match in each tube", "send match in each door", "push matches", "push both",
+          "push both matches", "push matches in", "push matches together", "push matches at once",
+          "push both at once", "push matches into tubes", "push matches through tubes",
+          "push match into each tube", "push one in each tube", "push one from each side",
+          "insert matches", "insert both", "insert both matches", "insert matches in tubes",
+          "insert matches into tubes", "insert match in each tube", "insert one in each tube",
+          "put matches in tubes", "put matches into tubes", "put one in each tube",
+          "put match in each tube", "put match in each door", "slide matches in",
+          "slide matches into tubes", "slide matches", "press both", "press matches",
+          "lift both hooks", "lift hooks with matches", "lift both hooks at once",
+          "matches in tubes", "matches on hooks", "matches in doors", "put matches in latches",
+          "put matches into latches", "put matches through latches", "put match in each latch",
+          "put one in each latch", "put one match in each latch", "insert matches in latches",
+          "insert matches into latches", "insert match in each latch",
+          "push matches into latches", "push matches through latches",
+          "slide matches into latches", "send match through each latch", "matches in latches",
+          "matches on latches", "matches through latches", "match in each latch",
+          "one in each latch", "one match in each latch", "both latches",
+          "put matches in both latches", "send matches through latches", "put match in each",
+          "one per latch", "match in both latches", "push both matches at once",
+          "push matches in together", "push one match from each side",
+          "put both matches in at once", "push both matches in", "insert matches together",
+          "insert matches in both tubes", "put matches in both tubes", "slide match in each tube"
+        ],
+        "misses": [
+          "match", "one match", "send match", "send one", "push match", "push match in",
+          "insert match", "insert one", "put match in tube", "push match into tube",
+          "send match through tube", "send match through door", "near bank", "far bank",
+          "one at time", "lift hook", "push hook", "near hook", "far hook"
+        ],
+        "miss_text": "One hook lifts. When you reach round for the other, the match shoots out and lands in the butter at the far end of the table. A hand wipes it clean and sends it back.",
+        "hint": "You have a hand to spare. So does the person across the table.",
+        "success": "You send a match in each way. The tips touch. The roof parts. Between the doors are two rows of pencil marks up a post, a name at the foot of each. The last two marks are level. He lays a finger over the names. She lays hers over his. North on a square of dry floor the Pocket Mill sits loose, its little wire handle up for you to take."
+      }
+    ],
+    "after": "The two doors stand open. From either bank you can see the same wet road through the other door. The steps north lead to a square of dry floor."
+  },
+  "artifact": {
+    "id": "wet_sill_pocket_mill",
+    "name": "Pocket Mill",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "wet_sill_floor"},
+    "description": "A little tin mill with a wheel of spoons. Keep it for two pieces of metal scrap and a length of wire to try crafting basic tools. Or feed it to the seed once for 8 motes.",
+    "hint_sensory": "a small tin wheel still cool from the rain",
+    "notice_dc": -10,
+    "discovery_text": "The Pocket Mill stands loose on the dry boards by your knee. Its wire handle fits your smallest finger. You can take the Pocket Mill.",
+    "keep_items": ["metal_scraps", "metal_scraps", "wire"],
+    "keep_effect": "You draw out the wire. The mill opens flat on the pad in two neat pieces of metal scrap. On the clean side of each is the start of a spoon.",
+    "mote_value": 8,
+    "feed_effect": "The seed takes the mill whole. For a while you hear the spoons go round under the ground. Then a chair scrapes up to the table. +8 motes."
+  }
+}
