@@ -1,0 +1,553 @@
+{
+  "id": "acorn_ward",
+  "name": "Acorn Ward",
+  "trail": "Small lives",
+  "biome": "winter oak wood",
+  "landing_clue": "Five spoonfuls of snow ride out the wind on one brown paw at Acorn Ward.",
+  "aspect": {"text": "Acorn Ward", "affinity": ["Notice"]},
+  "entry_room": "acorn_ward_paw",
+  "difficulty": "easy",
+  "scavenge_pool": ["plant_fiber", "torn_fabric", "resin"],
+  "grid": [
+    [0, 1, "acorn_ward_loaf"],
+    [0, 2, "acorn_ward_ear"],
+    [1, 1, "acorn_ward_block"],
+    [1, 2, "acorn_ward_cellar"],
+    [2, 0, "acorn_ward_comb"],
+    [2, 1, "acorn_ward_paw"],
+    [3, 0, "acorn_ward_bank"]
+  ],
+  "rooms": [
+    {
+      "id": "acorn_ward_paw",
+      "name": "The Outsize Paw",
+      "description": "A brown paw hangs out of a hole in an oak. Each claw holds a spoonful of snow. A whisker of grass tickles one pad. There goes a spoonful down the back of your neck. The long brown wrist runs in through the wall of the chopping room north. West is a comb as long as a fence. The landing lies south.",
+      "exits": {
+        "south": "skerry_landing",
+        "north": "acorn_ward_block",
+        "west": "acorn_ward_comb"
+      },
+      "features": [
+        {
+          "id": "acorn_ward_paw_brown_paw",
+          "name": "Brown Paw",
+          "keywords": [
+            "paw", "big paw", "wrist", "sole", "sole of paw", "under paw", "under the paw",
+            "spoon"
+          ],
+          "description": "On the sole of the paw five pink pads have been sewn on with great care. One is a bit of tongue from a shoe."
+        },
+        {
+          "id": "acorn_ward_paw_whisker_of_grass",
+          "name": "Whisker of Grass",
+          "keywords": [
+            "grass", "whisker", "blade", "tip", "whiskers", "bit of grass", "blade of grass",
+            "tickle", "tickle paw", "green blade", "tip of grass", "other end", "who tickles",
+            "long grass", "under claw", "under the claw", "tip of blade", "tickling",
+            "tickling grass", "whisker on paw", "ticklish spot"
+          ],
+          "description": "You get hold of the grass by the tip. Very gently, from the other end, somebody takes it away from you."
+        },
+        {
+          "id": "acorn_ward_paw_pink_pads",
+          "name": "Pink Pads",
+          "keywords": [
+            "pad", "pads", "one pad", "pink pad", "stitch", "stitches", "smallest pad",
+            "five pads", "five pink pads", "under pad", "under the pad", "other pads", "tune",
+            "thread", "tongue of shoe", "one pink pad", "paw pad", "paw pads"
+          ],
+          "description": "Under the smallest pad a stitch has pulled so tight you could play a tune on it."
+        },
+        {
+          "id": "acorn_ward_paw_five_claws",
+          "name": "Five Claws",
+          "keywords": [
+            "claws", "claw", "snow", "spoonful", "spoonful of snow", "each claw", "under claws",
+            "under the claws", "four claws", "back of neck", "snow in paw", "in paw",
+            "in the paw", "hands", "fingers", "wrist of paw", "under one claw",
+            "under the one claw", "one claw", "other claws", "cuff", "hand"
+          ],
+          "description": "You slip a finger under one claw. Four more close round it. For a moment you have a very cold hand in a very warm one. Then the snow gets in at your cuff."
+        },
+        {
+          "id": "acorn_ward_paw_hole_in_the_oak",
+          "name": "Hole in the Oak",
+          "keywords": [
+            "hole", "in hole", "in the hole", "through hole", "through the hole", "hole in tree",
+            "oak", "tree", "bark", "in tree", "in the tree", "trunk", "hole in oak",
+            "inside tree", "inside the tree", "inside hole", "inside the hole", "through oak",
+            "through the oak"
+          ],
+          "description": "There is just room beside the paw for a spoon. The bowl has been worn on two sides. One side flat for going in. The other side flat for coming out."
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_comb",
+      "name": "The Fine Comb",
+      "description": "A row of fish bones stands teeth up in a log. Someone has drawn young roots through it by the fat end. The fine white hair comes off in rolls. It makes a good bed for a nut. South a brook eats at the bank. The paw hangs east.",
+      "exits": {"east": "acorn_ward_paw", "south": "acorn_ward_bank"},
+      "features": [
+        {
+          "id": "acorn_ward_comb_fine_comb",
+          "name": "Fine Comb",
+          "keywords": ["comb", "teeth", "bones", "fish bones", "log"],
+          "description": "At the foot of the last tooth a wood chip has curled up into a little round house. There is a hole for the smoke."
+        },
+        {
+          "id": "acorn_ward_comb_wood_chip",
+          "name": "Wood Chip",
+          "keywords": [
+            "chip", "house", "little house", "round house", "round the house", "in house",
+            "in the house", "hole", "smoke hole", "little round house", "through smoke hole",
+            "through the smoke hole", "in hole", "in the hole", "through hole",
+            "through the hole", "smoke"
+          ],
+          "description": "Through the smoke hole you can see a mite in bed. His feet stick out through the front door."
+        },
+        {
+          "id": "acorn_ward_comb_front_door",
+          "name": "Front Door",
+          "keywords": [
+            "door", "feet", "toes", "mite", "bed", "through front door", "through the front door",
+            "front step", "step", "boots", "pairs", "four pairs of boots", "on step",
+            "on the step"
+          ],
+          "description": "On the step are four pairs of boots. One pair has been set a little way off from the rest."
+        },
+        {
+          "id": "acorn_ward_comb_young_roots",
+          "name": "Young Roots",
+          "keywords": [
+            "roots", "root", "tree roots", "root hair", "white hair", "hair", "rolls",
+            "fine white hair", "bed for nut", "hair on roots", "fine hair", "fat end", "fat ends",
+            "roll", "root hairs", "in hair", "in the hair", "under roots", "under the roots",
+            "roll of hair", "hair in comb"
+          ],
+          "description": "At the fat end of each root, a neat part down the middle. On one side the hair lies flat. On the other it has got up too soon."
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_bank",
+      "name": "One Day on the Wing",
+      "description": "Mayflies rise off the brook in such numbers that the near bank goes out of sight. By dusk their long tails lie in the wet grass. A flat stone has two fine grooves where someone twists fly tails into plant fiber. At one end the grooves are a child's thumb apart. On the oak above, a braid runs all the way up to a big ear of wood. North are the teeth of the comb.",
+      "items": ["plant_fiber"],
+      "exits": {"north": "acorn_ward_comb"},
+      "features": [
+        {
+          "id": "acorn_ward_bank_brook",
+          "name": "Brook",
+          "keywords": [
+            "water", "bank", "flies", "mayflies", "wet grass", "grass", "old coat", "coat",
+            "mayfly", "under bank", "under the bank"
+          ],
+          "description": "Under the bank a mayfly works its way out of a drab old coat. The coat goes on holding fast to a stone with all six feet."
+        },
+        {
+          "id": "acorn_ward_bank_thumb_marks",
+          "name": "Thumb Marks",
+          "keywords": [
+            "stone", "flat stone", "groove", "grooves", "thumb", "thumbs", "wet thumbs", "tails",
+            "fly tails", "two tails", "on stone", "on the stone", "in stone", "in the stone",
+            "in grooves", "in the grooves", "marks", "two fine grooves"
+          ],
+          "description": "Two small wet thumbs fit here side by side. You could show somebody how to do it with your hands over hers."
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_block",
+      "name": "The Little Butcher",
+      "description": "A chopping block fills the hollow oak. In the rind of the block a pair of short black shears rides a long seam. At one end of the seam is a knot like a ham. At the other is a thin fork like a wishbone. The bread shelf is north. A flight of steps cut in the side of the block leads east to the cellar. South is the paw.",
+      "exits": {"south": "acorn_ward_paw", "north": "acorn_ward_loaf"},
+      "locked_exits": {
+        "east": {
+          "target": "acorn_ward_cellar",
+          "condition": "solved:acorn_ward",
+          "locked_desc": "A great pad of root hair fills the stair well. Far down in the pad a pair of shears goes snip, snip, snip. There is a long wait between meals."
+        }
+      },
+      "features": [
+        {
+          "id": "acorn_ward_block_black_bows",
+          "name": "Black Bows",
+          "keywords": [
+            "bow", "bows", "shears", "black shears", "pair of shears", "hole", "in hole",
+            "in the hole", "under block", "under the block", "hand", "seam", "knot", "fork",
+            "finger", "nail"
+          ],
+          "description": "The top of one bow is worn quite smooth and the rest of it is rough as a nut. On the other it's the bottom. It takes two to work them."
+        },
+        {
+          "id": "acorn_ward_block_first_leaf",
+          "name": "First Leaf",
+          "keywords": [
+            "leaf", "little leaf", "gap", "edge", "bite", "notch", "stem", "in leaf",
+            "in the leaf", "hole in leaf", "new leaf", "first bite", "bite mark", "cool edge",
+            "leaf edge", "my nail", "my finger", "light", "gap in leaf"
+          ],
+          "description": "At the edge of the bite are five small points. At the end of each, a drop just big enough to wet a tooth."
+        },
+        {
+          "id": "acorn_ward_block_loose_stitch",
+          "name": "Loose Stitch",
+          "keywords": [
+            "paw", "small paw", "little paw", "small brown paw", "toes", "little toe",
+            "behind paw", "behind the paw", "behind block", "behind the block", "under paw",
+            "under the paw", "wrist", "in wrist", "in the wrist", "in paw", "in the paw",
+            "lining", "mitten", "in mitten", "in the mitten", "stitch", "stitches", "butter",
+            "loose thread", "white stitch", "thread", "lining of paw", "claws", "fingers"
+          ],
+          "description": "The loose white stitch has caught on a splinter. A little paw could come and go by that one long thread."
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_loaf",
+      "name": "Bread for One",
+      "description": "Acorns lie in white wool in long rows. Each has a neat cut across its nose. A whole winter of bread and not one green tip to spoil the taste. On a low shelf sit two small dishes, one of nut meat and one of salt. South is the block. East a wide braid runs out over a gulf to an ear of wood.",
+      "exits": {"south": "acorn_ward_block"},
+      "locked_exits": {
+        "east": {
+          "target": "acorn_ward_ear",
+          "condition": "carry:plant_fiber",
+          "locked_desc": "The braid has come loose underfoot. Its ends reach up and feel your pockets for a twist of plant fiber. A few long fly tails cling to the fray. There are flies down by the brook, west of the paw and south.",
+          "open_text": "The oak takes the two mayfly tails out of the twist in your pack. It plaits them into its own long grain. A fly gets one day on the wing. Here are two fine threads of that day in a tree a thousand years old. The braid draws tight underfoot. You still have the plant fiber."
+        }
+      },
+      "features": [
+        {
+          "id": "acorn_ward_loaf_white_wool",
+          "name": "White Wool",
+          "keywords": [
+            "wool", "rows", "acorns", "nuts", "beds", "bed", "in bed", "in the bed", "under wool",
+            "under the wool", "nut", "nose", "nose of nut"
+          ],
+          "description": "At the foot of each bed the wool has been turned down to let the nose of the nut stick out. What do they smell all winter?"
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_ear",
+      "name": "The Ear of the Oak",
+      "description": "A thin curl of oak cups the sound of the whole house. In it you hear a tooth work on a nut in its sleep. A split runs up the curl from a little fork in the grain. It runs straight and clean till it meets a knot. There the wood has torn out in a great ragged mouthful. A wedge of black horn still sits snug in the fork. West across the braid is the bread shelf.",
+      "exits": {"west": "acorn_ward_loaf"},
+      "features": [
+        {
+          "id": "acorn_ward_ear_ear_of_oak",
+          "name": "Ear of Oak",
+          "keywords": ["ear", "wooden ear", "oak", "curl", "in ear", "in the ear", "tooth"],
+          "description": "With your ear to the wood you can hear the snow land on the paw. You can hear what a lot of work it is to keep still."
+        },
+        {
+          "id": "acorn_ward_ear_black_wedge",
+          "name": "Black Wedge",
+          "keywords": [
+            "wedge", "black horn", "horn", "point", "point of horn", "grain", "point of wedge",
+            "fork", "knot", "wedge of black horn", "in fork", "in the fork", "curl of wood",
+            "split", "crack", "wedge of horn", "chip", "seam", "two threads", "daylight",
+            "threads", "cut"
+          ],
+          "description": "The point is barely in past the bark. A good inch ahead of it you can see daylight between two threads of wood."
+        }
+      ]
+    },
+    {
+      "id": "acorn_ward_cellar",
+      "name": "Second Helpings",
+      "description": "A root as thick as your waist works a great pair of shears under the block. Snip. Out of a flat cake of horn falls a little pair, bows and all. A row of small pans waits for handles. West are the steps.",
+      "exits": {"west": "acorn_ward_block"},
+      "features": [
+        {
+          "id": "acorn_ward_cellar_small_pan",
+          "name": "Small Pan",
+          "keywords": ["pan", "pans", "small pans", "in pan", "in the pan", "handles"],
+          "description": "In the smallest pan a grain of salt sits in a little pool of butter. Someone has been round it twice with a fork."
+        },
+        {
+          "id": "acorn_ward_cellar_great_shears",
+          "name": "Great Shears",
+          "keywords": [
+            "thick root", "great root", "thick root under block", "horn", "cake", "great pair",
+            "great pair of shears", "big shears", "groove", "block", "under block",
+            "under the block", "bows", "little pair", "cake of horn", "root", "roots",
+            "side of root", "root under block", "in root", "in the root", "notch", "root groove",
+            "bottom of root", "notch in root", "horn groove", "notch in horn", "between cuts",
+            "between the cuts"
+          ],
+          "description": "The root has worn a deep groove in the horn. The horn has worn a deep groove in the root. Between cuts they fit so well you can't tell which one starts it."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Both Ends of a Tree",
+    "steps": [
+      {
+        "room": "acorn_ward_block",
+        "question": "What last bit of work is left on the chopping block?",
+        "prompt": "One last acorn sits nose first between the blades. The cut is half done. A long brown wrist comes in through the wall and lies across one bow. Something stirs in it. A whisker of grass sticks out at the cuff. Below the blades a little dribble of honey has set hard on the seam.",
+        "details": {
+          "acorn": "A pale curl shows in the cut. The two plump halves of the nut fit round it like the halves of a bun.",
+          "nut": "The nose is the sharp end. The cap came off the other end.",
+          "nose": "Just under the skin a white curl lies crosswise in the path of the blades.",
+          "cut": "One more squeeze would shave the nose clean off. Every nut on the bread shelf has had the same close shave.",
+          "curl": "One end is a blunt white peg. At the other two leaves are folded up as small as they will go.",
+          "blades": "The edges meet as neatly as wet lips.",
+          "shears": "One bow for a thumb. One for a fist. A good squeeze would do it.",
+          "black shears": "Short blades, big bows. The lower blade has a flat back that would make a good wedge.",
+          "bows": "The horn is warm where the fur has rubbed it.",
+          "bow": "A few brown hairs stick to the horn with honey.",
+          "fur": "The fur is full of crumbs. One has a little door in it.",
+          "crumb": "A round door of crust on a hinge of cheese rind. A folded note sticks out from under it.",
+          "crumbs": "One crumb has a round door of crust. A folded note sticks out from under it.",
+          "door": "A folded note sticks out from under the door. The ink is still wet.",
+          "note": "Gone to fetch a crumb. If I am late start without me. On the back is a plan of the table.",
+          "folded note": "Gone to fetch a crumb. If I am late start without me. On the back is a plan of the table.",
+          "back": "A plan of the table. All the places are set on the same side.",
+          "plan": "Six dots for plates along one edge of a square. A tiny arrow points over the edge.",
+          "table": "Six mites sit in a row with their feet over the edge of the crumb. Far below, a seventh comes puffing up the fur with a crumb on its back. It has a little door in it.",
+          "honey": "A drop has set in a shallow dip. Anything small that falls here will stick.",
+          "seam": "A hairline in the wood runs right under the nut.",
+          "block": "The top is worn down in the middle like a dish. A good place to catch the bits.",
+          "paw": "The fur has a seam up the inside. A small lump travels down it when you touch it.",
+          "wrist": "The fur has a seam up the inside. A small lump travels down it when you touch it.",
+          "brown wrist": "The fur has a seam up the inside. A small lump travels down it when you touch it.",
+          "seam in fur": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in paw": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "comb": "A fish bone has come out of the comb and been put to use as a needle. It still has a long white hair through its eye.",
+          "mitten": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in mitten": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside mitten": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside paw": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "gap in fur": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside sleeve": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside paw lining": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "under wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in fur": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in lining": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "inside lining": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in long wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in brown wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "in long brown wrist": "A row of fine stitches. One has come loose. Through the gap you can see a much finer coat of fur.",
+          "grass": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "whisker": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "whisker of grass": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "blade of grass": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "cuff": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "in cuff": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "out of cuff": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "tip of grass": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "grass in cuff": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "loose grass": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "whiskers": "At the tip of the grass a little drop of water goes up and down with each breath.",
+          "green whisker": "At the tip of the grass a little drop of water goes up and down with each breath."
+        },
+        "answers": [
+          "cut", "snip", "squeeze", "cut nut", "cut acorn", "cut nose", "cut off nose",
+          "cut off tip", "cut tip", "cut nose off", "cut acorn nose", "cut nut with shears",
+          "cut acorn with shears", "snip nut", "snip acorn", "snip nose", "snip off nose",
+          "snip tip", "snip off tip", "snip shears", "shears", "black shears", "shears on acorn",
+          "shears on nut", "squeeze shears", "squeeze bows", "squeeze handles", "close shears",
+          "close blades", "close scissors", "finish", "finish cut", "finish cutting",
+          "finish cutting acorn", "shave", "shave nose", "shave nut", "shave acorn", "trim",
+          "trim nose", "trim nut", "trim acorn"
+        ],
+        "misses": [
+          "open", "open shears", "open blades", "free nut", "free acorn", "spare nut",
+          "spare acorn", "lift nut", "lift acorn", "pull nut", "pull acorn", "pull nut out",
+          "pull acorn out", "tickle", "tickle paw", "tickle wrist", "scratch paw", "stroke paw",
+          "pet paw", "pat paw", "tickle brown paw", "stroke wrist", "tickle mitten",
+          "brush snow off paw", "tickle toes", "cut wrist", "cut seam", "cut fur", "pull wrist",
+          "push wrist", "push wrist away", "tap wrist", "hold wrist", "move wrist", "lift wrist",
+          "open paw", "open hand", "open claw", "open claws", "tickle claw", "tickle hand",
+          "tickle claws", "pull grass", "pull whisker", "tug grass", "tug whisker",
+          "pull whisker of grass", "pull on whisker", "pull on grass", "pluck grass",
+          "pluck whisker", "tickle with grass", "pull blade of grass", "pull grass out",
+          "wiggle grass"
+        ],
+        "miss_text": "The long brown wrist gives a kick. The grass goes in an inch. A spoonful of snow falls past the window. The blades still have the nut by the nose.",
+        "hint": "The house likes its bread asleep. The bit that wants to wake up is small enough to fall in a drop of honey.",
+        "success": "Snip. The nut rolls away to bed. A white curl falls into the honey and sticks fast where it fell. It has a root at one end and a pair of leaves at the other. Both ends of a tree, and all its breakfast gone. Two small dishes stand on the bread shelf north."
+      },
+      {
+        "room": "acorn_ward_loaf",
+        "question": "What on the bread shelf can stand in for the curl's lost breakfast?",
+        "prompt": "The handle of a horn spoon sticks out over the shelf. Its bowl slides in a groove with two short arms. One runs into the nut meat. One runs into the pink salt. Below the lip of the shelf the curl waits in its drop of honey.",
+        "details": {
+          "dish": "Both dishes have a low side to let the spoon in.",
+          "dishes": "Nut meat in a shell. Salt in a cup made out of a tooth.",
+          "nut": "A split nut cradles the soft shavings. In each half is the print of a little leaf.",
+          "nuts": "In the open mouths of the nuts you can see the beds the curls slept in.",
+          "meat": "Soft and wet. It smells like milk when you press it with a nail.",
+          "nut meat": "One shaving has the print of two folded leaves in it. A good fit for the curl.",
+          "shavings": "They came from the fat folds on either side of a young tree. Each is big enough to wrap it up again.",
+          "salt": "A wet ring runs round each grain. Even the damp in the air comes to it.",
+          "pink salt": "A dead green pea lies in the salt. It has shrunk to the size of a flea.",
+          "spoon": "The long groove aims the spoon at the honey. A spoonful would land right on the curl.",
+          "horn spoon": "A shallow bowl with a nick in the rim just the width of a root.",
+          "groove": "A push either way will fill the bowl. The long slope back to the lip will do the rest.",
+          "lip": "A good view of the cut end of the nut below. A bead of milk swells on it.",
+          "curl": "The leaves are still shut. The white peg at the other end has begun to feel about in the honey.",
+          "honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "wool": "Tiny root hairs, combed out and saved. A wisp of it lines the bowl of the spoon.",
+          "bread": "Each loaf is a nut. Each nut once packed a lunch for a tree.",
+          "shelf": "The far end of the shelf runs out into a braid. On the far side is the ear of the oak.",
+          "handle": "A push either way will fill the bowl. The long slope back to the lip will do the rest.",
+          "arms": "A push either way will fill the bowl. The long slope back to the lip will do the rest.",
+          "in honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "in drop": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "in drop of honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "drop": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "drop of honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "curl in honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "through honey": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper.",
+          "sticky drop": "The curl has been sitting in its own weight in honey all this time. Its two little leaves are still as thin as paper."
+        },
+        "answers": [
+          "meat", "nut meat", "nut", "nuts", "acorn", "acorn meat", "shaving", "shavings",
+          "nut shavings", "white shavings", "soft white shavings", "nut meat shavings",
+          "dish of nut meat", "spoon meat", "spoon nut meat", "spoon shavings",
+          "spoon nut meat onto curl", "spoon meat onto curl", "spoon nut meat on curl",
+          "spoon shavings onto curl", "spoon nut meat over curl", "spoon nut meat to curl",
+          "spoonful of nut meat", "spoon in nut meat", "spoon on nut meat", "scoop meat",
+          "scoop nut meat", "scoop shavings", "tip meat", "tip nut meat", "tip shavings",
+          "choose meat", "choose nut meat", "wrap curl", "wrap curl in nut meat",
+          "wrap curl in shavings", "cover curl with nut meat", "cover curl with shavings",
+          "put nut meat on curl", "put meat on curl", "put shavings on curl",
+          "put nut meat in spoon", "fill spoon with nut meat", "nut meat on curl",
+          "nut meat in spoon", "slide spoon into nut meat", "slide spoon to meat",
+          "slide spoon to nut meat", "push spoon into meat", "push spoon into nut meat",
+          "push spoon to nut meat", "dip spoon in nut meat", "dip spoon into nut meat",
+          "scoop up nut meat", "spoon nut meat for curl", "nut meat for curl",
+          "push handle to nut meat", "push spoon toward nut meat", "push to nut meat",
+          "slide spoon toward nut meat", "push spoon to meat", "slide to nut meat",
+          "push spoon towards nut meat", "push toward nut meat", "slide spoon into meat",
+          "push to meat", "push spoon in nut meat", "push spoon into dish of nut meat",
+          "push spoon toward meat", "spoon into nut meat", "push spoon to nuts", "spoon to meat",
+          "push for meat", "scoop up meat", "scoop up shavings"
+        ],
+        "misses": [
+          "salt", "pink salt", "dish of salt", "spoon salt", "spoon pink salt",
+          "spoon salt onto curl", "spoon salt on curl", "scoop salt", "tip salt", "choose salt",
+          "salt curl", "salt on curl", "put salt on curl", "put salt in spoon",
+          "fill spoon with salt", "both", "mix", "mix both", "mix salt and nut meat",
+          "salt and nut meat", "nut meat and salt", "slide spoon into salt",
+          "slide spoon to salt", "push spoon into salt", "push spoon to salt",
+          "dip spoon in salt", "dip spoon into salt", "scoop up salt", "spoon salt for curl",
+          "salt for curl", "push spoon to pink salt", "push toward salt",
+          "slide spoon to pink salt", "push spoon to salt dish", "spoon to salt",
+          "push spoon toward salt", "spoon into salt", "honey", "spoon honey", "milk and honey",
+          "honey drop", "honey and milk"
+        ],
+        "miss_text": "The spoon stirs. One grain of salt rolls ahead of it. The bead of milk on the cut nut runs out to meet it. In a blink the grain is fat and the nut has a dimple. Best save that for the cook.",
+        "hint": "The first meal was packed so close to the little leaves that you can still see their print in it.",
+        "success": "The spoon tips. A soft white shaving folds over the curl like a slice of bread round a hot sausage. A root pokes out and meets the hard floor. East, the ear of the oak has a fine old split in it. From the block just south of you, two small taps. Then two more."
+      },
+      {
+        "room": "acorn_ward_block",
+        "question": "Where along the seam will the shears start a clean split for the root?",
+        "prompt": "The root beats on the seam right where the curl fell. There is room for the flat blade at either end, by the fat knot or in the thin fork. The long brown wrist lies flat now, all the way from the window to the hole in the block. A small brown paw comes up through the hole and takes one bow of the shears. It waits for you to steer.",
+        "details": {
+          "root": "It has put out a skirt of fine white hair. The tip itself is quite bare. It taps like a nail on a plate.",
+          "hair": "The same white wool that keeps the nuts snug. Here each hair ends in a bright drop of water.",
+          "root hair": "In the store it makes a bed. Here it draws up a drink.",
+          "curl": "The cut is still plain across its back. One leaf has come out of the bread to get a bit of light.",
+          "cut": "A white crescent on the back of the curl. A few brown bits of shell cling to the rim.",
+          "seam": "Two lines of grain run close together from the fork to the root. At the knot they wheel round like fish in a pail.",
+          "grain": "Long straight threads from the fork to the root. At the knot they turn back on themselves.",
+          "fork": "A fine V where two long threads part. The point of the V looks straight at the root.",
+          "thin fork": "The two sides spring apart a hair when a claw on the little paw twitches.",
+          "wishbone": "A narrow fork in the grain. Both arms are long and straight.",
+          "knot": "Hard as a bone. The grain doubles back here and dives under the bark.",
+          "fat knot": "All the threads of the wood go round it. A few have broken off short.",
+          "ham": "The knot has a nice fat rind. The grain under it goes every which way.",
+          "shears": "The flat back of the lower blade will hold a split open as long as you leave it in.",
+          "black shears": "The paw has a firm grip. All it needs is a start.",
+          "blade": "A flat blade with a blunt back. Just the shape of a small wedge.",
+          "blades": "One blade to slip into the wood. One to lie flat on top.",
+          "paw": "Five toes. Butter between them. A loose white stitch round the little toe.",
+          "small paw": "Five toes. Butter between them. A loose white stitch round the little toe.",
+          "hole": "A faint smell of hot butter. Something down there is being sliced very thin.",
+          "block": "One half of the block is a shade higher than the other. The seam has opened before.",
+          "ends": "A knot at one end. A fork at the other. The root is just halfway between.",
+          "ear": "The ear is east of the bread shelf. A split in that thin wood is easy to see from both sides.",
+          "hand": "Five toes. Butter between them. A loose white stitch round the little toe.",
+          "wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "big paw": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "mitten": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "stitch": "A loop of root hair tied in a bow. The other end runs back up the sleeve.",
+          "white stitch": "A loop of root hair tied in a bow. The other end runs back up the sleeve.",
+          "toe": "A loop of root hair tied in a bow. The other end runs back up the sleeve.",
+          "little toe": "A loop of root hair tied in a bow. The other end runs back up the sleeve.",
+          "bow": "A good long piece of thread. Enough to find the way back in the dark.",
+          "loop": "A good long piece of thread. Enough to find the way back in the dark.",
+          "in wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "inside wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "inside paw lining": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in paw": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "under wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in fur": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in lining": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "inside lining": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in long wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in brown wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole.",
+          "in long brown wrist": "Empty right out to the tips of the claws. A little trail of butter runs down the lining to the hole."
+        },
+        "answers": [
+          "fork", "thin fork", "forks", "wishbone", "v", "in fork", "at fork", "by fork",
+          "in thin fork", "at thin fork", "fork end", "thin end", "straight grain", "with grain",
+          "along grain", "shears in fork", "shears at fork", "shears on fork",
+          "shears in thin fork", "black shears in fork", "blade in fork", "blade at fork",
+          "point at fork", "point to fork", "steer to fork", "steer toward fork",
+          "steer shears to fork", "steer shears into fork", "steer shears toward fork",
+          "steer fork", "choose fork", "start at fork", "start in fork", "cut fork",
+          "cut at fork", "cut in fork", "cut along grain", "cut with grain", "split fork",
+          "split at fork", "split from fork", "split wood at fork", "split along grain",
+          "split with grain", "pry fork", "pry at fork", "pry open fork", "wedge fork",
+          "wedge blade in fork", "wedge shears in fork", "wedge shears into fork",
+          "slide blade into fork", "slip blade into fork", "slide shears into fork",
+          "slip shears into fork", "insert blade in fork", "insert blade into fork",
+          "insert shears in fork", "insert shears into fork", "put blade in fork",
+          "put shears in fork", "put shears at fork", "put shears into fork",
+          "put shears in thin fork", "push shears into fork", "push blade into fork",
+          "press fork", "press at fork"
+        ],
+        "misses": [
+          "knot", "knots", "fat knot", "ham", "at knot", "in knot", "by knot", "knot end",
+          "fat end", "shears in knot", "shears at knot", "shears on knot", "blade in knot",
+          "blade at knot", "point at knot", "point to knot", "steer to knot", "steer toward knot",
+          "steer shears to knot", "steer shears into knot", "choose knot", "start at knot",
+          "cut knot", "cut at knot", "split knot", "split at knot", "pry knot", "pry at knot",
+          "wedge knot", "wedge shears in knot", "put shears in knot", "put shears at knot",
+          "against grain", "across grain", "middle", "center", "under root", "at root",
+          "cut root", "cut seam", "split seam", "tickle", "tickle paw", "scratch paw",
+          "tickle wrist", "tickle small paw", "pet paw", "stroke paw"
+        ],
+        "miss_text": "The blade takes up a great chip with a little chip riding on its back. The paw pats them both down flat. Then it draws one long butter line on the wood, as straight as it can, from the root out to the fork.",
+        "hint": "A split will run a long way between two threads of wood if neither thread turns aside.",
+        "success": "You steer. The paw leans. A soft crack runs up the grain and stops under the root. In it goes, right up to the hair. The black shears stay in the fork. A first leaf opens with a cut like a bite out of one side. The paw rolls the wool off the east steps. Below, a fresh pair of Root Shears drops on a clean cloth. The paw slides the cloth out where you can reach it from the cellar floor."
+      }
+    ],
+    "after": "The black shears hold the seam wide. A leaf with a bite out of it turns on its stem to face the light. Each time you put a finger near that gap, the leaf lays its cool edge on your nail. The cellar steps are clear to the east."
+  },
+  "artifact": {
+    "id": "acorn_ward_root_shears",
+    "name": "Root Shears",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "acorn_ward_cellar"},
+    "description": "A little pair of horn shears with a loop of live root in each bow. Keep them for two bits of torn fabric and a twist of plant fiber. Or feed them to the seed once for 7 motes.",
+    "hint_sensory": "the slow snip of a pair of shears working all by itself",
+    "notice_dc": -10,
+    "discovery_text": "The little Root Shears lie loose on the cloth at your feet. A loop of live root has curled through each bow. You can take the Root Shears.",
+    "keep_items": ["torn_fabric", "torn_fabric", "plant_fiber"],
+    "keep_effect": "On the pad the Root Shears go to work on their own long cuffs. Snip for spring. Snip for fall. Two bits of torn fabric for bandages and a twist of plant fiber. The bare bows fit one inside the other.",
+    "mote_value": 7,
+    "feed_effect": "The seed works the blades back and forth like a pair of good back teeth. From deep in the rock comes a long, full sigh. For once the cook has sat down to eat. +7 motes."
+  }
+}
