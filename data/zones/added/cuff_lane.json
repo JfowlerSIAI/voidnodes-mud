@@ -1,0 +1,484 @@
+{
+  "id": "cuff_lane",
+  "name": "Cuff Lane",
+  "trail": "House rules",
+  "biome": "windblown street",
+  "landing_clue": "A boy in Cuff Lane tries on a coat and the street turns round.",
+  "aspect": {"text": "Cuff Lane", "affinity": ["Notice"]},
+  "entry_room": "cuff_lane_step",
+  "difficulty": "easy",
+  "scavenge_pool": ["torn_fabric", "wire", "bone_needles"],
+  "grid": [
+    [3, 1, "cuff_lane_step"],
+    [2, 1, "cuff_lane_door"],
+    [2, 0, "cuff_lane_shop"],
+    [1, 1, "cuff_lane_turn"],
+    [1, 2, "cuff_lane_wash"],
+    [0, 1, "cuff_lane_pocket"]
+  ],
+  "rooms": [
+    {
+      "id": "cuff_lane_step",
+      "name": "The Front Step",
+      "description": "The cut runs right down the middle of the street. High above the grocery a brass bell swings without a sound. The tip of its tongue points north at a red door laid flat for a bridge. On the other side of the cut there is no street. The landing is south.",
+      "exits": {"south": "skerry_landing", "north": "cuff_lane_door"},
+      "features": [
+        {
+          "id": "cuff_lane_step_brass_bell",
+          "name": "Brass Bell",
+          "keywords": [
+            "bell", "tongue", "wire", "fine wire", "brass", "bell wire", "clapper", "tip",
+            "tip of tongue", "end of tongue", "cord", "rope", "thread", "brass tongue"
+          ],
+          "description": "The wire has worn a little waist in the tongue of the bell. All that brass hangs by a thread, four floors up."
+        },
+        {
+          "id": "cuff_lane_step_small_bell",
+          "name": "Small Bell",
+          "keywords": [
+            "under bell", "under the bell", "below bell", "below the bell", "under brass bell",
+            "under the brass bell", "under tongue", "under the tongue", "small cup", "cup",
+            "little bell", "small brass cup"
+          ],
+          "description": "A small brass cup hangs upside down under the big one. Even the bell has a bell."
+        },
+        {
+          "id": "cuff_lane_step_red_bridge",
+          "name": "Red Bridge",
+          "keywords": [
+            "door", "red door", "bridge", "red door bridge", "door to north", "red", "other side",
+            "gap", "under bridge", "under the bridge", "below bridge", "below the bridge",
+            "under door", "under the door", "under red door", "under the red door", "below door",
+            "below the door", "under red bridge", "under the red bridge", "under street",
+            "under the street", "through keyhole", "through the keyhole", "keyhole",
+            "white speck", "speck", "goat", "four legs", "legs", "under walk", "under the walk",
+            "across cut", "across the cut", "in cut", "in the cut", "cut", "down"
+          ],
+          "description": "Through the keyhole, very far below, a white speck with four legs. Every time it moves the bell tips up to listen."
+        }
+      ]
+    },
+    {
+      "id": "cuff_lane_door",
+      "name": "The Red Door",
+      "description": "A red door lies flat across a gap in the walk. Small wet feet have been this way in both directions. West is the grocery. North, a round iron plate sits flush with the walk. The front step is south.",
+      "exits": {
+        "south": "cuff_lane_step",
+        "west": "cuff_lane_shop",
+        "north": "cuff_lane_turn"
+      },
+      "features": [
+        {
+          "id": "cuff_lane_door_wet_print",
+          "name": "Wet Print",
+          "keywords": [
+            "print", "prints", "feet", "wet feet", "footprints", "wet prints", "tracks", "toes",
+            "wet toes", "toe", "foot", "footprint", "wet footprints", "small wet feet",
+            "ten toes", "feet on door", "small feet", "feet on walk"
+          ],
+          "description": "On the way north each foot has five toes. On the way south one has ten."
+        },
+        {
+          "id": "cuff_lane_door_keyhole",
+          "name": "Keyhole",
+          "keywords": ["hole", "through keyhole", "through the keyhole", "door", "red door"],
+          "description": "Through the keyhole you can see a small white goat from below. She has a black spot on the very tip of her chin."
+        },
+        {
+          "id": "cuff_lane_door_chalk_rope",
+          "name": "Chalk Rope",
+          "keywords": [
+            "under door", "under the door", "under red door", "under the red door", "underside",
+            "other side of door", "chalk", "girl", "rope", "under plank", "under the plank"
+          ],
+          "description": "On the underside someone has drawn a little girl in white chalk. Every time a foot comes down on the door she skips a bit of rope."
+        }
+      ]
+    },
+    {
+      "id": "cuff_lane_shop",
+      "name": "By the Pound",
+      "description": "The grocer sells wind by the pound. A coat hangs from each hook of the scale. Both have stones in the pockets. The one with its neck done up tight weighs a good deal less. A little brass tongue points to the price. The red door lies east.",
+      "items": ["wire"],
+      "exits": {"east": "cuff_lane_door"},
+      "features": [
+        {
+          "id": "cuff_lane_shop_brass_tongue",
+          "name": "Brass Tongue",
+          "keywords": ["tongue", "price", "scale", "scales"],
+          "description": "The first few marks are a cent apart. Past a dollar the grocer has had to go on up the wall."
+        },
+        {
+          "id": "cuff_lane_shop_tape_measure",
+          "name": "Tape Measure",
+          "keywords": [
+            "tape", "measure", "end", "end of tape", "other end", "wall", "marks", "tape on wall",
+            "roof", "up wall", "up the wall"
+          ],
+          "description": "A long tape runs up the wall and out through a hole in the roof. On the end nailed down here it says YOUR NOSE GOES HERE."
+        },
+        {
+          "id": "cuff_lane_shop_sunday_coats",
+          "name": "Sunday Coats",
+          "keywords": [
+            "coat", "coats", "two coats", "other coat", "pockets", "pocket", "stones", "stone",
+            "in pocket", "in the pocket", "in pockets", "in the pockets", "in coat",
+            "in the coat", "in coat pocket", "in the coat pocket", "tight coat", "light coat",
+            "heavy coat", "neck", "button", "hook", "scale hook", "hooks", "wind", "wind in coat",
+            "collar", "up sleeve", "up the sleeve", "sleeves", "inside coat", "inside the coat"
+          ],
+          "description": "All the stones are the same size. There is a large sneeze in the left coat. The grocer has his hand on a little brass weight."
+        },
+        {
+          "id": "cuff_lane_shop_goat_cheese",
+          "name": "Goat Cheese",
+          "keywords": [
+            "goat", "white goat", "little goat", "grocer", "cheese", "goat milk", "milk",
+            "under counter", "under the counter", "counter", "chin", "spot", "black spot",
+            "under scale", "under the scale", "under scales", "under the scales",
+            "small white goat", "on counter", "on the counter"
+          ],
+          "description": "A white cheese with a black spot on one edge. The grocer has cut it very fine. Another slice and all the spot will be gone."
+        },
+        {
+          "id": "cuff_lane_shop_white_band",
+          "name": "White Band",
+          "keywords": [
+            "nose", "your nose", "my nose", "your nose goes here", "start of tape", "sneeze",
+            "weight", "little weight", "weights", "brass weight", "blow", "other end of tape"
+          ],
+          "description": "Six inches of white. Then a row of short black bars, and under each bar the name of a wind. Under the very first, A CHILD ASLEEP."
+        }
+      ]
+    },
+    {
+      "id": "cuff_lane_turn",
+      "name": "The Turn",
+      "description": "An iron disk turns on a pin at the very lip of the cut. Two pairs of bare feet are cast in the iron, heel to heel. A tall plank fence runs along the north rim of the disk. East is a wash line. South lies the red door.",
+      "exits": {"south": "cuff_lane_door", "east": "cuff_lane_wash"},
+      "locked_exits": {
+        "north": {
+          "target": "cuff_lane_pocket",
+          "condition": "solved:cuff_lane",
+          "locked_desc": "The fence rides on the disk. Its one gap faces out over the cut.",
+          "open_text": "You slip through the gap. On this side of the fence the wind is quite small. It goes about on the ends of your hair."
+        }
+      },
+      "features": [
+        {
+          "id": "cuff_lane_turn_heel_mark",
+          "name": "Heel Mark",
+          "keywords": ["heel", "heels", "marks", "feet", "bare feet", "toes", "prints"],
+          "description": "In one of the big heel marks a little bare foot fits whole."
+        },
+        {
+          "id": "cuff_lane_turn_tooth_marks",
+          "name": "Tooth Marks",
+          "keywords": [
+            "button", "horn button", "big horn button", "teeth", "teeth marks", "bites", "tooth",
+            "button rim", "rim", "tooth mark", "gap in teeth"
+          ],
+          "description": "One child had a good wide gap in her front teeth. There's a bit of smooth horn where the new tooth goes."
+        },
+        {
+          "id": "cuff_lane_turn_warm_pocket",
+          "name": "Warm Pocket",
+          "keywords": [
+            "pocket", "in pocket", "in the pocket", "pockets", "in pockets", "in the pockets",
+            "penny", "coat pocket", "in coat pocket", "in the coat pocket", "lining", "hem",
+            "pennies", "coins", "under hem", "under the hem", "in hem", "in the hem", "in lining",
+            "in the lining", "inside pocket", "inside the pocket", "inside pockets",
+            "inside the pockets", "my pocket", "my pockets", "his pocket", "in my pocket",
+            "in my pockets", "in his pocket", "down pocket", "down the pocket", "hole in pocket",
+            "hole", "thread", "blue thread", "through hole", "through the hole", "around hole",
+            "around the hole", "inside hem", "inside the hem", "in his coat", "in my coat"
+          ],
+          "description": "A hole just big enough for a penny. Someone has gone round it in blue thread to keep it that size."
+        }
+      ]
+    },
+    {
+      "id": "cuff_lane_wash",
+      "name": "The Monday Wash",
+      "description": "A long pair of drawers hangs by the seat from a hook. The hook can turn all day without a twist in the line. The wind comes straight up out of the cut. With both legs full the drawers bob like a fat hen. One leg snags on a nail. Now the free leg swings the whole wash around. The disk is west.",
+      "items": ["torn_fabric"],
+      "exits": {"west": "cuff_lane_turn"},
+      "features": [
+        {
+          "id": "cuff_lane_wash_pair_of_drawers",
+          "name": "Pair of Drawers",
+          "keywords": ["drawers", "pants", "seat", "legs", "leg", "wash"],
+          "description": "On the seat in small blue stitches it says FRONT."
+        },
+        {
+          "id": "cuff_lane_wash_cross_bee",
+          "name": "Cross Bee",
+          "keywords": [
+            "inside drawers", "inside the drawers", "in drawers", "in the drawers",
+            "in pair of drawers", "in the pair of drawers", "sky", "bee",
+            "inside pair of drawers", "inside the pair of drawers"
+          ],
+          "description": "A good deal of sky and one very cross bee."
+        }
+      ]
+    },
+    {
+      "id": "cuff_lane_pocket",
+      "name": "The lee of the Fence",
+      "description": "The backs of the planks are thick with coat hooks, all at the height of a child's reach. In a nest of loose thread sits a small brown egg. A bit of thread lifts and falls. Through a knot in the wood you can see the sky under the street. The gap opens south.",
+      "exits": {"south": "cuff_lane_turn"},
+      "features": [
+        {
+          "id": "cuff_lane_pocket_brown_egg",
+          "name": "Brown Egg",
+          "keywords": ["egg", "nest", "thread", "in nest", "in the nest", "loose thread"],
+          "description": "One end of the thread goes in through a tiny hole in the shell. Now and then an inch of it goes in too."
+        },
+        {
+          "id": "cuff_lane_pocket_knot_in_the_wood",
+          "name": "Knot in the Wood",
+          "keywords": [
+            "knot", "hole", "knot in wood", "through knot", "through the knot", "sky",
+            "under street", "under the street", "tape", "other end", "through hole",
+            "through the hole", "piece of tape", "through knot in wood",
+            "through the knot in wood", "through knothole", "through the knothole", "in knothole",
+            "in the knothole", "through fence", "through the fence", "tape measure",
+            "end of tape", "strip", "strip of tape", "through knot hole", "through the knot hole",
+            "through hole in wood", "through the hole in wood", "down", "blow", "words"
+          ],
+          "description": "A strip of tape hangs down so far you can just make out the big black words on the end. NOW BLOW. You do. A long way off the little bell inside the big bell rings."
+        },
+        {
+          "id": "cuff_lane_pocket_warm_penny",
+          "name": "Warm Penny",
+          "keywords": [
+            "penny", "money", "last penny", "coin", "my penny", "under fence", "under the fence",
+            "hole in pocket", "under planks", "under the planks", "pay", "copper", "warm coin"
+          ],
+          "description": "A long row of pennies stands on edge in a crack at the foot of the fence. The last one is still rocking."
+        },
+        {
+          "id": "cuff_lane_pocket_row_of_pennies",
+          "name": "Row of Pennies",
+          "keywords": [
+            "pennies", "coins", "crack", "long row", "first penny", "noses", "edge",
+            "crack in fence", "row of coins", "down row", "down the row", "on edge",
+            "on the edge", "heads", "faces", "first one"
+          ],
+          "description": "All the way down the row, one small nose rubs the back of the next head. The first penny has worn half its face off trying to get through to the grocery."
+        },
+        {
+          "id": "cuff_lane_pocket_inside_the_egg",
+          "name": "Inside the Egg",
+          "keywords": [
+            "in egg", "in the egg", "inside egg", "in brown egg", "in the brown egg",
+            "inside brown egg", "inside the brown egg", "in small brown egg",
+            "in the small brown egg", "hole in egg", "in shell", "in the shell", "in hole",
+            "in the hole", "through egg", "through the egg", "through shell", "through the shell",
+            "through hole in egg", "through the hole in egg", "tiny hole", "in tiny hole",
+            "in the tiny hole", "inside shell", "inside the shell", "foot", "under thread",
+            "under the thread"
+          ],
+          "description": "It's too dark to see much. A small pink foot comes up against the hole and shuts out the light."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Best Coat",
+    "steps": [
+      {
+        "room": "cuff_lane_door",
+        "question": "How can two heads stay in one coat all the way to the iron disk?",
+        "prompt": "A boy holds half a huge coat open for you. \"Best Coat. We win if we trade ends of the street without losing the coat.\" In you go, back to back. A gust shoots up between you. The neck gapes wide. One big button knocks at your teeth.",
+        "details": {
+          "coat": "Two long tails, two short sleeves and just enough room up top for two heads. The cloth is good and stout.",
+          "in coat": "It smells of hot bread and the backs of knees. The wind has a clear run from the tails to your chin.",
+          "inside coat": "It smells of hot bread and the backs of knees. The wind has a clear run from the tails to your chin.",
+          "boy": "He has his teeth set in one edge of the neck. Both his hands are busy keeping the tails out of the hole.",
+          "neck": "The two edges meet quite well under your chin. There's a big slit in one.",
+          "collar": "The wind gets under the collar and lifts you just high enough to see the grocer's roof. Six little white goats and one very long sock.",
+          "button": "A thick disk of horn. Little dents all round the rim. One still tastes of salt.",
+          "buttons": "A thick disk of horn. Little dents all round the rim. One still tastes of salt.",
+          "slit": "A buttonhole worked in blue thread.",
+          "buttonhole": "Just wide enough for the disk of horn.",
+          "sleeve": "Sun shines through a thin spot. On the cloth a small hand in shadow holds yours. His real hand is a good foot away.",
+          "sleeves": "Sun shines through a thin spot. On the cloth a small hand in shadow holds yours. His real hand is a good foot away.",
+          "in sleeve": "Five little hills of light where five small nails have worn the cloth thin.",
+          "tails": "The boy has a good grip on both. Still the wind gets in.",
+          "wind": "It goes in at the bottom and out at the top. Each time it does, the neck creeps up past your nose.",
+          "under collar": "The wind gets under the collar and lifts you just high enough to see the grocer's roof. Six little white goats and one very long sock.",
+          "sock": "One goat has the toe in its teeth. Halfway down the block another has the heel.",
+          "goats": "One goat has the toe in its teeth. Halfway down the block another has the heel.",
+          "roof": "One goat has the toe in its teeth. Halfway down the block another has the heel.",
+          "long sock": "One goat has the toe in its teeth. Halfway down the block another has the heel.",
+          "horn": "A thick disk of horn. Little dents all round the rim. One still tastes of salt.",
+          "horn button": "A thick disk of horn. Little dents all round the rim. One still tastes of salt.",
+          "shadow": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "hand": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "hands": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "thin spot": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "through sleeve": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "fingers": "You count your fingers. You count his. One finger left over, held out straight across the street.",
+          "bell": "A fine wire runs down to a little hook on a scale. The hook is marked BEST COAT.",
+          "brass bell": "A fine wire runs down to a little hook on a scale. The hook is marked BEST COAT.",
+          "wire": "A fine wire runs down to a little hook on a scale. The hook is marked BEST COAT.",
+          "tongue": "A fine wire runs down to a little hook on a scale. The hook is marked BEST COAT.",
+          "fine wire": "A fine wire runs down to a little hook on a scale. The hook is marked BEST COAT."
+        },
+        "answers": [
+          "button", "button up", "button coat", "button up coat", "button coat up", "button neck",
+          "button up neck", "button collar", "button up collar", "do up button", "do button up",
+          "do up coat", "do up neck", "do up collar", "fasten", "fasten button", "fasten coat",
+          "fasten neck", "fasten collar", "close neck", "close collar", "close coat",
+          "button button", "push button through slit", "push button through hole",
+          "push button through buttonhole", "slip button through slit",
+          "slip button through buttonhole", "button through slit", "button through buttonhole",
+          "do up big button", "fasten big button", "push button into slit",
+          "put button through hole", "button big button", "button it", "button it up"
+        ],
+        "misses": [
+          "collar", "raise collar", "lift collar", "turn collar up", "turn up collar",
+          "pop collar", "flip collar", "flip up collar", "hold collar up", "open collar",
+          "bite button", "bite", "bite down", "bite down on button", "bite horn button",
+          "hold button in teeth", "hold button in my teeth", "grip button with teeth",
+          "clench teeth", "teeth", "ring bell", "bite it", "bite horn", "chew button",
+          "push button with teeth", "catch button in teeth"
+        ],
+        "miss_text": "You catch the button in your teeth. For a moment the whole street hangs from your jaw. High up, a little bell goes ting. The horn comes loose with one more nick in it.",
+        "hint": "The boy spits out a mouthful of wool. \"My mom can do this bit with one thumb.\"",
+        "success": "The horn slips through. The coat gives one deep burp. The boy backs up till his heels touch yours. \"Think we can walk like this?\" The iron disk is just north of you."
+      },
+      {
+        "room": "cuff_lane_turn",
+        "question": "How can you and the boy stay back to back on the disk with all four hands free?",
+        "prompt": "Your heels fit the marks. Your backs slide apart on the slick lining. The boy bends both arms and pokes a bare elbow out on each side of you. \"We'll need all four hands for the tails.\"",
+        "details": {
+          "boy": "He crooks his arms like the handles of a cup. There's a warm hollow inside each bend.",
+          "elbow": "His elbow fits in the crook of yours. There's room for your hand to hang free below it.",
+          "elbows": "His elbows fit in the crooks of yours. There's room for your hands to hang free below them.",
+          "arms": "Side by side, two bent arms make a pair of open hooks.",
+          "arm": "If you bend yours too, the two hooks meet.",
+          "hands": "His have a tail each. Yours will have to help. The cloth is wet and heavy.",
+          "backs": "Slippery as two pats of butter on a hot dish.",
+          "lining": "Pink silk. Someone has sewn a name in it and let it out twice.",
+          "heels": "Four heels in a neat row over the pin. Your toes point south. His point north.",
+          "feet": "Four heels in a neat row over the pin. Your toes point south. His point north.",
+          "disk": "It turns with a push from one toe. The fence turns with it.",
+          "pin": "Right between your heels. You can feel each turn of it in your bones.",
+          "fence": "Half a turn would bring the gap around to the walk on the north side.",
+          "tails": "One at each hip. Each has a deep fold like the mouth of a sack.",
+          "coat": "With the neck snug, the two of you can lean quite far apart. Getting back together is the trick.",
+          "sleeve": "A small brown elbow shines through a hole worn smooth as a ring.",
+          "sleeves": "A small brown elbow shines through each of two holes worn smooth as rings.",
+          "wind": "It comes up hard between the planks. The boy rocks on his heels."
+        },
+        "answers": [
+          "elbow", "elbows", "arms", "link", "link arms", "link elbows", "link our arms",
+          "link our elbows", "link arms with boy", "link elbows with boy", "hook", "hook arms",
+          "hook elbows", "hook our arms", "hook our elbows", "hook elbows together",
+          "hook arms together", "hook arms with boy", "hook elbows with boy", "lock arms",
+          "lock elbows", "lock our arms", "lock our elbows", "interlock arms", "interlock elbows",
+          "join arms", "join elbows", "bend arms", "bend elbows", "bend my arms",
+          "bend my elbows", "crook arms", "crook elbows", "loop arms", "loop elbows",
+          "hook both elbows", "link my elbows", "put elbows together", "link elbow",
+          "catch elbows"
+        ],
+        "misses": [
+          "hands", "hold hands", "join hands", "link hands", "clasp hands", "hold boy", "hug",
+          "hug boy", "hold on", "hold tight", "turn", "turn around", "turn disk", "spin", "twist",
+          "pivot", "swap places", "stand on toes", "stand on tiptoe", "stand on tiptoes",
+          "tiptoe", "lean", "lean back", "spin disk", "turn halfway", "turn half way",
+          "half turn", "turn together", "jump", "hop"
+        ],
+        "miss_text": "You get halfway around inside the coat. He stays put. For a moment you have both his ears. \"Try it with the bendy bits.\" He sticks his elbows out again.",
+        "hint": "What part of an arm can shake hands behind your back?",
+        "success": "Your elbows catch like two pairs of hooks. Now when he leans, you lean. Between you there's a good grip on each tail. Both tails fill with wind. The disk hops on its pin but won't turn."
+      },
+      {
+        "room": "cuff_lane_turn",
+        "question": "How can the wind in the two coat tails turn the disk half a turn?",
+        "prompt": "The boy laughs each time the disk hops. \"Once more!\" At your left hip a deep fold gulps wind. At your right another gulps just as much. Each pair of hands can hold its tail wide or pinch it shut.",
+        "details": {
+          "tails": "The left pulls you one way. The right pulls you back. Each alone has quite a kick.",
+          "tail": "A deep fold with a stiff lip. A squeeze would shut it flat.",
+          "left": "The left tail strains to swing you around by the hip. The right holds it back.",
+          "right": "The right tail strains to swing you around by the hip. The left holds it back.",
+          "left tail": "Two thumbs meet on the lip of this fold. The boy waits for a squeeze.",
+          "right tail": "Two thumbs meet on the lip of this fold. The boy waits for a squeeze.",
+          "fold": "The wind needs the mouth of the fold wide open to get a good hold.",
+          "folds": "Each makes a little sail. They pull in opposite ways.",
+          "hands": "One of yours and one of his on each side. A pair can pinch a fold flat in a wink.",
+          "thumbs": "His thumb taps yours on the left. Then on the right. Your choice.",
+          "boy": "His cheek is pressed to the back of your head. You can feel him grin.",
+          "wind": "Plenty for a turn. Each tail gets half of it and spends the lot fighting the other.",
+          "disk": "The pin is loose. The disk could turn either way.",
+          "pin": "It jumps up a hair each time both tails fill.",
+          "fence": "The gap is half a turn away, by either route.",
+          "gap": "Through it you see the raw ends of the pipes under the street. One still drips hot water.",
+          "coat": "Two fat sails below a tight neck. Your feet barely touch the iron.",
+          "wash": "To the east the drawers spin on the line with one leg caught fast."
+        },
+        "answers": [
+          "left", "right", "one", "one tail", "left tail", "right tail", "pinch left",
+          "pinch right", "pinch one", "pinch one tail", "pinch left tail", "pinch right tail",
+          "pinch left fold", "pinch right fold", "pinch one fold", "pinch left shut",
+          "pinch right shut", "pinch one shut", "pinch left tail shut", "pinch right tail shut",
+          "pinch one tail shut", "shut left", "shut right", "shut one", "shut left tail",
+          "shut right tail", "shut one tail", "close left", "close right", "close one",
+          "close left tail", "close right tail", "close one tail", "squeeze left",
+          "squeeze right", "squeeze one", "squeeze left tail", "squeeze right tail",
+          "squeeze one tail", "hold one shut", "hold left shut", "hold right shut",
+          "hold one tail shut", "hold left tail shut", "hold right tail shut", "open one tail",
+          "open left tail", "open right tail", "hold one tail open", "hold left tail open",
+          "hold right tail open", "spread one tail", "spread left tail", "spread right tail",
+          "lift one tail", "lift left tail", "lift right tail", "let go of one tail",
+          "let go of left tail", "let go of right tail", "tuck", "tuck one", "tuck left",
+          "tuck right", "tuck tail", "tuck one tail", "tuck left tail", "tuck right tail",
+          "tuck in one tail", "tuck one tail in", "tuck in left tail", "tuck in right tail",
+          "tuck left tail in", "tuck right tail in", "sit on one tail", "trap one tail",
+          "hold one tail down", "fold one tail", "one leg", "one side", "hold one closed",
+          "pinch one side", "pinch one tail closed", "one tail open", "one open one closed",
+          "one open one shut", "pinch one shut and hold one open", "hold one tail",
+          "hold left tail", "hold right tail", "hold one", "catch one tail", "catch left tail",
+          "catch right tail", "hold left", "hold right", "close one fold"
+        ],
+        "misses": [
+          "both", "both tails", "pinch both", "pinch tails", "pinch both tails",
+          "pinch both shut", "pinch both tails shut", "shut both", "shut both tails",
+          "close both", "close both tails", "squeeze both", "squeeze both tails",
+          "hold both shut", "open both", "open both tails", "spread tails", "spread both tails",
+          "lift both tails", "jump", "hop", "spin", "turn", "turn disk", "turn around", "twist",
+          "pivot", "swap places", "stand on toes", "stand on tiptoe", "stand on tiptoes",
+          "tiptoe", "lean", "lean back", "spin disk", "turn halfway", "turn half way",
+          "half turn", "turn together", "flap", "hold both open", "tuck both tails", "hop again",
+          "hop up", "jump again", "once more", "one more time", "again", "hop once more",
+          "hop up and down", "jump up and down", "bounce again", "more", "do it again",
+          "another hop", "hop together", "both hop", "jump up", "hop on disk"
+        ],
+        "miss_text": "Up you go. Down you come. A penny jumps out of his pocket and lands back in it. \"That was good. Can we make it land in yours?\" The two tails tug at you, even as a pair of scales.",
+        "hint": "East of here a pair of drawers has the knack. How many legs get the wind?",
+        "success": "You hold one tail. His thumb comes down on yours. One fold shuts. The other takes you clean around. Four heels strike iron at once. You face north. He faces south. In your pocket is a warm penny. Before you can get an arm free for laughing, it slips through a hole and rolls under the fence. The gap in the fence is north now."
+      }
+    ],
+    "after": "The gap stands open to the north. The boy sits on the disk doing up the big horn button all by himself. From this side you can see the little tooth marks all around its rim."
+  },
+  "artifact": {
+    "id": "cuff_lane_gilt_cuff",
+    "name": "Gilt Cuff",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "cuff_lane_pocket"},
+    "description": "A stiff cuff with a thin gold edge. Keep it at home to brace a healer's wrist for +1 to one heal roll per day. Or feed it once for 6 motes.",
+    "hint_sensory": "a small ring of gold light under a coat hook",
+    "notice_dc": -10,
+    "discovery_text": "A Gilt Cuff hangs by a loop of blue thread. The cloth is stiff as a splint. Inside, where the wrist goes, it's soft as the ear of a mouse. A pull on the loop would let you take it home.",
+    "daily_bonus": {
+      "action": "heal",
+      "text": "The stiff cuff rests on the lip of the bowl. The healer's hand holds steady."
+    },
+    "keep_effect": "At home the cuff fits snug from wrist to heel of hand. A needle goes in at one edge of a cut and comes out just where it should. The last stitch is as small as the first.",
+    "mote_value": 6,
+    "feed_effect": "The gold edge spins off into six bright motes. The empty sleeve fills out to the tips of five small fingers. Just before it goes, it gives your hand a good hard squeeze. +6 motes."
+  }
+}
