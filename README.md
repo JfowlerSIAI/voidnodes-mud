@@ -64,6 +64,8 @@ The World Seed is a living magical entity that anchors your skerry. You grow it 
 
 ## The Zones
 
+Each world draws four places at a time. At the pad, use `SEEK` to see them. `SEEK FARTHER` lists the places you will lose if you move on. Only a visit saves a path. Here are some places you may see.
+
 1. **Debris Field** (easy) — A wrecked ship floating in the void. Watch out for rats and automatons.
 2. **Coral Thicket** (medium) — A bioluminescent ecosystem. Stranger creatures here.
 3. **Frozen Wreck** (hard) — An ancient ship locked in void-ice. The biggest challenges and choices.
@@ -84,7 +86,7 @@ The game saves automatically. Kids can quit anytime with `QUIT` and pick up wher
 
 ## How Combat Works
 
-The game uses FATE dice — four dice that each show -1, 0, or +1. Your roll plus your skill bonus vs. the difficulty determines success. Characters have aspects (like personality traits) that can be invoked for a +2 bonus by spending Fate Points. Damage fills stress boxes, then escalates to consequences. It's the same system used in tabletop RPGs like Fate Core, simplified for solo play.
+The game uses FATE dice — four dice that each show -1, 0, or +1. Your roll plus your skill bonus vs. the difficulty determines success. Characters have aspects (like personality traits) that can boost a roll for 1 fate point. A listed skill gets +2, others get +1. With no list, all skills get +2. Damage fills stress boxes, then escalates to consequences. It's the same system used in tabletop RPGs like Fate Core, simplified for solo play.
 
 ## Project Structure
 

@@ -601,6 +601,8 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
 
     def handle_command(self, cmd, args):
         """Route a parsed command to its handler."""
+        self._last_sky_warning = getattr(self, "_sky_warning", None)
+        self._sky_warning = None
         from engine import mysteries
         if self.state.get("current_phase") in ("explorer", "steward") and mysteries.interact(self, cmd, args):
             return
@@ -654,6 +656,7 @@ class Game(CombatMixin, MovementMixin, ItemsMixin, NpcsMixin, ArtifactsMixin,
     def game_context(self):
         return {
             "live_rooms": self.rooms,
+            "sky": self.state.get("sky"),
             "day": self.state["day"],
             "grafted_zones": self.state.get("grafted_zones", {}),
             "pack": self.current_character().inventory,

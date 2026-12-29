@@ -13,6 +13,8 @@ from main import Game
 
 class DiscoveryTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -118,3 +120,16 @@ class DiscoveryTests(unittest.TestCase):
         state = save.load_game("fern")
         self.assertEqual(state["current_phase"], "steward")
         self.assertEqual(state["explorer_name"], "Moss")
+
+    def test_the_skerry_moves_only_on_confirm_and_remembers_visits(self):
+        text = self.run_game("skip", "east", "south", "seek apple slope", "seek sun",
+                             "seek home", "seek farther", "look", "seek farther yes", "quit")
+        self.assertNotIn("sky", save.load_game("tuft"))
+        self.assertIn("lose these places", text)
+        self.run_game("1", "seek farther", "seek farther yes", "quit")
+        state = save.load_game("tuft")
+        self.assertEqual(len(state["sky"]["near"]), 4)
+        self.run_game("1", "seek ice", "quit")
+        self.assertEqual(save.load_game("tuft")["explorer_location"], "skerry_landing")
+        self.run_game("1", "seek sun", "quit")
+        self.assertEqual(save.load_game("tuft")["explorer_location"], "ws_shore")

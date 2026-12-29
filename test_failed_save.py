@@ -16,6 +16,8 @@ STASIS = "Placing you in stasis"
 
 class FailedSaveTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)

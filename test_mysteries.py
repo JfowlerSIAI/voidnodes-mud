@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class MysteryTrips(unittest.TestCase):
@@ -46,7 +47,8 @@ class MysteryTrips(unittest.TestCase):
                 with patch.object(save, "_add_zones"):
                     self.start()
                 self.reload()
-                self.assertIn("apple slope", self.play("zones all"))
+                bring_into_view(self.game, "apple_slope")
+                self.assertIn("apple slope", self.play("seek"))
                 self.assertNotIn("red trail", self.play("quests"))
                 self.play("seek apple slope/north")
                 self.assertIn("red trail", self.play("quests"))
@@ -73,6 +75,7 @@ class MysteryTrips(unittest.TestCase):
 
     def test_ferry_does_not_require_the_side_story(self):
         self.start()
+        bring_into_view(self.game, "last_ferry")
         self.assertIn("small boot", self.play("seek ferry"))
         self.assertIn("spits", self.play("use coin"))
         self.assertIn("free", self.play("north"))

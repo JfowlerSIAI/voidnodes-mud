@@ -145,7 +145,15 @@ def divider():
 def display_room(room, game_state):
     """Display a full room description with contents."""
     room_name(room.name)
-    room_desc(room.description)
+    shifted = room.id == "skerry_landing" and game_state.get("sky")
+    if shifted:
+        names = [game_state["zones"][k]["name"] for k in shifted["near"]
+                 if k not in game_state.get("grafted_zones", {})]
+        room_desc("Bits of lost worlds drift past the rim." if names else "The sky is dark.")
+        if names:
+            prose("Near you: " + " · ".join(names))
+    else:
+        room_desc(room.description)
     from engine import mysteries
     mysteries.describe(room, game_state)
     if room.resources.get("fish_water") == "pond":
@@ -168,7 +176,7 @@ def display_room(room, game_state):
         elif room.id == link["entry"]:
             narrate(f"Home lies {link['back']}. The path is joined.")
     if room.id == "skerry_landing":
-        narrate("SEEK a light by its words. ZONES lists the paths in small groups.")
+        narrate("SEEK shows each path. SEEK FARTHER shows what you could lose.")
         feather = game_state.get("artifacts_status", {}).get("wax_feather")
         if feather == "kept":
             narrate("A white feather hangs by the fire. A bead of wax shines on its tip.")
@@ -254,6 +262,9 @@ def display_room(room, game_state):
                 print(f"  {enemy_name(enemy_id.replace('_', ' ').title())} lurks here!")
 
     exits = room.get_exit_directions()
+    if shifted:
+        exits = [d for d in exits if game_state["live_rooms"][room.exits[d]].zone == "skerry"
+                 or game_state["live_rooms"][room.exits[d]].zone in game_state.get("grafted_zones", {})]
     locked = getattr(room, 'locked_exits', {}) or {}
     if exits or locked:
         from engine.quest import check_lock_condition

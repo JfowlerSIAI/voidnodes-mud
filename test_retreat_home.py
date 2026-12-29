@@ -9,10 +9,13 @@ from unittest.mock import patch
 
 from engine import grafting, parser, save
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class RetreatHomeTests(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
@@ -83,6 +86,7 @@ class RetreatHomeTests(unittest.TestCase):
     def test_retreat_from_a_joined_place_is_still_a_walk(self):
         """A place joined to home is not a trip, so no one skips the walk or the day."""
         if self.g.state["zones"]["glass_dunes"].get("mystery"):
+            bring_into_view(self.g, "glass_dunes")
             self.play("seek glass dunes", "east", "use east stone", "west", "seek home")
             self.assertEqual(self.g.state["quests"]["zone:glass_dunes"]["status"], "complete")
         day = self.g.state["day"]

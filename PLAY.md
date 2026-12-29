@@ -6,10 +6,10 @@ Type one line at a time. Press Enter after each line. Try `HELP` for tips. Use `
 
 ## Meet your seed
 
-Type `BOND`. Pick a new name for your seed. Try Fern. Now try these steps.
+Type `BOND`. Pick a name for your seed. After you open your eyes, type `HERO` to pick names and looks for both roles. You can do this later, too.
 
 ```text
-LOOK
+OPEN EYES
 INVOKE TRASH
 SCAVENGE
 SCAVENGE
@@ -21,7 +21,11 @@ SOUTH
 SOUTH
 ```
 
-You are back at the edge of your home. Look for a light with the words “White Steps.”
+At the pad, type `SEEK`. Each world starts with four paths drawn by chance. Pick a name you see. Type `SEEK` and that name. To go home, go back to the spot where you came in and type `SEEK HOME`.
+
+`SEEK FARTHER` shows which paths you will lose. If you move on, places you did not visit are gone for good. The whole group moves with you. You can still seek a place you saw. A cleared place may need a beacon.
+
+The trips below are examples. Use them if those lights are near.
 
 ## Find a gift in the sun
 

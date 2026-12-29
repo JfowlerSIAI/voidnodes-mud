@@ -15,6 +15,8 @@ from live import LiveGame, Session
 
 class LiveTests(unittest.IsolatedAsyncioTestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         random.seed(0)
         tmp = tempfile.TemporaryDirectory()

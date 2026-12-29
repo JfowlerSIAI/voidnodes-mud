@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class FerryTests(unittest.TestCase):
@@ -40,7 +41,8 @@ class FerryTests(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self):
-        self.assertIn("ferry bell", self.play("zones all"))
+        bring_into_view(self.game, "last_ferry")
+        self.assertIn("ferry bell", self.play("seek"))
         self.play("seek ferry bell", "north", "south", "east", "down")
         self.assertEqual(self.game.current_room().id, "ferry_hold")
         for cmd in ("map", "map last ferry", "map all"):

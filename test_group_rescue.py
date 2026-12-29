@@ -29,6 +29,8 @@ def talk_step(game):
 
 class RescueBase(unittest.IsolatedAsyncioTestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         self.fresh_folder()
 

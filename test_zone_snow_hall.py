@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 from engine import parser, save
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 NAIL = "snow_hall_thaw_nail"
@@ -47,7 +48,8 @@ class SnowHallTrips(unittest.TestCase):
 
     def retrieve(self, turn="TURN THE BOOTS ROUND"):
         self.assertEqual(self.game.state["zone_artifacts"]["snow_hall"], NAIL)
-        self.assertIn("snow hall", self.play("zones all"))
+        bring_into_view(self.game, "snow_hall")
+        self.assertIn("snow hall", self.play("seek"))
         self.assertNotIn(TITLE, self.play("quests"))
         fare = self.game.seed.motes
         self.play("seek snow hall")

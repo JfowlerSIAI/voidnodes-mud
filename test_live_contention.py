@@ -24,6 +24,8 @@ STALE = "Your move did not run"
 
 class ContentionBase(unittest.IsolatedAsyncioTestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
 
     def new_world(self):

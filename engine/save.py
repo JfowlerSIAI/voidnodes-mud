@@ -87,6 +87,8 @@ def load_game(slot_name):
         raise ValueError("Missing world")
     _migrate_state(state)
     _add_zones(state)
+    from engine import horizon
+    horizon.prepare(state)
     return state
 
 
@@ -593,4 +595,6 @@ def new_game_state():
         "beacons": {},  # {zone_id: entry_room_id}
     }
     _add_zones(state)
+    from engine import horizon
+    horizon.prepare(state)
     return state

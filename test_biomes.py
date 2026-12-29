@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 # Clue, approach, blocked path, detour, find, way back, value.
@@ -23,6 +24,8 @@ TRIPS = [
 
 class BiomeTrips(unittest.TestCase):
     def setUp(self):
+        from test_first_rooms import fixed_sky
+        fixed_sky(self)
         self.addCleanup(random.setstate, random.getstate())
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -53,7 +56,8 @@ class BiomeTrips(unittest.TestCase):
     def trip(self, route, choice, check_gate=True):
         clue, approach, door, detour, find, back, value = route
         key = clue.replace(" ", "_")
-        self.assertIn(clue, self.play("zones all"))
+        bring_into_view(self.g, key)
+        self.assertIn(clue, self.play("seek"))
         self.play("seek " + clue)
         self.assertEqual(self.g.current_room().zone, key)
         self.assertIn(clue, self.play("map"))
@@ -98,13 +102,14 @@ class BiomeTrips(unittest.TestCase):
         with patch.object(save, "_add_zones"):
             self.start()
         self.reload()
-        for route, choice in zip(TRIPS, ("keep", "feed", "feed", "keep", "feed")):
+        for route, choice in sorted(zip(TRIPS, ("keep", "feed", "feed", "keep", "feed"))):
             self.trip(route, choice, check_gate=False)
         self.assertEqual(self.g.state["zones_cleared"], 5)
         self.assertEqual(self.g.seed.total_motes_fed, 87)
 
     def test_open_gate_stays_open(self):
         self.start()
+        bring_into_view(self.g, "storm_crag")
         self.play("seek storm crag/east/take wire/west/north/north/south/drop wire")
         self.assertNotIn("wire", self.g.explorer.inventory)
         self.reload()

@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 ZONE = "dusk_creel"
@@ -45,7 +46,8 @@ class DuskCreelTrips(unittest.TestCase):
             self.game.load(slot)
 
     def retrieve(self, last_move):
-        self.assertIn("dusk creel", self.play("zones all"))
+        bring_into_view(self.game, "dusk_creel")
+        self.assertIn("dusk creel", self.play("seek"))
         graft = self.game.state["zones"][ZONE]["graft"]
         self.assertEqual(graft["cost"], 40)
         self.assertTrue(graft["needs_pond"])

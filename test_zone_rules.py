@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 from engine import parser, save, zones
 from main import Game
+from test_first_rooms import bring_into_view
 
 
 class ZoneRules(unittest.TestCase):
@@ -34,7 +35,9 @@ class ZoneRules(unittest.TestCase):
         with patch.object(save, "_add_zones", lambda state: zones.install(state, self.folder)):
             with redirect_stdout(io.StringIO()):
                 self.game.new_game()
-        self.play("skip", "east", "south", "seek ferry")
+        self.play("skip", "east", "south")
+        bring_into_view(self.game, "last_ferry")
+        self.play("seek ferry")
 
     def play(self, *lines):
         out = io.StringIO()
