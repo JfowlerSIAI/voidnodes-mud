@@ -34,12 +34,13 @@ def first_sight(game):
     display.seed_speak(f"That's you in the tin. {game.steward_name}, the steward.")
     display.seed_speak(portrait(game, "steward"))
     display.seed_speak("Is that right?")
+    display.prose("HINT for names and looks. COMMANDS for a list of words you can use.")
     game.state["portrait_question"] = True
 
 
 def how_to_change():
-    display.prose("Type DESCRIBE SELF and tell me what you look like.")
-    display.prose("To change a name, type STEWARD or EXPLORER and the name.")
+    display.prose("Pick a name with STEWARD Fern or EXPLORER Kit.")
+    display.prose("For your look, use your own words. Try DESCRIBE SELF I have red hair.")
 
 
 def describe_self(game, args):

@@ -484,6 +484,42 @@ def display_character_sheet(character, char_key=None, consequence_meta=None):
     print(f"  {BOLD}Fate Points:{RESET} {character.fate_points} (Refresh: {character.refresh})")
 
 
+def command_index(phase, *, awakening=False, live=False):
+    """Keep the index short. HELP has the longer examples."""
+    rows = [("Help", "COMMANDS HELP HINT")]
+    if phase == "prologue":
+        rows.append(("Start", "BOND LOOK SKIP" if awakening else "OPEN EYES LOOK SKIP"))
+        if not awakening:
+            rows.extend([
+                ("You", "STEWARD EXPLORER DESCRIBE SELF SWITCH STATUS"),
+                ("Here", "GO CHECK MAP IH SCAVENGE TAKE INVENTORY"),
+                ("Boost", "ASPECTS INVOKE"),
+            ])
+    else:
+        rows.extend([
+            ("You", "STEWARD EXPLORER DESCRIBE SELF SWITCH STATUS"),
+            ("Look", "LOOK IH CHECK PROBE SURVEY MAP QUESTS"),
+            ("Go", "GO ZONES SEEK RETREAT"),
+            ("Talk", "GREET SAY RECRUIT GIVE REQUEST"),
+            ("Pack", "INVENTORY TAKE DROP WEAR REMOVE USE EAT"),
+            ("Find", "SCAVENGE FISH STOCK FEED KEEP"),
+            ("Fight", "ATTACK DEFEND EXPLOIT CONCEDE HEAL"),
+            ("Boost", "ASPECTS INVOKE"),
+            ("Home", "BUILD UPGRADE FIX GRAFT SETTLE ASSIGN ORGANIZE TASKS"),
+            ("Make", "CRAFT RECIPES PROCESS QUEUE UNQUEUE STORE"),
+            ("Grow", "PLANT TEND HARVEST UPROOT SELECT CLONE CROSS-POLLINATE"),
+            ("Seeds", "BANK WITHDRAW"),
+            ("Lights", "PLACE BEACON · RECLAIM BEACON"),
+            ("Time", "REST DONE"),
+        ])
+    if live:
+        rows.append(("Leave", "LEAVE (the host saves each turn)"))
+    else:
+        rows.append(("Play", "SAVE QUIT" if awakening else "PLAYERS PASS SAVE QUIT"))
+    for label, words in rows:
+        prose(f"{BRIGHT_CYAN}{label} ·{RESET} {words}")
+
+
 def display_help(phase, seed_name="Tuft"):
     """Display available commands for current phase."""
     header("Available Commands")
@@ -502,6 +538,7 @@ def display_help(phase, seed_name="Tuft"):
         ("PASS [number]", "Share a screen? Pass the turn. Keep the role."),
         ("SAVE", "Save the game"),
         ("QUIT", "Save and exit"),
+        ("COMMANDS", "See a short list by task"),
         ("HELP", "Show this help"),
         ("HINT", "Ask for a clue"),
     ]

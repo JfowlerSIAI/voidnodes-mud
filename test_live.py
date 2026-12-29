@@ -66,6 +66,13 @@ class LiveTests(unittest.IsolatedAsyncioTestCase):
         writer.close()
         await writer.wait_closed()
 
+    def test_commands_lists_live_controls(self):
+        session = self.world()
+        text = session.turn("1", "commands", session.view("1"))
+        self.assertIn("LEAVE", text)
+        self.assertNotIn("PASS", text)
+        self.assertNotIn("PLAYERS", text)
+
     def test_only_the_warned_seat_can_move_the_sky(self):
         session = self.world()
         for line in ("east", "south", "seek farther"):

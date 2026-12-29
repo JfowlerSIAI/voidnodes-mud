@@ -162,3 +162,15 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIn(line, text)
         self.assertIn("A split brow.", text)
         self.assertEqual(save.load_game("pip")["portraits"], state["portraits"])
+
+    def test_first_sight_hint_and_index_do_not_answer_for_me(self):
+        text = self.run_game("commands", "bond", "Pip", "open eyes", "hint",
+                             "commands", "yes", "hint", "quit")
+        self.assertIn("BOND", text.split("What would you call me?")[0])
+        self.assertEqual(text.count("COMMANDS for a list"), 1)
+        self.assertIn("STEWARD Fern", text)
+        self.assertIn("EXPLORER Kit", text)
+        self.assertIn("DESCRIBE SELF I have red hair.", text)
+        self.assertIn("I know you now", text)
+        self.assertIn("LOOK shows the exits", text)
+        self.assertNotIn("Unknown command", text)
