@@ -1,0 +1,555 @@
+{
+  "id": "root_fair",
+  "name": "Root Fair",
+  "trail": "Next door",
+  "biome": "hillside orchard",
+  "graft": {"cost": 40, "habitat": "hillside orchard"},
+  "landing_clue": "Two hills race for the last drop in a dipper at Root Fair. One of them is a beet.",
+  "aspect": {"text": "Root Fair", "affinity": ["Notice"]},
+  "entry_room": "root_fair_stile",
+  "difficulty": "easy",
+  "scavenge_pool": ["plant_fiber", "resin", "torn_fabric"],
+  "grid": [
+    [0, 1, "root_fair_line"],
+    [1, 0, "root_fair_bough"],
+    [1, 1, "root_fair_bend"],
+    [1, 2, "root_fair_bed"],
+    [2, 0, "root_fair_ring"],
+    [2, 1, "root_fair_stile"],
+    [2, 2, "root_fair_well"],
+    [3, 0, "root_fair_booth"]
+  ],
+  "rooms": [
+    {
+      "id": "root_fair_stile",
+      "name": "One for You",
+      "description": "Two deep hollows in the step of the stile. One for a big foot and one for a little one. In the little hollow the stone is worn clear through at the toe. Here the neighbors split the crop. One gets all the tops. One gets all the roots. A red sash flies over the ring to the west. From the well to the east comes the rich smell of wet rope.",
+      "exits": {
+        "south": "skerry_landing",
+        "east": "root_fair_well",
+        "west": "root_fair_ring"
+      },
+      "features": [
+        {
+          "id": "root_fair_stile_little_hollow",
+          "name": "Little Hollow",
+          "keywords": [
+            "hollow", "hollows", "in hollows", "in the hollows", "in little hollow",
+            "in the little hollow", "hole", "toe", "step", "stile", "toe hole", "in hole",
+            "in the hole", "in toe hole", "in the toe hole", "through hole", "through the hole",
+            "through toe hole", "through the toe hole", "under step", "under the step", "foot",
+            "sole", "feet", "through toe", "through the toe", "in toe", "in the toe", "under toe",
+            "under the toe", "through step", "through the step", "in hollow", "in the hollow",
+            "under stile", "under the stile", "under stone", "under the stone", "under foot",
+            "under the foot", "through little hollow", "through the little hollow",
+            "in little one", "in the little one", "through hollow", "through the hollow",
+            "through stile", "through the stile", "in step", "in the step", "in stone",
+            "in the stone", "down hole", "down the hole", "little foot", "big foot",
+            "in little foot", "in the little foot", "toes", "underside", "underneath",
+            "other side", "other foot", "footprints", "both feet", "soles"
+          ],
+          "description": "Through the toe hole you see the whole wet underside of the step. Somebody down there has drawn a big foot and a little one, sole to sole."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_well",
+      "name": "The Last Dipper",
+      "description": "The bucket knocks on bare rock. Two tin pipes run from the well. A beet is cut into the lip of one, an apple into the other. The beet bed lies north. The stile is west.",
+      "exits": {"west": "root_fair_stile", "north": "root_fair_bed"},
+      "features": [
+        {
+          "id": "root_fair_well_tin_lip",
+          "name": "Tin Lip",
+          "keywords": [
+            "lip", "lips", "pipe", "pipes", "in pipe", "in the pipe", "in pipes", "in the pipes",
+            "inside pipes", "inside the pipes", "mouths", "in each pipe", "down pipes",
+            "down the pipes", "sky", "swallow", "through pipe", "through the pipe", "round piece",
+            "round the piece"
+          ],
+          "description": "Way down in each pipe is a little round piece of sky. A swallow goes through one and comes back through the other."
+        },
+        {
+          "id": "root_fair_well_dry_bucket",
+          "name": "Dry Bucket",
+          "keywords": [
+            "bucket", "bottom", "in well", "in the well", "down well", "down the well",
+            "into well", "into the well", "in bucket", "in the bucket", "under bucket",
+            "under the bucket", "bottom of well", "bare rock", "well", "down into well",
+            "down the into well", "last bucket", "rock", "rope", "on rock", "on the rock"
+          ],
+          "description": "The bucket lies on its side. A little circle of wet rope is going dark round it. There is a smaller one, too, for a pail you could fill with tears."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_bed",
+      "name": "Best Big Beet",
+      "description": "A beet as big as a bath turns up one bare pink knee. The prize card says Best Big Beet, so long as one apple stays in the air. A flight of dirt steps climbs west beside the drain. From here you can see the bottom of a bird's nest. A black pot big enough to have a front door stands by the steps. The well is south.",
+      "items": ["plant_fiber"],
+      "exits": {"south": "root_fair_well", "west": "root_fair_bend"},
+      "features": [
+        {
+          "id": "root_fair_bed_nest_bottom",
+          "name": "Nest Bottom",
+          "keywords": [
+            "nest", "bottom", "bottom of nest", "birds nest", "bird's nest", "under nest",
+            "under the nest", "wool", "blue wool", "in nest", "in the nest", "button",
+            "inside nest", "inside the nest"
+          ],
+          "description": "A good inch of blue wool sticks out of the bottom of the nest. At the end of it is a very small button, done up."
+        },
+        {
+          "id": "root_fair_bed_beet_knee",
+          "name": "Beet Knee",
+          "keywords": ["knee", "pink knee", "skin", "beet", "sugar", "bare knee", "beet skin"],
+          "description": "A child has kissed it better. There are two little half moons of pink sugar on the skin."
+        },
+        {
+          "id": "root_fair_bed_prize_card",
+          "name": "Prize Card",
+          "keywords": [
+            "card", "prize", "writing", "in pencil", "in the pencil", "pencil", "on card",
+            "on the card", "words", "back of card"
+          ],
+          "description": "At the bottom, in pencil, Can I go now?"
+        },
+        {
+          "id": "root_fair_bed_soup_pot",
+          "name": "Soup Pot",
+          "keywords": [
+            "pot", "black pot", "stock pot", "pot by steps", "soup", "in pot", "in the pot",
+            "under lid", "under the lid", "under pot lid", "under the pot lid",
+            "inside black pot", "inside the black pot", "under pot", "under the pot", "lid",
+            "pot lid", "iron pot", "big pot", "soup kettle", "kettle", "pot beside beet",
+            "pot by beet"
+          ],
+          "description": "The pot is just big enough for the beet. A little door in the side lets the cook out once the water comes to her chin."
+        },
+        {
+          "id": "root_fair_bed_little_door",
+          "name": "Little Door",
+          "keywords": [
+            "door", "front door", "cook", "through door", "through the door", "inside pot",
+            "inside the pot", "inside soup pot", "inside the soup pot", "in soup pot",
+            "in the soup pot", "through little door", "through the little door", "in door",
+            "in the door", "inside door", "inside the door", "beyond door", "behind door",
+            "behind the door", "carrot", "children", "water in pot", "bottom of pot",
+            "in pot door", "in the pot door", "other side of door", "door in pot"
+          ],
+          "description": "Six children sit on the bottom of the pot peeling one long carrot. Every so often the cook comes round the other end of it and counts them."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_bend",
+      "name": "The Cut",
+      "description": "The whole downhill side is gone. What is left curls under like the toe of a shoe. Here you can see the pipes in the cut. All that drains from the beet to the east goes to the apple tree to the west. All that drains from the tree falls out of the world. The steps climb west along the drain to the apple tree. Now you can see into the nest. Three white shells and a cherry pit. A path runs north to the wash.",
+      "exits": {
+        "east": "root_fair_bed",
+        "west": "root_fair_bough",
+        "north": "root_fair_line"
+      },
+      "features": [
+        {
+          "id": "root_fair_bend_cherry_pit",
+          "name": "Cherry Pit",
+          "keywords": [
+            "pit", "stone", "cherry stone", "nest", "in nest", "in the nest", "shells", "mud",
+            "belt", "belt of mud"
+          ],
+          "description": "The pit has a little belt of mud round its middle. Somebody has tried quite hard to hatch it."
+        },
+        {
+          "id": "root_fair_bend_white_shell",
+          "name": "White Shell",
+          "keywords": [
+            "shell", "white shells", "little holes", "holes", "egg", "chick", "shell on right"
+          ],
+          "description": "One shell has a row of little holes right round its middle. The last bit of the way out the chick went on foot."
+        },
+        {
+          "id": "root_fair_bend_drain",
+          "name": "Drain",
+          "keywords": [
+            "pipes", "pipe", "in pipe", "in the pipe", "through pipe", "through the pipe",
+            "water", "cut", "in drain", "in the drain", "down drain", "down the drain"
+          ],
+          "description": "A little pink root has gone all the way down the pipe. At the bend it takes a good hold with both hands."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_line",
+      "name": "Wash Day",
+      "description": "A clothesline runs from the thick root straight out into the rain. Halfway out, a little blue shirt fills up and puts both arms out. The first cool spot on your cheek is a good hour ahead of the rain. The path leads south to the cut.",
+      "items": ["torn_fabric"],
+      "exits": {"south": "root_fair_bend"},
+      "features": [
+        {
+          "id": "root_fair_line_clothesline",
+          "name": "Clothesline",
+          "keywords": [
+            "clothes line", "line", "other end", "end", "far end", "rain", "shirt", "blue shirt",
+            "bow", "wrist", "blue wrist", "blue bow", "end of line"
+          ],
+          "description": "You can see the other end for a moment when the rain lets up. It goes twice round a little blue wrist and ends in a bow you could undo with your teeth."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_bough",
+      "name": "The Low Bough",
+      "description": "The apple tree grows down over the lip of the hill. You're high enough to see a little green apple from above, right down to the brown star at its stem. A wool sock hugs the last root. The grass here is worn smooth in a small round patch. Steps wind east to the cut and south to the ring.",
+      "exits": {"east": "root_fair_bend", "south": "root_fair_ring"},
+      "features": [
+        {
+          "id": "root_fair_bough_washboard",
+          "name": "Washboard",
+          "keywords": [
+            "wash board", "ribs", "root", "under root", "under the root", "in ribs",
+            "in the ribs", "soap", "other end", "pants", "legs", "last two", "under washboard",
+            "under the washboard"
+          ],
+          "description": "Down at the small end of the washboard the ribs get very fine. Spread out to dry on the last two is a pair of pants with six legs."
+        },
+        {
+          "id": "root_fair_bough_round_patch",
+          "name": "Round Patch",
+          "keywords": [
+            "patch", "grass", "in grass", "in the grass", "round the patch", "worn patch",
+            "blade", "blade of grass", "dipper", "in dipper", "in the dipper", "print", "knee",
+            "knees", "handle", "dents"
+          ],
+          "description": "In the grass you can make out the round bottom of a dipper and a straight little bed for its handle. On either side of the handle is the print of a knee."
+        },
+        {
+          "id": "root_fair_bough_old_darn",
+          "name": "Old Darn",
+          "keywords": [
+            "sock", "cuff", "heel", "oldest darn", "darn", "thread", "fold", "toe", "big toe",
+            "in sock", "in the sock", "on root", "on the root"
+          ],
+          "description": "A good deal of work has gone into keeping this sock. The oldest darn is just the size of your big toe. It was once the whole heel."
+        },
+        {
+          "id": "root_fair_bough_folded_note",
+          "name": "Folded Note",
+          "keywords": [
+            "note", "in cuff", "in the cuff", "folded paper", "in fold", "in the fold", "promise",
+            "blue thread", "under cuff", "under the cuff", "writing", "letters", "letter",
+            "inside cuff", "inside the cuff", "inside sock", "inside the sock", "in wool",
+            "in the wool", "back of note", "on note", "on the note", "words", "here"
+          ],
+          "description": "\"I will stand here till you get the other end tied.\" Big round letters. Here takes up half the line."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_ring",
+      "name": "A Very Good Year",
+      "description": "The judge sits at a washstand in the ring. A red sash on a tall pole snaps in the wind. The rules are cut deep in the rail. A big beet and a live apple make a good year. Water to spare makes a very good year. The apple hangs just north of here. The stile is east.",
+      "exits": {"north": "root_fair_bough", "east": "root_fair_stile"},
+      "locked_exits": {
+        "south": {
+          "target": "root_fair_booth",
+          "condition": "solved:root_fair",
+          "locked_desc": "The prize booth is tied shut with a great red bow. The judge has one foot on each loose end.",
+          "open_text": "You duck under the judge's arm. A long red tail of silk slips over your ear."
+        }
+      },
+      "features": [
+        {
+          "id": "root_fair_ring_washstand_drawer",
+          "name": "Washstand Drawer",
+          "keywords": [
+            "drawer", "in drawer", "in the drawer", "washstand", "paper", "boat", "in boat",
+            "in the boat", "in paper boat", "in the paper boat", "paper boat", "boats",
+            "paper boats", "last boat", "in last boat", "in the last boat", "fly", "dead fly",
+            "hands", "under drawer", "under the drawer"
+          ],
+          "description": "The drawer is full of little paper boats, one inside the next. In the very last boat a dead fly sits bolt upright with both hands on its knees."
+        },
+        {
+          "id": "root_fair_ring_new_shoot",
+          "name": "New Shoot",
+          "keywords": [
+            "crack", "grass", "blade", "blade of grass", "under washstand", "under the washstand",
+            "in crack", "in the crack", "split", "gap", "in ground", "in the ground", "ground",
+            "saucer", "rim", "earth"
+          ],
+          "description": "A green blade grows out of the crack. Halfway up it is a little brown belt of earth it has brought along for the ride."
+        },
+        {
+          "id": "root_fair_ring_oak_rail",
+          "name": "Oak Rail",
+          "keywords": [
+            "rules", "rule", "last line", "rail", "writing", "on rail", "on the rail", "lines",
+            "rail of ring", "deep cuts", "letters", "cuts", "cut", "in rail", "in the rail",
+            "words", "cut in rail", "what it says", "writing on rail", "rules on rail",
+            "side of rail", "score", "scoreboard", "deep letters", "all rules", "sign", "board"
+          ],
+          "description": "A big beet, an apple still in the air and enough water left to sail home on. Below the last line somebody has cut WHY in great deep letters."
+        },
+        {
+          "id": "root_fair_ring_deep_cut",
+          "name": "Deep Cut",
+          "keywords": [
+            "why", "under rail", "under the rail", "underside", "underside of rail",
+            "below last line", "below the last line", "below rail", "below the rail",
+            "back of rail", "under oak rail", "under the oak rail", "underneath",
+            "bottom of rail", "under rules", "under the rules", "below rules", "below the rules",
+            "behind rail", "behind the rail", "back", "next year", "why in rail", "hand",
+            "underneath rail", "under why", "under the why", "turn"
+          ],
+          "description": "On the underside of the rail, in a hand you could cover with your thumb, somebody has cut NEXT YEAR GETS A TURN."
+        }
+      ]
+    },
+    {
+      "id": "root_fair_booth",
+      "name": "The Prize Booth",
+      "description": "The whole back of the booth is open to the cut. Someone has set two chairs out there, with a board across their arms for a table. On the low sill a wasp shaves a curl of gray wood. Under the eaves the first six rooms are ready. The ring is north.",
+      "exits": {"north": "root_fair_ring"},
+      "features": [
+        {
+          "id": "root_fair_booth_six_rooms",
+          "name": "Six Rooms",
+          "keywords": [
+            "rooms", "room", "in rooms", "in the rooms", "eaves", "under eaves",
+            "under the eaves", "wasp", "nest", "in nest", "in the nest", "roof", "eggs",
+            "white eggs", "sixth", "sixth room", "in sixth room", "in the sixth room"
+          ],
+          "description": "Five rooms have a little white egg apiece. In the sixth the wasp has parked her yellow rear end while she works on the roof."
+        }
+      ]
+    }
+  ],
+  "mystery": {
+    "title": "Enough for Two",
+    "steps": [
+      {
+        "room": "root_fair_well",
+        "question": "Which pipe at the well can give both growers a drink for their crop?",
+        "prompt": "The root grower has both hands on the last full dipper. The top grower has both hands on the root grower. Between them are the two wide mouths of the pipes. A drop spills. Four eyes go with it.",
+        "details": {
+          "pipes": "Each mouth is just wide enough for the dipper. The pipes vanish into the hill. You can see inside the hill at the cut, past the beet bed.",
+          "pipe": "One for the beet, one for the apple. Past the beet bed the hill is laid wide open.",
+          "mouths": "A little tin beet on one lip. A little tin apple on the other.",
+          "beet": "The tin beet has a fine pink nose. A line of lime runs out of its tip and on down the pipe.",
+          "beet pipe": "Beyond the lip the pipe runs north into the beet bed. There's a good deal of hill below that bed.",
+          "apple": "The tin apple hangs at the very end of a branch. There's a long fall below it.",
+          "apple pipe": "A short way to the apple. Then clear air all the way to the stars.",
+          "dipper": "One good drink. A line inside the bowl marks half a drink. Someone has scratched it out.",
+          "in dipper": "A sky with two chins in it.",
+          "water": "One dipper left. The beet alone needs a full dipper to wet it from crown to tip.",
+          "drop": "It runs down one bare arm and off the elbow onto a boot. The boot gets a drink too.",
+          "growers": "One has red hands up to the elbows. One has a long green stain down the front from sliding out of trees.",
+          "root grower": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "top grower": "A green streak down the shirt and a green apple small enough to lose in a fist.",
+          "well": "At the bottom a dry bucket lies on its side.",
+          "bucket": "A spider has spun a neat lid for it.",
+          "rope": "Wet all the way up. They must have gone a long way down for that last dipper.",
+          "hands": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "knuckles": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "wrist": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "red wrist": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "hand": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "cuff": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "grower": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "root growers hands": "Round one red wrist, a little blue cuff. The button has been moved out six times.",
+          "button": "The little holes run back in pairs to where an arm could have been as thin as a thumb.",
+          "blue cuff": "The little holes run back in pairs to where an arm could have been as thin as a thumb.",
+          "on cuff": "The little holes run back in pairs to where an arm could have been as thin as a thumb.",
+          "on wrist": "The little holes run back in pairs to where an arm could have been as thin as a thumb.",
+          "thread": "The little holes run back in pairs to where an arm could have been as thin as a thumb."
+        },
+        "answers": [
+          "beet", "beets", "root", "roots", "beet bed", "beet pipe", "beet pipes", "root pipe",
+          "tin beet", "beet mouth", "water beet", "water beets", "water root", "water roots",
+          "water beet bed", "water beet first", "beet first", "roots first", "pour beet",
+          "pour on beet", "pour over beet", "pour in beet", "pour into beet", "pour in beet pipe",
+          "pour into beet pipe", "pour down beet pipe", "pour water on beet",
+          "pour water in beet pipe", "pour water into beet pipe", "pour water down beet pipe",
+          "pour dipper into beet pipe", "pour dipper in beet pipe", "pour dipper down beet pipe",
+          "fill beet pipe", "choose beet", "choose beet pipe", "tip dipper into beet pipe",
+          "tip into beet pipe", "root grower"
+        ],
+        "misses": [
+          "apple", "apples", "tree", "top", "tops", "apple tree", "apple pipe", "apple first",
+          "tree first", "tin apple", "water apple", "water apples", "water tree",
+          "water apple tree", "pour apple", "pour on apple", "pour in apple pipe",
+          "pour into apple pipe", "pour down apple pipe", "pour water into apple pipe",
+          "choose apple", "choose apple pipe", "top grower", "both", "both pipes", "split",
+          "split water", "split dipper", "half", "half each", "share", "share water"
+        ],
+        "miss_text": "The root grower holds up a boot. A little rain in the toe has yet to wet the knee. Where would you start if you wanted to get the whole grower wet?",
+        "hint": "A drink can do two jobs on its way downhill. Past the beet bed you can see which way the drains run.",
+        "success": "The beet swells with a deep creak. Then comes a sound like a long kiss as the tree sucks at the drain. The growers race north round the bend to see if the apple held. You get the empty dipper."
+      },
+      {
+        "room": "root_fair_bough",
+        "question": "Can you save a little of what went through the tree at the low bough?",
+        "prompt": "The apple dips. The stem draws out thin as a hair. Somewhere below you a chick gets all the way out of an egg. The apple holds! The growers dance a little heel and toe. So does the sock. It's heavy with water. One drop at a time falls from its toe, just out of reach of your dipper. The cuff is snug round the root at your knee.",
+        "details": {
+          "apple": "A wasp can stand on it now without having to beat her wings.",
+          "tree": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "roots": "The finest tips have sewn the sock to the tree.",
+          "root": "There are close, even ribs in the wood just above the cuff. Between two ribs, a white crumb.",
+          "ribs": "The print of a washboard, down to the little smooth oval where the soap sat.",
+          "crumb": "Soap. It smells of lemon. A blue thread runs through it.",
+          "white crumb": "A crumb of lemon soap with a blue thread through it.",
+          "soap": "A blue thread runs through the crumb. Its other end goes under the cuff.",
+          "thread": "It holds a folded note inside the cuff.",
+          "blue thread": "One end is caught in the soap. The other holds a folded note inside the cuff.",
+          "note": "\"I will stand here till you get the other end tied.\" Big round letters. Here takes up half the line.",
+          "folded note": "\"I will stand here till you get the other end tied.\" Big round letters. Here takes up half the line.",
+          "sock": "Thick wool, wet from cuff to toe. A soft fold near the cuff fits in your fist. The dipper fits right under it.",
+          "socks": "Just the one. You can get a good grip on the wet fold near the cuff.",
+          "wool": "It holds a fine lot of water. Even a pinch of it wets your fingers.",
+          "wet sock": "You can bunch the wet wool in one hand and hold the dipper under it with the other.",
+          "cuff": "There's room to get your fingers under the wet wool. A fine blue thread tickles your nails.",
+          "under cuff": "A blue thread holds a folded note close to the wood.",
+          "in sock": "Roots down to the toe. A folded note tucked up high and dry.",
+          "heel": "The hole is just big enough for the root. The wool on either side is full of water.",
+          "toe": "A good six feet out over the edge. The wool is just as wet at your knee.",
+          "water": "A whole mouthful still clings to the wool by your knee.",
+          "drop": "A bright bead gets smaller and smaller. For a long time it is the only star out.",
+          "drops": "They fall too far out. There's more where they came from.",
+          "dipper": "The bowl fits snug under the fold of wool at your knee.",
+          "growers": "They have worn a round patch of grass quite flat. It would make a nice place to set a dipper.",
+          "nest": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "eggs": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "bird": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "chick": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "cherry pit": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "pit": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "in nest": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "in birds nest": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "in bird's nest": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "little head": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "cherry stone": "Two eggs, a wet little head and a cherry pit. The head is trying to get under the pit.",
+          "under tree": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "clothesline": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "clothes line": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "line": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "shirt": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "blue shirt": "One wet blue sleeve has reached in among the leaves. The cuff is open. A wasp is trying the holes for size.",
+          "grass": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "patch": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "round patch": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "in grass": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "worn patch": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "patch of grass": "One blade lies bent flat across the patch. A blue thread is tied to its tip.",
+          "blade": "When the little shirt lifts both arms the blade stands up.",
+          "blade of grass": "When the little shirt lifts both arms the blade stands up.",
+          "tip": "When the little shirt lifts both arms the blade stands up.",
+          "bent blade": "When the little shirt lifts both arms the blade stands up."
+        },
+        "answers": [
+          "wring", "wring sock", "wring socks", "wring wet sock", "wring out sock",
+          "wring sock out", "wring out wet sock", "wring wool", "wring out wool", "wring cuff",
+          "wring out cuff", "wring fold", "wring water from sock", "wring water out of sock",
+          "wring sock into dipper", "wring sock over dipper", "wring out sock into dipper",
+          "wring into dipper", "squeeze", "squeeze sock", "squeeze socks", "squeeze wet sock",
+          "squeeze wool", "squeeze fold", "squeeze cuff", "squeeze heel",
+          "squeeze sock into dipper", "squeeze sock over dipper", "squeeze water from sock",
+          "squeeze water out of sock", "squeeze into dipper", "twist", "twist sock", "twist wool",
+          "twist cuff", "pinch wool", "pinch sock", "press sock", "milk sock", "sock", "wool",
+          "squeeze sock over bowl", "wring sock into bowl", "wring out wool into dipper",
+          "squeeze wool into dipper", "wring heel", "squeeze toe", "wring toe",
+          "wring out wool sock", "twist wet sock", "wring sock over cup", "wring sock into cup"
+        ],
+        "misses": [
+          "catch", "catch drop", "catch drops", "catch water", "catch drip", "catch drips",
+          "catch water in dipper", "catch drops in dipper", "hold out dipper", "hold dipper",
+          "hold dipper under toe", "dipper", "reach", "reach for toe", "toe", "pull sock",
+          "pull off sock", "untie sock", "cut sock", "shake sock", "climb tree",
+          "climb apple tree", "tug on sock", "stretch", "reach out", "catch drop in dipper",
+          "hold dipper out", "hold dipper under drops", "put dipper under root",
+          "put dipper under sock", "hold dipper under sock", "put dipper under toe",
+          "put dipper under drip", "set dipper under root", "hold dipper under root",
+          "move dipper under sock", "slip dipper under sock", "dip under sock", "squeeze apple",
+          "squeeze juice from apple", "squeeze apple into dipper", "squeeze apple juice",
+          "wring apple", "press apple", "juice apple", "catch apple",
+          "squeeze juice out of apple", "squeeze fruit"
+        ],
+        "miss_text": "Both growers catch you by the seat of your pants. For a moment the apple has three people to hold up. A cold wet fold of wool rests against your knee.",
+        "hint": "Think of the last thing you do to wet wash before it goes on the line.",
+        "success": "A thin brown stream rings on the tin. The dipper casts a round shadow on the grass, just the size of the bare patch. One grower smooths your hair. The other brushes off your knees. With the dipper between you, you start down the steps. The judge is south in the ring."
+      },
+      {
+        "room": "root_fair_ring",
+        "question": "How can you prove to the judge in the ring that there's water to spare?",
+        "prompt": "The judge feels the beet, counts the apple twice and sets a tiny paper boat in a dry saucer. On its sail in red ink are the words A Very Good Year. The growers peer over your shoulders into the dipper.",
+        "details": {
+          "judge": "The judge stoops till one eye is level with the rim of the saucer.",
+          "saucer": "Wide and flat. An inch in the dipper would make a fine deep lake in here.",
+          "in saucer": "The boat sits a little to one side, flat on its belly.",
+          "boat": "The paper is waxed. A faint blue line runs round the hull a hair above the bottom.",
+          "paper boat": "A little wax boat with a blue line round its belly. The judge has an eye on that line.",
+          "paper": "Waxed on both sides. On the inside you can just make out last year's sums.",
+          "sums": "One for you, one for me, one for you, one for me. The last one has been cut in half along the fold.",
+          "sail": "A Very Good Year. The red ink is still wet.",
+          "hull": "A blue line marks how deep the boat must ride.",
+          "line": "The judge's eye is level with it.",
+          "blue line": "A water line just above the bottom of the boat.",
+          "dipper": "Enough to float a small fleet of paper boats.",
+          "water": "A little brown from the wool. Perfectly good lake water.",
+          "washstand": "A dry saucer, a paper boat and a towel with two clean ends.",
+          "towel": "One end for each grower. The middle has been worn to lace.",
+          "growers": "Both are holding their breath. The sail hangs quite limp.",
+          "beet": "A good deal bigger than the washstand.",
+          "apple": "Still up there. The judge checked twice.",
+          "sash": "Two widths of red silk. One big enough for a beet. One just long enough to go round an apple.",
+          "rules": "A big beet, an apple still in the air and enough water left to sail home on. Below the last line somebody has cut WHY in great deep letters."
+        },
+        "answers": [
+          "float", "float boat", "float paper boat", "float boat in saucer",
+          "float boat with water", "sail", "sail boat", "sail paper boat", "fill", "fill saucer",
+          "fill saucer with water", "fill saucer from dipper", "water saucer", "saucer", "pour",
+          "pour water", "pour dipper", "pour in saucer", "pour into saucer",
+          "pour water in saucer", "pour water into saucer", "pour dipper in saucer",
+          "pour dipper into saucer", "pour water from dipper",
+          "pour water from dipper into saucer", "empty dipper", "empty dipper into saucer",
+          "tip dipper", "tip dipper into saucer", "add water", "add water to saucer",
+          "water in saucer", "dipper", "water", "float boat in dipper", "float boat on dipper",
+          "float it in dipper", "put boat in dipper", "boat in dipper", "set boat in dipper",
+          "sail boat in dipper", "float boat on water in dipper", "put boat on water in dipper",
+          "pour water on sail", "pour on sail", "pour water over sail", "pour water on boat",
+          "pour over boat", "pour dipper over boat", "pour dipper on boat", "wet sail",
+          "tip water over sail", "pour water onto sail", "pour water onto boat",
+          "pour water over boat"
+        ],
+        "misses": [
+          "blow", "blow sail", "blow on sail", "blow boat", "blow on boat", "push boat",
+          "move boat", "rock boat", "lift boat", "show dipper", "show water", "show judge",
+          "show judge water", "show dipper to judge", "show water to judge", "very good year",
+          "good year", "boat", "paper boat"
+        ],
+        "miss_text": "The judge slips a thin blade of grass under the bow. It stops dead at the belly. Even a boat this small ought to have a little daylight under it.",
+        "hint": "The judge wants to see the boat ride at the blue line. The saucer is the right size for a lake.",
+        "success": "The boat lifts. The judge slides a blade of grass clean under it, from bow to stern. Then he tips the last of the little lake out under the washstand. A very good year! Best Big Beet goes to the root grower. The little apple gets a sash of its own. The judge lets go of the bow. Just inside the booth to the south, a bright Sash Hook lies loose on the low sill, near enough to take."
+      }
+    ],
+    "after": "A little paper boat lies high and dry on the rim of the saucer. Under the washstand the ground has split wide enough to put a hand in."
+  },
+  "artifact": {
+    "id": "root_fair_sash_hook",
+    "name": "Sash Hook",
+    "type": "artifact",
+    "size": "small",
+    "location": {"type": "room", "id": "root_fair_booth"},
+    "description": "A brass hook with two deep bends and a bit of red silk. Keep it for +1 to one upgrade roll at home each day, shared by all. Or feed it once for 7 motes.",
+    "hint_sensory": "a curl of bright brass on the low sill",
+    "notice_dc": -10,
+    "discovery_text": "A wasp lifts off the Sash Hook. It lies loose on the sill right under your hand. You can take it.",
+    "daily_bonus": {
+      "action": "upgrade",
+      "text": "The Sash Hook holds the two ends snug while you work."
+    },
+    "keep_effect": "The hook bites into the workbench at home. For once you have both hands free. A fine pink root noses up through the floor to try the bit of silk. The Sash Hook adds 1 to one upgrade roll a day.",
+    "mote_value": 7,
+    "feed_effect": "The seed licks the brass clean. For one long fall every pear splits down the sunny side. A glorious year for wasps. Under all that gold the ground opens its little mouths for rain. +7 motes."
+  }
+}
