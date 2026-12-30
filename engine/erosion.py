@@ -1,7 +1,7 @@
-"""Noise at a beacon draws void eels. Only the live, open graph can shrink."""
+"""Noise at a beacon draws void creatures. Only the live, open graph can shrink."""
 from collections import deque
 
-from engine import display, masterwork
+from engine import display, masterwork, void_creatures
 
 
 def _paths(edges, start, skip=None):
@@ -52,11 +52,13 @@ def _edge(game, zone):
 
 
 def warning(zone):
-    return (
-        "Work here draws void eels. They eat the land.",
-        "Pale fins circle the rim. Two more jobs may cost us land.",
-        "Glass teeth grip the rim. One more job could cost us ground.",
-    )[zone.get("eel_noise", 0)]
+    noise = zone.get("eel_noise", 0)
+    if not noise:
+        return "Work here draws things from the void. They eat the land."
+    beast = void_creatures.visitor(zone)
+    if noise == 1:
+        return beast.sign + " Two more jobs may cost us land."
+    return beast.threat + " One more job could cost us ground."
 
 
 def work(game, room):
@@ -67,17 +69,23 @@ def work(game, room):
         return
     zone = state["zones"][key]
     game._stop_for_eels = True
+    if not zone.get("eel_noise"):
+        void_creatures.draw(state, zone)
     if zone.get("eel_noise", 0) < 2:
         zone["eel_noise"] = zone.get("eel_noise", 0) + 1
         display.narrate(warning(zone))
         return
 
+    beast = void_creatures.visitor(zone)
+    zone["eel_noise"] = 0
+    if "visitor" not in zone:
+        state["last_visitor"] = zone["last_visitor"] = "eels"
+    mark = zone.pop("visitor", "eels")
     pair = _edge(game, zone)
     if not pair:
-        display.narrate("The eels snap at the rock. It holds.")
+        display.narrate(beast.miss)
         return
     lost, shore = pair
-    zone["eel_noise"] = 0
     zone.setdefault("eaten", []).append(lost.id)
     # Keep the original room ID reserved in the save. Never respawn its loot.
     for row in zone["rooms"]:
@@ -86,9 +94,10 @@ def work(game, room):
             if target == lost.id:
                 del other.exits[direction]
                 other.resources.setdefault("lost_paths", []).append(direction)
+                other.resources.setdefault("void_scars", {})[direction] = mark
     lost.exits.clear()
     lost.discovered = False
-    display.narrate(f"Void eels bite off {lost.name}. The last bit goes dark.")
+    display.narrate(beast.loss.format(room=lost.name))
     if lost.items:
         shore.items.extend(lost.items)
         lost.items.clear()

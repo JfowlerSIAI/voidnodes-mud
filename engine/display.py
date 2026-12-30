@@ -162,7 +162,10 @@ def display_room(room, game_state):
     for direction in room.resources.get("lost_paths", []):
         if direction in room.exits:
             continue
-        narrate(f"The way {direction} ends in teeth marks.")
+        from engine.void_creatures import BANK
+        mark = room.resources.get("void_scars", {}).get(direction)
+        scar = BANK.get(mark, BANK["eels"]).scar
+        narrate(f"The way {direction} ends in {scar}.")
     if room.zone in game_state.get("beacons", {}) and room.zone not in game_state.get("grafted_zones", {}):
         from engine import erosion
         narrate(erosion.warning(game_state["zones"][room.zone]))
