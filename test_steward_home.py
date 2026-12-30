@@ -132,7 +132,9 @@ class StewardHomeTests(unittest.TestCase):
         self.assertEqual(self.g.steward.inventory, ["metal_scraps", "rope"])
         self.reload()
         self.assertIn("Missing", self.play("upgrade junkyard"))
-        self.play("rest")
+        # The debt is one scrap. A free gift at dawn would change the pack.
+        with patch.dict(self.g.events_db, steward_events=[]):
+            self.play("rest")
         self.to_yard()
         with patch("commands.examine.random.choice", return_value="metal_scraps"):
             self.roll([0] * 4, "scavenge")

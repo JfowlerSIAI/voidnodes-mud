@@ -61,7 +61,9 @@ class SnowHallTrips(unittest.TestCase):
         self.assertIn("before her heel came down", self.play("look print"))
         self.assertIn("five nails", self.play("look under the step"))
         self.assertIn("snow hall", self.play("map"))
-        self.play("seek home")
+        # Check the free ride without a random growth spurt at dawn.
+        with patch.dict(self.game.events_db, steward_events=[]):
+            self.play("seek home")
         self.assertEqual(self.game.current_room().id, "skerry_landing")
         self.assertEqual(self.game.seed.motes, fare - 1)
         self.play("seek snow hall/north")
