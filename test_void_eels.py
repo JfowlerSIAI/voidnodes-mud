@@ -6,7 +6,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-from engine import erosion, map_renderer, parser, save
+from engine import erosion, map_renderer, parser, save, void_creatures
 from main import Game
 
 
@@ -17,6 +17,7 @@ class EelTests(unittest.TestCase):
         state.update(current_phase="steward", tutorial_complete=True,
                      steward_location="ws_shore", explorer_location="skerry_landing",
                      cleared_zones=["white_steps"], beacons={"white_steps": "ws_shore"})
+        state["void_deck"] = ["eels"]
         self.g.state = state
         self.g._hydrate()
         self.zone = state["zones"]["white_steps"]
@@ -80,3 +81,42 @@ class EelTests(unittest.TestCase):
         self.assertIsNone(erosion._edge(self.g, self.zone))
         self.g.state.setdefault("quests", {})["zone:white_steps"] = {"status": "complete"}
         self.assertEqual(erosion._edge(self.g, self.zone)[0], loft)
+
+    def test_bank_turns_over_without_repeating_at_the_seam(self):
+        state, zone = {}, {}
+        for _ in range(4):
+            seen = set()
+            for key in void_creatures.BANK:
+                prior = zone.get("visitor")
+                void_creatures.draw(state, zone)
+                self.assertNotEqual(zone["visitor"], prior)
+                seen.add(zone["visitor"])
+                beast = void_creatures.visitor(zone)
+                self.assertIn("Hill", beast.loss.format(room="Hill"))
+            self.assertEqual(seen, set(void_creatures.BANK))
+
+    def test_dust_stays_through_reload_and_leaves_tracks(self):
+        self.g.state["void_deck"] = ["snail", "dust"]
+        self.assertIn("Dust motes", self.cmd("scavenge"))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(save, "SAVE_DIR", Path(tmp)):
+            self.g._dehydrate()
+            save.save_game(self.g.state, slot_name="dust")
+            self.g.state = save.load_game("dust")
+            self.g._hydrate()
+        self.assertIn("Dust motes", self.cmd("look"))
+        self.assertIn("dust hums", self.cmd("scavenge"))
+        self.assertIn("one grain", self.cmd("scavenge"))
+        self.assertIn("tiny tracks", self.cmd("look"))
+        self.assertIn("wet trail", self.cmd("scavenge"))
+        self.assertIn("snail", self.cmd("scavenge"))
+        self.assertIn("doors slam", self.cmd("scavenge"))
+        self.assertEqual(self.g.state["zones"]["white_steps"]["eel_noise"], 0)
+
+    def test_legacy_warning_keeps_its_eels(self):
+        self.zone["eel_noise"] = 1
+        self.g.state["void_deck"] = ["dust"]
+        self.assertIn("Pale fins", self.cmd("look"))
+        self.assertIn("Glass teeth", self.cmd("scavenge"))
+        self.assertIn("bite off", self.cmd("scavenge"))
+        self.assertIn("teeth marks", self.cmd("look"))
+        self.assertIn("Dust motes", self.cmd("scavenge"))
